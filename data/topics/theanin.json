@@ -1,0 +1,381 @@
+{
+ "id": "theanin",
+ "title": "L-Theanin",
+ "stand": "2026-12-04",
+ "lead": "Verbessert die Aminosäure aus grünem Tee den Schlaf, und wirkt sie gegen Stress oder auf die Konzentration? Zusammengefasst aus Metaanalysen und systematischen Reviews.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene. Die Effekte sind klein und beruhen überwiegend auf subjektiven Angaben.",
+ "rx": [
+  {
+   "label": "Dosis",
+   "value": "200–450 mg pro Tag",
+   "text": "In diesem Bereich berichteten die Studien zum Schlaf positive Effekte; für Stress wurden 200–400 mg pro Tag untersucht.",
+   "cite": "Cotter et al. 2026; Williams et al. 2020"
+  },
+  {
+   "label": "Erwartung Schlaf",
+   "value": "kleine subjektive Verbesserung",
+   "text": "Schlafqualität und Einschlafgefühl verbesserten sich leicht; viele Studien nutzten Kombinationspräparate statt reinem L-Theanin.",
+   "cite": "Bulman et al. 2025"
+  },
+  {
+   "label": "Konzentration",
+   "value": "200 mg 30–60 min vorher",
+   "text": "Eine Einzeldosis verbesserte die Reaktionszeit in Aufmerksamkeitstests.",
+   "cite": "Gerolymos et al. 2026"
+  },
+  {
+   "label": "Sicherheit",
+   "value": "gut verträglich",
+   "text": "Schwere Nebenwirkungen wurden nicht berichtet.",
+   "cite": "Gerolymos et al. 2026"
+  }
+ ],
+ "note": "<b>Hinweis:</b> L-Theanin macht nicht müde und beeinträchtigt die Aufmerksamkeit nicht; es eignet sich daher auch tagsüber. Die Kombination mit Koffein ist ein eigener Forschungsstrang (Payne et al., 2025).",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Etwas besserer subjektiver Schlaf",
+   "ev": "moderat",
+   "p": "Kleine Verbesserungen der Schlafqualität, der Einschlafzeit und der Tagesmüdigkeit nach eigenen Angaben.",
+   "s": [
+    "bulman2025",
+    "cotter2026"
+   ]
+  },
+  {
+   "t": "Bessere Aufmerksamkeit kurz nach Einnahme",
+   "ev": "moderat",
+   "p": "Eine Einzeldosis von 200 mg verkürzte die Wahlreaktionszeit mittelgroß.",
+   "s": [
+    "gerolymos2026"
+   ]
+  },
+  {
+   "t": "Stress: Hinweise, aber unsicher",
+   "ev": "niedrig",
+   "p": "Akuter Stress sank leicht, das Ergebnis hing aber stark von Studien mit hohem Verzerrungsrisiko ab; Angst wurde uneinheitlich beeinflusst.",
+   "s": [
+    "gerolymos2026",
+    "williams2020"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "schlaf",
+   "name": "Schlaf",
+   "q": "Hilft L-Theanin beim Schlafen?",
+   "ev": "moderat",
+   "key": [
+    "18 RCTs (n = 897 in 19 Studien): subjektive Einschlafzeit SMD 0,15 [0,01; 0,29], Tagesmüdigkeit SMD 0,33 [0,16; 0,49] und Gesamtwert der Schlafqualität SMD 0,43 [0,04; 0,83] verbessert; es fehlen Studien mit reinem L-Theanin (Bulman et al., 2025).",
+    "13 Studien (n = 550) mit L-Theanin allein: 200–450 mg pro Tag erscheinen sicher und wirksam; günstige Effekte auf objektive und selbst berichtete Maße wie Einschlafzeit, Durchschlafen und Erholtheit am Morgen (Cotter et al., 2026)."
+   ],
+   "critic": "Beide Reviews kommen zu ähnlichen Ergebnissen. Die Effekte in der Metaanalyse sind aber klein, die Konfidenzintervalle reichen fast bis null, und die Daten stammen überwiegend aus subjektiven Fragebögen. Viele Studien prüften Kombinationspräparate. Studien bei klinischer Schlaflosigkeit fehlen. Wahrscheinlich: kleiner Nutzen für das Schlafempfinden, keine Alternative zur Behandlung echter Schlafstörungen.",
+   "figs": [
+    {
+     "id": "th-schlaf",
+     "title": "L-Theanin und Schlaf",
+     "cap": "Standardisierte Mittelwertdifferenz (SMD) mit 95-%-KI; positive Werte = besser (Bulman et al., 2025).",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Einschlafzeit (subjektiv)",
+       "sub": "10 Studien",
+       "es": 0.15,
+       "lo": 0.01,
+       "hi": 0.29
+      },
+      {
+       "l": "Tagesmüdigkeit",
+       "sub": "9 Studien",
+       "es": 0.33,
+       "lo": 0.16,
+       "hi": 0.49
+      },
+      {
+       "l": "Schlafqualität gesamt",
+       "sub": "12 Studien",
+       "es": 0.43,
+       "lo": 0.04,
+       "hi": 0.83
+      }
+     ],
+     "opts": {
+      "min": -0.2,
+      "max": 1,
+      "ticks": [
+       -0.2,
+       0,
+       0.2,
+       0.4,
+       0.6,
+       0.8,
+       1
+      ],
+      "leftLab": "Placebo besser",
+      "rightLab": "L-Theanin besser"
+     }
+    }
+   ],
+   "s": [
+    "bulman2025",
+    "cotter2026"
+   ]
+  },
+  {
+   "id": "psyche",
+   "name": "Aufmerksamkeit, Stress und Stimmung",
+   "q": "Wirkt L-Theanin auf Kopf und Stress?",
+   "ev": "moderat",
+   "key": [
+    "31 RCTs: 200 mg 30–60 min vor dem Test verbesserten die Wahlreaktionszeit (SMD 0,51 [0,25; 0,77]); akuter Stress sank leicht (SMD 0,31), stark beeinflusst von Studien mit hohem Verzerrungsrisiko; kein Effekt auf Müdigkeit; Angst uneinheitlich; keine schweren Nebenwirkungen (Gerolymos et al., 2026).",
+    "9 RCTs: 200–400 mg pro Tag könnten Stress und Angst unter belastenden Bedingungen verringern; größere und längere Studien fehlen (Williams et al., 2020).",
+    "L-Theanin allein und zusammen mit Koffein könnte Kognition und Stimmung verbessern (Payne et al., 2025)."
+   ],
+   "critic": "Für die Aufmerksamkeit ist der Befund am belastbarsten. Die Stresswirkung ist unsicher, weil sie von methodisch schwachen Studien getragen wird. Die Metaanalyse von 2026 mit 31 Studien wiegt schwerer als der kleinere Review von 2020.",
+   "figs": [],
+   "s": [
+    "gerolymos2026",
+    "williams2020",
+    "payne2025"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2020,
+   "t": "Weniger Stress?",
+   "p": "Hinweise bei 200–400 mg pro Tag.",
+   "tag": "neu",
+   "s": "williams2020"
+  },
+  {
+   "y": 2025,
+   "t": "Schlaf leicht besser",
+   "p": "Kleine subjektive Effekte.",
+   "tag": "neu",
+   "s": "bulman2025"
+  },
+  {
+   "y": 2025,
+   "t": "Kognition und Stimmung",
+   "p": "Allein und mit Koffein günstig.",
+   "tag": "neu",
+   "s": "payne2025"
+  },
+  {
+   "y": 2026,
+   "t": "Reines L-Theanin für den Schlaf",
+   "p": "200–450 mg pro Tag wirksam und sicher.",
+   "tag": "conf",
+   "s": "cotter2026"
+  },
+  {
+   "y": 2026,
+   "t": "Aufmerksamkeit robust, Stress unsicher",
+   "p": "Metaanalyse aus 31 RCTs.",
+   "tag": "rel",
+   "s": "gerolymos2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 162 Einträgen, 34 Übersichtsarbeiten nach Titel geprüft; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Regeneration",
+   "ziel": "Schlaf",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Schlafqualität (Gesamtwert)",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 12,
+     "p": 897,
+     "s": [
+      "bulman2025",
+      "cotter2026"
+     ],
+     "t": "SMD 0,43 [0,04; 0,83]; subjektiv.",
+     "v": "schlaf",
+     "pop": "alle"
+    },
+    {
+     "n": "Einschlafzeit (subjektiv, Verkürzung)",
+     "g": "B",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 10,
+     "p": 897,
+     "s": [
+      "bulman2025"
+     ],
+     "t": "SMD 0,15 [0,01; 0,29].",
+     "v": "schlaf",
+     "pop": "alle"
+    },
+    {
+     "n": "Tagesmüdigkeit (Abnahme)",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 9,
+     "p": 897,
+     "s": [
+      "bulman2025"
+     ],
+     "t": "SMD 0,33 [0,16; 0,49].",
+     "v": "schlaf",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Psyche und Konzentration",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Aufmerksamkeit (Wahlreaktionszeit)",
+     "g": "B",
+     "d": "auf",
+     "m": 3,
+     "b": "nutzen",
+     "k": 31,
+     "p": null,
+     "s": [
+      "gerolymos2026"
+     ],
+     "t": "Einzeldosis 200 mg: SMD 0,51 [0,25; 0,77].",
+     "v": "psyche",
+     "pop": "alle"
+    },
+    {
+     "n": "Akuter Stress (Abnahme)",
+     "g": "C",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 31,
+     "p": null,
+     "s": [
+      "gerolymos2026",
+      "williams2020"
+     ],
+     "t": "SMD 0,31, getragen von Studien mit hohem Verzerrungsrisiko.",
+     "v": "psyche",
+     "pop": "alle"
+    },
+    {
+     "n": "Müdigkeit",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 31,
+     "p": null,
+     "s": [
+      "gerolymos2026"
+     ],
+     "t": "Kein signifikanter Effekt.",
+     "v": "psyche",
+     "pop": "alle"
+    },
+    {
+     "n": "Angst",
+     "g": "C",
+     "d": null,
+     "m": null,
+     "b": "neutral",
+     "k": 31,
+     "p": null,
+     "s": [
+      "gerolymos2026",
+      "williams2020"
+     ],
+     "t": "Uneinheitlich und überwiegend nicht signifikant.",
+     "v": "psyche",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Schwere Nebenwirkungen",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 31,
+     "p": null,
+     "s": [
+      "gerolymos2026"
+     ],
+     "t": "Keine schweren Nebenwirkungen berichtet.",
+     "v": "psyche",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "bulman2025": {
+   "short": "Bulman et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40056718",
+   "apa": "Bulman, A., D'Cunha, N. M., Marx, W., Turner, M., McKune, A. &amp; Naumovski, N. (2025). The effects of L-theanine consumption on sleep outcomes: A systematic review and meta-analysis. <em>Sleep Medicine Reviews, 81</em>, Artikel 102076.",
+   "doi": "10.1016/j.smrv.2025.102076"
+  },
+  "cotter2026": {
+   "short": "Cotter et al., 2026",
+   "year": 2026,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "41176609",
+   "apa": "Cotter, J., Caddick, C. E., Harper, J. L. &amp; Ebajemito, J. K. (2026). Examining the effect of L-theanine on sleep: A systematic review of dietary supplementation trials. <em>Nutritional Neuroscience, 29</em>(2), 224–238.",
+   "doi": "10.1080/1028415X.2025.2556925"
+  },
+  "gerolymos2026": {
+   "short": "Gerolymos et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42410082",
+   "apa": "Gerolymos, C., Saddier, E., Boyer, L. &amp; Fond, G. (2026). Cognitive and affective effects of L-Theanine: A systematic review and meta-analysis of 31 randomized trials. <em>Molecular Psychiatry, 31</em>(11), 6592–6602.",
+   "doi": "10.1038/s41380-026-03727-9"
+  },
+  "williams2020": {
+   "short": "Williams et al., 2020",
+   "year": 2020,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "31758301",
+   "apa": "Williams, J. L., Everett, J. M., D'Cunha, N. M., Sergi, D., Georgousopoulou, E. N., Keegan, R. J., McKune, A. J., Mellor, D. D., Anstice, N. &amp; Naumovski, N. (2020). The effects of green tea amino acid L-Theanine consumption on the ability to manage stress and anxiety levels: A systematic review. <em>Plant Foods for Human Nutrition, 75</em>(1), 12–23.",
+   "doi": "10.1007/s11130-019-00771-5"
+  },
+  "payne2025": {
+   "short": "Payne et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40314930",
+   "apa": "Payne, E. R., Aceves-Martins, M., Dubost, J., Greyling, A. &amp; de Roos, B. (2025). Effects of tea (camellia sinensis) or its bioactive compounds l-Theanine or l-Theanine plus caffeine on cognition, sleep, and mood in healthy participants: A systematic review and meta-analysis of randomized controlled trials. <em>Nutrition Reviews, 83</em>(10), 1873–1891.",
+   "doi": "10.1093/nutrit/nuaf054"
+  }
+ }
+}

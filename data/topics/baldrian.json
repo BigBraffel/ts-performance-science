@@ -1,0 +1,384 @@
+{
+ "id": "baldrian",
+ "title": "Baldrian",
+ "stand": "2026-12-04",
+ "lead": "Hilft Baldrian beim Einschlafen und gegen Schlafstörungen? Eines der meistverkauften pflanzlichen Schlafmittel – zusammengefasst aus einem Umbrella Review und mehreren Metaanalysen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene mit gelegentlichen Schlafproblemen. Bei anhaltender Schlaflosigkeit ist die kognitive Verhaltenstherapie die Behandlung der ersten Wahl; Baldrian ist kein Ersatz.",
+ "rx": [
+  {
+   "label": "Erwartung",
+   "value": "höchstens subjektiv besserer Schlaf",
+   "text": "In Metaanalysen fühlten sich mehr Menschen mit Baldrian besser geschlafen; Einschlafzeit und gemessene Schlafqualität änderten sich nicht.",
+   "cite": "Fernández-San-Martín et al. 2010; Valente et al. 2024"
+  },
+  {
+   "label": "Präparat",
+   "value": "Wurzel-Extrakt, standardisiert",
+   "text": "Uneinheitliche Ergebnisse gehen vermutlich auch auf stark schwankende Extraktqualität zurück; die ganze Wurzel wirkte verlässlicher.",
+   "cite": "Shinjyo et al. 2020"
+  },
+  {
+   "label": "Sicherheit",
+   "value": "gut verträglich",
+   "text": "Schwere Nebenwirkungen wurden nicht berichtet; in einer Metaanalyse gab es mit Baldrian etwas mehr leichte Nebenwirkungen als mit Placebo.",
+   "cite": "Shinjyo et al. 2020; Leach &amp; Page 2015"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Das Umbrella Review kommt zu dem Schluss, dass Baldrian bei Schlaflosigkeit keine empirische Stütze hat; die Studien sind klein, heterogen und methodisch schwach.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Keine messbare Wirkung auf den Schlaf",
+   "ev": "moderat",
+   "p": "Einschlafzeit und standardisierte Schlafqualität unterschieden sich nicht von Placebo; das Umbrella Review fand keine Wirksamkeit bei Schlaflosigkeit.",
+   "s": [
+    "valente2024",
+    "fernandez2010",
+    "taibi2007"
+   ]
+  },
+  {
+   "t": "Subjektiv etwas besser",
+   "ev": "niedrig",
+   "p": "Ob man den Schlaf als „verbessert“ empfand, gelang mit Baldrian öfter – allerdings mit Hinweisen auf Publikationsbias.",
+   "s": [
+    "bent2006",
+    "fernandez2010"
+   ]
+  },
+  {
+   "t": "Sicher, aber Qualität schwankt",
+   "ev": "moderat",
+   "p": "Keine schweren Nebenwirkungen; die Wirkung hängt vermutlich stark vom Extrakt ab.",
+   "s": [
+    "shinjyo2020",
+    "leach2015"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "schlaf",
+   "name": "Schlaf und Schlaflosigkeit",
+   "q": "Wirkt Baldrian bei Schlafproblemen?",
+   "ev": "moderat",
+   "key": [
+    "Umbrella Review aus 8 systematischen Reviews: gutes Sicherheitsprofil, aber kein Wirksamkeitsnachweis bei Schlaflosigkeit; subjektive Verbesserungen, die sich objektiv oder quantitativ nicht bestätigten (Valente et al., 2024).",
+    "18 RCTs: Einschlafzeit +0,70 min [−3,44; 4,83], standardisierte Schlafqualität SMD −0,02 [−0,35; 0,31]; die Chance, den Schlaf als verbessert zu empfinden, war höher (RR 1,37 [1,05; 1,78]) (Fernández-San-Martín et al., 2010).",
+    "16 RCTs mit 1093 Personen: RR 1,8 [1,2; 2,9] für „Schlaf verbessert“, jedoch mit Publikationsbias und großen methodischen Mängeln (Bent et al., 2006).",
+    "29 kontrollierte Studien: Die meisten fanden keinen Unterschied zu Placebo, keine der neuesten und methodisch besten Studien fand einen Effekt (Taibi et al., 2007).",
+    "14 RCTs mit 1602 Personen zu pflanzlichen Mitteln: kein signifikanter Unterschied zu Placebo in 13 Wirksamkeitsmaßen (Leach &amp; Page, 2015).",
+    "60 Studien (n = 6894): Metaanalysen zur subjektiven Schlafqualität (10 Studien) und Angst (8 Studien); die Autoren sehen Baldrian als sicher und wirksam und führen widersprüchliche Ergebnisse auf schwankende Extraktqualität zurück (Shinjyo et al., 2020).",
+    "Scoping Review rezeptfreier Mittel (51 RCTs): Baldrian zählt zu den am besten untersuchten Produkten mit Hinweisen auf Wirksamkeit und Sicherheit, die Ergebnisse sind aber nicht schlüssig (Salame et al., 2025)."
+   ],
+   "critic": "Die Befunde widersprechen sich scheinbar: Positiv sind vor allem die Ja/Nein-Fragen nach subjektiver Besserung, die anfällig für Erwartungseffekte und Publikationsbias sind. Objektive und standardisierte Maße zeigen keinen Effekt, und die methodisch besten Studien sind negativ. Das Umbrella Review als höchste Evidenzstufe stützt daher am ehesten: kein verlässlicher Nutzen. Der positive Review von Shinjyo et al. (2020) bezieht viele Studienarten und Kombinationspräparate ein.",
+   "figs": [
+    {
+     "id": "bd-rr",
+     "title": "Baldrian: „Schlaf verbessert“ (subjektiv)",
+     "cap": "Relatives Risiko (RR) für eine selbst berichtete Verbesserung gegenüber Placebo; 95-%-KI. RR über 1 = häufiger besser.",
+     "type": "forest",
+     "data": [
+      {
+       "l": "16 RCTs",
+       "sub": "Bent et al., 2006",
+       "es": 1.8,
+       "lo": 1.2,
+       "hi": 2.9
+      },
+      {
+       "l": "18 RCTs",
+       "sub": "Fernández-San-Martín et al., 2010",
+       "es": 1.37,
+       "lo": 1.05,
+       "hi": 1.78
+      }
+     ],
+     "opts": {
+      "min": 0.5,
+      "max": 3,
+      "ticks": [
+       0.5,
+       1,
+       1.5,
+       2,
+       2.5,
+       3
+      ],
+      "ref": 1,
+      "leftLab": "Placebo besser",
+      "rightLab": "Baldrian besser"
+     }
+    },
+    {
+     "id": "bd-smd",
+     "title": "Baldrian: standardisierte Schlafqualität",
+     "cap": "SMD gegenüber Placebo mit 95-%-KI (Fernández-San-Martín et al., 2010).",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Schlafqualitäts-Skalen",
+       "sub": "Fernández-San-Martín et al., 2010",
+       "es": -0.02,
+       "lo": -0.35,
+       "hi": 0.31
+      }
+     ],
+     "opts": {
+      "min": -0.6,
+      "max": 0.6,
+      "ticks": [
+       -0.6,
+       -0.3,
+       0,
+       0.3,
+       0.6
+      ]
+     }
+    }
+   ],
+   "s": [
+    "valente2024",
+    "fernandez2010",
+    "bent2006",
+    "taibi2007",
+    "leach2015",
+    "shinjyo2020",
+    "salame2025"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2006,
+   "t": "Vielleicht besserer Schlaf",
+   "p": "Subjektive Besserung, aber Publikationsbias.",
+   "tag": "neu",
+   "s": "bent2006"
+  },
+  {
+   "y": 2007,
+   "t": "Sicher, aber nicht wirksam",
+   "p": "Die besten Studien fanden keinen Effekt.",
+   "tag": "contra",
+   "s": "taibi2007"
+  },
+  {
+   "y": 2010,
+   "t": "Keine objektive Wirkung",
+   "p": "Einschlafzeit und Skalen unverändert.",
+   "tag": "contra",
+   "s": "fernandez2010"
+  },
+  {
+   "y": 2015,
+   "t": "Pflanzliche Mittel ohne Nutzen",
+   "p": "Kein Unterschied zu Placebo.",
+   "tag": "conf",
+   "s": "leach2015"
+  },
+  {
+   "y": 2020,
+   "t": "Extraktqualität entscheidend?",
+   "p": "Positive Bewertung, ganze Wurzel verlässlicher.",
+   "tag": "rel",
+   "s": "shinjyo2020"
+  },
+  {
+   "y": 2024,
+   "t": "Umbrella Review: keine Stütze",
+   "p": "Keine Wirksamkeit bei Schlaflosigkeit belegt.",
+   "tag": "conf",
+   "s": "valente2024"
+  },
+  {
+   "y": 2025,
+   "t": "Rezeptfreie Mittel",
+   "p": "Vielversprechend, aber nicht schlüssig.",
+   "tag": "rel",
+   "s": "salame2025"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 202 Einträgen, 51 Übersichtsarbeiten nach Titel geprüft; 7 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Regeneration",
+   "ziel": "Schlaf",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Schlaflosigkeit (Wirksamkeit insgesamt)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 8,
+     "p": null,
+     "s": [
+      "valente2024",
+      "taibi2007",
+      "leach2015"
+     ],
+     "t": "Umbrella Review aus 8 Reviews: kein Wirksamkeitsnachweis; 14 RCTs zu Pflanzenmitteln ohne Unterschied zu Placebo.",
+     "v": "schlaf",
+     "pop": "alle"
+    },
+    {
+     "n": "Einschlafzeit",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 18,
+     "p": null,
+     "s": [
+      "fernandez2010"
+     ],
+     "t": "Mittlere Differenz +0,70 min [−3,44; 4,83] gegenüber Placebo.",
+     "v": "schlaf",
+     "pop": "alle"
+    },
+    {
+     "n": "Schlafqualität (Skalen)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 18,
+     "p": null,
+     "s": [
+      "fernandez2010"
+     ],
+     "t": "SMD −0,02 [−0,35; 0,31].",
+     "v": "schlaf",
+     "pop": "alle"
+    },
+    {
+     "n": "Subjektiv „besser geschlafen“",
+     "g": "C",
+     "d": "auf",
+     "m": 3,
+     "b": "nutzen",
+     "k": 16,
+     "p": 1093,
+     "s": [
+      "bent2006",
+      "fernandez2010"
+     ],
+     "t": "RR 1,37 [1,05; 1,78] bis 1,8 [1,2; 2,9]; Hinweise auf Publikationsbias.",
+     "v": "schlaf",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Regeneration",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Schwere Nebenwirkungen",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 60,
+     "p": 6894,
+     "s": [
+      "shinjyo2020",
+      "valente2024"
+     ],
+     "t": "Keine schweren Nebenwirkungen bei 7- bis 80-Jährigen berichtet.",
+     "v": "schlaf",
+     "pop": "alle"
+    },
+    {
+     "n": "Leichte Nebenwirkungen",
+     "g": "C",
+     "d": "auf",
+     "m": -1,
+     "b": "schaden",
+     "k": 14,
+     "p": 1602,
+     "s": [
+      "leach2015"
+     ],
+     "t": "Mit Baldrian wurden mehr Nebenwirkungen pro Person berichtet als mit Placebo.",
+     "v": "schlaf",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "valente2024": {
+   "short": "Valente et al., 2024",
+   "year": 2024,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "38359657",
+   "apa": "Valente, V., Machado, D., Jorge, S., Drake, C. L. &amp; Marques, D. R. (2024). Does valerian work for insomnia? An umbrella review of the evidence. <em>European Neuropsychopharmacology, 82</em>, 6–28.",
+   "doi": "10.1016/j.euroneuro.2024.01.008"
+  },
+  "shinjyo2020": {
+   "short": "Shinjyo et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "33086877",
+   "apa": "Shinjyo, N., Waddell, G. &amp; Green, J. (2020). Valerian root in treating sleep problems and associated disorders – A systematic review and meta-analysis. <em>Journal of Evidence-Based Integrative Medicine, 25</em>, Artikel 2515690X20967323.",
+   "doi": "10.1177/2515690X20967323"
+  },
+  "fernandez2010": {
+   "short": "Fernández-San-Martín et al., 2010",
+   "year": 2010,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "20347389",
+   "apa": "Fernández-San-Martín, M. I., Masa-Font, R., Palacios-Soler, L., Sancho-Gómez, P., Calbó-Caldentey, C. &amp; Flores-Mateo, G. (2010). Effectiveness of valerian on insomnia: A meta-analysis of randomized placebo-controlled trials. <em>Sleep Medicine, 11</em>(6), 505–511.",
+   "doi": "10.1016/j.sleep.2009.12.009"
+  },
+  "bent2006": {
+   "short": "Bent et al., 2006",
+   "year": 2006,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "17145239",
+   "apa": "Bent, S., Padula, A., Moore, D., Patterson, M. &amp; Mehling, W. (2006). Valerian for sleep: A systematic review and meta-analysis. <em>The American Journal of Medicine, 119</em>(12), 1005–1012.",
+   "doi": "10.1016/j.amjmed.2006.02.026"
+  },
+  "taibi2007": {
+   "short": "Taibi et al., 2007",
+   "year": 2007,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "17517355",
+   "apa": "Taibi, D. M., Landis, C. A., Petry, H. &amp; Vitiello, M. V. (2007). A systematic review of valerian as a sleep aid: Safe but not effective. <em>Sleep Medicine Reviews, 11</em>(3), 209–230.",
+   "doi": "10.1016/j.smrv.2007.03.002"
+  },
+  "leach2015": {
+   "short": "Leach & Page, 2015",
+   "year": 2015,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "25644982",
+   "apa": "Leach, M. J. &amp; Page, A. T. (2015). Herbal medicine for insomnia: A systematic review and meta-analysis. <em>Sleep Medicine Reviews, 24</em>, 1–12.",
+   "doi": "10.1016/j.smrv.2014.12.003"
+  },
+  "salame2025": {
+   "short": "Salame et al., 2025",
+   "year": 2025,
+   "type": "Scoping Review",
+   "basis": "Abstract",
+   "pmid": "40054227",
+   "apa": "Salame, A., Mathew, S., Bhanu, C., Bazo-Alvarez, J. C., Bhamra, S. K., Heinrich, M., Walters, K. &amp; Frost, R. (2025). Over-the-counter products for insomnia in adults: A scoping review of randomised controlled trials. <em>Sleep Medicine, 129</em>, 219–237.",
+   "doi": "10.1016/j.sleep.2025.02.027"
+  }
+ }
+}

@@ -69,17 +69,26 @@ const NAV = [
       { id: "ashwagandha", title: "Ashwagandha" },
       { id: "curcumin", title: "Curcumin (Kurkuma)" },
       { id: "kollagen", title: "Kollagen" },
-      { id: "melatonin", title: "Melatonin" },
       { id: "omega-3", title: "Omega-3-Fettsäuren" },
-      { id: "probiotika", title: "Probiotika" } ] } ] }
+      { id: "probiotika", title: "Probiotika" } ] },
+    { title: "Schlaf", sort: true, children: [
+      { id: "baldrian", title: "Baldrian" },
+      { id: "cbd", title: "CBD (Cannabidiol)" },
+      { id: "gaba", title: "GABA" },
+      { id: "glycin", title: "Glycin" },
+      { id: "lavendel", title: "Lavendel (Silexan)" },
+      { id: "theanin", title: "L-Theanin" },
+      { id: "melatonin", title: "Melatonin" },
+      { id: "sauerkirsche", title: "Sauerkirsche" },
+      { id: "tryptophan", title: "Tryptophan" } ] } ] }
 ];
 /* Werkzeuge: als kompakte Leiste unter der Suche */
 const TOOLS = [{ id: "start", title: "Start" }, { id: "ziel", title: "Mein Ziel" }, { id: "mythen", title: "Mythen-Check" }, { id: "neu", title: "Neu" }, { id: "glossar", title: "Glossar" }];
 NAV.forEach(g => g.items.forEach(it => { if (it.sort) it.children.sort((x, y) => x.title.localeCompare(y.title, "de")); }));
-const AVAILABLE = ["maximalkraft", "hypertrophie", "ausdauer", "regeneration", "protein", "kreatin", "omega-3", "zink", "magnesium", "vitamin-d-k2", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "kollagen", "multivitamin", "vitamin-c", "eisen", "calcium", "ashwagandha", "b-vitamine", "probiotika", "kohlenhydrate", "fette", "dehnen", "aufwaermen", "verletzungspraevention", "koerpergewicht", "tapering", "zyklus", "schlaf", "energiebilanz", "fluessigkeit", "timing", "natriumbicarbonat", "citrullin", "hmb", "melatonin", "curcumin", "interferenz", "periodisierung", "hiit", "alter", "vegan", "alkohol", "kraftdiagnostik", "ausdauerdiagnostik", "kraftausdauer"];
+const AVAILABLE = ["maximalkraft", "hypertrophie", "ausdauer", "regeneration", "protein", "kreatin", "omega-3", "zink", "magnesium", "vitamin-d-k2", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "kollagen", "multivitamin", "vitamin-c", "eisen", "calcium", "ashwagandha", "b-vitamine", "probiotika", "kohlenhydrate", "fette", "dehnen", "aufwaermen", "verletzungspraevention", "koerpergewicht", "tapering", "zyklus", "schlaf", "energiebilanz", "fluessigkeit", "timing", "natriumbicarbonat", "citrullin", "hmb", "melatonin", "curcumin", "interferenz", "periodisierung", "hiit", "alter", "vegan", "alkohol", "kraftdiagnostik", "ausdauerdiagnostik", "kraftausdauer", "baldrian", "theanin", "glycin", "sauerkirsche", "tryptophan", "lavendel", "gaba", "cbd"];
 
 const PAGES = ["start", "ziel", "mythen", "vergleich", "sicherheit", "wechselwirkungen", "stack", "supplemente", "suche", "neu", "glossar", "hinweis"]; /* Seiten ohne eigene Themendatei */
-const SUPPS = ["protein", "kreatin", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "natriumbicarbonat", "citrullin", "hmb", "vitamin-d-k2", "vitamin-c", "b-vitamine", "multivitamin", "magnesium", "zink", "eisen", "calcium", "omega-3", "kollagen", "probiotika", "ashwagandha", "melatonin", "curcumin"]; /* Supplemente mit Wirkungsübersicht */
+const SUPPS = ["protein", "kreatin", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "natriumbicarbonat", "citrullin", "hmb", "vitamin-d-k2", "vitamin-c", "b-vitamine", "multivitamin", "magnesium", "zink", "eisen", "calcium", "omega-3", "kollagen", "probiotika", "ashwagandha", "melatonin", "curcumin", "baldrian", "theanin", "glycin", "sauerkirsche", "tryptophan", "lavendel", "gaba", "cbd"]; /* Supplemente mit Wirkungsübersicht */
 const supList = () => SUPPS.filter(id => AVAILABLE.includes(id)).sort((a, b) => findTitle(a).localeCompare(findTitle(b), "de"));
 const $ = (id) => document.getElementById(id);
 const evLabel = { hoch: "Evidenz hoch", moderat: "Evidenz moderat", niedrig: "Evidenz niedrig" };

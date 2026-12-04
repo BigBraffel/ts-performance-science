@@ -1,0 +1,400 @@
+{
+ "id": "sauerkirsche",
+ "title": "Sauerkirsche (Montmorency)",
+ "stand": "2026-12-04",
+ "lead": "Sauerkirschsaft enthält Melatonin und Polyphenole. Verbessert er den Schlaf, und hilft er Sportlern bei der Erholung? Zusammengefasst aus Metaanalysen und systematischen Reviews.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene und Sportler. Zum Schlaf ist die Evidenz deutlich schwächer als zur Erholung nach Belastung.",
+ "rx": [
+  {
+   "label": "Schlaf",
+   "value": "Versuch möglich, Nutzen unsicher",
+   "text": "Nur drei von sieben Studien fanden bessere Schlafwerte; Dosis und Dauer unterschieden sich stark.",
+   "cite": "Barforoush et al. 2025"
+  },
+  {
+   "label": "Erholung",
+   "value": "vor und nach harten Einheiten",
+   "text": "Kraft und Sprungleistung erholten sich schneller, Muskelkater sank in einer Analyse leicht; in der neuesten nicht signifikant.",
+   "cite": "Hill et al. 2021; Daab et al. 2026"
+  },
+  {
+   "label": "Ausdauer",
+   "value": "kleiner Leistungsvorteil",
+   "text": "Saft oder Pulver von 7 Tagen bis 1,5 Stunden vor dem Test verbesserte die Ausdauerleistung leicht.",
+   "cite": "Gao &amp; Chilibeck 2020"
+  }
+ ],
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Schnellere Erholung der Kraft",
+   "ev": "moderat",
+   "p": "Kraft und Sprungleistung kehrten nach intensiver Belastung schneller zurück; die Ergebnisse sind heterogen.",
+   "s": [
+    "hill2021",
+    "daab2026"
+   ]
+  },
+  {
+   "t": "Schlaf: Hinweise, aber wenig Studien",
+   "ev": "niedrig",
+   "p": "Drei von sieben Studien fanden längeren oder effizienteren Schlaf; bei Älteren mit Schlaflosigkeit schnitt Sauerkirschsaft besser ab als die Kontrolle.",
+   "s": [
+    "barforoush2025",
+    "samara2020",
+    "barnard2022"
+   ]
+  },
+  {
+   "t": "Kleiner Vorteil in der Ausdauer",
+   "ev": "moderat",
+   "p": "SMD 0,36 in zehn kleinen Studien.",
+   "s": [
+    "gao2020"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "schlaf",
+   "name": "Schlaf",
+   "q": "Hilft Sauerkirsche beim Schlafen?",
+   "ev": "niedrig",
+   "key": [
+    "7 Interventionsstudien: 3 fanden bessere Schlafwerte (Dauer, Effizienz oder Einschlafzeit), 3 einen Anstieg des Melatonins, 2 weniger Entzündungsmarker; Dosis, Dauer und Teilnehmende unterschieden sich stark (Barforoush et al., 2025).",
+    "35 Studien zu Ernährung und Schlaf bei Sportlern: Zur Wirkung von Kirschsaft auf den Schlaf ist mehr Forschung nötig (Barnard et al., 2022).",
+    "Ältere mit Schlaflosigkeit (Netzwerk-Metaanalyse, 53 RCTs): Sauerkirschsaft war in den paarweisen Vergleichen besser als die Kontrolle, bei insgesamt sehr geringer Vertrauenswürdigkeit der Evidenz (Samara et al., 2020)."
+   ],
+   "critic": "Alle drei Übersichtsarbeiten bewerten die Evidenz als begrenzt. Es gibt keine Metaanalyse speziell zum Schlaf; die positiven Ergebnisse stammen aus wenigen kleinen Studien. Der Melatoningehalt des Saftes ist gering, der Mechanismus daher unsicher.",
+   "figs": [],
+   "s": [
+    "barforoush2025",
+    "barnard2022",
+    "samara2020"
+   ]
+  },
+  {
+   "id": "erholung",
+   "name": "Erholung und Leistung",
+   "q": "Hilft Sauerkirsche Sportlern?",
+   "ev": "moderat",
+   "key": [
+    "14 Studien: weniger Muskelkater (ES −0,44 [−0,87; −0,02]), schnellere Erholung der Kraft (ES −0,78 [−1,11; −0,46]) und der Schnellkraft (ES −0,53 [−0,77; −0,29]), vor allem der Sprunghöhe (ES −0,82); CRP und IL-6 leicht gesenkt, keine Wirkung auf CK und TNF-α (Hill et al., 2021).",
+    "19 Studien mit Trainierten: Maximalkraft erholte sich schneller (z. B. 48 h: ES 1,29), Sprunghöhe nach 48 h (ES 1,41), CRP bis 48 h niedriger; kein signifikanter Effekt auf Muskelkater, CK oder IL-6; hohe Heterogenität, Vertrauenswürdigkeit sehr gering bis moderat (Daab et al., 2026).",
+    "10 Studien (147 Personen): Ausdauerleistung verbessert (SMD 0,36 [0,07; 0,64]; I² = 0 %) (Gao &amp; Chilibeck, 2020)."
+   ],
+   "critic": "Beide Erholungs-Metaanalysen zeigen eine schnellere Rückkehr der Kraft. Beim Muskelkater widersprechen sie sich: Die neuere, größere Analyse mit Trainierten findet keinen Effekt mehr. Wahrscheinlich ist der Nutzen für die Funktion verlässlicher als für den Muskelkater. Die sehr großen Effektstärken einzelner Zeitpunkte hängen laut Autoren von einzelnen Studien ab.",
+   "figs": [
+    {
+     "id": "sk-erh",
+     "title": "Sauerkirsche und Erholung",
+     "cap": "Effektstärken mit 95-%-KI (Hill et al., 2021). Negative Werte = geringerer Leistungsverlust bzw. weniger Muskelkater.",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Muskelkater",
+       "sub": "Hill et al., 2021",
+       "es": -0.44,
+       "lo": -0.87,
+       "hi": -0.02
+      },
+      {
+       "l": "Kraftverlust",
+       "sub": "Hill et al., 2021",
+       "es": -0.78,
+       "lo": -1.11,
+       "hi": -0.46
+      },
+      {
+       "l": "Schnellkraftverlust",
+       "sub": "Hill et al., 2021",
+       "es": -0.53,
+       "lo": -0.77,
+       "hi": -0.29
+      },
+      {
+       "l": "Sprunghöhe",
+       "sub": "Hill et al., 2021",
+       "es": -0.82,
+       "lo": -1.18,
+       "hi": -0.45
+      },
+      {
+       "l": "Sprintzeit",
+       "sub": "Hill et al., 2021",
+       "es": -0.32,
+       "lo": -0.6,
+       "hi": -0.04
+      }
+     ],
+     "opts": {
+      "min": -1.4,
+      "max": 0.4,
+      "ticks": [
+       -1.2,
+       -0.8,
+       -0.4,
+       0,
+       0.4
+      ],
+      "leftLab": "Sauerkirsche besser",
+      "rightLab": "Placebo besser"
+     }
+    }
+   ],
+   "s": [
+    "hill2021",
+    "daab2026",
+    "gao2020"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2020,
+   "t": "Ausdauer leicht verbessert",
+   "p": "SMD 0,36 in 10 Studien.",
+   "tag": "neu",
+   "s": "gao2020"
+  },
+  {
+   "y": 2020,
+   "t": "Ältere mit Schlaflosigkeit",
+   "p": "Besser als Kontrolle, sehr unsichere Evidenz.",
+   "tag": "neu",
+   "s": "samara2020"
+  },
+  {
+   "y": 2021,
+   "t": "Schnellere Erholung",
+   "p": "Kraft, Sprung und Muskelkater.",
+   "tag": "neu",
+   "s": "hill2021"
+  },
+  {
+   "y": 2022,
+   "t": "Schlaf bei Sportlern ungeklärt",
+   "p": "Mehr Forschung nötig.",
+   "tag": "rel",
+   "s": "barnard2022"
+  },
+  {
+   "y": 2025,
+   "t": "Schlaf: begrenzte Evidenz",
+   "p": "3 von 7 Studien positiv.",
+   "tag": "rel",
+   "s": "barforoush2025"
+  },
+  {
+   "y": 2026,
+   "t": "Muskelkater nicht mehr signifikant",
+   "p": "Kraft weiter schneller erholt.",
+   "tag": "contra",
+   "s": "daab2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 115 Einträgen, 30 Übersichtsarbeiten nach Titel geprüft, Zusatzsuche nach Metaanalysen; 6 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Regeneration",
+   "ziel": "Schlaf",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Schlafdauer oder -effizienz",
+     "g": "D",
+     "d": "auf",
+     "m": null,
+     "b": "nutzen",
+     "k": 7,
+     "p": null,
+     "s": [
+      "barforoush2025",
+      "samara2020"
+     ],
+     "t": "3 von 7 Studien positiv; keine Metaanalyse.",
+     "v": "schlaf",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Regeneration",
+   "ziel": "Erholung nach Belastung",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Erholung der Maximalkraft",
+     "g": "B",
+     "d": "auf",
+     "m": 3,
+     "b": "nutzen",
+     "k": 19,
+     "p": null,
+     "s": [
+      "hill2021",
+      "daab2026"
+     ],
+     "t": "ES −0,78 [−1,11; −0,46] (14 Studien); bei Trainierten über 24–96 h größer, aber heterogen.",
+     "v": "erholung",
+     "pop": "trainiert"
+    },
+    {
+     "n": "Erholung der Sprunghöhe",
+     "g": "B",
+     "d": "auf",
+     "m": 4,
+     "b": "nutzen",
+     "k": 14,
+     "p": null,
+     "s": [
+      "hill2021",
+      "daab2026"
+     ],
+     "t": "ES −0,82 [−1,18; −0,45]; bei Trainierten erst nach 48 h signifikant.",
+     "v": "erholung",
+     "pop": "alle"
+    },
+    {
+     "n": "Muskelkater (Abnahme)",
+     "g": "C",
+     "d": "ab",
+     "m": null,
+     "b": "nutzen",
+     "k": 19,
+     "p": null,
+     "s": [
+      "hill2021",
+      "daab2026"
+     ],
+     "t": "ES −0,44 in einer Analyse; in der neueren, größeren nicht signifikant.",
+     "v": "erholung",
+     "pop": "alle"
+    },
+    {
+     "n": "Kreatinkinase",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 19,
+     "p": null,
+     "s": [
+      "hill2021",
+      "daab2026"
+     ],
+     "t": "In beiden Analysen kein Effekt.",
+     "v": "erholung",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Regeneration",
+   "ziel": "Entzündung",
+   "kat": "entzuendung",
+   "items": [
+    {
+     "n": "CRP nach Belastung (Abnahme)",
+     "g": "B",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 19,
+     "p": null,
+     "s": [
+      "hill2021",
+      "daab2026"
+     ],
+     "t": "ES −0,46 [−0,93; −0,00]; bis 48 h gesenkt.",
+     "v": "erholung",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Ausdauerleistung",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 10,
+     "p": 147,
+     "s": [
+      "gao2020"
+     ],
+     "t": "SMD 0,36 [0,07; 0,64]; I² = 0 %.",
+     "v": "erholung",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "barforoush2025": {
+   "short": "Barforoush et al., 2025",
+   "year": 2025,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "40964149",
+   "apa": "Barforoush, F., Ebrahimi, S., Abdar, M. K., Khademi, S. &amp; Morshedzadeh, N. (2025). The effect of tart cherry on sleep quality and sleep disorders: A systematic review. <em>Food Science &amp; Nutrition, 13</em>(9), Artikel e70923.",
+   "doi": "10.1002/fsn3.70923"
+  },
+  "barnard2022": {
+   "short": "Barnard et al., 2022",
+   "year": 2022,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "36014779",
+   "apa": "Barnard, J., Roberts, S., Lastella, M., Aisbett, B. &amp; Condo, D. (2022). The impact of dietary factors on the sleep of athletically trained populations: A systematic review. <em>Nutrients, 14</em>(16), Artikel 3271.",
+   "doi": "10.3390/nu14163271"
+  },
+  "samara2020": {
+   "short": "Samara et al., 2020",
+   "year": 2020,
+   "type": "Netzwerk-Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32521042",
+   "apa": "Samara, M. T., Huhn, M., Chiocchia, V., Schneider-Thoma, J., Wiegand, M., Salanti, G. &amp; Leucht, S. (2020). Efficacy, acceptability, and tolerability of all available treatments for insomnia in the elderly: A systematic review and network meta-analysis. <em>Acta Psychiatrica Scandinavica, 142</em>(1), 6–17.",
+   "doi": "10.1111/acps.13201"
+  },
+  "hill2021": {
+   "short": "Hill et al., 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "33440334",
+   "apa": "Hill, J. A., Keane, K. M., Quinlan, R. &amp; Howatson, G. (2021). Tart cherry supplementation and recovery from strenuous exercise: A systematic review and meta-analysis. <em>International Journal of Sport Nutrition and Exercise Metabolism, 31</em>(2), 154–167.",
+   "doi": "10.1123/ijsnem.2020-0145"
+  },
+  "daab2026": {
+   "short": "Daab et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41945263",
+   "apa": "Daab, W., Bouzid, M. A., Nassis, G. P., Arumugam, A., Ammar, A., Pojskić, H. &amp; Abaïdia, A. E. (2026). Effects of tart cherry juice supplementation on recovery from exercise-induced muscle damage in athletes: A systematic review and meta-analysis. <em>Sports Medicine – Open, 12</em>(1), 40.",
+   "doi": "10.1186/s40798-026-00993-3"
+  },
+  "gao2020": {
+   "short": "Gao & Chilibeck, 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "31986108",
+   "apa": "Gao, R. &amp; Chilibeck, P. D. (2020). Effect of tart cherry concentrate on endurance exercise performance: A meta-analysis. <em>Journal of the American College of Nutrition, 39</em>(7), 657–664.",
+   "doi": "10.1080/07315724.2020.1713246"
+  }
+ }
+}

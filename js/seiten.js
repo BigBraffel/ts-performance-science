@@ -231,6 +231,7 @@ const GOALS = [
   { id: "ausdauer", title: "Ausdauer", kat: ["ausdauer"], topics: ["ausdauer", "hiit", "ausdauerdiagnostik", "kohlenhydrate", "fluessigkeit", "tapering", "interferenz"] },
   { id: "abnehmen", title: "Abnehmen und Körperfett", kat: ["koerper", "stoffwechsel"], topics: ["energiebilanz", "protein", "hiit", "timing", "fette", "kohlenhydrate", "alkohol"] },
   { id: "regeneration", title: "Regeneration und Verletzungsschutz", kat: ["regeneration", "entzuendung"], topics: ["regeneration", "schlaf", "verletzungspraevention", "dehnen", "aufwaermen", "alkohol"] },
+  { id: "schlaf", title: "Besser schlafen", ziel: "Schlaf", kat: ["gehirn", "regeneration"], topics: ["schlaf", "regeneration", "alkohol", "koffein"] },
   { id: "gesundheit", title: "Gesundheit und Älterwerden", kat: ["herz", "knochen", "gehirn", "infekte", "psyche", "status"], topics: ["alter", "koerpergewicht", "schlaf", "fette", "vegan", "alkohol", "ausdauer"] }];
 let goalSel = "muskel";
 async function renderZiel() {
@@ -240,7 +241,7 @@ async function renderZiel() {
   const items = allItems(tops);
   const g = GOALS.find(x => x.id === goalSel) || GOALS[0];
   const tp = g.topics.filter(id => cache[id]).map(id => cache[id]);
-  const mine = items.filter(i => SUPPS.includes(i.top.id) && g.kat.includes(i.grp.kat) && i.g !== "0");
+  const mine = items.filter(i => SUPPS.includes(i.top.id) && g.kat.includes(i.grp.kat) && (!g.ziel || i.grp.ziel === g.ziel) && i.g !== "0");
   const works = mine.filter(i => i.b === "nutzen" && i.m !== 0 && i.m !== null && i.m !== undefined).sort((a, b) => rank(a) - rank(b)).slice(0, 12);
   const none = mine.filter(i => i.m === 0 && "AB".includes(evLetter(i, i.top.sources))).sort((a, b) => rank(a) - rank(b)).slice(0, 8);
   const row = (i) => `<li>${lt1(i)}<span><a href="#${i.top.id}" data-goto="wirkung">${i.top.title}</a>: ${i.n}<small>${effLabel(i)}</small></span></li>`;

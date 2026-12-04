@@ -1,0 +1,166 @@
+{
+ "id": "glycin",
+ "title": "Glycin",
+ "stand": "2026-12-04",
+ "lead": "Verbessert die Aminosäure Glycin vor dem Schlafengehen die Schlafqualität? Die Studienlage ist sehr dünn: Es gibt keine Metaanalyse, nur drei kleine Schlafstudien.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene. Die Aussagen beruhen auf sehr wenigen, kleinen Studien einer Arbeitsgruppe; sie sind als vorläufig zu lesen.",
+ "rx": [
+  {
+   "label": "Dosis",
+   "value": "3 g vor dem Schlafengehen",
+   "text": "Diese Menge wurde in der Studie mit verkürztem Schlaf eingesetzt.",
+   "cite": "Bannai et al. 2012"
+  },
+  {
+   "label": "Erwartung",
+   "value": "möglicherweise weniger Müdigkeit am Folgetag",
+   "text": "Nach verkürztem Schlaf waren Müdigkeit geringer und die Reaktionsleistung besser; große unabhängige Studien fehlen.",
+   "cite": "Bannai et al. 2012; Fan et al. 2026"
+  },
+  {
+   "label": "Kollagen",
+   "value": "enthält viel Glycin",
+   "text": "Ob Schlafeffekte von Kollagen über Glycin laufen, ist plausibel, aber nicht geprüft.",
+   "cite": "Fan et al. 2026"
+  }
+ ],
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Hinweise auf besseren Schlaf",
+   "ev": "niedrig",
+   "p": "Alle drei Schlafstudien mit Glycin berichteten einen Nutzen bei mindestens einem Schlafmaß; es sind aber nur drei kleine Studien.",
+   "s": [
+    "fan2026",
+    "bannai2012b"
+   ]
+  },
+  {
+   "t": "Weniger Müdigkeit nach kurzem Schlaf",
+   "ev": "niedrig",
+   "p": "Nach drei Nächten mit verkürztem Schlaf waren Müdigkeit und Reaktionsleistung mit 3 g Glycin besser.",
+   "s": [
+    "bannai2012a"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "schlaf",
+   "name": "Schlaf und Tagesmüdigkeit",
+   "q": "Wirkt Glycin auf den Schlaf?",
+   "ev": "niedrig",
+   "key": [
+    "Scoping Review mit 22 Studien: Glycin- und Kollagenpräparate erhöhten den Glycinspiegel im Blut; alle 3 Glycin-Schlafstudien berichteten einen Nutzen bei mindestens einem Schlafmaß. Bei Kollagen gab es weniger nächtliche Aufwachphasen in einer Studie, gegenüber Alpha-Lactalbumin aber keinen Vorteil (Fan et al., 2026).",
+    "Gesunde mit drei Nächten um 25 % verkürztem Schlaf: 3 g Glycin vor dem Schlafen verringerte die Müdigkeit, verbesserte den Reaktionstest und senkte tendenziell die Schläfrigkeit (Bannai et al., 2012).",
+    "Glycin vor dem Schlafengehen verbesserte die subjektive Schlafqualität bei Menschen mit Schlafproblemen; als Mechanismus wird eine Senkung der Körperkerntemperatur angenommen (Bannai &amp; Kawai, 2012)."
+   ],
+   "critic": "Die Datenlage ist sehr klein und stammt überwiegend von einer Arbeitsgruppe; der Abstract nennt die Teilnehmerzahlen nicht. Der Mechanismus ist plausibel, aber ohne unabhängige, größere Studien bleibt der Nutzen unsicher. Eine Metaanalyse existiert nicht.",
+   "figs": [],
+   "s": [
+    "fan2026",
+    "bannai2012a",
+    "bannai2012b"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2012,
+   "t": "Glycin verbessert Schlafqualität",
+   "p": "Ergebnisse und Mechanismus einer Arbeitsgruppe.",
+   "tag": "neu",
+   "s": "bannai2012b"
+  },
+  {
+   "y": 2012,
+   "t": "Weniger Müdigkeit nach kurzem Schlaf",
+   "p": "3 g vor dem Schlafen.",
+   "tag": "conf",
+   "s": "bannai2012a"
+  },
+  {
+   "y": 2026,
+   "t": "Nur drei Schlafstudien",
+   "p": "Plausibel, aber kaum untersucht.",
+   "tag": "rel",
+   "s": "fan2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 196 Einträgen, 15 Übersichtsarbeiten nach Titel geprüft, Zusatzsuche nach Schlafstudien; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Regeneration",
+   "ziel": "Schlaf",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Mindestens ein Schlafmaß verbessert",
+     "g": "D",
+     "d": "auf",
+     "m": -1,
+     "b": "nutzen",
+     "k": 3,
+     "p": null,
+     "s": [
+      "fan2026",
+      "bannai2012b"
+     ],
+     "t": "Alle 3 Glycin-Schlafstudien berichteten einen Nutzen; Größe nicht angegeben.",
+     "v": "schlaf",
+     "pop": "alle"
+    },
+    {
+     "n": "Müdigkeit nach verkürztem Schlaf (Abnahme)",
+     "g": "D",
+     "d": "ab",
+     "m": -1,
+     "b": "nutzen",
+     "k": 1,
+     "p": null,
+     "s": [
+      "bannai2012a"
+     ],
+     "t": "Signifikant weniger Müdigkeit und bessere Reaktionsleistung mit 3 g Glycin.",
+     "v": "schlaf",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "fan2026": {
+   "short": "Fan et al., 2026",
+   "year": 2026,
+   "type": "Scoping Review",
+   "basis": "Abstract",
+   "pmid": "42687500",
+   "apa": "Fan, Z., Nelson, J. M. &amp; Wallace, T. C. (2026). Glycine bioavailability and sleep-related outcomes following oral glycine and collagen supplementation – A scoping review. <em>Journal of Dietary Supplements, 23</em>(5), 602–622.",
+   "doi": "10.1080/19390211.2026.2726197"
+  },
+  "bannai2012a": {
+   "short": "Bannai et al., 2012",
+   "year": 2012,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "22529837",
+   "apa": "Bannai, M., Kawai, N., Ono, K., Nakahara, K. &amp; Murakami, N. (2012). The effects of glycine on subjective daytime performance in partially sleep-restricted healthy volunteers. <em>Frontiers in Neurology, 3</em>, Artikel 61.",
+   "doi": "10.3389/fneur.2012.00061"
+  },
+  "bannai2012b": {
+   "short": "Bannai & Kawai, 2012",
+   "year": 2012,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "22293292",
+   "apa": "Bannai, M. &amp; Kawai, N. (2012). New therapeutic strategy for amino acid medicine: Glycine improves the quality of sleep. <em>Journal of Pharmacological Sciences, 118</em>(2), 145–148.",
+   "doi": "10.1254/jphs.11r04fm"
+  }
+ }
+}

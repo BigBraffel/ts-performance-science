@@ -1,0 +1,243 @@
+{
+ "id": "gaba",
+ "title": "GABA",
+ "stand": "2026-12-04",
+ "lead": "GABA ist der wichtigste hemmende Botenstoff im Gehirn. Wirkt er auch, wenn man ihn schluckt? Die Studienlage ist dünn: ein systematischer Review und wenige kleine Studien.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene. Belastbare Belege für einen Schlafnutzen fehlen.",
+ "rx": [
+  {
+   "label": "Erwartung",
+   "value": "unsicher",
+   "text": "Der systematische Review fand nur begrenzte Hinweise für Stress und sehr begrenzte für den Schlaf.",
+   "cite": "Hepsomali et al. 2020"
+  },
+  {
+   "label": "Sicherheit",
+   "value": "gut verträglich, Blutdruck beachten",
+   "text": "Keine schweren Nebenwirkungen; GABA kann den Blutdruck leicht senken. Vorsicht mit Blutdrucksenkern sowie in Schwangerschaft und Stillzeit.",
+   "cite": "Oketch-Rabah et al. 2021"
+  }
+ ],
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Sehr wenig Belege für den Schlaf",
+   "ev": "niedrig",
+   "p": "14 placebokontrollierte Studien: begrenzte Hinweise für Stress, sehr begrenzte für Schlaf.",
+   "s": [
+    "hepsomali2020"
+   ]
+  },
+  {
+   "t": "Einzelne kleine Studien positiv",
+   "ev": "niedrig",
+   "p": "Kürzere Einschlafzeit im EEG und bessere Schlafeffizienz in zwei kleinen Studien.",
+   "s": [
+    "yamatsu2016",
+    "guimaraes2024"
+   ]
+  },
+  {
+   "t": "Sicher, leichte Blutdrucksenkung möglich",
+   "ev": "moderat",
+   "p": "Keine schweren Nebenwirkungen in Studien bis 18 g pro Tag über 4 Tage.",
+   "s": [
+    "oketch2021"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "schlaf",
+   "name": "Schlaf und Stress",
+   "q": "Wirkt GABA beim Schlafen?",
+   "ev": "niedrig",
+   "key": [
+    "14 placebokontrollierte Studien mit natürlichem oder fermentativ hergestelltem GABA: begrenzte Evidenz für Stress und sehr begrenzte für Schlaf (Hepsomali et al., 2020).",
+    "Einfach verblindete Crossover-Studie: GABA verkürzte die im EEG gemessene Einschlafzeit und verlängerte den Non-REM-Schlaf; der Blutspiegel war nach 30 min am höchsten (Yamatsu et al., 2016).",
+    "30 übergewichtige Frauen mit Training, 200 mg täglich über 90 Tage: bessere Schlafeffizienz (PSQI), weniger negative Gefühle und Depressionswerte, höhere Herzfrequenzvariabilität (Guimarães et al., 2024)."
+   ],
+   "critic": "Der systematische Review als höchste Evidenzstufe sieht kaum Belege. Die beiden positiven Einzelstudien sind klein; eine war nur einfach verblindet. Ob geschlucktes GABA überhaupt ins Gehirn gelangt, ist umstritten; diskutiert wird eine Wirkung über das Nervensystem des Darms. Wahrscheinlich: kein verlässlicher Nutzen.",
+   "figs": [],
+   "s": [
+    "hepsomali2020",
+    "yamatsu2016",
+    "guimaraes2024"
+   ]
+  },
+  {
+   "id": "sicherheit",
+   "name": "Sicherheit",
+   "q": "Ist GABA sicher?",
+   "ev": "moderat",
+   "key": [
+    "Sicherheitsbewertung der US-Arzneibuchkommission: keine schweren Nebenwirkungen bis 18 g pro Tag über 4 Tage und 120 mg pro Tag über 12 Wochen; teils vorübergehende Blutdrucksenkung unter 10 %; Vorsicht mit Blutdrucksenkern sowie in Schwangerschaft und Stillzeit, da Wachstumshormon und Prolaktin steigen können (Oketch-Rabah et al., 2021)."
+   ],
+   "critic": "Eine sorgfältige Bewertung aller verfügbaren Daten; Langzeitstudien mit hohen Dosen fehlen.",
+   "figs": [],
+   "s": [
+    "oketch2021"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2016,
+   "t": "Kürzere Einschlafzeit im EEG",
+   "p": "Kleine Crossover-Studie.",
+   "tag": "neu",
+   "s": "yamatsu2016"
+  },
+  {
+   "y": 2020,
+   "t": "Kaum Belege für Schlaf",
+   "p": "Systematischer Review mit 14 Studien.",
+   "tag": "contra",
+   "s": "hepsomali2020"
+  },
+  {
+   "y": 2021,
+   "t": "Sicherheitsbewertung",
+   "p": "Gut verträglich, Blutdruck beachten.",
+   "tag": "neu",
+   "s": "oketch2021"
+  },
+  {
+   "y": 2024,
+   "t": "Bessere Schlafeffizienz",
+   "p": "Kleine Studie mit 30 Frauen.",
+   "tag": "rel",
+   "s": "guimaraes2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 80 Einträgen, 14 Übersichtsarbeiten nach Titel geprüft, Zusatzsuche nach Studien zu Schlaf und Stress; 4 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Regeneration",
+   "ziel": "Schlaf",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Schlaf insgesamt",
+     "g": "C",
+     "d": null,
+     "m": null,
+     "b": "neutral",
+     "k": 14,
+     "p": null,
+     "s": [
+      "hepsomali2020",
+      "yamatsu2016",
+      "guimaraes2024"
+     ],
+     "t": "Review: sehr begrenzte Evidenz; zwei kleine Studien mit kürzerer Einschlafzeit bzw. besserer Schlafeffizienz.",
+     "v": "schlaf",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Psyche",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Stress",
+     "g": "C",
+     "d": null,
+     "m": null,
+     "b": "neutral",
+     "k": 14,
+     "p": null,
+     "s": [
+      "hepsomali2020"
+     ],
+     "t": "Begrenzte Evidenz.",
+     "v": "schlaf",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Schwere Nebenwirkungen",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "oketch2021"
+     ],
+     "t": "Keine bis 18 g pro Tag über 4 Tage.",
+     "v": "sicherheit",
+     "pop": "alle"
+    },
+    {
+     "n": "Blutdrucksenkung",
+     "g": "C",
+     "d": "ab",
+     "m": 1,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "oketch2021"
+     ],
+     "t": "Vorübergehend, unter 10 %; Vorsicht mit Blutdrucksenkern.",
+     "v": "sicherheit",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "hepsomali2020": {
+   "short": "Hepsomali et al., 2020",
+   "year": 2020,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "33041752",
+   "apa": "Hepsomali, P., Groeger, J. A., Nishihira, J. &amp; Scholey, A. (2020). Effects of oral gamma-aminobutyric acid (GABA) administration on stress and sleep in humans: A systematic review. <em>Frontiers in Neuroscience, 14</em>, Artikel 923.",
+   "doi": "10.3389/fnins.2020.00923"
+  },
+  "yamatsu2016": {
+   "short": "Yamatsu et al., 2016",
+   "year": 2016,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "30263304",
+   "apa": "Yamatsu, A., Yamashita, Y., Pandharipande, T., Maru, I. &amp; Kim, M. (2016). Effect of oral γ-aminobutyric acid (GABA) administration on sleep and its absorption in humans. <em>Food Science and Biotechnology, 25</em>(2), 547–551.",
+   "doi": "10.1007/s10068-016-0076-9"
+  },
+  "guimaraes2024": {
+   "short": "Guimarães et al., 2024",
+   "year": 2024,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "38321713",
+   "apa": "Guimarães, A. P., Seidel, H., Pires, L. V. M., Trindade, C. O., Baleeiro, R. D. S., Souza, P. M., Silva, F. G. D. E., Coelho, D. B., Becker, L. K. &amp; Oliveira, E. C. (2024). GABA supplementation, increased heart-rate variability, emotional response, sleep efficiency and reduced depression in sedentary overweight women undergoing physical exercise: Placebo-Controlled, randomized clinical trial. <em>Journal of Dietary Supplements, 21</em>(4), 512–526.",
+   "doi": "10.1080/19390211.2024.2308262"
+  },
+  "oketch2021": {
+   "short": "Oketch-Rabah et al., 2021",
+   "year": 2021,
+   "type": "Sicherheitsbewertung (USP)",
+   "basis": "Abstract",
+   "pmid": "34444905",
+   "apa": "Oketch-Rabah, H. A., Madden, E. F., Roe, A. L. &amp; Betz, J. M. (2021). United states pharmacopeia (USP) safety review of gamma-aminobutyric acid (GABA). <em>Nutrients, 13</em>(8), Artikel 2742.",
+   "doi": "10.3390/nu13082742"
+  }
+ }
+}

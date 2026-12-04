@@ -1,0 +1,341 @@
+{
+ "id": "lavendel",
+ "title": "Lavendel (Silexan)",
+ "stand": "2026-12-04",
+ "lead": "Lavendelöl-Kapseln (Silexan) sind in Deutschland als Arzneimittel gegen Unruhe zugelassen. Verbessern sie den Schlaf? Und was bringt Lavendel als Duft? Zusammengefasst aus Metaanalysen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für Erwachsene. Die Schlafwirkung von Silexan wurde bei Menschen mit Angststörungen untersucht, nicht bei gesunden Sportlern.",
+ "rx": [
+  {
+   "label": "Wann sinnvoll",
+   "value": "Schlafprobleme durch Unruhe oder Grübeln",
+   "text": "Silexan verbessert den Schlaf fast ausschließlich, indem es die Angst senkt; eine direkte Schlafwirkung ist gering.",
+   "cite": "Seifritz et al. 2022"
+  },
+  {
+   "label": "Dosis",
+   "value": "80–160 mg Silexan pro Tag",
+   "text": "Diese Dosen wurden in den Studien untersucht; 160 mg senkte den Angstwert stärker.",
+   "cite": "Yap et al. 2019"
+  },
+  {
+   "label": "Duft",
+   "value": "als Ergänzung möglich",
+   "text": "Aromatherapie verbesserte in Metaanalysen Schlafqualität und Angst; die Studien sind aber methodisch schwach und schwer zu verblinden.",
+   "cite": "Her &amp; Cho 2021; Kang et al. 2019"
+  }
+ ],
+ "note": "<b>Hinweis:</b> Silexan ist ein zugelassenes Arzneimittel. Bei anhaltender Angst oder Schlaflosigkeit ärztlich abklären.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Silexan senkt Angst",
+   "ev": "moderat",
+   "p": "In Studien mit Angststörungen war Silexan Placebo überlegen und gut verträglich.",
+   "s": [
+    "dold2023",
+    "yap2019"
+   ]
+  },
+  {
+   "t": "Schlaf besser – über weniger Angst",
+   "ev": "niedrig",
+   "p": "Mehr als 98 % der Schlafwirkung liefen über die Angstlinderung.",
+   "s": [
+    "seifritz2022"
+   ]
+  },
+  {
+   "t": "Duft: positive, aber schwache Studien",
+   "ev": "niedrig",
+   "p": "Aromatherapie verbesserte die Schlafqualität deutlich, mit methodisch heterogenen Studien.",
+   "s": [
+    "her2021",
+    "zhen2024",
+    "kang2019"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "silexan",
+   "name": "Lavendelöl-Kapseln (Silexan)",
+   "q": "Wirken Lavendelöl-Kapseln auf Angst und Schlaf?",
+   "ev": "moderat",
+   "key": [
+    "Metaanalyse placebokontrollierter RCTs: Nach 10 Wochen senkte Silexan den Angstwert (HAMA) und die selbst eingeschätzte Angst stärker als Placebo; Ansprechrate 1,34-fach, „deutlich gebessert“ 1,51-fach; keine Unterschiede bei Nebenwirkungen (Dold et al., 2023).",
+    "Netzwerk-Metaanalyse (5 Studien): 160 mg senkte den HAMA-Wert stärker als 80 mg; 80 mg wirkte so wie Paroxetin (Yap et al., 2019).",
+    "Bei Angststörungen verbesserte Silexan auch den Schlaf; mehr als 98 % dieses Effekts wurden über die Angstlinderung vermittelt, die direkte Schlafwirkung war gering (Seifritz et al., 2022)."
+   ],
+   "critic": "Die Angstwirkung ist in mehreren RCTs belegt. Die Studien stammen überwiegend aus einem Studienprogramm mit demselben Präparat. Für gesunde Menschen ohne Angstsymptome lässt sich daraus kein Schlafnutzen ableiten, weil die Wirkung über die Angst läuft.",
+   "figs": [],
+   "s": [
+    "dold2023",
+    "yap2019",
+    "seifritz2022"
+   ]
+  },
+  {
+   "id": "duft",
+   "name": "Lavendel als Duft (Aromatherapie)",
+   "q": "Hilft Lavendelduft?",
+   "ev": "niedrig",
+   "key": [
+    "30 Studien zu Aromatherapie (verschiedene Öle): Schlafqualität mit Effektstärke 0,74 verbessert (Her &amp; Cho, 2021).",
+    "14 RCTs (n = 1043) zu Duftölen bei Schlaflosigkeit: SMD −1,63 [−2,20; −1,04]; Rose und Bitterorange wirkten stärker als Lavendel (Zhen et al., 2024).",
+    "22 Studien zu Lavendel-Aromatherapie: Angst gesenkt (g −0,65 [−0,84; −0,46]), ebenso Herzfrequenz und Speichelcortisol (Kang et al., 2019)."
+   ],
+   "critic": "Die Effekte sind für Nahrungsergänzungen ungewöhnlich groß. Duftstudien lassen sich kaum verblinden, viele sind quasi-experimentell, und die Wirkung unterschied sich stark nach Land und Studiendesign. Die Zahlen überschätzen den Nutzen daher vermutlich.",
+   "figs": [
+    {
+     "id": "lv-duft",
+     "title": "Aromatherapie: Schlaf und Angst",
+     "cap": "Effektstärken mit 95-%-KI, wo angegeben; negative Werte = weniger Schlaflosigkeit bzw. Angst.",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Schlaflosigkeit (Duftöle)",
+       "sub": "Zhen et al., 2024",
+       "es": -1.63,
+       "lo": -2.2,
+       "hi": -1.04
+      },
+      {
+       "l": "Angst (Lavendel)",
+       "sub": "Kang et al., 2019",
+       "es": -0.65,
+       "lo": -0.84,
+       "hi": -0.46
+      }
+     ],
+     "opts": {
+      "min": -2.5,
+      "max": 0.5,
+      "ticks": [
+       -2.5,
+       -2,
+       -1.5,
+       -1,
+       -0.5,
+       0,
+       0.5
+      ],
+      "leftLab": "Duft besser",
+      "rightLab": "Kontrolle besser"
+     }
+    }
+   ],
+   "s": [
+    "her2021",
+    "zhen2024",
+    "kang2019"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2019,
+   "t": "Lavendelduft gegen Angst",
+   "p": "22 Studien, mittlerer Effekt.",
+   "tag": "neu",
+   "s": "kang2019"
+  },
+  {
+   "y": 2019,
+   "t": "Silexan 160 mg wirksamer",
+   "p": "Netzwerk-Metaanalyse.",
+   "tag": "neu",
+   "s": "yap2019"
+  },
+  {
+   "y": 2021,
+   "t": "Aromatherapie und Schlaf",
+   "p": "Deutliche Verbesserung in 30 Studien.",
+   "tag": "neu",
+   "s": "her2021"
+  },
+  {
+   "y": 2022,
+   "t": "Schlaf über Angstlinderung",
+   "p": "Direkte Schlafwirkung gering.",
+   "tag": "rel",
+   "s": "seifritz2022"
+  },
+  {
+   "y": 2023,
+   "t": "Silexan bei Angststörungen bestätigt",
+   "p": "Metaanalyse placebokontrollierter RCTs.",
+   "tag": "conf",
+   "s": "dold2023"
+  },
+  {
+   "y": 2024,
+   "t": "Duftöle bei Schlaflosigkeit",
+   "p": "Lavendel schwächer als Rose.",
+   "tag": "conf",
+   "s": "zhen2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 248 Einträgen, 19 Übersichtsarbeiten nach Titel geprüft, Zusatzsuche zu Silexan; 6 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Regeneration",
+   "ziel": "Schlaf",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Schlaf bei Angststörungen (Silexan)",
+     "g": "C",
+     "d": "auf",
+     "m": -1,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "seifritz2022"
+     ],
+     "t": "Verbessert, zu über 98 % über die Angstlinderung vermittelt.",
+     "v": "silexan",
+     "pop": "alle"
+    },
+    {
+     "n": "Schlafqualität (Duft)",
+     "g": "C",
+     "d": "auf",
+     "m": 3,
+     "b": "nutzen",
+     "k": 30,
+     "p": null,
+     "s": [
+      "her2021",
+      "zhen2024"
+     ],
+     "t": "ES 0,74 (30 Studien, verschiedene Öle); Lavendel schwächer als andere Öle.",
+     "v": "duft",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Psyche",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Angst bei Angststörungen (Silexan)",
+     "g": "B",
+     "d": "ab",
+     "m": -1,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "dold2023",
+      "yap2019"
+     ],
+     "t": "HAMA stärker gesenkt als mit Placebo; Ansprechrate 1,34-fach.",
+     "v": "silexan",
+     "pop": "alle"
+    },
+    {
+     "n": "Angst (Duft)",
+     "g": "C",
+     "d": "ab",
+     "m": 3,
+     "b": "nutzen",
+     "k": 22,
+     "p": null,
+     "s": [
+      "kang2019"
+     ],
+     "t": "g −0,65 [−0,84; −0,46].",
+     "v": "duft",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Nebenwirkungen (Silexan)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "dold2023"
+     ],
+     "t": "Kein Unterschied zu Placebo bei Nebenwirkungen und Studienabbrüchen.",
+     "v": "silexan",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "dold2023": {
+   "short": "Dold et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "36717399",
+   "apa": "Dold, M., Bartova, L., Volz, H. P., Seifritz, E., Möller, H. J., Schläfke, S. &amp; Kasper, S. (2023). Efficacy of silexan in patients with anxiety disorders: A meta-analysis of randomized, placebo-controlled trials. <em>European Archives of Psychiatry and Clinical Neuroscience, 273</em>(7), 1615–1628.",
+   "doi": "10.1007/s00406-022-01547-w"
+  },
+  "seifritz2022": {
+   "short": "Seifritz et al., 2022",
+   "year": 2022,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "36259937",
+   "apa": "Seifritz, E., Kasper, S., Möller, H. J., Volz, H. P., Müller, W. E., Eckert, A. &amp; Hatzinger, M. (2022). Effect of anxiolytic drug Silexan on sleep – A narrative review. <em>The World Journal of Biological Psychiatry, 23</em>(7), 493–500.",
+   "doi": "10.1080/15622975.2021.2013092"
+  },
+  "yap2019": {
+   "short": "Yap et al., 2019",
+   "year": 2019,
+   "type": "Netzwerk-Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "31792285",
+   "apa": "Yap, W. S., Dolzhenko, A. V., Jalal, Z., Hadi, M. A. &amp; Khan, T. M. (2019). Efficacy and safety of lavender essential oil (silexan) capsules among patients suffering from anxiety disorders: A network meta-analysis. <em>Scientific Reports, 9</em>(1), Artikel 18042.",
+   "doi": "10.1038/s41598-019-54529-9"
+  },
+  "kang2019": {
+   "short": "Kang et al., 2019",
+   "year": 2019,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "31743795",
+   "apa": "Kang, H. J., Nam, E. S., Lee, Y. &amp; Kim, M. (2019). How strong is the evidence for the anxiolytic efficacy of lavender?: Systematic review and meta-analysis of randomized controlled trials. <em>Asian Nursing Research, 13</em>(5), 295–305.",
+   "doi": "10.1016/j.anr.2019.11.003"
+  },
+  "her2021": {
+   "short": "Her & Cho, 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "34166869",
+   "apa": "Her, J. &amp; Cho, M. K. (2021). Effect of aromatherapy on sleep quality of adults and elderly people: A systematic literature review and meta-analysis. <em>Complementary Therapies in Medicine, 60</em>, Artikel 102739.",
+   "doi": "10.1016/j.ctim.2021.102739"
+  },
+  "zhen2024": {
+   "short": "Zhen et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "39615005",
+   "apa": "Zhen, H., Wang, Y., Zheng, F., Yang, B., Sun, X. &amp; Yang, X. (2024). The effectiveness of aromatic extract on insomnia: A meta-analysis. <em>Sleep &amp; Breathing, 29</em>(1), 33.",
+   "doi": "10.1007/s11325-024-03215-w"
+  }
+ }
+}

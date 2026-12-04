@@ -1,0 +1,360 @@
+{
+ "id": "cbd",
+ "title": "CBD (Cannabidiol)",
+ "stand": "2026-12-04",
+ "lead": "CBD wird als Schlaf- und Erholungsmittel beworben. Was zeigen die Studien – und wie sicher ist es? Zusammengefasst aus Metaanalysen und systematischen Reviews.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene. CBD-Produkte sind rechtlich und in ihrer Qualität sehr unterschiedlich.",
+ "rx": [
+  {
+   "label": "Schlaf",
+   "value": "kein belegter Nutzen von CBD allein",
+   "text": "In der Metaanalyse wirkten nur Präparate mit anderen Cannabinoiden; CBD allein unterschied sich nicht von Placebo.",
+   "cite": "da Silva et al. 2025"
+  },
+  {
+   "label": "Leistung, Erholung",
+   "value": "kaum Daten",
+   "text": "Nur 7 Studien mit Sportlern; begrenzte Hinweise, keine verlässlichen Effekte auf Kraft oder Erholung.",
+   "cite": "Bezuglov et al. 2024"
+  },
+  {
+   "label": "Sicherheit",
+   "value": "Wechselwirkungen beachten",
+   "text": "CBD wurde insgesamt gut vertragen; außerhalb der Epilepsie-Studien trat vor allem Durchfall häufiger auf. Wechselwirkungen mit Medikamenten sind möglich.",
+   "cite": "Chesney et al. 2020"
+  }
+ ],
+ "note": "<b>Für Wettkampfsportler:</b> CBD selbst steht nicht auf der WADA-Verbotsliste, THC und andere Cannabinoide sind im Wettkampf aber verboten. Viele CBD-Produkte enthalten Spuren davon – siehe den Hinweis zu Verunreinigungen unten.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "CBD allein verbessert den Schlaf nicht",
+   "ev": "moderat",
+   "p": "In der Metaanalyse wirkten Cannabinoide auf den Schlaf, CBD allein aber nicht (SMD 0,13, nicht signifikant).",
+   "s": [
+    "dasilva2025",
+    "ranum2023"
+   ]
+  },
+  {
+   "t": "Keine belegte Leistungs- oder Erholungswirkung",
+   "ev": "niedrig",
+   "p": "Wenige Studien mit begrenzten Hinweisen.",
+   "s": [
+    "bezuglov2024"
+   ]
+  },
+  {
+   "t": "Meist gut verträglich",
+   "ev": "moderat",
+   "p": "Bei Gesunden vor allem Durchfall; schwerere Nebenwirkungen traten in Studien mit Kindern mit Epilepsie auf, vermutlich durch Wechselwirkungen.",
+   "s": [
+    "chesney2020"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "schlaf",
+   "name": "Schlaf und Angst",
+   "q": "Hilft CBD beim Schlafen?",
+   "ev": "moderat",
+   "key": [
+    "6 RCTs (n = 1077): Cannabinoide insgesamt verbesserten die Schlafqualität (SMD 0,53 [0,03; 1,02]; I² = 88 %), Präparate mit anderen Cannabinoiden stärker (SMD 0,82 [0,24; 1,40]), CBD allein nicht (SMD 0,13 [−0,38; 0,65]) (da Silva et al., 2025).",
+    "34 Studien unterschiedlicher Art: Alle berichteten Besserung bei einem Teil der Teilnehmenden; signifikant in 4 von 7 Studien mit überwiegend CBD und 12 von 16 mit CBD und THC zu gleichen Teilen. Nur 2 Studien untersuchten Menschen mit Schlaflosigkeit (Ranum et al., 2023).",
+    "Metaanalyse (überwiegend Tierstudien, 6 Humanstudien): CBD senkte experimentell ausgelöste Angst; niedrige Evidenzqualität und Hinweise auf Publikationsbias (Kwee et al., 2023)."
+   ],
+   "critic": "Die Metaanalyse mit RCTs widerspricht dem positiven Eindruck des Reviews von Ranum et al. (2023), der auch Fallberichte und Beobachtungsstudien einschloss. Die RCT-Daten wiegen schwerer: Der Schlafeffekt geht offenbar auf THC und andere Cannabinoide zurück, nicht auf CBD allein.",
+   "figs": [
+    {
+     "id": "cbd-schlaf",
+     "title": "Cannabinoide und Schlafqualität",
+     "cap": "SMD mit 95-%-KI gegenüber Placebo; positive Werte = besserer Schlaf (da Silva et al., 2025).",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Alle Cannabinoide",
+       "sub": "6 RCTs",
+       "es": 0.53,
+       "lo": 0.03,
+       "hi": 1.02,
+       "pooled": true
+      },
+      {
+       "l": "Ohne CBD (z. B. THC)",
+       "sub": "Untergruppe",
+       "es": 0.82,
+       "lo": 0.24,
+       "hi": 1.4
+      },
+      {
+       "l": "Nur CBD",
+       "sub": "Untergruppe",
+       "es": 0.13,
+       "lo": -0.38,
+       "hi": 0.65
+      }
+     ],
+     "opts": {
+      "min": -0.6,
+      "max": 1.6,
+      "ticks": [
+       -0.4,
+       0,
+       0.4,
+       0.8,
+       1.2,
+       1.6
+      ],
+      "leftLab": "Placebo besser",
+      "rightLab": "Cannabinoid besser"
+     }
+    }
+   ],
+   "s": [
+    "dasilva2025",
+    "ranum2023",
+    "kwee2023"
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Leistung und Erholung",
+   "q": "Bringt CBD Sportlern etwas?",
+   "ev": "niedrig",
+   "key": [
+    "7 Studien mit gesunden, aktiven Menschen: begrenzte Hinweise auf günstige Effekte bei VO2 und mittlerer Leistung; kaum Daten zu Kraft und Erholung (Bezuglov et al., 2024)."
+   ],
+   "critic": "Zu wenige und zu kleine Studien für eine Aussage.",
+   "figs": [],
+   "s": [
+    "bezuglov2024"
+   ]
+  },
+  {
+   "id": "sicherheit",
+   "name": "Sicherheit",
+   "q": "Wie sicher ist CBD?",
+   "ev": "moderat",
+   "key": [
+    "12 RCTs (n = 803): CBD erhöhte Studienabbrüche, schwere Nebenwirkungen, Leberwertauffälligkeiten, Schläfrigkeit und Durchfall; Leber, Schläfrigkeit und Lungenentzündung nur in Studien mit Kindern mit Epilepsie (vermutlich Wechselwirkungen). Ohne diese Studien blieb nur Durchfall (OR 5,03 [1,44; 17,61]) (Chesney et al., 2020)."
+   ],
+   "critic": "Die Sicherheitsdaten stammen aus klinischen Studien mit geprüften Präparaten und oft hohen Dosen; für frei verkäufliche Produkte fehlen sie.",
+   "figs": [],
+   "s": [
+    "chesney2020"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2020,
+   "t": "Nebenwirkungen meist mild",
+   "p": "Außer bei Kindern mit Epilepsie.",
+   "tag": "neu",
+   "s": "chesney2020"
+  },
+  {
+   "y": 2023,
+   "t": "Hinweise bei Schlaflosigkeit",
+   "p": "Viele Studien ohne Kontrollgruppe.",
+   "tag": "neu",
+   "s": "ranum2023"
+  },
+  {
+   "y": 2023,
+   "t": "Weniger Angst im Experiment",
+   "p": "Überwiegend Tierstudien.",
+   "tag": "neu",
+   "s": "kwee2023"
+  },
+  {
+   "y": 2024,
+   "t": "Kaum Daten zum Sport",
+   "p": "7 Studien.",
+   "tag": "neu",
+   "s": "bezuglov2024"
+  },
+  {
+   "y": 2025,
+   "t": "CBD allein ohne Schlafeffekt",
+   "p": "Wirkung geht auf andere Cannabinoide zurück.",
+   "tag": "contra",
+   "s": "dasilva2025"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 1056 Einträgen, 152 Übersichtsarbeiten nach Titel geprüft; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Regeneration",
+   "ziel": "Schlaf",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Schlafqualität (CBD allein)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 6,
+     "p": 1077,
+     "s": [
+      "dasilva2025"
+     ],
+     "t": "SMD 0,13 [−0,38; 0,65]; nur Präparate mit anderen Cannabinoiden wirkten.",
+     "v": "schlaf",
+     "pop": "alle"
+    },
+    {
+     "n": "Schlaflosigkeit (alle Studienarten)",
+     "g": "D",
+     "d": "auf",
+     "m": -1,
+     "b": "nutzen",
+     "k": 34,
+     "p": null,
+     "s": [
+      "ranum2023"
+     ],
+     "t": "4 von 7 Studien mit überwiegend CBD signifikant; kaum Studien bei echter Schlaflosigkeit.",
+     "v": "schlaf",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Psyche",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Experimentell ausgelöste Angst",
+     "g": "D",
+     "d": "ab",
+     "m": -1,
+     "b": "nutzen",
+     "k": 6,
+     "p": null,
+     "s": [
+      "kwee2023"
+     ],
+     "t": "Nur 6 Humanstudien; Publikationsbias.",
+     "v": "schlaf",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Sportliche Leistung",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Leistung und Erholung",
+     "g": "D",
+     "d": null,
+     "m": null,
+     "b": "neutral",
+     "k": 7,
+     "p": null,
+     "s": [
+      "bezuglov2024"
+     ],
+     "t": "Begrenzte Hinweise; zu wenige Studien.",
+     "v": "sport",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Durchfall",
+     "g": "B",
+     "d": "auf",
+     "m": 4,
+     "b": "schaden",
+     "k": 12,
+     "p": 803,
+     "s": [
+      "chesney2020"
+     ],
+     "t": "OR 5,03 [1,44; 17,61] in Studien außerhalb der kindlichen Epilepsie.",
+     "v": "sicherheit",
+     "pop": "alle"
+    },
+    {
+     "n": "Schwere Nebenwirkungen bei Gesunden",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 12,
+     "p": 803,
+     "s": [
+      "chesney2020"
+     ],
+     "t": "Nur in Studien mit Kindern mit Epilepsie erhöht.",
+     "v": "sicherheit",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "dasilva2025": {
+   "short": "da Silva et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40929927",
+   "apa": "da Silva, G. H. S., Barbosa, E. C., de Lima, F. R., Barroso, D. C., Paez, L. E. F. E., Guimarães, F. B. M., Lança, S. B., de Faria, S. B. C., Petrucci, A. B. C., Garbacka, A. &amp; Walsh, J. H. (2025). Effectiveness of cannabinoids on subjective sleep quality in people with and without insomnia or poor sleep: A systematic review and meta-analysis of randomised studies. <em>Sleep Medicine Reviews, 84</em>, Artikel 102156.",
+   "doi": "10.1016/j.smrv.2025.102156"
+  },
+  "ranum2023": {
+   "short": "Ranum et al., 2023",
+   "year": 2023,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "36149724",
+   "apa": "Ranum, R. M., Whipple, M. O., Croghan, I., Bauer, B., Toussaint, L. L. &amp; Vincent, A. (2023). Use of cannabidiol in the management of insomnia: A systematic review. <em>Cannabis and Cannabinoid Research, 8</em>(2), 213–229.",
+   "doi": "10.1089/can.2022.0122"
+  },
+  "bezuglov2024": {
+   "short": "Bezuglov et al., 2024",
+   "year": 2024,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "39275158",
+   "apa": "Bezuglov, E., Achkasov, E., Rudiakova, E., Shurygin, V., Malyakin, G., Svistunov, D., Butovskiy, M., Fedorova, A. &amp; Kapralova, E. (2024). The effect of cannabidiol on performance and post-load recovery among healthy and physically active individuals: A systematic review. <em>Nutrients, 16</em>(17), Artikel 2840.",
+   "doi": "10.3390/nu16172840"
+  },
+  "chesney2020": {
+   "short": "Chesney et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32268347",
+   "apa": "Chesney, E., Oliver, D., Green, A., Sovi, S., Wilson, J., Englund, A., Freeman, T. P. &amp; McGuire, P. (2020). Adverse effects of cannabidiol: A systematic review and meta-analysis of randomized clinical trials. <em>Neuropsychopharmacology, 45</em>(11), 1799–1806.",
+   "doi": "10.1038/s41386-020-0667-2"
+  },
+  "kwee2023": {
+   "short": "Kwee et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "37094409",
+   "apa": "Kwee, C. M. B., Leen, N. A., Van der Kamp, R. C., Van Lissa, C. J., Cath, D. C., Groenink, L. &amp; Baas, J. M. P. (2023). Anxiolytic effects of endocannabinoid enhancing compounds: A systematic review and meta-analysis. <em>European Neuropsychopharmacology, 72</em>, 79–94.",
+   "doi": "10.1016/j.euroneuro.2023.04.001"
+  }
+ }
+}

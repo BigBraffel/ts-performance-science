@@ -1,0 +1,282 @@
+{
+ "id": "tryptophan",
+ "title": "Tryptophan",
+ "stand": "2026-12-04",
+ "lead": "Tryptophan ist die Vorstufe von Serotonin und Melatonin. Verbessert eine zusätzliche Gabe den Schlaf oder die Stimmung? Zusammengefasst aus Metaanalysen und systematischen Reviews.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene. Die Metaanalyse zum Schlaf beruht auf nur 4 Studien.",
+ "rx": [
+  {
+   "label": "Dosis Schlaf",
+   "value": "mindestens 1 g",
+   "text": "Ab 1 g pro Tag waren die nächtlichen Wachphasen kürzer als mit weniger.",
+   "cite": "Sutanto et al. 2022"
+  },
+  {
+   "label": "Über die Ernährung",
+   "value": "Alpha-Lactalbumin am Abend",
+   "text": "Das tryptophanreiche Molkenprotein (20–60 g bis 3,5 h vor dem Schlafen) verkürzte in mehreren Studien die Einschlafzeit, auch bei Sportlern.",
+   "cite": "Barnard et al. 2024"
+  },
+  {
+   "label": "Stimmung",
+   "value": "0,14–3 g pro Tag",
+   "text": "In 4 von 11 Studien besserten sich negative und positive Gefühle bei Gesunden.",
+   "cite": "Kikuchi et al. 2021"
+  }
+ ],
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kürzere Wachphasen in der Nacht",
+   "ev": "niedrig",
+   "p": "Tryptophan verkürzte die Wachzeit nach dem Einschlafen deutlich, andere Schlafmaße änderten sich nicht – allerdings nur 4 Studien.",
+   "s": [
+    "sutanto2022"
+   ]
+  },
+  {
+   "t": "Teil wirksamer Nährstoff-Strategien",
+   "ev": "moderat",
+   "p": "In einer Metaanalyse über 28 RCTs zu Nahrungsergänzungen verbesserten Tryptophan und andere Nährstoffe Schlafqualität und Einschlafzeit leicht.",
+   "s": [
+    "mei2025"
+   ]
+  },
+  {
+   "t": "Einschlafen mit Alpha-Lactalbumin",
+   "ev": "niedrig",
+   "p": "5 von 8 Studien fanden einen positiven Zusammenhang, vor allem kürzere Einschlafzeit.",
+   "s": [
+    "barnard2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "schlaf",
+   "name": "Schlaf",
+   "q": "Verbessert Tryptophan den Schlaf?",
+   "ev": "niedrig",
+   "key": [
+    "Metaanalyse aus 4 Studien: Tryptophan verkürzte die Wachzeit nach dem Einschlafen (SMD −1,08 [−1,89; −0,28]; −81,03 min pro g); ab 1 g pro Tag kürzer als darunter (28,91 vs. 56,55 min). Andere Schlafmaße änderten sich nicht (Sutanto et al., 2022).",
+    "28 RCTs zu Nahrungsergänzungen (u. a. Tryptophan, Vitamin D, Omega-3, Zink): PSQI −0,70 [−1,37; −0,03], Schlafdauer SMD 0,23 [0,04; 0,43], Einschlafzeit SMD −0,24 [−0,37; −0,10], Wachzeit nach dem Einschlafen SMD −0,30 [−0,48; −0,12] (Mei et al., 2025).",
+    "8 Studien zu Alpha-Lactalbumin (20–60 g, davon 4 mit Sportlern): 5 fanden einen positiven Zusammenhang mit dem Schlaf, vor allem eine kürzere Einschlafzeit; keine negativen Effekte (Barnard et al., 2024)."
+   ],
+   "critic": "Die einzige Metaanalyse speziell zu Tryptophan stützt sich auf nur 4 Studien; der große Effekt auf die Wachzeit ist daher unsicher. Die größere Analyse von Mei et al. (2025) fasst verschiedene Nährstoffe zusammen und lässt keinen Schluss auf Tryptophan allein zu. Insgesamt: plausibler, aber schwach belegter Nutzen, am ehesten beim Durchschlafen.",
+   "figs": [
+    {
+     "id": "tr-waso",
+     "title": "Nahrungsergänzungen und Schlaf",
+     "cap": "SMD mit 95-%-KI; negative Werte = kürzere Wachzeit bzw. Einschlafzeit. Oben Tryptophan allein (4 Studien), darunter mehrere Nährstoffe zusammengefasst (28 RCTs).",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Wachzeit nach Einschlafen: Tryptophan",
+       "sub": "Sutanto et al., 2022",
+       "es": -1.08,
+       "lo": -1.89,
+       "hi": -0.28
+      },
+      {
+       "l": "Wachzeit nach Einschlafen: Nährstoffe",
+       "sub": "Mei et al., 2025",
+       "es": -0.3,
+       "lo": -0.48,
+       "hi": -0.12
+      },
+      {
+       "l": "Einschlafzeit: Nährstoffe",
+       "sub": "Mei et al., 2025",
+       "es": -0.24,
+       "lo": -0.37,
+       "hi": -0.1
+      }
+     ],
+     "opts": {
+      "min": -2,
+      "max": 0.4,
+      "ticks": [
+       -2,
+       -1.5,
+       -1,
+       -0.5,
+       0
+      ],
+      "leftLab": "besser",
+      "rightLab": "schlechter"
+     }
+    }
+   ],
+   "s": [
+    "sutanto2022",
+    "mei2025",
+    "barnard2024"
+   ]
+  },
+  {
+   "id": "stimmung",
+   "name": "Stimmung",
+   "q": "Hebt Tryptophan die Stimmung?",
+   "ev": "niedrig",
+   "key": [
+    "11 RCTs mit Gesunden: In 4 Studien besserten sich negative und positive Gefühle signifikant; kein Effekt auf aggressive Gefühle. Die Autoren halten 0,14–3 g pro Tag zusätzlich zur Ernährung für wirksam (Kikuchi et al., 2021)."
+   ],
+   "critic": "Nur ein Drittel der Studien fand einen Effekt; eine Metaanalyse fehlt. Die Aussage ist daher vorläufig.",
+   "figs": [],
+   "s": [
+    "kikuchi2021"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2021,
+   "t": "Stimmung bei Gesunden",
+   "p": "4 von 11 Studien positiv.",
+   "tag": "neu",
+   "s": "kikuchi2021"
+  },
+  {
+   "y": 2022,
+   "t": "Kürzere Wachphasen",
+   "p": "Ab 1 g pro Tag; nur 4 Studien.",
+   "tag": "neu",
+   "s": "sutanto2022"
+  },
+  {
+   "y": 2024,
+   "t": "Alpha-Lactalbumin",
+   "p": "Kürzere Einschlafzeit, auch bei Sportlern.",
+   "tag": "conf",
+   "s": "barnard2024"
+  },
+  {
+   "y": 2025,
+   "t": "Nährstoffe verbessern Schlaf leicht",
+   "p": "28 RCTs, darunter Tryptophan.",
+   "tag": "conf",
+   "s": "mei2025"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 454 Einträgen, 68 Übersichtsarbeiten nach Titel geprüft; 4 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Regeneration",
+   "ziel": "Schlaf",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Wachzeit nach dem Einschlafen (Abnahme)",
+     "g": "C",
+     "d": "ab",
+     "m": 4,
+     "b": "nutzen",
+     "k": 4,
+     "p": null,
+     "s": [
+      "sutanto2022"
+     ],
+     "t": "SMD −1,08 [−1,89; −0,28]; ab 1 g pro Tag deutlicher.",
+     "v": "schlaf",
+     "pop": "alle"
+    },
+    {
+     "n": "Andere Schlafmaße",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 4,
+     "p": null,
+     "s": [
+      "sutanto2022"
+     ],
+     "t": "Keine Veränderung außer der Wachzeit.",
+     "v": "schlaf",
+     "pop": "alle"
+    },
+    {
+     "n": "Einschlafzeit mit Alpha-Lactalbumin (Verkürzung)",
+     "g": "D",
+     "d": "auf",
+     "m": -1,
+     "b": "nutzen",
+     "k": 8,
+     "p": null,
+     "s": [
+      "barnard2024"
+     ],
+     "t": "5 von 8 Studien positiv, vor allem Einschlafzeit.",
+     "v": "schlaf",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Psyche",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Stimmung bei Gesunden",
+     "g": "C",
+     "d": "auf",
+     "m": -1,
+     "b": "nutzen",
+     "k": 11,
+     "p": null,
+     "s": [
+      "kikuchi2021"
+     ],
+     "t": "4 von 11 RCTs mit signifikanter Verbesserung.",
+     "v": "stimmung",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sutanto2022": {
+   "short": "Sutanto et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "33942088",
+   "apa": "Sutanto, C. N., Loh, W. W. &amp; Kim, J. E. (2022). The impact of tryptophan supplementation on sleep quality: A systematic review, meta-analysis, and meta-regression. <em>Nutrition Reviews, 80</em>(2), 306–316.",
+   "doi": "10.1093/nutrit/nuab027"
+  },
+  "mei2025": {
+   "short": "Mei et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41470897",
+   "apa": "Mei, M., Zhou, Q., Gu, W., Li, F., Yang, R., Lei, H. &amp; Liu, C. (2025). Dietary supplement interventions and sleep quality improvement: A systematic review and meta-analysis. <em>Nutrients, 17</em>(24), Artikel 3952.",
+   "doi": "10.3390/nu17243952"
+  },
+  "barnard2024": {
+   "short": "Barnard et al., 2024",
+   "year": 2024,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "38185736",
+   "apa": "Barnard, J., Roberts, S., Kelly, M., Lastella, M., Aisbett, B. &amp; Condo, D. (2024). Alpha-lactalbumin and sleep: A systematic review. <em>Journal of Sleep Research, 33</em>(5), Artikel e14141.",
+   "doi": "10.1111/jsr.14141"
+  },
+  "kikuchi2021": {
+   "short": "Kikuchi et al., 2021",
+   "year": 2021,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "32272859",
+   "apa": "Kikuchi, A. M., Tanabe, A. &amp; Iwahori, Y. (2021). A systematic review of the effect of L-tryptophan supplementation on mood and emotional functioning. <em>Journal of Dietary Supplements, 18</em>(3), 316–333.",
+   "doi": "10.1080/19390211.2020.1746725"
+  }
+ }
+}

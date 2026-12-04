@@ -239,6 +239,70 @@
    "t": "In der aktuellen AIS-Fassung nicht eindeutig zugeordnet. Hier: entzündungshemmende Effekte, aber kein belegter Leistungsnutzen.",
    "ais_text": "Nicht eingestuft",
    "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "baldrian": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder AIS noch IOC bewerten Baldrian. Hier: kein messbarer Schlafnutzen, nur subjektive Verbesserungen.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "theanin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder AIS noch IOC bewerten L-Theanin. Hier: kleine subjektive Schlafverbesserung, bessere Aufmerksamkeit kurz nach Einnahme.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "glycin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder AIS noch IOC bewerten Glycin. Hier: nur drei kleine Schlafstudien, daher sehr unsicher.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "tryptophan": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder AIS noch IOC bewerten Tryptophan. Hier: schwache Hinweise auf kürzere nächtliche Wachphasen.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "lavendel": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder AIS noch IOC bewerten Lavendel. Silexan ist ein Arzneimittel gegen Unruhe; die Schlafwirkung läuft über die Angstlinderung.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "gaba": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder AIS noch IOC bewerten GABA. Hier: kaum belastbare Hinweise auf einen Schlafnutzen.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "cbd": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder AIS noch IOC führen CBD als belegtes Supplement. Hier: CBD allein verbesserte den Schlaf in RCTs nicht. Achtung Doping: Produkte können THC enthalten.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "sauerkirsche": {
+   "ais": "B",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Das AIS führt Polyphenole aus Früchten (u. a. Kirschen) in Gruppe B. Das deckt sich: Hinweise auf schnellere Erholung, zum Schlaf nur wenige kleine Studien.",
+   "ais_text": "Gruppe B: erste Hinweise, weitere Forschung nötig (als „Fruit Derived Polyphenols“, u. a. Kirschen)",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
   }
  },
  "verunreinigung": {

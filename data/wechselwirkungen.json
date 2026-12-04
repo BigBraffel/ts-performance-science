@@ -271,6 +271,15 @@
    "pmid": "12204390",
    "apa": "Heaney, R. P. (2002). Effects of caffeine on bone and the calcium economy. <em>Food and Chemical Toxicology, 40</em>(9), 1263–1270.",
    "doi": "10.1016/s0278-6915(02)00094-7"
+  },
+  "payne2025": {
+   "short": "Payne et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40314930",
+   "apa": "Payne, E. R., Aceves-Martins, M., Dubost, J., Greyling, A. &amp; de Roos, B. (2025). Effects of tea (camellia sinensis) or its bioactive compounds l-Theanine or l-Theanine plus caffeine on cognition, sleep, and mood in healthy participants: A systematic review and meta-analysis of randomized controlled trials. <em>Nutrition Reviews, 83</em>(10), 1873–1891.",
+   "doi": "10.1093/nutrit/nuaf054"
   }
  },
  "items": [
@@ -511,6 +520,20 @@
    "rat": "Bei ausreichender Calciumzufuhr ist keine Trennung nötig.",
    "s": [
     "heaney2002"
+   ]
+  },
+  {
+   "a": "koffein",
+   "b": "theanin",
+   "art": "unklar",
+   "ev": "niedrig",
+   "titel": "Koffein plus L-Theanin: wirksam, Zusatznutzen offen",
+   "t": [
+    "50 RCTs, davon 15 in Metaanalysen: Koffein plus L-Theanin verbesserte gegenüber Placebo in den ersten zwei Stunden einzelne Aufmerksamkeitsmaße (z. B. Genauigkeit beim Aufgabenwechsel SMD 0,33 [0,13; 0,54]); L-Theanin allein verkürzte die Wahlreaktionszeit (SMD −0,35 [−0,61; −0,10]). Die Intervalle waren oft breit (Payne et al., 2025)."
+   ],
+   "rat": "Die Kombination ist unbedenklich und wirkt auf die Aufmerksamkeit. Ob sie mehr bringt als Koffein allein, wurde in dieser Analyse nicht verglichen.",
+   "s": [
+    "payne2025"
    ]
   }
  ]
