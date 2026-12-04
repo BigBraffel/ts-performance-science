@@ -591,6 +591,20 @@
    "s": [
     "zamani2021"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "27 Studien mit gesunden Männern: Rote-Bete-Präparate verbesserten die Kraftausdauer (SMD 0,31 [0,10; 0,51]; 16 Studien) und die Kraft insgesamt (SMD 0,26 [0,03; 0,48]), signifikant aber nur im ermüdeten Zustand (SMD 0,64), nicht in Ruhe (Evangelista et al., 2024)."
+   ],
+   "critic": "Kleine Effekte, nur Männer. Die Wirkung zeigt sich vor allem, wenn der Muskel bereits ermüdet ist.",
+   "figs": [],
+   "s": [
+    "evangelista2024"
+   ]
   }
  ],
  "timeline": [
@@ -721,6 +735,13 @@
    "s": "benjamim2024"
   },
   {
+   "y": 2024,
+   "t": "Kraftausdauer verbessert",
+   "p": "Vor allem im ermüdeten Zustand.",
+   "tag": "neu",
+   "s": "evangelista2024"
+  },
+  {
    "y": 2025,
    "t": "Umbrella Review: 20 Metaanalysen",
    "p": "Gemischte Effekte, niedrige Review-Qualität.",
@@ -785,6 +806,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 2 weitere Wirkung(en) aus 1 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "04.12.2026",
    "t": "PubMed: 3 neue Einträge gesichtet, 1 aufgenommen. Neu: Metaanalyse zu Mannschaftssportlern (Szymocha et al., 2026) mit neuer Wirkung „Mannschaftssportler: sportartspezifische Tests“ (B, kleiner Effekt) und Ergänzungen zu Dosis und Sprints."
@@ -1100,6 +1125,36 @@
      ],
      "t": "Kein Effekt auf Sprintzeiten oder Spitzenleistung; nur die Zeit bis zur Spitzenleistung verbesserte sich.",
      "v": "kraft",
+     "pop": "alle"
+    },
+    {
+     "n": "Kraftausdauer (Wiederholungen)",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 16,
+     "p": null,
+     "s": [
+      "evangelista2024"
+     ],
+     "t": "SMD 0,31 [0,10; 0,51] bei gesunden Männern.",
+     "v": "weitere",
+     "pop": "alle"
+    },
+    {
+     "n": "Kraft im ermüdeten Zustand",
+     "g": "B",
+     "d": "auf",
+     "m": 3,
+     "b": "nutzen",
+     "k": 18,
+     "p": null,
+     "s": [
+      "evangelista2024"
+     ],
+     "t": "SMD 0,64; in Ruhe kein signifikanter Effekt.",
+     "v": "weitere",
      "pop": "alle"
     }
    ]
@@ -1428,6 +1483,15 @@
    "pmid": "43059093",
    "apa": "Szymocha, M., Nowaczyk, P. M., Adamczewski, J. &amp; Durkalec-Michalski, K. (2026). Effects of dietary nitrate supplementation in team sport athletes: A systematic review and meta-analysis. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), Artikel 2751378.",
    "doi": "10.1080/15502783.2026.2751378"
+  },
+  "evangelista2024": {
+   "short": "Evangelista et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "37167368",
+   "apa": "Evangelista, J. F., Meirelles, C. M., Aguiar, G. S., Alves, R. &amp; Matsuura, C. (2024). Effects of beetroot-based supplements on muscular endurance and strength in healthy male individuals: A systematic review and meta-analysis. <em>Journal of the American Nutrition Association, 43</em>(1), 77–91.",
+   "doi": "10.1080/27697061.2023.2211318"
   }
  }
 }

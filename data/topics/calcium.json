@@ -1,7 +1,7 @@
 {
  "id": "calcium",
  "title": "Calcium",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Stärkt zusätzliches Calcium die Knochen, schützt es vor Brüchen und Stressfrakturen, und wie steht es um Herz, Blutdruck und Nierensteine? Zusammengefasst aus Metaanalysen, Cochrane-Reviews und einem Umbrella Review.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene. Calcium aus der Nahrung wirkte auf die Knochendichte ebenso wie Supplemente. Supplemente sind vor allem dann sinnvoll, wenn die Zufuhr über die Ernährung niedrig ist.",
@@ -526,6 +526,22 @@
     "li2016",
     "booth2015"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "Ältere (35 RCTs, n = 58 937): Vitamin D (800–1000 IE) mit oder ohne Calcium beugte Stürzen besser vor als Calcium allein (Tan et al., 2024).",
+    "Calcium plus Vitamin D (8 RCTs, n = 36 806): kein bedeutsamer Effekt auf den Blutdruck (Wu &amp; Sun, 2017)."
+   ],
+   "critic": "Für die Sturzvorbeugung ist Vitamin D der wirksame Teil; Calcium allein brachte keinen Vorteil.",
+   "figs": [],
+   "s": [
+    "tan2024",
+    "wu2017"
+   ]
   }
  ],
  "timeline": [
@@ -635,6 +651,13 @@
    "s": "zhao2017"
   },
   {
+   "y": 2017,
+   "t": "Kein Blutdruckeffekt",
+   "p": "Calcium plus Vitamin D.",
+   "tag": "neu",
+   "s": "wu2017"
+  },
+  {
    "y": 2018,
    "t": "Nierensteine",
    "p": "Calcium plus Vitamin D erhöhte das Risiko leicht.",
@@ -698,6 +721,13 @@
    "s": "huo2023"
   },
   {
+   "y": 2024,
+   "t": "Stürze: Vitamin D entscheidend",
+   "p": "Calcium allein ohne Vorteil.",
+   "tag": "neu",
+   "s": "tan2024"
+  },
+  {
    "y": 2025,
    "t": "Training plus Supplemente",
    "p": "Mehr Knochendichte als Supplemente allein.",
@@ -713,6 +743,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 2 weitere Wirkung(en) aus 2 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -869,6 +903,21 @@
      "t": "Ein RCT bei Rekrutinnen und Beobachtungsdaten bei Läuferinnen; am stärksten über 1 500 mg/Tag. Keine Metaanalyse.",
      "v": "stressfraktur",
      "pop": "alle"
+    },
+    {
+     "n": "Stürze (Calcium allein)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 35,
+     "p": 58937,
+     "s": [
+      "tan2024"
+     ],
+     "t": "Vitamin D mit oder ohne Calcium wirksamer als Calcium allein.",
+     "v": "weitere",
+     "pop": "aelter"
     }
    ]
   },
@@ -959,6 +1008,21 @@
      "t": "Systolisch −1,86 mmHg (8 Studien, n = 452), diastolisch −2,50 mmHg; moderate Sicherheit.",
      "v": "blutdruck",
      "w": "Blutdruck",
+     "pop": "alle"
+    },
+    {
+     "n": "Blutdruck (mit Vitamin D)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 8,
+     "p": 36806,
+     "s": [
+      "wu2017"
+     ],
+     "t": "Kein bedeutsamer Effekt.",
+     "v": "weitere",
      "pop": "alle"
     }
    ]
@@ -1245,6 +1309,24 @@
    "pmid": "42161415",
    "apa": "Massé, O., Mercurio, C. M., Dupuis, S., Al Sahwi, M., Arruda, A., Dallaire, G., Desforges, K., Dugré, N. &amp; Williamson, D. (2026). Calcium, vitamin D, or combined supplementation to prevent fractures and falls: Systematic review and meta-analysis. <em>BMJ, 393</em>, Artikel e088050.",
    "doi": "10.1136/bmj-2025-088050"
+  },
+  "tan2024": {
+   "short": "Tan et al., 2024",
+   "year": 2024,
+   "type": "Netzwerk-Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38698349",
+   "apa": "Tan, L., He, R. &amp; Zheng, X. (2024). Effect of vitamin D, calcium, or combined supplementation on fall prevention: A systematic review and updated network meta-analysis. <em>BMC Geriatrics, 24</em>(1), Artikel 390.",
+   "doi": "10.1186/s12877-024-05009-x"
+  },
+  "wu2017": {
+   "short": "Wu & Sun, 2017",
+   "year": 2017,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "28230063",
+   "apa": "Wu, L. &amp; Sun, D. (2017). Effects of calcium plus vitamin D supplementation on blood pressure: A systematic review and meta-analysis of randomized controlled trials. <em>Journal of Human Hypertension, 31</em>(9), 547–554.",
+   "doi": "10.1038/jhh.2017.12"
   }
  },
  "trend": [

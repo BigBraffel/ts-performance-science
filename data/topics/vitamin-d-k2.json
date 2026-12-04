@@ -1,7 +1,7 @@
 {
  "id": "vitamin-d-k2",
  "title": "Vitamin D3 und K2",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Wie häufig ist ein Vitamin-D-Mangel bei Sportlern, verbessert Vitamin D Kraft und Leistung, schützt es vor Infekten und Knochenbrüchen, und was ist zu Vitamin K2 belegt? Zusammengefasst aus Metaanalysen.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene. Vitamin D ist sinnvoll, um einen Mangel auszugleichen, aber kein Leistungsmittel. Für die Kombination mit K2 bei Gesunden fehlen Belege.",
@@ -365,6 +365,24 @@
     "zhang2025",
     "zhao2024"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "Männer (11 Vergleiche): kein klarer Effekt auf das Gesamttestosteron (MD 0,47 nmol/l [−0,50; 1,44]) und andere Androgenmarker (Paez-Allendes et al., 2026).",
+    "Umbrella Review (97 RCTs, ~11 600 Personen): CRP, TNF-α und IL-6 sanken bei gestörtem Zuckerstoffwechsel deutlich; bei Übergewicht und Asthma keine Veränderung (Hsu et al., 2026).",
+    "5 RCTs: keine Senkung schwerer Herz-Kreislauf-Ereignisse (HR 0,96), von Schlaganfall oder Herz-Kreislauf-Tod; Herzinfarkt tendenziell seltener (HR 0,88 [0,77; 1,01]) (Cheng et al., 2025)."
+   ],
+   "critic": "Der verbreitete Glaube, Vitamin D steigere das Testosteron, wird durch die aktuelle Metaanalyse nicht gestützt. Entzündungssenkende Effekte zeigen sich vor allem bei Stoffwechselerkrankungen, nicht bei Gesunden.",
+   "figs": [],
+   "s": [
+    "paez2026",
+    "hsu2026",
+    "cheng2025"
+   ]
   }
  ],
  "timeline": [
@@ -495,6 +513,13 @@
    "s": "zhang2025"
   },
   {
+   "y": 2025,
+   "t": "Kein Herzschutz",
+   "p": "Keine Senkung schwerer Ereignisse.",
+   "tag": "neu",
+   "s": "cheng2025"
+  },
+  {
    "y": 2026,
    "t": "Fußball: keine Leistungseffekte",
    "p": "Höhere Spiegel, aber keine besseren Leistungen.",
@@ -507,9 +532,27 @@
    "p": "Vitamin D plus Training war für Körperzusammensetzung und Kraft insgesamt nicht besser als Training allein.",
    "tag": "conf",
    "s": "kazeminasab2026"
+  },
+  {
+   "y": 2026,
+   "t": "Kein Testosteroneffekt",
+   "p": "11 Vergleiche bei Männern.",
+   "tag": "neu",
+   "s": "paez2026"
+  },
+  {
+   "y": 2026,
+   "t": "Entzündung nur bei Stoffwechselstörung",
+   "p": "Umbrella Review.",
+   "tag": "neu",
+   "s": "hsu2026"
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 3 weitere Wirkung(en) aus 3 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -707,6 +750,33 @@
    "pmid": "38282652",
    "apa": "Zhao, Q. Y., Li, Q., Hasan Rashedi, M., Sohouli, M., Rohani, P. &amp; Velu, P. (2024). The effect of vitamin K supplementation on cardiovascular risk factors: A systematic review and meta-analysis. <em>Journal of Nutritional Science, 13</em>, e3.",
    "doi": "10.1017/jns.2023.106"
+  },
+  "paez2026": {
+   "short": "Paez-Allendes et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42451097",
+   "apa": "Paez-Allendes, L., Valenzuela-Fuenzalida, J. J., Moya, M. P., Oyanedel, G., Cifuentes-Suazo, G., Figueroa-Puig, J., Orellana-Donoso, M., Mateluna-Valls, E., Cabezas-Salgado, J. J., Sanchis-Gimeno, J. &amp; Bruna-Mejias, A. (2026). Vitamin D supplementation, total testosterone, and androgen bioavailability markers in adult men: A systematic review and meta-analysis of randomized controlled trials. <em>Nutrients, 18</em>(13), Artikel 2090.",
+   "doi": "10.3390/nu18132090"
+  },
+  "hsu2026": {
+   "short": "Hsu et al., 2026",
+   "year": 2026,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "42343002",
+   "apa": "Hsu, C. Y., Hussein, H. Y., Al-Akkam, K. A., Gajjar, T. B., AlMohamadi, H., Khonturaev, N., Shukla, S. K., Radhi, S. H., Smerat, A. &amp; Iqbal, M. S. (2026). The effects of vitamin D supplementation on inflammatory biomarkers: An umbrella study of meta-analysis on randomized controlled trials. <em>Inflammopharmacology, 34</em>(7), 4297–4310.",
+   "doi": "10.1007/s10787-026-02266-7"
+  },
+  "cheng2025": {
+   "short": "Cheng et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40685646",
+   "apa": "Cheng, X., Chen, Z., Fang, Y., Zhang, Q., Chen, B., Xi, W., Pan, Z. &amp; Guo, L. (2025). Effect of vitamin D supplementation for major adverse cardiovascular events: A meta-analysis based on randomised controlled trials. <em>The British Journal of Nutrition, 134</em>(2), 124–133.",
+   "doi": "10.1017/S0007114525103954"
   }
  },
  "matrix": [
@@ -1037,6 +1107,72 @@
      ],
      "t": "HOMA-IR −0,24; Vitamin K2 wirksamer als K1.",
      "v": "k2",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Hormone",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Testosteron bei Männern",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 11,
+     "p": null,
+     "s": [
+      "paez2026"
+     ],
+     "t": "MD 0,47 nmol/l [−0,50; 1,44].",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Entzündung",
+   "kat": "entzuendung",
+   "items": [
+    {
+     "n": "Entzündungsmarker (CRP, IL-6, TNF-α)",
+     "g": "B",
+     "d": "ab",
+     "m": null,
+     "b": "nutzen",
+     "k": 97,
+     "p": 11600,
+     "s": [
+      "hsu2026"
+     ],
+     "t": "Deutlich gesenkt bei gestörtem Zuckerstoffwechsel, bei Übergewicht kein Effekt.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf und Stoffwechsel",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Schwere Herz-Kreislauf-Ereignisse",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 5,
+     "p": null,
+     "s": [
+      "cheng2025"
+     ],
+     "t": "HR 0,96; Herzinfarkt HR 0,88 [0,77; 1,01], nicht signifikant.",
+     "v": "weitere",
      "pop": "alle"
     }
    ]

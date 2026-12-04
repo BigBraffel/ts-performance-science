@@ -455,6 +455,20 @@
     "forbes2021",
     "almeida2026"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "9 Studien: Kreatin senkte die Kreatinkinase nach schädigender Belastung (WMD −30,94 [−53,19; −8,69]), auch nach 48, 72 und 96 h; LDH insgesamt nicht signifikant (Jiaming &amp; Rahimi, 2021)."
+   ],
+   "critic": "Hohe Heterogenität und mittleres Verzerrungsrisiko; die Autoren raten zu vorsichtiger Interpretation. Die Kreatinkinase ist nur ein indirekter Marker für Muskelschaden.",
+   "figs": [],
+   "s": [
+    "jiaming2021"
+   ]
   }
  ],
  "timeline": [
@@ -499,6 +513,13 @@
    "p": "Auch Einnahme nur an Trainingstagen wirkte bei Älteren.",
    "tag": "neu",
    "s": "forbes2021"
+  },
+  {
+   "y": 2021,
+   "t": "Weniger Muskelschadensmarker",
+   "p": "Kreatinkinase gesenkt.",
+   "tag": "neu",
+   "s": "jiaming2021"
   },
   {
    "y": 2022,
@@ -642,6 +663,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 1 weitere Wirkung(en) aus 1 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "04.12.2026",
    "t": "PubMed: 4 neue Einträge gesichtet, 1 aufgenommen. Neu: Umbrella Review (Almeida et al., 2026) bestätigt Kraft-, Masse- und Nierenbefunde; Hinweis auf geringe Qualität und Mehrfachzählung der Studien in den Übersichtsarbeiten ergänzt."
@@ -901,6 +926,15 @@
    "pmid": "43092893",
    "apa": "Almeida, N. R., Santos, M. A. F., Fernandes, J. R., Brito, M. A., Costa, K. F., Soto, D. A. S., Pérez, D. V., Aedo-Muñoz, E., Aidar, F. J., Barreto, L. B. M., Nóbrega, O. T. &amp; Brito, C. J. (2026). Creatine supplementation across health and performance outcomes: An umbrella review of systematic reviews and meta-analyses. <em>Nutrients, 18</em>(22), Artikel 3776.",
    "doi": "10.3390/nu18223776"
+  },
+  "jiaming2021": {
+   "short": "Jiaming & Rahimi, 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "34472118",
+   "apa": "Jiaming, Y. &amp; Rahimi, M. H. (2021). Creatine supplementation effect on recovery following exercise-induced muscle damage: A systematic review and meta-analysis of randomized controlled trials. <em>Journal of Food Biochemistry, 45</em>(10), Artikel e13916.",
+   "doi": "10.1111/jfbc.13916"
   }
  },
  "matrix": [
@@ -1228,6 +1262,28 @@
      "m": 0,
      "b": "neutral",
      "t": "SMD 0,03: bei Jüngeren kein Effekt."
+    }
+   ]
+  },
+  {
+   "bereich": "Regeneration",
+   "ziel": "Erholung nach Belastung",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Kreatinkinase nach Belastung (Abnahme)",
+     "g": "C",
+     "d": "ab",
+     "m": -1,
+     "b": "nutzen",
+     "k": 9,
+     "p": null,
+     "s": [
+      "jiaming2021"
+     ],
+     "t": "WMD −30,94 [−53,19; −8,69]; LDH nicht signifikant.",
+     "v": "weitere",
+     "pop": "alle"
     }
    ]
   },

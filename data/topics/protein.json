@@ -1,7 +1,7 @@
 {
  "id": "protein",
  "title": "Protein",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Wie viel Protein braucht man für Muskelaufbau und Kraft, spielt der Zeitpunkt eine Rolle, sind pflanzliche Quellen gleichwertig, und ist eine hohe Zufuhr gesundheitlich unbedenklich? Zusammengefasst aus Metaanalysen, Dosis-Wirkungs-Analysen und einem Positionspapier.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde, krafttrainierende Erwachsene. Entscheidend ist die tägliche Gesamtmenge; Zeitpunkt und Quelle sind nachrangig.",
@@ -453,6 +453,31 @@
     "teixeira2026",
     "mantzouranis2023"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "Sportliche Leistung: Reines Protein verbesserte gegenüber Placebo Ausdauer (SMD 0,37 [0,02; 0,71]) und Kraft (SMD 0,72 [0,18; 1,27]); alle signifikanten Effekte stammten aber aus Studien ohne gleiche Energiezufuhr in beiden Gruppen (Zhao et al., 2026).",
+    "Erholung nach Krafttraining (40 Studien): Protein erhielt die Maximalkraft besser (z. B. isokinetisch nach 48 h ES 0,447 [0,104; 0,790]) und senkte die Kreatinkinase nach 72 h (ES 1,335 [0,294; 2,376]); kein Effekt auf Muskelkater (Pearson et al., 2023).",
+    "Ausdauertraining (19 Studien, n = 1162): stärkerer Anstieg der aeroben Kapazität (SMD 0,36 [0,05; 0,67]; VO₂peak +0,89 ml/kg/min), mehr Magermasse (+0,32 kg) und bessere Zeitfahrleistung (−29,1 s) (Lin et al., 2021).",
+    "Schlaf (12 Studien): kein signifikanter Effekt einer höheren Proteinzufuhr auf Schlafmaße (Wirth et al., 2023).",
+    "Knochen (Umbrella Review, 11 Reviews): Evidenz insgesamt unzureichend; möglicherweise geringeres Hüftfrakturrisiko bei hoher gegenüber niedriger Zufuhr (Zittermann et al., 2023).",
+    "Whey-Protein (21 RCTs): mit Training LDL −5,38 mg/dl und Gesamtcholesterin −8,58 mg/dl; kein relevanter Effekt auf Blutdruck und Insulinresistenz (Prokopidis et al., 2025). Langfristig etwas weniger Appetit (−4,13 mm auf der Appetitskala), kurzfristig nicht (Mollahosseini et al., 2017)."
+   ],
+   "critic": "Der Leistungsvorteil ist vermutlich teilweise ein Energieeffekt: Ohne gleiche Kalorienzufuhr in der Kontrollgruppe lässt sich der Proteineffekt nicht abgrenzen. Die Erholungs- und Ausdauerbefunde passen zur bekannten Rolle von Protein für den Muskelumbau. Für Schlaf und Knochen zeigt sich kein verlässlicher Effekt.",
+   "figs": [],
+   "s": [
+    "zhao2026",
+    "pearson2023",
+    "lin2021",
+    "wirth2023",
+    "zittermann2023",
+    "prokopidis2025",
+    "mollahosseini2017"
+   ]
   }
  ],
  "timeline": [
@@ -462,6 +487,13 @@
    "p": "Verteilung über den Tag, essenzielle Aminosäuren, Casein vor dem Schlafen.",
    "tag": "neu",
    "s": "jager2017"
+  },
+  {
+   "y": 2017,
+   "t": "Whey und Appetit",
+   "p": "Langfristig etwas weniger Appetit.",
+   "tag": "neu",
+   "s": "mollahosseini2017"
   },
   {
    "y": 2018,
@@ -483,6 +515,13 @@
    "p": "Steiler Anstieg bis 1,3 g/kg, danach flacher.",
    "tag": "conf",
    "s": "tagawa2020"
+  },
+  {
+   "y": 2021,
+   "t": "Protein im Ausdauertraining",
+   "p": "Mehr VO₂peak und Magermasse.",
+   "tag": "neu",
+   "s": "lin2021"
   },
   {
    "y": 2022,
@@ -527,6 +566,27 @@
    "s": "ferrando2023"
   },
   {
+   "y": 2023,
+   "t": "Schnellere Erholung der Kraft",
+   "p": "Muskelkater unverändert.",
+   "tag": "neu",
+   "s": "pearson2023"
+  },
+  {
+   "y": 2023,
+   "t": "Kein Schlafeffekt",
+   "p": "Höhere Zufuhr ändert Schlaf nicht.",
+   "tag": "neu",
+   "s": "wirth2023"
+  },
+  {
+   "y": 2023,
+   "t": "Knochen: unzureichende Evidenz",
+   "p": "Umbrella Review der DGE-Leitlinie.",
+   "tag": "neu",
+   "s": "zittermann2023"
+  },
+  {
    "y": 2024,
    "t": "Zeitpunkt und Proteinart im Netzwerk",
    "p": "Milchproteine bevorzugt; Zeitpunkt nur indirekt vergleichbar.",
@@ -569,6 +629,13 @@
    "s": "mohammadi2025"
   },
   {
+   "y": 2025,
+   "t": "Whey senkt LDL",
+   "p": "Vor allem mit Training.",
+   "tag": "neu",
+   "s": "prokopidis2025"
+  },
+  {
    "y": 2026,
    "t": "Muskelproteinsynthese pflanzlich vs. tierisch",
    "p": "Bei Jüngeren gleich, bei Älteren leichter Vorteil tierisch.",
@@ -602,9 +669,20 @@
    "p": "Kleine Analyse: Molke steigerte Kraft, nicht die magere Masse.",
    "tag": "rel",
    "s": "davis2026"
+  },
+  {
+   "y": 2026,
+   "t": "Leistungseffekt relativiert",
+   "p": "Nur ohne Energieabgleich signifikant.",
+   "tag": "neu",
+   "s": "zhao2026"
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 8 weitere Wirkung(en) aus 7 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -811,6 +889,69 @@
    "pmid": "37800468",
    "apa": "Ferrando, A. A., Wolfe, R. R., Hirsch, K. R., Church, D. D., Kviatkovsky, S. A., Roberts, M. D., Stout, J. R., Gonzalez, D. E., Sowinski, R. J., Kreider, R. B., Kerksick, C. M., Burd, N. A., Pasiakos, S. M., Ormsbee, M. J., Arent, S. M., Arciero, P. J., Campbell, B. I., VanDusseldorp, T. A., Jager, R., … Antonio, J. (2023). International Society of Sports Nutrition position stand: Effects of essential amino acid supplementation on exercise and performance. <em>Journal of the International Society of Sports Nutrition, 20</em>(1), Artikel 2263409.",
    "doi": "10.1080/15502783.2023.2263409"
+  },
+  "zhao2026": {
+   "short": "Zhao et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse (bayesianisch)",
+   "basis": "Abstract",
+   "pmid": "41433039",
+   "apa": "Zhao, S., Zhang, X., Liang, T., Ng, S., Liu, Y. &amp; Ning, Z. (2026). The effectiveness of protein supplements on athletic performance and post-exercise recovery - a Bayesian multilevel meta-analysis of randomized controlled trials. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), Artikel 2605338.",
+   "doi": "10.1080/15502783.2025.2605338"
+  },
+  "pearson2023": {
+   "short": "Pearson et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "36513777",
+   "apa": "Pearson, A. G., Hind, K. &amp; Macnaughton, L. S. (2023). The impact of dietary protein supplementation on recovery from resistance exercise-induced muscle damage: A systematic review with meta-analysis. <em>European Journal of Clinical Nutrition, 77</em>(8), 767–783.",
+   "doi": "10.1038/s41430-022-01250-y"
+  },
+  "lin2021": {
+   "short": "Lin et al., 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "33358231",
+   "apa": "Lin, Y. N., Tseng, T. T., Knuiman, P., Chan, W. P., Wu, S. H., Tsai, C. L. &amp; Hsu, C. Y. (2021). Protein supplementation increases adaptations to endurance training: A systematic review and meta-analysis. <em>Clinical Nutrition, 40</em>(5), 3123–3132.",
+   "doi": "10.1016/j.clnu.2020.12.012"
+  },
+  "wirth2023": {
+   "short": "Wirth et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "36083207",
+   "apa": "Wirth, J., Hillesheim, E. &amp; Brennan, L. (2023). Protein intake and its effect on sleep outcomes: A systematic review and meta-analysis of randomized controlled trials. <em>Nutrition Reviews, 81</em>(3), 333–345.",
+   "doi": "10.1093/nutrit/nuac061"
+  },
+  "zittermann2023": {
+   "short": "Zittermann et al., 2023",
+   "year": 2023,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "37126148",
+   "apa": "Zittermann, A., Schmidt, A., Haardt, J., Kalotai, N., Lehmann, A., Egert, S., Ellinger, S., Kroke, A., Lorkowski, S., Louis, S., Schulze, M. B., Schwingshackl, L., Siener, R., Stangl, G. I., Volkert, D., Watzl, B., Bischoff-Ferrari, H. A. &amp; German Nutrition Society (2023). Protein intake and bone health: An umbrella review of systematic reviews for the evidence-based guideline of the German Nutrition Society. <em>Osteoporosis International, 34</em>(8), 1335–1353.",
+   "doi": "10.1007/s00198-023-06709-7"
+  },
+  "prokopidis2025": {
+   "short": "Prokopidis et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "39647241",
+   "apa": "Prokopidis, K., Morgan, P. T., Veronese, N., Morwani-Mangnani, J., Triantafyllidis, K. K., Kechagias, K. S., Roberts, J., Hurst, C., Stevenson, E., Vlachopoulos, D. &amp; Witard, O. C. (2025). The effects of whey protein supplementation on indices of cardiometabolic health: A systematic review and meta-analysis of randomized controlled trials. <em>Clinical Nutrition, 44</em>, 109–121.",
+   "doi": "10.1016/j.clnu.2024.12.003"
+  },
+  "mollahosseini2017": {
+   "short": "Mollahosseini et al., 2017",
+   "year": 2017,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "29072167",
+   "apa": "Mollahosseini, M., Shab-Bidar, S., Rahimi, M. H. &amp; Djafarian, K. (2017). Effect of whey protein supplementation on long and short term appetite: A meta-analysis of randomized controlled trials. <em>Clinical Nutrition ESPEN, 20</em>, 34–40.",
+   "doi": "10.1016/j.clnesp.2017.04.002"
   }
  },
  "matrix": [
@@ -1028,6 +1169,169 @@
      ],
      "t": "Kein Unterschied für die fettfreie Masse (SMD −0,08; 5 Studien). Entscheidend ist die Tagesmenge; laut ISSN 20–40 g je Mahlzeit, verteilt alle 3–4 Stunden.",
      "v": "timing",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Sportliche Leistung",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Ausdauerleistung (reines Protein)",
+     "g": "C",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "zhao2026",
+      "lin2021"
+     ],
+     "t": "SMD 0,37 [0,02; 0,71]; mit Ausdauertraining Zeitfahren −29,1 s. Energiezufuhr oft nicht angeglichen.",
+     "v": "weitere",
+     "pop": "alle"
+    },
+    {
+     "n": "Aerobe Kapazität mit Ausdauertraining",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 19,
+     "p": 1162,
+     "s": [
+      "lin2021"
+     ],
+     "t": "SMD 0,36 [0,05; 0,67]; VO₂peak +0,89 ml/kg/min.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Regeneration",
+   "ziel": "Erholung nach Belastung",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Kraftverlust nach Krafttraining (Abnahme)",
+     "g": "B",
+     "d": "auf",
+     "m": 3,
+     "b": "nutzen",
+     "k": 40,
+     "p": null,
+     "s": [
+      "pearson2023"
+     ],
+     "t": "Maximalkraft nach 24–96 h besser erhalten (ES 0,45–0,64).",
+     "v": "weitere",
+     "pop": "alle"
+    },
+    {
+     "n": "Muskelkater",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 40,
+     "p": null,
+     "s": [
+      "pearson2023"
+     ],
+     "t": "Kein Effekt gegenüber Kontrolle.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Regeneration",
+   "ziel": "Schlaf",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Schlafqualität und -dauer",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 12,
+     "p": null,
+     "s": [
+      "wirth2023"
+     ],
+     "t": "Kein signifikanter Effekt einer höheren Proteinzufuhr.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Knochen",
+   "kat": "knochen",
+   "items": [
+    {
+     "n": "Knochengesundheit insgesamt",
+     "g": "B",
+     "d": null,
+     "m": null,
+     "b": "neutral",
+     "k": 11,
+     "p": null,
+     "s": [
+      "zittermann2023"
+     ],
+     "t": "Evidenz unzureichend; möglicherweise weniger Hüftfrakturen bei hoher Zufuhr.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf und Stoffwechsel",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "LDL-Cholesterin (Whey mit Training, Abnahme)",
+     "g": "B",
+     "d": "ab",
+     "m": -1,
+     "b": "nutzen",
+     "k": 21,
+     "p": null,
+     "s": [
+      "prokopidis2025"
+     ],
+     "t": "LDL −5,38 mg/dl [−8,87; −1,88]; Blutdruck unverändert.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Körpergewicht",
+   "kat": "koerper",
+   "items": [
+    {
+     "n": "Appetit (Whey, langfristig, Abnahme)",
+     "g": "C",
+     "d": "ab",
+     "m": -1,
+     "b": "nutzen",
+     "k": 8,
+     "p": null,
+     "s": [
+      "mollahosseini2017"
+     ],
+     "t": "−4,13 mm auf der Appetitskala; kurzfristig kein Unterschied zu Kohlenhydraten.",
+     "v": "weitere",
      "pop": "alle"
     }
    ]

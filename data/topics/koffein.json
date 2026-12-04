@@ -1,7 +1,7 @@
 {
  "id": "koffein",
  "title": "Koffein",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Wie stark verbessert Koffein Ausdauer, Kraft und Sprintleistung, welche Dosis ist sinnvoll, und welchen Preis zahlt man bei Schlaf, Nebenwirkungen und Blutdruck? Zusammengefasst aus Umbrella Reviews, Metaanalysen und ISSN-Positionspapieren.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene vor Training oder Wettkampf. Die Wirkung ist akut; ein Dauergebrauch ist für den Leistungseffekt nicht nötig.",
@@ -613,6 +613,26 @@
     "abbashashemi2023",
     "poole2017"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "Aufmerksamkeit (31 Studien, n = 1455): Koffein verbesserte Genauigkeit (g = 0,27) und Reaktionszeit (g = 0,28); ab 200 mg stärker, die Genauigkeit sinkt bei sehr hohen Dosen wieder (Kløve &amp; Petersen, 2025).",
+    "Schlaf (22 Crossover-Studien, n = 956, Polysomnografie): Koffein verkürzte die Gesamtschlafzeit um 34,67 min, senkte die Schlafeffizienz um 4,74 % und den Tiefschlafanteil um 1,01 % und verlängerte die Einschlafzeit um 8,35 min (Chang et al., 2025).",
+    "Fettstoffwechsel: kleiner Anstieg der Fettverbrennung (ES 0,39 [0,30; 0,47]), in Ruhe und bei Belastung (Conger et al., 2023).",
+    "Nach Schlafmangel: Koffein verbesserte Aufmerksamkeit (Reaktionszeit g = 0,86), exekutive Funktionen (g = 0,35) und Fahrleistung deutlich (Irwin et al., 2020)."
+   ],
+   "critic": "Die Schlafdaten stammen aus kontrollierten Laborstudien und zeigen klar, dass Koffein den Nachtschlaf verschlechtert – besonders bei Jüngeren und hohen Dosen. Die Wirkung auf die Fettverbrennung ist klein und bedeutet nicht automatisch Fettabbau.",
+   "figs": [],
+   "s": [
+    "klove2025",
+    "chang2025",
+    "conger2023",
+    "irwin2020"
+   ]
   }
  ],
  "timeline": [
@@ -687,6 +707,13 @@
    "s": "grgic2020"
   },
   {
+   "y": 2020,
+   "t": "Koffein gegen Schlafmangel-Folgen",
+   "p": "Aufmerksamkeit und Fahrleistung besser.",
+   "tag": "neu",
+   "s": "irwin2020"
+  },
+  {
    "y": 2021,
    "t": "Neues ISSN-Positionspapier",
    "p": "Kraft, Sprint und Sprung jetzt eingeschlossen; Mindestdosis möglicherweise 2 mg/kg.",
@@ -750,6 +777,13 @@
    "s": "abbashashemi2023"
   },
   {
+   "y": 2023,
+   "t": "Mehr Fettverbrennung",
+   "p": "Kleiner Effekt.",
+   "tag": "neu",
+   "s": "conger2023"
+  },
+  {
    "y": 2024,
    "t": "CYP1A2: CC-Genotyp ohne Nutzen",
    "p": "Abhängig von Studien mit Interessenkonflikten.",
@@ -792,6 +826,20 @@
    "s": "kocak2025"
   },
   {
+   "y": 2025,
+   "t": "Bessere Aufmerksamkeit",
+   "p": "31 Studien.",
+   "tag": "neu",
+   "s": "klove2025"
+  },
+  {
+   "y": 2025,
+   "t": "Schlechterer Nachtschlaf",
+   "p": "35 min weniger Schlaf.",
+   "tag": "neu",
+   "s": "chang2025"
+  },
+  {
    "y": 2026,
    "t": "Nebenwirkungen dosisabhängig",
    "p": "38 Studien mit Sportlern.",
@@ -814,6 +862,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 3 weitere Wirkung(en) aus 4 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -1020,6 +1072,21 @@
      "t": "SMD −0,22 bei CC gegenüber +0,30 bei AA; ohne Studien mit Interessenkonflikten kein Genotypeinfluss mehr.",
      "v": "genetik",
      "pop": "alle"
+    },
+    {
+     "n": "Fettverbrennung",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "conger2023"
+     ],
+     "t": "ES 0,39 [0,30; 0,47]; in Ruhe etwas stärker als bei Belastung.",
+     "v": "weitere",
+     "pop": "alle"
     }
    ]
   },
@@ -1150,6 +1217,44 @@
      ],
      "t": "3–4 Tassen Kaffee täglich: RR 0,85 für Herz-Kreislauf-Erkrankungen; nur Beobachtungsdaten, nicht auf Koffeinkapseln übertragbar.",
      "v": "herz",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Kopf und Konzentration",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Aufmerksamkeit (Reaktionszeit und Genauigkeit)",
+     "g": "A",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 31,
+     "p": 1455,
+     "s": [
+      "klove2025",
+      "irwin2020"
+     ],
+     "t": "g = 0,27–0,28; nach Schlafmangel deutlich größer (g = 0,86).",
+     "v": "weitere",
+     "pop": "alle"
+    },
+    {
+     "n": "Gesamtschlafzeit (Abnahme)",
+     "g": "A",
+     "d": "ab",
+     "m": -1,
+     "b": "schaden",
+     "k": 22,
+     "p": 956,
+     "s": [
+      "chang2025"
+     ],
+     "t": "−34,67 min; Schlafeffizienz −4,74 %, Einschlafzeit +8,35 min.",
+     "v": "weitere",
      "pop": "alle"
     }
    ]
@@ -1407,6 +1512,42 @@
    "pmid": "29167102",
    "apa": "Poole, R., Kennedy, O. J., Roderick, P., Fallowfield, J. A., Hayes, P. C. &amp; Parkes, J. (2017). Coffee consumption and health: Umbrella review of meta-analyses of multiple health outcomes. <em>BMJ, 359</em>, Artikel j5024.",
    "doi": "10.1136/bmj.j5024"
+  },
+  "klove2025": {
+   "short": "Kløve & Petersen, 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40335666",
+   "apa": "Kløve, K. &amp; Petersen, A. (2025). A systematic review and meta-analysis of the acute effect of caffeine on attention. <em>Psychopharmacology, 242</em>(9), 1909–1930.",
+   "doi": "10.1007/s00213-025-06775-1"
+  },
+  "chang2025": {
+   "short": "Chang et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41124973",
+   "apa": "Chang, Y. H., Cheng, Y. C. &amp; Cheng, W. J. (2025). Age- and dose-specific effects of caffeine on sleep: A meta-analysis of controlled crossover trials. <em>Sleep Medicine, 136</em>, Artikel 106874.",
+   "doi": "10.1016/j.sleep.2025.106874"
+  },
+  "conger2023": {
+   "short": "Conger et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "36495873",
+   "apa": "Conger, S. A., Tuthill, L. M. &amp; Millard-Stafford, M. L. (2023). Does caffeine increase fat metabolism? A systematic review and meta-analysis. <em>International Journal of Sport Nutrition and Exercise Metabolism, 33</em>(2), 112–120.",
+   "doi": "10.1123/ijsnem.2022-0131"
+  },
+  "irwin2020": {
+   "short": "Irwin et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "31837359",
+   "apa": "Irwin, C., Khalesi, S., Desbrow, B. &amp; McCartney, D. (2020). Effects of acute caffeine consumption following sleep loss on cognitive, physical, occupational and driving performance: A systematic review and meta-analysis. <em>Neuroscience and Biobehavioral Reviews, 108</em>, 877–888.",
+   "doi": "10.1016/j.neubiorev.2019.12.008"
   }
  }
 }

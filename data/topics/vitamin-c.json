@@ -1,7 +1,7 @@
 {
  "id": "vitamin-c",
  "title": "Vitamin C",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Schützt Vitamin C vor Erkältungen, besonders bei hoher Trainingsbelastung, hilft es gegen Muskelkater, und bremsen hohe Dosen die Trainingsanpassung? Zusammengefasst aus Metaanalysen und Cochrane-Reviews.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene. Vitamin C ist kein Leistungsmittel. Ein gezielter Nutzen ist am besten für Erkältungen in Phasen sehr hoher körperlicher Belastung belegt.",
@@ -458,6 +458,20 @@
     "hemila2013",
     "milan2013"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "10 RCTs (n = 836): keine Verbesserung der Stimmung insgesamt (g = 0,09 [−0,15; 0,33]); bei leichter Depressivität ohne Medikamente kleiner Effekt (g −0,18 [−0,35; −0,01]) (Yosaee et al., 2021)."
+   ],
+   "critic": "Der Untergruppenbefund ist klein und vorläufig.",
+   "figs": [],
+   "s": [
+    "yosaee2021"
+   ]
   }
  ],
  "timeline": [
@@ -567,6 +581,13 @@
    "s": "abioye2021"
   },
   {
+   "y": 2021,
+   "t": "Kein Stimmungseffekt",
+   "p": "10 RCTs.",
+   "tag": "neu",
+   "s": "yosaee2021"
+  },
+  {
    "y": 2022,
    "t": "Infektrisiko nicht signifikant gesenkt",
    "p": "Dauer kürzer.",
@@ -631,6 +652,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 1 weitere Wirkung(en) aus 1 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -906,6 +931,28 @@
   },
   {
    "bereich": "Gesundheit",
+   "ziel": "Psyche",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Stimmung",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 10,
+     "p": 836,
+     "s": [
+      "yosaee2021"
+     ],
+     "t": "g = 0,09 [−0,15; 0,33]; kleiner Effekt nur bei leichter Depressivität.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
    "ziel": "Sicherheit",
    "kat": "sicherheit",
    "items": [
@@ -1147,6 +1194,15 @@
    "pmid": "42535313",
    "apa": "Farkouh, A., Seibly, E., Buell, M. I., Jhang, D., Amasyali, A. S., Okhunov, Z. &amp; Baldwin, D. D. (2026). The effect of vitamin C supplements on urinary stone risk: A systematic review and meta-analysis. <em>Journal of Endourology, 40</em>(11), 1242–1253.",
    "doi": "10.1177/08927790261471733"
+  },
+  "yosaee2021": {
+   "short": "Yosaee et al., 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "33932734",
+   "apa": "Yosaee, S., Keshtkaran, Z., Abdollahi, S., Shidfar, F., Sarris, J. &amp; Soltani, S. (2021). The effect of vitamin C supplementation on mood status in adults: A systematic review and meta-analysis of randomized controlled clinical trials. <em>General Hospital Psychiatry, 71</em>, 36–42.",
+   "doi": "10.1016/j.genhosppsych.2021.04.006"
   }
  }
 }

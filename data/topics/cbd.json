@@ -145,6 +145,22 @@
    "s": [
     "chesney2020"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "16 Studien: CBD beeinträchtigte die Leistung kaum (g = 0,122); nur subjektive Müdigkeit stieg etwas, objektive kognitive und psychomotorische Tests unverändert; THC beeinträchtigte deutlich stärker (Lo et al., 2024).",
+    "13 Studien: Effekte auf Entzündungsmarker (IL-6, IL-8, IL-10, TNF-α) gering und nicht signifikant (Candeloro et al., 2025)."
+   ],
+   "critic": "Beide Analysen sprechen gegen nennenswerte Effekte von CBD – weder Beeinträchtigung noch Entzündungshemmung.",
+   "figs": [],
+   "s": [
+    "lo2024",
+    "candeloro2025"
+   ]
   }
  ],
  "timeline": [
@@ -177,14 +193,32 @@
    "s": "bezuglov2024"
   },
   {
+   "y": 2024,
+   "t": "Keine Leistungseinbuße",
+   "p": "Im Gegensatz zu THC.",
+   "tag": "neu",
+   "s": "lo2024"
+  },
+  {
    "y": 2025,
    "t": "CBD allein ohne Schlafeffekt",
    "p": "Wirkung geht auf andere Cannabinoide zurück.",
    "tag": "contra",
    "s": "dasilva2025"
+  },
+  {
+   "y": 2025,
+   "t": "Keine Entzündungssenkung",
+   "p": "13 Studien.",
+   "tag": "neu",
+   "s": "candeloro2025"
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 2 weitere Wirkung(en) aus 2 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "04.12.2026",
    "t": "Erstfassung: PubMed-Sichtung von 1056 Einträgen, 152 Übersichtsarbeiten nach Titel geprüft; 5 Quellen aufgenommen."
@@ -224,6 +258,21 @@
      ],
      "t": "4 von 7 Studien mit überwiegend CBD signifikant; kaum Studien bei echter Schlaflosigkeit.",
      "v": "schlaf",
+     "pop": "alle"
+    },
+    {
+     "n": "Kognitive und motorische Leistung",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 16,
+     "p": null,
+     "s": [
+      "lo2024"
+     ],
+     "t": "g = 0,122; nur subjektive Müdigkeit leicht erhöht.",
+     "v": "weitere",
      "pop": "alle"
     }
    ]
@@ -268,6 +317,28 @@
      ],
      "t": "Begrenzte Hinweise; zu wenige Studien.",
      "v": "sport",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Entzündung",
+   "kat": "entzuendung",
+   "items": [
+    {
+     "n": "Entzündungsmarker",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 13,
+     "p": null,
+     "s": [
+      "candeloro2025"
+     ],
+     "t": "IL-6 SMD −0,17 [−0,56; 0,23]; nicht signifikant.",
+     "v": "weitere",
      "pop": "alle"
     }
    ]
@@ -355,6 +426,24 @@
    "pmid": "37094409",
    "apa": "Kwee, C. M. B., Leen, N. A., Van der Kamp, R. C., Van Lissa, C. J., Cath, D. C., Groenink, L. &amp; Baas, J. M. P. (2023). Anxiolytic effects of endocannabinoid enhancing compounds: A systematic review and meta-analysis. <em>European Neuropsychopharmacology, 72</em>, 79–94.",
    "doi": "10.1016/j.euroneuro.2023.04.001"
+  },
+  "lo2024": {
+   "short": "Lo et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38528133",
+   "apa": "Lo, L. A., Christiansen, A. L., Strickland, J. C., Pistawka, C. A., Eadie, L., Vandrey, R. &amp; MacCallum, C. A. (2024). Does acute cannabidiol (CBD) use impair performance? A meta-analysis and comparison with placebo and delta-9-tetrahydrocannabinol (THC). <em>Neuropsychopharmacology, 49</em>(9), 1425–1436.",
+   "doi": "10.1038/s41386-024-01847-w"
+  },
+  "candeloro2025": {
+   "short": "Candeloro et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41373770",
+   "apa": "Candeloro, B. M., de Oliveira, C. M., Gimenez, F. V. M., Barbosa, M. P. C. N., Soares, B. P., Ruiz, A. C. F., Folegatti, D. R. M. A., Barbalho, S. M., Oliveira, N. S., Porto, A. A., Garner, D. M., Sousa, F. H. &amp; Valenti, V. E. (2025). The pleiotropic influence of cannabidiol and tetrahydrocannabinol on inflammatory biomarkers: A systematic review and meta-analytical synthesis. <em>International Journal of Molecular Sciences, 26</em>(23), Artikel 11618.",
+   "doi": "10.3390/ijms262311618"
   }
  }
 }

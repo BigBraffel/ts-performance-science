@@ -1,7 +1,7 @@
 {
  "id": "melatonin",
  "title": "Melatonin",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Hilft Melatonin beim Einschlafen, gegen Jetlag und bei der Erholung von Sportlern, und wie sicher ist es? Zusammengefasst aus Cochrane-Reviews, Metaanalysen und Sicherheitsübersichten.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene. Die Schlafeffekte sind klein, beim Jetlag deutlicher. Für sportliche Leistung ist die Studienlage widersprüchlich und beruht auf wenigen, kleinen Studien.",
@@ -380,6 +380,24 @@
     "herxheimer2002",
     "besag2022"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "5 RCTs: systolischer Blutdruck −3,43 mmHg [−5,76; −1,09], diastolischer −3,33 mmHg (Hadi et al., 2019).",
+    "Entzündung: IL-1, IL-6 und IL-8 gesenkt, CRP nicht (Cho et al., 2021).",
+    "7 Studien: kein Effekt auf das Körpergewicht (SMD 0,09 [−0,17; 0,34]) (Mostafavi et al., 2017)."
+   ],
+   "critic": "Nur wenige, meist klinische Studien; für Gesunde sind die Blutdruck- und Entzündungseffekte nicht gesichert.",
+   "figs": [],
+   "s": [
+    "hadi2019",
+    "cho2021",
+    "mostafavi2017"
+   ]
   }
  ],
  "timeline": [
@@ -433,6 +451,13 @@
    "s": "tortorolo2015"
   },
   {
+   "y": 2017,
+   "t": "Kein Gewichtseffekt",
+   "p": "7 Studien.",
+   "tag": "neu",
+   "s": "mostafavi2017"
+  },
+  {
    "y": 2019,
    "t": "Nebenwirkungen in 37 Studien",
    "p": "Selten und meist leicht, Tagesmüdigkeit am häufigsten.",
@@ -447,6 +472,13 @@
    "s": "foley2019"
   },
   {
+   "y": 2019,
+   "t": "Blutdruck gesenkt",
+   "p": "5 RCTs.",
+   "tag": "neu",
+   "s": "hadi2019"
+  },
+  {
    "y": 2020,
    "t": "Umbrella Review Schlaflosigkeit",
    "p": "Signifikant, klinische Bedeutung umstritten.",
@@ -459,6 +491,13 @@
    "p": "Antioxidative Kapazität steigt, Malondialdehyd sinkt.",
    "tag": "neu",
    "s": "ghorbaninejad2020"
+  },
+  {
+   "y": 2021,
+   "t": "Weniger Entzündungsmarker",
+   "p": "CRP unverändert.",
+   "tag": "neu",
+   "s": "cho2021"
   },
   {
    "y": 2022,
@@ -539,6 +578,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 3 weitere Wirkung(en) aus 3 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -731,6 +774,65 @@
      ],
      "t": "SMD 1,03 [0,24; 1,81], überwiegend außerhalb des Sports; bei Sportlern stieg die Glutathionperoxidase (1,40).",
      "v": "erholung",
+     "pop": "alle"
+    },
+    {
+     "n": "Entzündungsmarker (IL-6, Abnahme)",
+     "g": "C",
+     "d": "ab",
+     "m": -1,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "cho2021"
+     ],
+     "t": "IL-1, IL-6, IL-8 gesenkt, CRP nicht.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf und Stoffwechsel",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Blutdruck (Abnahme)",
+     "g": "C",
+     "d": "ab",
+     "m": -1,
+     "b": "nutzen",
+     "k": 5,
+     "p": null,
+     "s": [
+      "hadi2019"
+     ],
+     "t": "Systolisch −3,43 mmHg [−5,76; −1,09].",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Körpergewicht",
+   "kat": "koerper",
+   "items": [
+    {
+     "n": "Körpergewicht",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 7,
+     "p": null,
+     "s": [
+      "mostafavi2017"
+     ],
+     "t": "SMD 0,09 [−0,17; 0,34].",
+     "v": "weitere",
      "pop": "alle"
     }
    ]
@@ -976,6 +1078,33 @@
    "apa": "Guo, J., Zhou, L., Gu, J., Sun, J., Liu, G. &amp; Wei, C. (2026). Timing-dependent effects of melatonin supplementation on exercise performance and exercise-induced muscle damage: A systematic review and meta-analysis. <em>Frontiers in Nutrition, 13</em>, Artikel 1742464.",
    "doi": "10.3389/fnut.2026.1742464",
    "flag": "Die Senkung der Kreatinkinase wird im Abstract als positive SMD (0,59) angegeben; hier als Senkung wiedergegeben."
+  },
+  "hadi2019": {
+   "short": "Hadi et al., 2019",
+   "year": 2019,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "30861561",
+   "apa": "Hadi, A., Ghaedi, E., Moradi, S., Pourmasoumi, M., Ghavami, A. &amp; Kafeshani, M. (2019). Effects of melatonin supplementation on blood pressure: A systematic review and meta-analysis of randomized controlled trials. <em>Hormone and Metabolic Research, 51</em>(3), 157–164.",
+   "doi": "10.1055/a-0841-6638"
+  },
+  "cho2021": {
+   "short": "Cho et al., 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "33581247",
+   "apa": "Cho, J. H., Bhutani, S., Kim, C. H. &amp; Irwin, M. R. (2021). Anti-inflammatory effects of melatonin: A systematic review and meta-analysis of clinical trials. <em>Brain, Behavior, and Immunity, 93</em>, 245–253.",
+   "doi": "10.1016/j.bbi.2021.01.034"
+  },
+  "mostafavi2017": {
+   "short": "Mostafavi et al., 2017",
+   "year": 2017,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "27897121",
+   "apa": "Mostafavi, S. A., Akhondzadeh, S., Mohammadi, M. R., Keshtkar, A. A., Hosseini, S., Eshraghian, M. R., Motlagh, T. A., Alipour, R. &amp; Keshavarz, S. A. (2017). Role of melatonin in body weight: A systematic review and meta-analysis. <em>Current Pharmaceutical Design, 23</em>(23), 3445–3452.",
+   "doi": "10.2174/1381612822666161129145618"
   }
  }
 }

@@ -148,6 +148,20 @@
     "daab2026",
     "gao2020"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "Insgesamt kein signifikanter Effekt auf Herz-Kreislauf- und Stoffwechselwerte; bei Vorerkrankten sanken Gesamtcholesterin, Triglyceride und LDL (Norouzzadeh et al., 2024)."
+   ],
+   "critic": "Für Gesunde kein Effekt; die positiven Ergebnisse stammen aus Untergruppen.",
+   "figs": [],
+   "s": [
+    "norouzzadeh2024"
+   ]
   }
  ],
  "timeline": [
@@ -180,6 +194,13 @@
    "s": "barnard2022"
   },
   {
+   "y": 2024,
+   "t": "Kein Stoffwechseleffekt bei Gesunden",
+   "p": "Dosis-Wirkungs-Analyse.",
+   "tag": "neu",
+   "s": "norouzzadeh2024"
+  },
+  {
    "y": 2025,
    "t": "Schlaf: begrenzte Evidenz",
    "p": "3 von 7 Studien positiv.",
@@ -195,6 +216,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 1 weitere Wirkung(en) aus 1 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "04.12.2026",
    "t": "Erstfassung: PubMed-Sichtung von 115 Einträgen, 30 Übersichtsarbeiten nach Titel geprüft, Zusatzsuche nach Metaanalysen; 6 Quellen aufgenommen."
@@ -339,6 +364,28 @@
      "pop": "alle"
     }
    ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf und Stoffwechsel",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Blutfette und Blutzucker",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "norouzzadeh2024"
+     ],
+     "t": "Insgesamt kein Effekt; Blutfette nur bei Vorerkrankten gesenkt.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
   }
  ],
  "sources": {
@@ -395,6 +442,15 @@
    "pmid": "31986108",
    "apa": "Gao, R. &amp; Chilibeck, P. D. (2020). Effect of tart cherry concentrate on endurance exercise performance: A meta-analysis. <em>Journal of the American College of Nutrition, 39</em>(7), 657–664.",
    "doi": "10.1080/07315724.2020.1713246"
+  },
+  "norouzzadeh2024": {
+   "short": "Norouzzadeh et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38759306",
+   "apa": "Norouzzadeh, M., Hasan Rashedi, M., Shahinfar, H. &amp; Rahideh, S. T. (2024). Dose-dependent effect of tart cherry on selected cardiometabolic risk factors: A GRADE-assessed systematic review and dose-response meta-analysis of randomized controlled trials. <em>Diabetes &amp; Metabolic Syndrome, 18</em>(5), Artikel 103026.",
+   "doi": "10.1016/j.dsx.2024.103026"
   }
  }
 }

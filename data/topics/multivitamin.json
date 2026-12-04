@@ -1,7 +1,7 @@
 {
  "id": "multivitamin",
  "title": "Multivitamin-Präparate",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Verlängern Multivitamin-Präparate das Leben, schützen sie vor Herz-Kreislauf-Erkrankungen, Krebs, geistigem Abbau oder Infekten, und verbessern sie die sportliche Leistung? Zusammengefasst aus Metaanalysen und systematischen Reviews.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde, normal ernährte Erwachsene. Multivitamine sind sicher, wenn sie im Bereich der Zufuhrempfehlungen dosiert sind, bringen aber für die meisten Endpunkte keinen nachweisbaren Nutzen. Für sportliche Leistung gibt es keine Metaanalyse.",
@@ -466,6 +466,20 @@
     "wang2026",
     "beeram2021"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "Gesunde, 6–8 Wochen: Blutspiegel von Vitamin C, B6, B12, Folat und Beta-Carotin stiegen, oxidiertes LDL sank leicht (β −0,17) (Lee et al., 2022)."
+   ],
+   "critic": "Wenige Studien, nur Biomarker; ob das gesundheitlich etwas bewirkt, ist offen.",
+   "figs": [],
+   "s": [
+    "lee2022"
+   ]
   }
  ],
  "timeline": [
@@ -596,6 +610,13 @@
    "s": "oconnor2022"
   },
   {
+   "y": 2022,
+   "t": "Weniger oxidativer Stress?",
+   "p": "Nur Biomarker.",
+   "tag": "neu",
+   "s": "lee2022"
+  },
+  {
    "y": 2023,
    "t": "Mikronährstoffe und Sport",
    "p": "Supplemente nur bei Mangel.",
@@ -625,6 +646,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 1 weitere Wirkung(en) aus 1 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -880,6 +905,28 @@
   },
   {
    "bereich": "Gesundheit",
+   "ziel": "Entzündung",
+   "kat": "entzuendung",
+   "items": [
+    {
+     "n": "Oxidativer Stress (oxidiertes LDL, Abnahme)",
+     "g": "C",
+     "d": "ab",
+     "m": -1,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "lee2022"
+     ],
+     "t": "Oxidiertes LDL leicht gesenkt; Vitaminspiegel gestiegen.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
    "ziel": "Sicherheit und Knochen",
    "kat": "sicherheit",
    "items": [
@@ -1116,6 +1163,15 @@
    "pmid": "41308839",
    "apa": "Wang, W., Wazny, V. K., Mahadzir, M. D. A. &amp; Maier, A. B. (2026). Multivitamin and mineral use: A rapid review of meta-analyses on health outcomes. <em>Ageing Research Reviews, 114</em>, Artikel 102965.",
    "doi": "10.1016/j.arr.2025.102965"
+  },
+  "lee2022": {
+   "short": "Lee et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "35334829",
+   "apa": "Lee, S., Huh, I., Kang, S., Nam, Y. E., Cho, Y., Kamruzzaman, M., Hong, J., Kwon, O. &amp; Park, T. (2022). Meta-Analysis of randomized clinical trials evaluating effectiveness of a multivitamin supplementation against oxidative stress in healthy subjects. <em>Nutrients, 14</em>(6), Artikel 1170.",
+   "doi": "10.3390/nu14061170"
   }
  }
 }

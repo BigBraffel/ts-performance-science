@@ -130,6 +130,22 @@
     "zhen2024",
     "kang2019"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "Lavendelöl bei Erwachsenen (11 RCTs, n = 628): Schlaf verbessert (SMD −0,56 [−0,96; −0,17]); Anzahl und Qualität der Studien begrenzt (Shen et al., 2026).",
+    "Stress (21 Studien, n ≈ 1600): Stresswerte stärker gesenkt als in der Kontrollgruppe (SMD 0,63) (Ghavami et al., 2022)."
+   ],
+   "critic": "Überwiegend Duftanwendung; die Studien sind schwer zu verblinden.",
+   "figs": [],
+   "s": [
+    "shen2026",
+    "ghavami2022"
+   ]
   }
  ],
  "timeline": [
@@ -162,6 +178,13 @@
    "s": "seifritz2022"
   },
   {
+   "y": 2022,
+   "t": "Weniger Stress",
+   "p": "21 Studien.",
+   "tag": "neu",
+   "s": "ghavami2022"
+  },
+  {
    "y": 2023,
    "t": "Silexan bei Angststörungen bestätigt",
    "p": "Metaanalyse placebokontrollierter RCTs.",
@@ -174,9 +197,20 @@
    "p": "Lavendel schwächer als Rose.",
    "tag": "conf",
    "s": "zhen2024"
+  },
+  {
+   "y": 2026,
+   "t": "Schlaf mit Lavendelöl",
+   "p": "11 RCTs.",
+   "tag": "neu",
+   "s": "shen2026"
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 2 weitere Wirkung(en) aus 2 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "04.12.2026",
    "t": "Erstfassung: PubMed-Sichtung von 248 Einträgen, 19 Übersichtsarbeiten nach Titel geprüft, Zusatzsuche zu Silexan; 6 Quellen aufgenommen."
@@ -218,6 +252,21 @@
      "t": "ES 0,74 (30 Studien, verschiedene Öle); Lavendel schwächer als andere Öle.",
      "v": "duft",
      "pop": "alle"
+    },
+    {
+     "n": "Schlaf (Lavendelöl, Erwachsene)",
+     "g": "C",
+     "d": "auf",
+     "m": 3,
+     "b": "nutzen",
+     "k": 11,
+     "p": 628,
+     "s": [
+      "shen2026"
+     ],
+     "t": "SMD −0,56 [−0,96; −0,17].",
+     "v": "weitere",
+     "pop": "alle"
     }
    ]
   },
@@ -255,6 +304,21 @@
      ],
      "t": "g −0,65 [−0,84; −0,46].",
      "v": "duft",
+     "pop": "alle"
+    },
+    {
+     "n": "Stress (Abnahme)",
+     "g": "C",
+     "d": "ab",
+     "m": 3,
+     "b": "nutzen",
+     "k": 21,
+     "p": null,
+     "s": [
+      "ghavami2022"
+     ],
+     "t": "SMD 0,63 gegenüber Kontrolle.",
+     "v": "weitere",
      "pop": "alle"
     }
    ]
@@ -336,6 +400,24 @@
    "pmid": "39615005",
    "apa": "Zhen, H., Wang, Y., Zheng, F., Yang, B., Sun, X. &amp; Yang, X. (2024). The effectiveness of aromatic extract on insomnia: A meta-analysis. <em>Sleep &amp; Breathing, 29</em>(1), 33.",
    "doi": "10.1007/s11325-024-03215-w"
+  },
+  "shen2026": {
+   "short": "Shen et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40600743",
+   "apa": "Shen, H., Zhang, L. J. &amp; Zhu, W. Y. (2026). The sleep-enhancing effect of lavender essential oil in adults: A systematic review and meta-analysis. <em>Holistic Nursing Practice, 40</em>(2), 105–118.",
+   "doi": "10.1097/HNP.0000000000000734"
+  },
+  "ghavami2022": {
+   "short": "Ghavami et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "35429599",
+   "apa": "Ghavami, T., Kazeminia, M. &amp; Rajati, F. (2022). The effect of lavender on stress in individuals: A systematic review and meta-analysis. <em>Complementary Therapies in Medicine, 68</em>, Artikel 102832.",
+   "doi": "10.1016/j.ctim.2022.102832"
   }
  }
 }

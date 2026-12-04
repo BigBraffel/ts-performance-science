@@ -1,7 +1,7 @@
 {
  "id": "b-vitamine",
  "title": "B-Vitamine (inkl. Vitamin B12)",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Wer braucht zusätzliches Vitamin B12, helfen B-Vitamine gegen Müdigkeit oder für das Gehirn, und schützt die Senkung des Homocysteins vor Herzinfarkt, Schlaganfall oder Knochenbrüchen? Zusammengefasst aus Metaanalysen, Cochrane-Reviews und systematischen Reviews.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene. Zu sportlicher Leistung und Müdigkeit gibt es keine Metaanalysen mit Ergebnis; die Evidenz betrifft vor allem Versorgungsstatus, Homocystein und große Gesundheitsendpunkte.",
@@ -402,6 +402,20 @@
     "muhamad2023",
     "vankeulen2026"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "Folsäure (22 Studien, n = 41 633): systolischer Blutdruck −1,10 mmHg [−1,93; −0,28], diastolischer −0,24 mmHg [−0,37; −0,10] (Asbaghi et al., 2023)."
+   ],
+   "critic": "Statistisch signifikant, aber sehr kleine Effekte ohne praktische Bedeutung für gesunde Menschen.",
+   "figs": [],
+   "s": [
+    "asbaghi2023"
+   ]
   }
  ],
  "timeline": [
@@ -490,6 +504,13 @@
    "s": "muhamad2023"
   },
   {
+   "y": 2023,
+   "t": "Folsäure senkt Blutdruck minimal",
+   "p": "22 Studien.",
+   "tag": "neu",
+   "s": "asbaghi2023"
+  },
+  {
    "y": 2024,
    "t": "B12 allein senkt Homocystein",
    "p": "−4,15 µmol/l, stärker bei höherer Dosis und längerer Dauer.",
@@ -554,6 +575,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 1 weitere Wirkung(en) aus 1 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -680,6 +705,21 @@
      "t": "RR 0,66 [0,50; 0,86] mit Folsäure, B12 und B6; mit Anreicherung kein Nutzen (RR 1,04).",
      "v": "schlaganfall",
      "w": "Schlaganfall",
+     "pop": "alle"
+    },
+    {
+     "n": "Blutdruck (Folsäure, Abnahme)",
+     "g": "A",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 22,
+     "p": 41633,
+     "s": [
+      "asbaghi2023"
+     ],
+     "t": "Systolisch −1,10 mmHg [−1,93; −0,28].",
+     "v": "weitere",
      "pop": "alle"
     }
    ]
@@ -1026,6 +1066,15 @@
    "apa": "van Keulen, T. V., Lewis, N. A. &amp; Pedlar, C. R. (2026). Vitamin B6 in elite athletes: Potential implications of high intakes. <em>Sports Medicine, 56</em>(11), 2633–2639.",
    "doi": "10.1007/s40279-026-02534-0",
    "flag": "Kein systematischer Review; Meinungsbeitrag mit Biomarkerdaten. Die Autoren sind Berater eines Unternehmens für Biomarker-Analysen bei Sportlern."
+  },
+  "asbaghi2023": {
+   "short": "Asbaghi et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "34478339",
+   "apa": "Asbaghi, O., Salehpour, S., Rezaei Kelishadi, M., Bagheri, R., Ashtary-Larky, D., Nazarian, B., Mombaini, D., Ghanavati, M., Clark, C. C. T., Wong, A. &amp; Naeini, A. A. (2023). Folic acid supplementation and blood pressure: A GRADE-assessed systematic review and dose-response meta-analysis of 41,633 participants. <em>Critical Reviews in Food Science and Nutrition, 63</em>(13), 1846–1861.",
+   "doi": "10.1080/10408398.2021.1968787"
   }
  }
 }

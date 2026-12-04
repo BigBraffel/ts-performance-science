@@ -1,7 +1,7 @@
 {
  "id": "curcumin",
  "title": "Curcumin (Kurkuma)",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Lindert Curcumin Muskelkater und Muskelschaden, senkt es Entzündungsmarker und Gelenkschmerz, und welche Rolle spielen Formulierung und Lebersicherheit? Zusammengefasst aus Metaanalysen, Umbrella Reviews und Fallserien.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene. Die Studien zum Sport sind klein und verwenden sehr unterschiedliche Präparate; die Entzündungs- und Gelenkdaten stammen überwiegend von Menschen mit Erkrankungen.",
@@ -325,6 +325,26 @@
     "akhtar2026",
     "zeng2021"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "Angst (8 RCTs, n = 567): SMD −1,56 [−2,48; −0,64], bei sehr hoher Heterogenität (Fathi et al., 2024).",
+    "Blutdruck und Gefäße (35 RCTs): systolisch −2,02 mmHg, diastolisch −0,82 mmHg, flussvermittelte Erweiterung +2,00 % (Dehzad et al., 2024).",
+    "Kognition (10 Humanstudien, n = 531): kein Effekt auf die globale Kognition (SMD 0,14 [−0,78; 1,07]); Arbeitsgedächtnis und Verarbeitungsgeschwindigkeit verbessert; mehr Nebenwirkungen als Placebo (Yu et al., 2025).",
+    "Körpergewicht (50 RCTs): −0,59 kg, Taillenumfang −1,32 cm; 21 Studien mit hohem Verzerrungsrisiko (Unhapipatpong et al., 2023)."
+   ],
+   "critic": "Viele Studien stammen aus Patientengruppen; die Angstanalyse ist sehr heterogen. Die Gewichtsabnahme ist minimal. Die Kognitionsdaten beim Menschen sind uneinheitlich.",
+   "figs": [],
+   "s": [
+    "fathi2024",
+    "dehzad2024",
+    "yu2025",
+    "unhapipatpong2023"
+   ]
   }
  ],
  "timeline": [
@@ -427,6 +447,13 @@
    "s": "dehzad2023b"
   },
   {
+   "y": 2023,
+   "t": "Minimal weniger Gewicht",
+   "p": "Umbrella Review.",
+   "tag": "neu",
+   "s": "unhapipatpong2023"
+  },
+  {
    "y": 2024,
    "t": "Kein signifikanter Effekt nach Messzeitpunkt",
    "p": "Muskelschaden, Muskelkater und Entzündung unverändert.",
@@ -462,6 +489,27 @@
    "s": "bucevicpopovic2024"
   },
   {
+   "y": 2024,
+   "t": "Blutdruck leicht gesenkt",
+   "p": "35 RCTs.",
+   "tag": "neu",
+   "s": "dehzad2024"
+  },
+  {
+   "y": 2024,
+   "t": "Weniger Angst?",
+   "p": "Sehr heterogen.",
+   "tag": "neu",
+   "s": "fathi2024"
+  },
+  {
+   "y": 2025,
+   "t": "Kognition uneinheitlich",
+   "p": "10 Humanstudien.",
+   "tag": "neu",
+   "s": "yu2025"
+  },
+  {
    "y": 2026,
    "t": "Reale Sportbedingungen",
    "p": "Uneinheitliche Effekte, sehr niedrige Vertrauenswürdigkeit.",
@@ -484,6 +532,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 4 weitere Wirkung(en) aus 4 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -670,6 +722,94 @@
      ],
      "t": "Schmerz SMD −0,57 (8 Studien, n = 606); in 15 Studien weniger Schmerz und Steifigkeit, ähnlich wie NSAR.",
      "v": "gelenke",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Psyche",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Angstsymptome (Abnahme)",
+     "g": "C",
+     "d": "ab",
+     "m": 4,
+     "b": "nutzen",
+     "k": 8,
+     "p": 567,
+     "s": [
+      "fathi2024"
+     ],
+     "t": "SMD −1,56 [−2,48; −0,64]; I² = 95,6 %.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf und Stoffwechsel",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Blutdruck (Abnahme)",
+     "g": "B",
+     "d": "ab",
+     "m": -1,
+     "b": "nutzen",
+     "k": 35,
+     "p": null,
+     "s": [
+      "dehzad2024"
+     ],
+     "t": "Systolisch −2,02 mmHg, diastolisch −0,82 mmHg.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Kopf und Konzentration",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Globale Kognition",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 10,
+     "p": 531,
+     "s": [
+      "yu2025"
+     ],
+     "t": "SMD 0,14 [−0,78; 1,07]; einzelne Bereiche verbessert.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Körpergewicht",
+   "kat": "koerper",
+   "items": [
+    {
+     "n": "Körpergewicht (Abnahme)",
+     "g": "B",
+     "d": "ab",
+     "m": -1,
+     "b": "nutzen",
+     "k": 50,
+     "p": null,
+     "s": [
+      "unhapipatpong2023"
+     ],
+     "t": "−0,59 kg [−0,81; −0,36].",
+     "v": "weitere",
      "pop": "alle"
     }
    ]
@@ -929,6 +1069,42 @@
    "pmid": "42364655",
    "apa": "Akhtar, N., Barnes, J., Gardiner, P., Gurley, B. J., Ko, R., Koturbash, I., Patel, D., van Breemen, R. B. &amp; Roe, A. L. (2026). Rarely reported cases of hepatotoxicity associated with turmeric- and curcuminoid-containing dietary supplements: A comprehensive review by USP. <em>Pharmaceutical Biology, 64</em>(1), 866–901.",
    "doi": "10.1080/13880209.2026.2693375"
+  },
+  "fathi2024": {
+   "short": "Fathi et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38857152",
+   "apa": "Fathi, S., Agharloo, S., Falahatzadeh, M., Bahraminavid, S., Homayooni, A., Faghfouri, A. H., Shafiei, D. &amp; Shafagh, S. G. (2024). Effect of curcumin supplementation on symptoms of anxiety: A systematic review and meta-analysis of randomized controlled trials. <em>Clinical Nutrition ESPEN, 62</em>, 253–259.",
+   "doi": "10.1016/j.clnesp.2024.05.017"
+  },
+  "dehzad2024": {
+   "short": "Dehzad et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38220376",
+   "apa": "Dehzad, M. J., Ghalandari, H. &amp; Askarpour, M. (2024). Curcumin/turmeric supplementation could improve blood pressure and endothelial function: A grade-assessed systematic review and dose-response meta-analysis of randomized controlled trials. <em>Clinical Nutrition ESPEN, 59</em>, 194–207.",
+   "doi": "10.1016/j.clnesp.2023.12.009"
+  },
+  "yu2025": {
+   "short": "Yu et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40579315",
+   "apa": "Yu, L., Li, N., Li, B., Ye, K. X., Guo, J., Shan, J., Cao, L., Song, M., Wang, Y., Lee, T. S., Maier, A. B. &amp; Feng, L. (2025). Targeting cognitive aging with curcumin supplementation: A systematic review and meta-analysis. <em>The Journal of Prevention of Alzheimer's Disease, 12</em>(8), Artikel 100248.",
+   "doi": "10.1016/j.tjpad.2025.100248"
+  },
+  "unhapipatpong2023": {
+   "short": "Unhapipatpong et al., 2023",
+   "year": 2023,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "36898635",
+   "apa": "Unhapipatpong, C., Polruang, N., Shantavasinkul, P. C., Julanon, N., Numthavaj, P. &amp; Thakkinstian, A. (2023). The effect of curcumin supplementation on weight loss and anthropometric indices: An umbrella review and updated meta-analyses of randomized controlled trials. <em>The American Journal of Clinical Nutrition, 117</em>(5), 1005–1016.",
+   "doi": "10.1016/j.ajcnut.2023.03.006"
   }
  }
 }

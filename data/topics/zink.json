@@ -1,7 +1,7 @@
 {
  "id": "zink",
  "title": "Zink",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Braucht man als Sportler zusätzliches Zink, hilft es gegen Erkältungen, und wirkt es auf Testosteron oder Stoffwechsel? Zusammengefasst aus Metaanalysen und systematischen Reviews.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene. Zur sportlichen Leistung selbst gibt es keine belastbaren Metaanalysen; die Evidenz betrifft Versorgungsstatus, Infekte und Stoffwechsel.",
@@ -209,6 +209,24 @@
    "s": [
     "daneshvar2024"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "9 Studien: systolischer Blutdruck −1,49 mmHg [−2,85; −0,13], diastolischer nicht signifikant (Mousavi et al., 2020a).",
+    "10 RCTs: Malondialdehyd gesenkt, antioxidative Kapazität und Glutathion erhöht (Mousavi et al., 2020b).",
+    "20 Studien: Triglyceride (SMD −0,66), Gesamtcholesterin (SMD −0,65) und Nüchternblutzucker (SMD −0,52) gesenkt; Blutdruck und Körpermaße unverändert (Khazdouz et al., 2020)."
+   ],
+   "critic": "Die Effekte stammen überwiegend aus Studien mit Erkrankungen oder Mangel; für gesunde, gut versorgte Sportler ist ihre Bedeutung gering. Zum Blutdruck widersprechen sich die beiden Analysen.",
+   "figs": [],
+   "s": [
+    "mousavi2020a",
+    "mousavi2020b",
+    "khazdouz2020"
+   ]
   }
  ],
  "timeline": [
@@ -225,6 +243,27 @@
    "p": "Um gut 2 Tage bei gesunden Erwachsenen.",
    "tag": "neu",
    "s": "wang2020"
+  },
+  {
+   "y": 2020,
+   "t": "Blutdruck leicht gesenkt",
+   "p": "9 Studien.",
+   "tag": "neu",
+   "s": "mousavi2020a"
+  },
+  {
+   "y": 2020,
+   "t": "Weniger oxidativer Stress",
+   "p": "10 RCTs.",
+   "tag": "neu",
+   "s": "mousavi2020b"
+  },
+  {
+   "y": 2020,
+   "t": "Bessere Blutfette",
+   "p": "20 Studien.",
+   "tag": "neu",
+   "s": "khazdouz2020"
   },
   {
    "y": 2021,
@@ -277,6 +316,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 3 weitere Wirkung(en) aus 3 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -379,6 +422,33 @@
    "pmid": "33472840",
    "apa": "Abioye, A. I., Bromage, S. &amp; Fawzi, W. (2021). Effect of micronutrient supplements on influenza and other respiratory tract infections among adults: A systematic review and meta-analysis. <em>BMJ Global Health, 6</em>(1), Artikel e003176.",
    "doi": "10.1136/bmjgh-2020-003176"
+  },
+  "mousavi2020a": {
+   "short": "Mousavi et al., 2020a",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32090294",
+   "apa": "Mousavi, S. M., Mofrad, M. D., do Nascimento, I. J. B., Milajerdi, A., Mokhtari, T. &amp; Esmaillzadeh, A. (2020a). The effect of zinc supplementation on blood pressure: A systematic review and dose-response meta-analysis of randomized-controlled trials. <em>European Journal of Nutrition, 59</em>(5), 1815–1827.",
+   "doi": "10.1007/s00394-020-02204-5"
+  },
+  "mousavi2020b": {
+   "short": "Mousavi et al., 2020b",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32828910",
+   "apa": "Mousavi, S. M., Hajishafiee, M., Clark, C. C. T., Borges do Nascimento, I. J., Milajerdi, A., Amini, M. R. &amp; Esmaillzadeh, A. (2020b). Clinical effectiveness of zinc supplementation on the biomarkers of oxidative stress: A systematic review and meta-analysis of randomized controlled trials. <em>Pharmacological Research, 161</em>, Artikel 105166.",
+   "doi": "10.1016/j.phrs.2020.105166"
+  },
+  "khazdouz2020": {
+   "short": "Khazdouz et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "31494808",
+   "apa": "Khazdouz, M., Djalalinia, S., Sarrafi Zadeh, S., Hasani, M., Shidfar, F., Ataie-Jafari, A., Asayesh, H., Zarei, M., Gorabi, A. M., Noroozi, M. &amp; Qorbani, M. (2020). Effects of zinc supplementation on cardiometabolic risk factors: A systematic review and meta-analysis of randomized controlled trials. <em>Biological Trace Element Research, 195</em>(2), 373–398.",
+   "doi": "10.1007/s12011-019-01870-9"
   }
  },
  "matrix": [
@@ -458,6 +528,21 @@
      "t": "CRP, hs-CRP und TNF-α sanken; CRP bei Erwachsenen MD −0,75 (22 Studien). Überwiegend Studien mit Erkrankten.",
      "v": "infekte",
      "pop": "alle"
+    },
+    {
+     "n": "Oxidativer Stress (Abnahme)",
+     "g": "B",
+     "d": "ab",
+     "m": -1,
+     "b": "nutzen",
+     "k": 10,
+     "p": null,
+     "s": [
+      "mousavi2020b"
+     ],
+     "t": "MDA gesenkt, antioxidative Kapazität erhöht.",
+     "v": "weitere",
+     "pop": "alle"
     }
    ]
   },
@@ -514,6 +599,44 @@
      ],
      "t": "Nur 8 Studien am Menschen neben 30 Tierstudien. Für gesunde Sportler ohne Zinkmangel nicht belegt.",
      "v": "hormone",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf und Stoffwechsel",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Blutdruck (systolisch)",
+     "g": "C",
+     "d": "ab",
+     "m": null,
+     "b": "nutzen",
+     "k": 9,
+     "p": null,
+     "s": [
+      "mousavi2020a",
+      "khazdouz2020"
+     ],
+     "t": "−1,49 mmHg in einer, kein Effekt in einer anderen Analyse.",
+     "v": "weitere",
+     "pop": "alle"
+    },
+    {
+     "n": "Blutfette (Abnahme)",
+     "g": "B",
+     "d": "ab",
+     "m": 3,
+     "b": "nutzen",
+     "k": 20,
+     "p": 1141,
+     "s": [
+      "khazdouz2020"
+     ],
+     "t": "Triglyceride SMD −0,66, Gesamtcholesterin SMD −0,65.",
+     "v": "weitere",
      "pop": "alle"
     }
    ]

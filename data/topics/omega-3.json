@@ -1,7 +1,7 @@
 {
  "id": "omega-3",
  "title": "Omega-3-Fettsäuren",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Was bewirken die langkettigen Omega-3-Fettsäuren EPA und DHA bei Muskelkraft, Muskelmasse, Erholung und Herz-Kreislauf-Gesundheit? Zusammengefasst aus Metaanalysen und dem ISSN-Positionspapier 2025.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene. Omega-3 ist kein Muskelaufbaumittel, kann aber Entzündung und Muskelkater nach intensiver Belastung senken und hat gut belegte Herz-Kreislauf-Effekte.",
@@ -394,6 +394,26 @@
     "yan2024",
     "dinu2024"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "Gesunde Erwachsene: kein klarer Effekt auf fettfreie Masse (SMD 0,26 [−1,14; 1,66]; 4 Studien) und Kraft (SMD −0,02 [−0,38; 0,34]; 8 Studien), sehr geringe Vertrauenswürdigkeit (Silva et al., 2027).",
+    "Kognition bei Erwachsenen: kleine bis mittlere Verbesserungen u. a. bei Wahrnehmungsgeschwindigkeit (SMD 0,50) und Arbeitsgedächtnis (SMD 0,87), mit nichtlinearem Dosisverlauf (Shahinfar et al., 2025).",
+    "Angst (23 RCTs, n = 2189): je 1 g pro Tag SMD −0,70 [−1,17; −0,22], am stärksten bei 2 g pro Tag; unter 2 g kein Effekt; keine Zunahme von Nebenwirkungen (Bafkar et al., 2024).",
+    "Gefäßfunktion (32 Studien, n = 2385): flussvermittelte Erweiterung +0,8 % [0,3; 1,3] (Arabi et al., 2024)."
+   ],
+   "critic": "Die neueste Metaanalyse zu Muskeln bei Gesunden findet keinen Effekt und relativiert ältere positive Befunde zu Kraft und Masse; sie beruht aber auf wenigen Studien. Die Angst- und Kognitionsbefunde haben geringe Vertrauenswürdigkeit.",
+   "figs": [],
+   "s": [
+    "silva2027",
+    "shahinfar2025",
+    "bafkar2024",
+    "arabi2024"
+   ]
   }
  ],
  "timeline": [
@@ -489,6 +509,20 @@
    "s": "dinu2024"
   },
   {
+   "y": 2024,
+   "t": "Weniger Angst ab 2 g",
+   "p": "23 RCTs.",
+   "tag": "neu",
+   "s": "bafkar2024"
+  },
+  {
+   "y": 2024,
+   "t": "Bessere Gefäßfunktion",
+   "p": "32 Studien.",
+   "tag": "neu",
+   "s": "arabi2024"
+  },
+  {
    "y": 2025,
    "t": "Keine Steigerung der Muskelproteinsynthese",
    "p": "Nur Ganzkörper-Proteinsynthese erhöht.",
@@ -501,6 +535,13 @@
    "p": "Möglicher Nutzen für Muskelkater, Immunsystem, Schlaf.",
    "tag": "neu",
    "s": "jager2025"
+  },
+  {
+   "y": 2025,
+   "t": "Kognition",
+   "p": "Kleine bis mittlere Effekte.",
+   "tag": "neu",
+   "s": "shahinfar2025"
   },
   {
    "y": 2026,
@@ -522,9 +563,20 @@
    "p": "Narrativer Review stuft Omega-3 als eines der interessantesten Erholungssupplemente ein.",
    "tag": "conf",
    "s": "conti2026"
+  },
+  {
+   "y": 2027,
+   "t": "Kein Muskeleffekt bei Gesunden",
+   "p": "Relativiert ältere Befunde.",
+   "tag": "neu",
+   "s": "silva2027"
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 4 weitere Wirkung(en) aus 4 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -708,6 +760,42 @@
    "pmid": "43056250",
    "apa": "Conti, F., Garner, D. &amp; Galpin, A. J. (2026). Train hard, recover smart: The supplement framework to enhance exercise recovery in recreational and elite-level athletes. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), Artikel 2763838.",
    "doi": "10.1080/15502783.2026.2763838"
+  },
+  "silva2027": {
+   "short": "Silva et al., 2027",
+   "year": 2027,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42735611",
+   "apa": "Silva, A. M. F., Simões, M. O. &amp; Artioli, G. G. (2027). Omega-3 supplementation shows no clear benefit for fat-free mass or muscle strength in healthy adults: A systematic review and meta-analysis of randomized controlled trials. <em>Nutrition, 153</em>, Artikel 113378.",
+   "doi": "10.1016/j.nut.2026.113378"
+  },
+  "shahinfar2025": {
+   "short": "Shahinfar et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40836005",
+   "apa": "Shahinfar, H., Yazdian, Z., Avini, N. A., Torabinasab, K. &amp; Shab-Bidar, S. (2025). A systematic review and dose response meta analysis of omega 3 supplementation on cognitive function. <em>Scientific Reports, 15</em>(1), Artikel 30610.",
+   "doi": "10.1038/s41598-025-16129-8"
+  },
+  "bafkar2024": {
+   "short": "Bafkar et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38890670",
+   "apa": "Bafkar, N., Zeraattalab-Motlagh, S., Jayedi, A. &amp; Shab-Bidar, S. (2024). Efficacy and safety of omega-3 fatty acids supplementation for anxiety symptoms: A systematic review and dose-response meta-analysis of randomized controlled trials. <em>BMC Psychiatry, 24</em>(1), Artikel 455.",
+   "doi": "10.1186/s12888-024-05881-2"
+  },
+  "arabi2024": {
+   "short": "Arabi et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "37859571",
+   "apa": "Arabi, S. M., Bahari, H., Chambari, M., Bahrami, L. S., Mohaildeen Gubari, M. I., Watts, G. F. &amp; Sahebkar, A. (2024). Omega-3 fatty acids and endothelial function: A GRADE-assessed systematic review and meta-analysis. <em>European Journal of Clinical Investigation, 54</em>(2), Artikel e14109.",
+   "doi": "10.1111/eci.14109"
   }
  },
  "matrix": [
@@ -801,6 +889,21 @@
      ],
      "t": "SMD 0,03 (6 Studien); nur die Ganzkörper-Proteinsynthese stieg (SMD 0,51; 3 Studien).",
      "v": "muskel",
+     "pop": "alle"
+    },
+    {
+     "n": "Kraft und fettfreie Masse bei Gesunden (neueste Analyse)",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 8,
+     "p": null,
+     "s": [
+      "silva2027"
+     ],
+     "t": "Kraft SMD −0,02 [−0,38; 0,34]; fettfreie Masse SMD 0,26 [−1,14; 1,66].",
+     "v": "weitere",
      "pop": "alle"
     }
    ]
@@ -904,6 +1007,65 @@
      ],
      "t": "Risiko erhöht: RR 1,26 bzw. 1,25 in zwei unabhängigen Analysen.",
      "v": "herz",
+     "pop": "alle"
+    },
+    {
+     "n": "Gefäßfunktion (Endothel)",
+     "g": "B",
+     "d": "auf",
+     "m": -1,
+     "b": "nutzen",
+     "k": 32,
+     "p": 2385,
+     "s": [
+      "arabi2024"
+     ],
+     "t": "FMD +0,8 % [0,3; 1,3].",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Kopf und Konzentration",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Kognition",
+     "g": "C",
+     "d": "auf",
+     "m": 3,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "shahinfar2025"
+     ],
+     "t": "Mehrere Bereiche verbessert (SMD 0,50–1,08), geringe bis moderate Vertrauenswürdigkeit.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Psyche",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Angstsymptome (Abnahme)",
+     "g": "C",
+     "d": "ab",
+     "m": 3,
+     "b": "nutzen",
+     "k": 23,
+     "p": 2189,
+     "s": [
+      "bafkar2024"
+     ],
+     "t": "SMD −0,70 je g; am stärksten bei 2 g pro Tag.",
+     "v": "weitere",
      "pop": "alle"
     }
    ]

@@ -1,7 +1,7 @@
 {
  "id": "probiotika",
  "title": "Probiotika",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Was leisten Probiotika wirklich: Schützen sie vor Atemwegsinfekten und Antibiotika-Durchfall, helfen sie bei Magen-Darm-Beschwerden im Ausdauersport, und verbessern sie Leistung, Körperzusammensetzung oder Entzündungswerte? Zusammengefasst aus Cochrane-Reviews, Metaanalysen und Positionspapieren.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde, trainierende Erwachsene. Probiotika wirken stamm- und dosisabhängig; die Befunde gelten für die geprüften Präparate, nicht für jedes Produkt.",
@@ -590,6 +590,26 @@
     "didari2014",
     "bafeta2018"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "Gesunde Berufstätige (12 Studien, n = 3350): leichte Verbesserung von Depressivität, Angst und Stress (SMD −0,21 [−0,34; −0,09]) und niedrigeres Cortisol (SMD −0,26); CRP unverändert (Ben Fredj et al., 2026).",
+    "Umbrella Review (17 Metaanalysen): Von 106 untersuchten Zusammenhängen waren 47 signifikant, knapp die Hälfte davon zur Kognition (Liu et al., 2025).",
+    "Cortisol (46 RCTs, n = 3516): SMD −0,45 [−0,83; −0,07], bei Gesunden −0,3; geringe Vertrauenswürdigkeit, sehr hohe Heterogenität (Jain et al., 2024).",
+    "Knochen: Knochendichte der Lendenwirbelsäule leicht erhöht, überwiegend bei Frauen nach der Menopause (Hidayat et al., 2026)."
+   ],
+   "critic": "Die Effekte sind klein und hängen stark vom Bakterienstamm ab. Die Cortisolanalyse ist sehr heterogen. Für junge Sportler sind die Knochenbefunde kaum übertragbar.",
+   "figs": [],
+   "s": [
+    "benfredj2026",
+    "liu2025",
+    "jain2024",
+    "hidayat2026"
+   ]
   }
  ],
  "timeline": [
@@ -755,6 +775,13 @@
    "s": "saadati2024"
   },
   {
+   "y": 2024,
+   "t": "Weniger Cortisol?",
+   "p": "Sehr heterogen.",
+   "tag": "neu",
+   "s": "jain2024"
+  },
+  {
    "y": 2025,
    "t": "Magen-Darm: grenzwertiger Effekt",
    "p": "Probiotika g = −0,62 bei unsicherer Datenlage.",
@@ -790,6 +817,13 @@
    "s": "esmaeilinezhad2025"
   },
   {
+   "y": 2025,
+   "t": "Kognition",
+   "p": "Umbrella Review.",
+   "tag": "neu",
+   "s": "liu2025"
+  },
+  {
    "y": 2026,
    "t": "Bayes-Analyse zur Leistung",
    "p": "SMD 0,38, am deutlichsten bei aerober Ausdauer.",
@@ -809,9 +843,27 @@
    "p": "Nebenwirkungen wie unter Placebo.",
    "tag": "conf",
    "s": "kumar2026"
+  },
+  {
+   "y": 2026,
+   "t": "Psyche bei Berufstätigen",
+   "p": "Kleine Verbesserung.",
+   "tag": "neu",
+   "s": "benfredj2026"
+  },
+  {
+   "y": 2026,
+   "t": "Knochendichte",
+   "p": "Vor allem nach der Menopause.",
+   "tag": "neu",
+   "s": "hidayat2026"
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 4 weitere Wirkung(en) aus 4 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -1147,6 +1199,88 @@
   },
   {
    "bereich": "Gesundheit",
+   "ziel": "Psyche",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Stress, Angst und Stimmung bei Gesunden",
+     "g": "B",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 12,
+     "p": 3350,
+     "s": [
+      "benfredj2026"
+     ],
+     "t": "SMD −0,21 [−0,34; −0,09].",
+     "v": "weitere",
+     "pop": "alle"
+    },
+    {
+     "n": "Cortisol (Abnahme)",
+     "g": "C",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 46,
+     "p": 3516,
+     "s": [
+      "jain2024",
+      "benfredj2026"
+     ],
+     "t": "SMD −0,45; bei Gesunden −0,3; sehr heterogen.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Kopf und Konzentration",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Kognition",
+     "g": "C",
+     "d": "auf",
+     "m": -1,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "liu2025"
+     ],
+     "t": "Umbrella Review: viele signifikante Zusammenhänge mit Kognition.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Knochen",
+   "kat": "knochen",
+   "items": [
+    {
+     "n": "Knochendichte Lendenwirbelsäule",
+     "g": "C",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 16,
+     "p": null,
+     "s": [
+      "hidayat2026"
+     ],
+     "t": "+0,010 g/cm², überwiegend Frauen nach der Menopause.",
+     "v": "weitere",
+     "pop": "aelter"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
    "ziel": "Sicherheit",
    "kat": "sicherheit",
    "items": [
@@ -1452,6 +1586,42 @@
    "pmid": "40892162",
    "apa": "Kumar, A., Merenstein, D., Tan, T., Obeng-Nyarkoh, P. I., Hojsak, I. &amp; D'Amico, F. (2026). Safety of one of the most commonly used probiotic strains: Systematic review and meta-analysis of reported adverse events. <em>Probiotics and Antimicrobial Proteins, 18</em>(3), 4037–4048.",
    "doi": "10.1007/s12602-025-10740-x"
+  },
+  "benfredj2026": {
+   "short": "Ben Fredj et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41501907",
+   "apa": "Ben Fredj, S., Kechiche, H., Chouchen, A., Akkari, I., Ghammam, R., Zammit, N., Douss, N., Skhiri, A., Maoua, M., Maatoug, J., Harrabi, I. &amp; Maalel, O. E. (2026). Probiotic intake and mental health in healthy working adults: A systematic review and meta-analysis of randomized controlled trials. <em>BMC Psychology, 14</em>(1), Artikel 175.",
+   "doi": "10.1186/s40359-025-03885-5"
+  },
+  "liu2025": {
+   "short": "Liu et al., 2025",
+   "year": 2025,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "40966579",
+   "apa": "Liu, X., Ning, L., Fan, W., Jia, C. &amp; Ge, L. (2025). Probiotics and cognitive-related health outcomes: An umbrella review of systematic reviews and meta-analyses of randomized controlled trials. <em>Nutrition Reviews, 83</em>(11), 2144–2158.",
+   "doi": "10.1093/nutrit/nuaf156"
+  },
+  "jain2024": {
+   "short": "Jain et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "39458560",
+   "apa": "Jain, M., Anand, A., Sharma, N., Shamim, M. A. &amp; Enioutina, E. Y. (2024). Effect of probiotics supplementation on cortisol levels: A systematic review and meta-analysis. <em>Nutrients, 16</em>(20), Artikel 3564.",
+   "doi": "10.3390/nu16203564"
+  },
+  "hidayat2026": {
+   "short": "Hidayat et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41174264",
+   "apa": "Hidayat, K., Zhu, Y., Rizzoli, R., Wei, H., Shi, B. M. &amp; Qin, L. Q. (2026). Probiotic supplementation and bone health parameters in adults: A systematic review and meta-analysis. <em>Osteoporosis International, 37</em>(1), 41–56.",
+   "doi": "10.1007/s00198-025-07691-y"
   }
  },
  "trend": [

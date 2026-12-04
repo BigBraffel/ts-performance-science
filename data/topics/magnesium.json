@@ -1,7 +1,7 @@
 {
  "id": "magnesium",
  "title": "Magnesium",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Verbessert Magnesium Kraft und Leistung, hilft es gegen Muskelkrämpfe oder beim Schlaf, und welche Gesundheitseffekte sind belegt? Zusammengefasst aus Metaanalysen und einem Cochrane-Review.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene. Bei guter Versorgung bringt Magnesium keinen Leistungsvorteil; die belegten Effekte betreffen vor allem Blutdruck und Stoffwechsel.",
@@ -228,6 +228,24 @@
    "s": [
     "conti2026"
    ]
+  },
+  {
+   "id": "weitere",
+   "name": "Weitere untersuchte Wirkungen",
+   "q": "Was zeigen weitere Metaanalysen?",
+   "ev": "niedrig",
+   "key": [
+    "18 Studien (n = 927): kein Effekt auf CRP (−0,49 mg/l [−1,72; 0,75]), IL-6 und TNF-α (Talebi et al., 2022).",
+    "Ältere (Beobachtungsstudien): höhere Magnesiumzufuhr ging mit höherer Knochendichte an der Hüfte einher (β 0,03 [0,01; 0,06]) (Groenendijk et al., 2022).",
+    "Kohortenstudien: U-förmiger Zusammenhang zwischen Blut-Magnesium und Demenz; sowohl niedrige (HR 1,43) als auch hohe Werte (HR 1,30) mit höherem Risiko (Chen et al., 2024)."
+   ],
+   "critic": "Die Knochen- und Gehirnbefunde stammen aus Beobachtungsstudien und belegen keine Wirkung von Supplementen. Die RCT-Metaanalyse zur Entzündung ist negativ.",
+   "figs": [],
+   "s": [
+    "talebi2022",
+    "groenendijk2022",
+    "chen2024"
+   ]
   }
  ],
  "timeline": [
@@ -260,6 +278,20 @@
    "s": "mah2021"
   },
   {
+   "y": 2022,
+   "t": "Keine Entzündungssenkung",
+   "p": "18 RCTs.",
+   "tag": "neu",
+   "s": "talebi2022"
+  },
+  {
+   "y": 2022,
+   "t": "Knochendichte im Alter",
+   "p": "Beobachtungsstudien.",
+   "tag": "neu",
+   "s": "groenendijk2022"
+  },
+  {
    "y": 2023,
    "t": "Auch bei normalem Blutdruck",
    "p": "Leichte Senkung auch in der normotensiven Allgemeinbevölkerung.",
@@ -272,6 +304,13 @@
    "p": "Stärkere Senkung bei ≤ 360 mg/Tag und mehr als 3 Monaten Einnahme.",
    "tag": "conf",
    "s": "behers2024"
+  },
+  {
+   "y": 2024,
+   "t": "Magnesium und Demenz",
+   "p": "U-förmiger Zusammenhang.",
+   "tag": "neu",
+   "s": "chen2024"
   },
   {
    "y": 2025,
@@ -303,6 +342,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 3 weitere Wirkung(en) aus 3 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -414,6 +457,33 @@
    "pmid": "43056250",
    "apa": "Conti, F., Garner, D. &amp; Galpin, A. J. (2026). Train hard, recover smart: The supplement framework to enhance exercise recovery in recreational and elite-level athletes. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), Artikel 2763838.",
    "doi": "10.1080/15502783.2026.2763838"
+  },
+  "talebi2022": {
+   "short": "Talebi et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "34143369",
+   "apa": "Talebi, S., Miraghajani, M., Hosseini, R. &amp; Mohammadi, H. (2022). The effect of oral magnesium supplementation on inflammatory biomarkers in adults: A comprehensive systematic review and dose-response meta-analysis of randomized clinical trials. <em>Biological Trace Element Research, 200</em>(4), 1538–1550.",
+   "doi": "10.1007/s12011-021-02783-2"
+  },
+  "groenendijk2022": {
+   "short": "Groenendijk et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse (Beobachtungsstudien)",
+   "basis": "Abstract",
+   "pmid": "34666201",
+   "apa": "Groenendijk, I., van Delft, M., Versloot, P., van Loon, L. J. C. &amp; de Groot, L. C. P. G. M. (2022). Impact of magnesium on bone health in older adults: A systematic review and meta-analysis. <em>Bone, 154</em>, Artikel 116233.",
+   "doi": "10.1016/j.bone.2021.116233"
+  },
+  "chen2024": {
+   "short": "Chen et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "39009081",
+   "apa": "Chen, F., Wang, J., Cheng, Y., Li, R., Wang, Y., Chen, Y., Scott, T. &amp; Tucker, K. L. (2024). Magnesium and cognitive health in adults: A systematic review and Meta-Analysis. <em>Advances in Nutrition, 15</em>(8), Artikel 100272.",
+   "doi": "10.1016/j.advnut.2024.100272"
   }
  },
  "matrix": [
@@ -480,6 +550,21 @@
      "t": "17,36 min schneller eingeschlafen, bei älteren Erwachsenen (3 Studien); Gesamtschlafdauer nicht signifikant verändert.",
      "v": "schlaf",
      "pop": "aelter"
+    },
+    {
+     "n": "Demenzrisiko (Beobachtung)",
+     "g": "D",
+     "d": null,
+     "m": null,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "chen2024"
+     ],
+     "t": "U-förmig: niedrige und hohe Blutwerte mit höherem Risiko.",
+     "v": "weitere",
+     "pop": "alle"
     }
    ]
   },
@@ -551,6 +636,50 @@
      "t": "Flussvermittelte Dilatation insgesamt nicht verändert (MD 2,86, nicht signifikant); nur über 400 mg/Tag wirksam, bei nur 2 Studien.",
      "v": "herz",
      "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Entzündung",
+   "kat": "entzuendung",
+   "items": [
+    {
+     "n": "Entzündungsmarker (CRP, IL-6, TNF-α)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 18,
+     "p": 927,
+     "s": [
+      "talebi2022"
+     ],
+     "t": "Kein signifikanter Effekt.",
+     "v": "weitere",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Knochen",
+   "kat": "knochen",
+   "items": [
+    {
+     "n": "Knochendichte Hüfte (Beobachtung, Ältere)",
+     "g": "D",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 4,
+     "p": null,
+     "s": [
+      "groenendijk2022"
+     ],
+     "t": "β 0,03 [0,01; 0,06]; nur Zusammenhang.",
+     "v": "weitere",
+     "pop": "aelter"
     }
    ]
   },
