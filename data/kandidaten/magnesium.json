@@ -1,26 +1,26 @@
 {
  "abfrage": {
-  "von": "2026/11/16",
-  "bis": "2026/11/20"
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
  },
  "neu_manuell": [
   {
-   "pmid": "43056250",
-   "t": "Train hard, recover smart: the supplement framework to enhance exercise recovery in recreational and elite-level athletes.",
+   "pmid": "43111649",
+   "t": "Magnesium Supplementation and Exercise Adaptation: Human Evidence, Proposed Mechanisms, and Emerging Links to Mitochondrial Biology and Mental Health.",
    "y": "2026",
-   "j": "J Int Soc Sports Nutr",
+   "j": "Biol Trace Elem Res",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.1080/15502783.2026.2763838"
+   "doi": "10.1007/s12011-026-05367-0"
   }
  ],
  "neu_regel": {
-  "43037885": "P"
+  "43116930": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "magnesium"
 }

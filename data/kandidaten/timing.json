@@ -1,0 +1,27 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43062701",
+   "t": "Nutrition, metabolism, and cardiovascular longevity-what is established, what is hypothesis?",
+   "y": "2026",
+   "j": "Herz",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1007/s00059-026-05400-x"
+  }
+ ],
+ "neu_regel": {
+  "43120512": "S",
+  "42945603": "S"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "timing"
+}

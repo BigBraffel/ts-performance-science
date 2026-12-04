@@ -1,12 +1,36 @@
 {
  "abfrage": {
-  "von": "2026/11/16",
-  "bis": "2026/11/20"
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
  },
- "neu_manuell": [],
- "neu_regel": {},
+ "neu_manuell": [
+  {
+   "pmid": "42954406",
+   "t": "Research progress on cereal-derived bioactive factors for improving muscle function and counteracting sarcopenia.",
+   "y": "2026",
+   "j": "Food Funct",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1039/d6fo03345h"
+  }
+ ],
+ "neu_regel": {
+  "43113353": "P",
+  "43105617": "P",
+  "43103334": "P",
+  "43091765": "P",
+  "43073207": "S",
+  "42918558": "S",
+  "42823936": "P",
+  "42804367": "P",
+  "42804080": "S",
+  "42764392": "P",
+  "42383884": "P"
+ },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "protein"
 }

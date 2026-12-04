@@ -1,0 +1,36 @@
+{
+ "abfrage": {
+  "von": "2026/11/17",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43092876",
+   "t": "Health Benefits and Environmental Sustainability of Plant-Based Diets and the Planetary Health Diet.",
+   "y": "2026",
+   "j": "Nutrients",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/nu18223759"
+  }
+ ],
+ "neu_regel": {
+  "43119538": "P",
+  "43105747": "P",
+  "43094220": "S",
+  "43087027": "P",
+  "43086892": "P",
+  "43058069": "P",
+  "42950657": "P",
+  "42829093": "S",
+  "42790872": "S",
+  "42383022": "S",
+  "41487001": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "b-vitamine"
+}

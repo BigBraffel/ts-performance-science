@@ -1,0 +1,66 @@
+{
+ "abfrage": {
+  "von": "2026/11/21",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43092887",
+   "t": "Epicardial Adipose Tissue as a Modifiable Cardiometabolic Target: The Role of Nutrition and Physical Exercise-A Narrative Review.",
+   "y": "2026",
+   "j": "Nutrients",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/nu18223770"
+  },
+  {
+   "pmid": "43092876",
+   "t": "Health Benefits and Environmental Sustainability of Plant-Based Diets and the Planetary Health Diet.",
+   "y": "2026",
+   "j": "Nutrients",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/nu18223759"
+  },
+  {
+   "pmid": "43092839",
+   "t": "Plant-Based Dietary Patterns and Culinary-Medicinal Mushrooms in Inflammation and Cardiometabolic Health: A Systematic Review of Human Evidence and Potential Mechanisms.",
+   "y": "2026",
+   "j": "Nutrients",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Review"
+   ],
+   "doi": "10.3390/nu18223722"
+  },
+  {
+   "pmid": "43083146",
+   "t": "Schizochytrium spp. as Multi-Product Marine Biofactories for Health and Nutritional Applications: Mechanisms and Future Biorefinery Perspectives.",
+   "y": "2026",
+   "j": "Mar Drugs",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/md24110390"
+  }
+ ],
+ "neu_regel": {
+  "43104170": "S",
+  "43092975": "P",
+  "43092973": "P",
+  "43092905": "S",
+  "42823936": "P",
+  "42822834": "S",
+  "42663175": "S"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "vegan"
+}

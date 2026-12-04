@@ -1,0 +1,15 @@
+{
+ "abfrage": {
+  "von": "2026/11/17",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43046246": "P",
+  "42302296": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "eisen"
+}

@@ -1,0 +1,28 @@
+{
+ "abfrage": {
+  "von": "2026/11/27",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43127949",
+   "t": "Effects of Blood Flow Restriction Training on Core Musculature: A Systematic Review and Meta-Analysis.",
+   "y": "2026",
+   "j": "Musculoskeletal Care",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1002/msc.70315"
+  }
+ ],
+ "neu_regel": {
+  "43101038": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "kraftausdauer"
+}

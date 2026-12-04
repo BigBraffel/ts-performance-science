@@ -1,0 +1,80 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43081348",
+   "t": "Beyond Multidimensional Assessment: A Sequential Framework for Return-to-Play Decision-Making-A Narrative Review.",
+   "y": "2026",
+   "j": "J Funct Morphol Kinesiol",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/jfmk11040448"
+  },
+  {
+   "pmid": "43026134",
+   "t": "Nitric oxide, prone positioning, and sedation and analgesia in mechanical ventilation.",
+   "y": "2026",
+   "j": "An Pediatr (Engl Ed)",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.anpede.2026.504321"
+  },
+  {
+   "pmid": "42976427",
+   "t": "Global research on cricket injuries (1982-2025): A bibliometric analysis.",
+   "y": "2026",
+   "j": "Injury",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.injury.2026.113814"
+  },
+  {
+   "pmid": "42966240",
+   "t": "A scoping review evaluating artificial intelligence applications across various injury prevention domains.",
+   "y": "2026",
+   "j": "Injury",
+   "pt": [
+    "Scoping Review",
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.injury.2026.113816"
+  },
+  {
+   "pmid": "42660526",
+   "t": "Strength and Conditioning Practices in Tennis: A Narrative Review of Contemporary Evidence.",
+   "y": "2026",
+   "j": "Int J Sports Physiol Perform",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1123/ijspp.2026-0148"
+  }
+ ],
+ "neu_regel": {
+  "43129522": "P",
+  "43092698": "M",
+  "43081801": "P",
+  "43081366": "P",
+  "43074896": "P",
+  "42776082": "P",
+  "42762159": "S",
+  "42704952": "P",
+  "42545818": "S",
+  "42351363": "S"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "verletzungspraevention"
+}

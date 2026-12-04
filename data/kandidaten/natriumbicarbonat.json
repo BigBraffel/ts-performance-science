@@ -1,0 +1,17 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43113692": "S",
+  "43100944": "P",
+  "43099375": "P",
+  "42977244": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "natriumbicarbonat"
+}

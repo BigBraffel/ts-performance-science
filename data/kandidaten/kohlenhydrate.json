@@ -1,0 +1,19 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43114995": "C",
+  "43081385": "P",
+  "42932890": "S",
+  "42926118": "P",
+  "42874349": "P",
+  "42642023": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "kohlenhydrate"
+}

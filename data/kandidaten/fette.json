@@ -1,0 +1,19 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43122940": "S",
+  "43081343": "S",
+  "43069227": "P",
+  "43064993": "P",
+  "43013896": "S",
+  "42892420": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "fette"
+}

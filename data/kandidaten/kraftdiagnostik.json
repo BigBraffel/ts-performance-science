@@ -1,0 +1,66 @@
+{
+ "abfrage": {
+  "von": "2026/11/21",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43117597",
+   "t": "Mind Your Language and Your Cue When Judging the Past: A Psycholinguistic Model of Temporal Concord.",
+   "y": "2026",
+   "j": "J Psycholinguist Res",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1007/s10936-026-10328-8"
+  },
+  {
+   "pmid": "43097288",
+   "t": "Osteosarcoma: epidemiology, risk factors, molecular basis, clinical features, diagnosis, and therapeutic opportunities.",
+   "y": "2026",
+   "j": "Mol Biomed",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1186/s43556-026-00639-6"
+  },
+  {
+   "pmid": "43081336",
+   "t": "Static Stretching and Human Movement: An Integrative Narrative Review of Tissue Mechanics, Neuromechanical Responses, and Functional Performance.",
+   "y": "2026",
+   "j": "J Funct Morphol Kinesiol",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/jfmk11040436"
+  },
+  {
+   "pmid": "42444655",
+   "t": "Current status and challenges in lumbar proprioception measurement: a narrative review.",
+   "y": "2026",
+   "j": "Front Neurol",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3389/fneur.2026.1747474"
+  }
+ ],
+ "neu_regel": {
+  "43123485": "P",
+  "43123456": "P",
+  "43101038": "P",
+  "43080988": "P",
+  "43076637": "P",
+  "43019710": "P",
+  "42180221": "P",
+  "42111062": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "kraftdiagnostik"
+}

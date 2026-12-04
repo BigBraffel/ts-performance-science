@@ -1,0 +1,20 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43092969": "M",
+  "43092698": "M",
+  "43084253": "P",
+  "43080131": "S",
+  "42952382": "P",
+  "42896220": "S",
+  "42823936": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "fluessigkeit"
+}

@@ -1,0 +1,41 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "42982141",
+   "t": "Vitamin D insufficiency as a nutritional stress amplifier: an evidence-weighted framework for adaptive reserve under exercise and energy-deficit stress.",
+   "y": "2027",
+   "j": "J Nutr Biochem",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.jnutbio.2026.110533"
+  }
+ ],
+ "neu_regel": {
+  "43127573": "P",
+  "43123482": "P",
+  "43120554": "P",
+  "43114255": "P",
+  "43112063": "S",
+  "43108917": "S",
+  "43107940": "S",
+  "43102266": "S",
+  "43094318": "S",
+  "43073047": "P",
+  "43069032": "P",
+  "43064838": "P",
+  "42902856": "S",
+  "42823357": "P",
+  "42821755": "P",
+  "42660528": "S"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "schlaf"
+}

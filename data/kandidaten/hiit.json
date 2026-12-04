@@ -1,0 +1,41 @@
+{
+ "abfrage": {
+  "von": "2026/11/21",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43108592",
+   "t": "Exercise Remodels the Muscle-Adipose Axis: Dual-Layer Synergistic Regulation by Myokines and Skeletal Muscle Derived Exosomal miRNAs.",
+   "y": "2026",
+   "j": "FASEB J",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1096/fj.202604793R"
+  }
+ ],
+ "neu_regel": {
+  "43129730": "P",
+  "43129461": "P",
+  "43129369": "P",
+  "43129317": "S",
+  "43121445": "S",
+  "43094220": "S",
+  "43084678": "P",
+  "43079341": "P",
+  "42998881": "P",
+  "42906790": "P",
+  "42768407": "P",
+  "42720586": "P",
+  "42518949": "P",
+  "42490930": "P",
+  "41766998": "P",
+  "41604284": "M"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "hiit"
+}

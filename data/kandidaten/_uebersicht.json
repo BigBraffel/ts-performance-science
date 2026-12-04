@@ -1,22 +1,172 @@
 {
- "datum": "2026-11-20",
+ "datum": "2026-12-04",
  "themen": {
-  "ausdauer": {
+  "alkohol": {
+   "manuell": 3,
+   "geaendert": 0,
+   "regel": 4,
+   "vormerkungen": 0
+  },
+  "alter": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 25,
+   "vormerkungen": 0
+  },
+  "aminosaeuren": {
    "manuell": 0,
    "geaendert": 0,
    "regel": 1,
+   "vormerkungen": 0
+  },
+  "ashwagandha": {
+   "manuell": 2,
+   "geaendert": 0,
+   "regel": 4,
+   "vormerkungen": 0
+  },
+  "aufwaermen": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 12,
+   "vormerkungen": 0
+  },
+  "ausdauer": {
+   "manuell": 1,
+   "geaendert": 0,
+   "regel": 16,
+   "vormerkungen": 0
+  },
+  "ausdauerdiagnostik": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 3,
+   "vormerkungen": 0
+  },
+  "b-vitamine": {
+   "manuell": 1,
+   "geaendert": 0,
+   "regel": 11,
+   "vormerkungen": 0
+  },
+  "beta-alanin": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 1,
+   "vormerkungen": 0
+  },
+  "calcium": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 4,
+   "vormerkungen": 0
+  },
+  "citrullin": {
+   "manuell": 1,
+   "geaendert": 0,
+   "regel": 1,
+   "vormerkungen": 0
+  },
+  "curcumin": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 5,
+   "vormerkungen": 0
+  },
+  "dehnen": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 4,
+   "vormerkungen": 0
+  },
+  "eisen": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 2,
+   "vormerkungen": 0
+  },
+  "energiebilanz": {
+   "manuell": 5,
+   "geaendert": 0,
+   "regel": 15,
+   "vormerkungen": 0
+  },
+  "fette": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 6,
+   "vormerkungen": 0
+  },
+  "fluessigkeit": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 7,
+   "vormerkungen": 0
+  },
+  "hiit": {
+   "manuell": 1,
+   "geaendert": 0,
+   "regel": 16,
+   "vormerkungen": 0
+  },
+  "hmb": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 2,
    "vormerkungen": 0
   },
   "hypertrophie": {
+   "manuell": 2,
+   "geaendert": 0,
+   "regel": 16,
+   "vormerkungen": 0
+  },
+  "interferenz": {
+   "manuell": 1,
+   "geaendert": 0,
+   "regel": 4,
+   "vormerkungen": 0
+  },
+  "koerpergewicht": {
    "manuell": 0,
+   "geaendert": 0,
+   "regel": 5,
+   "vormerkungen": 0
+  },
+  "koffein": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 13,
+   "vormerkungen": 0
+  },
+  "kohlenhydrate": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 6,
+   "vormerkungen": 0
+  },
+  "kollagen": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 5,
+   "vormerkungen": 0
+  },
+  "kraftausdauer": {
+   "manuell": 1,
    "geaendert": 0,
    "regel": 1,
    "vormerkungen": 0
   },
-  "kreatin": {
-   "manuell": 1,
+  "kraftdiagnostik": {
+   "manuell": 4,
    "geaendert": 0,
-   "regel": 0,
+   "regel": 8,
+   "vormerkungen": 0
+  },
+  "kreatin": {
+   "manuell": 4,
+   "geaendert": 0,
+   "regel": 9,
    "vormerkungen": 0
   },
   "magnesium": {
@@ -26,39 +176,117 @@
    "vormerkungen": 0
   },
   "maximalkraft": {
-   "manuell": 0,
+   "manuell": 1,
    "geaendert": 0,
-   "regel": 2,
+   "regel": 29,
    "vormerkungen": 0
   },
-  "omega-3": {
+  "melatonin": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 6,
+   "vormerkungen": 0
+  },
+  "multivitamin": {
    "manuell": 1,
    "geaendert": 0,
    "regel": 0,
    "vormerkungen": 0
   },
-  "protein": {
+  "natriumbicarbonat": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 0,
+   "regel": 4,
+   "vormerkungen": 0
+  },
+  "nitrat": {
+   "manuell": 3,
+   "geaendert": 0,
+   "regel": 1,
+   "vormerkungen": 0
+  },
+  "omega-3": {
+   "manuell": 0,
+   "geaendert": 0,
+   "regel": 7,
+   "vormerkungen": 0
+  },
+  "periodisierung": {
+   "manuell": 2,
+   "geaendert": 0,
+   "regel": 4,
+   "vormerkungen": 0
+  },
+  "probiotika": {
+   "manuell": 3,
+   "geaendert": 0,
+   "regel": 10,
+   "vormerkungen": 0
+  },
+  "protein": {
+   "manuell": 1,
+   "geaendert": 0,
+   "regel": 11,
    "vormerkungen": 0
   },
   "regeneration": {
+   "manuell": 4,
+   "geaendert": 1,
+   "regel": 9,
+   "vormerkungen": 0
+  },
+  "schlaf": {
+   "manuell": 1,
+   "geaendert": 0,
+   "regel": 16,
+   "vormerkungen": 0
+  },
+  "tapering": {
    "manuell": 0,
    "geaendert": 0,
    "regel": 3,
    "vormerkungen": 0
   },
-  "vitamin-d-k2": {
-   "manuell": 0,
+  "timing": {
+   "manuell": 1,
    "geaendert": 0,
-   "regel": 0,
+   "regel": 2,
+   "vormerkungen": 0
+  },
+  "vegan": {
+   "manuell": 4,
+   "geaendert": 0,
+   "regel": 7,
+   "vormerkungen": 0
+  },
+  "verletzungspraevention": {
+   "manuell": 5,
+   "geaendert": 0,
+   "regel": 10,
+   "vormerkungen": 0
+  },
+  "vitamin-c": {
+   "manuell": 1,
+   "geaendert": 0,
+   "regel": 7,
+   "vormerkungen": 0
+  },
+  "vitamin-d-k2": {
+   "manuell": 1,
+   "geaendert": 0,
+   "regel": 7,
    "vormerkungen": 0
   },
   "zink": {
+   "manuell": 1,
+   "geaendert": 0,
+   "regel": 5,
+   "vormerkungen": 0
+  },
+  "zyklus": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 0,
+   "regel": 4,
    "vormerkungen": 0
   }
  }

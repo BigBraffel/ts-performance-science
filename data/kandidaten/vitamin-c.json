@@ -1,0 +1,34 @@
+{
+ "abfrage": {
+  "von": "2026/11/17",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "42868688",
+   "t": "Contemporary nutritional strategies in severe burn care: A systematic review and meta-analysis on glutamine supplementation, vitamin C, and macronutrient ratios.",
+   "y": "2026",
+   "j": "Burns",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1016/j.burns.2026.108247"
+  }
+ ],
+ "neu_regel": {
+  "43091922": "P",
+  "43074452": "K",
+  "43072344": "P",
+  "43065069": "S",
+  "43057809": "P",
+  "43046246": "P",
+  "42302296": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "vitamin-c"
+}

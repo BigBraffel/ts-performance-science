@@ -1,0 +1,55 @@
+{
+ "abfrage": {
+  "von": "2026/11/21",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "42517285",
+   "t": "Alcohol consumption and cognitive function: A systematic review and dose-response meta-analysis of 20 cohort studies.",
+   "y": "2026",
+   "j": "Addiction",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1111/add.70558"
+  },
+  {
+   "pmid": "42246270",
+   "t": "Driver behavioral and psychological traits as risk factors for traffic accidents: a systematic review and meta-analysis.",
+   "y": "2026",
+   "j": "Int J Inj Contr Saf Promot",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1080/17457300.2026.2678330"
+  },
+  {
+   "pmid": "42246051",
+   "t": "Sexsomnia: an umbrella review of clinical, neurophysiological and diagnostic evidence.",
+   "y": "2026",
+   "j": "Front Neurol",
+   "pt": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "doi": "10.3389/fneur.2026.1795824"
+  }
+ ],
+ "neu_regel": {
+  "43123401": "S",
+  "43104461": "P",
+  "42727707": "P",
+  "40844249": "S"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "alkohol"
+}

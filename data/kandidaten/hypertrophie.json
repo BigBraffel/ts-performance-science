@@ -1,14 +1,53 @@
 {
  "abfrage": {
-  "von": "2026/11/16",
-  "bis": "2026/11/20"
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43081354",
+   "t": "Resistance Training for Hypertrophy in Trained Populations: A Narrative Review and Fatigue-Management Framework (2020-2026).",
+   "y": "2026",
+   "j": "J Funct Morphol Kinesiol",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/jfmk11040454"
+  },
+  {
+   "pmid": "42879811",
+   "t": "Where are the female participants in resistance training and muscle hypertrophy research? A review of gender/sex representation.",
+   "y": "2026",
+   "j": "Appl Physiol Nutr Metab",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Review"
+   ],
+   "doi": "10.1139/apnm-2026-0087"
+  }
+ ],
  "neu_regel": {
-  "43046145": "P"
+  "43129731": "S",
+  "43129335": "S",
+  "43120668": "E",
+  "43116611": "P",
+  "43107713": "P",
+  "43092945": "P",
+  "43092893": "E",
+  "43092857": "E",
+  "43091765": "P",
+  "43091535": "P",
+  "43091526": "P",
+  "43084587": "P",
+  "43082480": "P",
+  "43069040": "P",
+  "42782142": "P",
+  "42392615": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "hypertrophie"
 }

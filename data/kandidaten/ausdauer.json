@@ -1,14 +1,42 @@
 {
  "abfrage": {
-  "von": "2026/11/16",
-  "bis": "2026/11/20"
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43097533",
+   "t": "Long-term effects of physical exercise on cardiorespiratory fitness among adults living with human immunodeficiency virus: a systematic review and meta-analysis.",
+   "y": "2026",
+   "j": "Sao Paulo Med J",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis"
+   ],
+   "doi": "10.1590/1516-3180.2025.3436.09042026"
+  }
+ ],
  "neu_regel": {
-  "43053185": "P"
+  "43129730": "P",
+  "43113692": "S",
+  "43104944": "P",
+  "43084678": "P",
+  "43079341": "P",
+  "43075328": "P",
+  "43064828": "P",
+  "43061193": "P",
+  "43039180": "E",
+  "42969971": "S",
+  "42906790": "P",
+  "42868708": "P",
+  "42716501": "S",
+  "42518949": "P",
+  "42490930": "P",
+  "41766998": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "ausdauer"
 }

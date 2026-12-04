@@ -1,0 +1,17 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43129763": "S",
+  "43129427": "S",
+  "43105491": "P",
+  "43079113": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "dehnen"
+}

@@ -1,0 +1,17 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43116946": "P",
+  "43037151": "E",
+  "42547041": "S",
+  "42476258": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "zyklus"
+}

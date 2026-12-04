@@ -1,0 +1,18 @@
+{
+ "abfrage": {
+  "von": "2026/11/17",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43092902": "P",
+  "43082097": "S",
+  "43081369": "P",
+  "43058374": "S",
+  "42896328": "S"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "kollagen"
+}

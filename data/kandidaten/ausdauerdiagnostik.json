@@ -1,0 +1,16 @@
+{
+ "abfrage": {
+  "von": "2026/11/21",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43129357": "S",
+  "43050711": "S",
+  "42033297": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "ausdauerdiagnostik"
+}

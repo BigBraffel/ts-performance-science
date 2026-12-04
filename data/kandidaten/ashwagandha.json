@@ -1,0 +1,40 @@
+{
+ "abfrage": {
+  "von": "2026/11/17",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43056250",
+   "t": "Train hard, recover smart: the supplement framework to enhance exercise recovery in recreational and elite-level athletes.",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1080/15502783.2026.2763838"
+  },
+  {
+   "pmid": "40336483",
+   "t": "A comprehensive review on the bioactivity and pharmacological attributes of Withania somnifera.",
+   "y": "2026",
+   "j": "Nat Prod Res",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1080/14786419.2025.2499070"
+  }
+ ],
+ "neu_regel": {
+  "43097006": "S",
+  "43095730": "P",
+  "42951084": "P",
+  "40337958": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "ashwagandha"
+}

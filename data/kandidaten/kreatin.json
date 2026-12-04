@@ -1,24 +1,70 @@
 {
  "abfrage": {
-  "von": "2026/11/16",
-  "bis": "2026/11/20"
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
  },
  "neu_manuell": [
   {
-   "pmid": "43056250",
-   "t": "Train hard, recover smart: the supplement framework to enhance exercise recovery in recreational and elite-level athletes.",
+   "pmid": "43092893",
+   "t": "Creatine Supplementation Across Health and Performance Outcomes: An Umbrella Review of Systematic Reviews and Meta-Analyses.",
    "y": "2026",
-   "j": "J Int Soc Sports Nutr",
+   "j": "Nutrients",
+   "pt": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "doi": "10.3390/nu18223776"
+  },
+  {
+   "pmid": "43092857",
+   "t": "Creatine Beyond Muscle: Pleiotropic Effects with and Without Exercise-A Critical Narrative Review.",
+   "y": "2026",
+   "j": "Nutrients",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.1080/15502783.2026.2763838"
+   "doi": "10.3390/nu18223741"
+  },
+  {
+   "pmid": "43014553",
+   "t": "Theraphosid (tarantula) bite envenomation in humans: A systematic review of the reported epidemiology.",
+   "y": "2027",
+   "j": "Toxicon",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Review"
+   ],
+   "doi": "10.1016/j.toxicon.2026.109358"
+  },
+  {
+   "pmid": "42958814",
+   "t": "Effects of exogenous ketones on post-exercise recovery: A systematic review and meta-analysis.",
+   "y": "2026",
+   "j": "J Sports Sci",
+   "pt": [
+    "Systematic Review",
+    "Journal Article",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1080/02640414.2026.2750608"
   }
  ],
- "neu_regel": {},
+ "neu_regel": {
+  "43129070": "P",
+  "43106113": "S",
+  "43009076": "S",
+  "42952382": "P",
+  "42934368": "P",
+  "42896220": "S",
+  "42858810": "S",
+  "42804367": "P",
+  "42111070": "P"
+ },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "kreatin"
 }

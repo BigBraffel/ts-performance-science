@@ -1,0 +1,18 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43080615": "S",
+  "43071903": "S",
+  "42777530": "S",
+  "42551917": "S",
+  "42367017": "M"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "koerpergewicht"
+}

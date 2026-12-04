@@ -1,0 +1,85 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43108592",
+   "t": "Exercise Remodels the Muscle-Adipose Axis: Dual-Layer Synergistic Regulation by Myokines and Skeletal Muscle Derived Exosomal miRNAs.",
+   "y": "2026",
+   "j": "FASEB J",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1096/fj.202604793R"
+  },
+  {
+   "pmid": "43092995",
+   "t": "Structural and Functional Quality of Weight Loss: A Systematic Review and Meta-Analysis of Lean Mass, Strength, Physical Function, and Cardiorespiratory Fitness.",
+   "y": "2026",
+   "j": "Nutrients",
+   "pt": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "doi": "10.3390/nu18223878"
+  },
+  {
+   "pmid": "43081384",
+   "t": "Performance-Centred Weight Management: A Harm-Reduction Framework for Emerging Body Mass Interventions in Sport.",
+   "y": "2026",
+   "j": "J Funct Morphol Kinesiol",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/jfmk11040484"
+  },
+  {
+   "pmid": "43062701",
+   "t": "Nutrition, metabolism, and cardiovascular longevity-what is established, what is hypothesis?",
+   "y": "2026",
+   "j": "Herz",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1007/s00059-026-05400-x"
+  },
+  {
+   "pmid": "42982141",
+   "t": "Vitamin D insufficiency as a nutritional stress amplifier: an evidence-weighted framework for adaptive reserve under exercise and energy-deficit stress.",
+   "y": "2027",
+   "j": "J Nutr Biochem",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.jnutbio.2026.110533"
+  }
+ ],
+ "neu_regel": {
+  "43119536": "P",
+  "43109688": "P",
+  "43105617": "P",
+  "43103334": "P",
+  "43094318": "S",
+  "43080012": "P",
+  "43075328": "P",
+  "43074461": "S",
+  "43062938": "C",
+  "42976484": "P",
+  "42950885": "S",
+  "42878727": "P",
+  "42863213": "S",
+  "42833305": "P",
+  "42642023": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "energiebilanz"
+}

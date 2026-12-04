@@ -1,0 +1,50 @@
+{
+ "abfrage": {
+  "von": "2026/11/17",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43092933",
+   "t": "Mitochondrial Nutrition from Caloric Adequacy to Personalized Systems Care.",
+   "y": "2026",
+   "j": "Nutrients",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/nu18223818"
+  },
+  {
+   "pmid": "43059093",
+   "t": "Effects of dietary nitrate supplementation in team sport athletes: a systematic review and meta-analysis.",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1080/15502783.2026.2751378"
+  },
+  {
+   "pmid": "43056250",
+   "t": "Train hard, recover smart: the supplement framework to enhance exercise recovery in recreational and elite-level athletes.",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1080/15502783.2026.2763838"
+  }
+ ],
+ "neu_regel": {
+  "43115523": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "nitrat"
+}

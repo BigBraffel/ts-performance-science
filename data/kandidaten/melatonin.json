@@ -1,0 +1,19 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43096072": "P",
+  "43095132": "P",
+  "43064884": "P",
+  "42989694": "P",
+  "42978213": "P",
+  "42536921": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "melatonin"
+}

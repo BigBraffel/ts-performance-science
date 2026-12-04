@@ -1,0 +1,60 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43086933",
+   "t": "Probiotics for the prevention and treatment of oral candidiasis: a systematic review and meta-analysis.",
+   "y": "2026",
+   "j": "BMC Oral Health",
+   "pt": [
+    "Systematic Review",
+    "Journal Article",
+    "Meta-Analysis"
+   ],
+   "doi": "10.1186/s12903-026-09750-0"
+  },
+  {
+   "pmid": "42262444",
+   "t": "Probiotics and the Gut Microbiome in Combat Sports: A Narrative Review of Performance, Recovery, and Health Pathways.",
+   "y": "2026",
+   "j": "Probiotics Antimicrob Proteins",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1007/s12602-026-11087-7"
+  },
+  {
+   "pmid": "42234392",
+   "t": "Lactobacillus Vaginal Tablets in Preventing Recurrence of Bacterial Vaginosis: A Systematic Review and Meta-Analysis.",
+   "y": "2026",
+   "j": "Probiotics Antimicrob Proteins",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1007/s12602-026-11026-6"
+  }
+ ],
+ "neu_regel": {
+  "43114263": "S",
+  "43102633": "P",
+  "43094186": "P",
+  "43086490": "P",
+  "43075194": "P",
+  "43071416": "S",
+  "43069227": "P",
+  "43019878": "P",
+  "42887466": "P",
+  "42440737": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "probiotika"
+}

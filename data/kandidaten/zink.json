@@ -1,12 +1,30 @@
 {
  "abfrage": {
-  "von": "2026/11/16",
-  "bis": "2026/11/20"
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
  },
- "neu_manuell": [],
- "neu_regel": {},
+ "neu_manuell": [
+  {
+   "pmid": "43084170",
+   "t": "The Emerging Role of Zinc in Bone Health: Mechanistic Insights, Epidemiological Evidence, and Nutritional Perspectives.",
+   "y": "2026",
+   "j": "Curr Nutr Rep",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1007/s13668-026-00820-x"
+  }
+ ],
+ "neu_regel": {
+  "43123625": "S",
+  "43069832": "P",
+  "43069260": "P",
+  "42913357": "S",
+  "42905343": "P"
+ },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "zink"
 }

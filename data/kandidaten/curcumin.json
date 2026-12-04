@@ -1,0 +1,18 @@
+{
+ "abfrage": {
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43092902": "P",
+  "43090003": "P",
+  "43069227": "P",
+  "42529805": "P",
+  "41029009": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "curcumin"
+}

@@ -1,24 +1,20 @@
 {
  "abfrage": {
-  "von": "2026/11/16",
-  "bis": "2026/11/20"
+  "von": "2026/11/20",
+  "bis": "2026/12/04"
  },
- "neu_manuell": [
-  {
-   "pmid": "43056250",
-   "t": "Train hard, recover smart: the supplement framework to enhance exercise recovery in recreational and elite-level athletes.",
-   "y": "2026",
-   "j": "J Int Soc Sports Nutr",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1080/15502783.2026.2763838"
-  }
- ],
- "neu_regel": {},
+ "neu_manuell": [],
+ "neu_regel": {
+  "43129070": "P",
+  "43116960": "P",
+  "43081343": "S",
+  "42906756": "S",
+  "42822834": "S",
+  "42500386": "P",
+  "42383884": "P"
+ },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "omega-3"
 }
