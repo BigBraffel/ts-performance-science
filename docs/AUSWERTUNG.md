@@ -107,6 +107,11 @@ Jede Wirkung in `matrix` hat `pop` (Zielgruppe der Studien: `alle`, `einsteiger`
 - Bei jeder Aktualisierung: Neue Übersichtsarbeiten oder RCTs zu einer Kombination zweier Supplemente der Seite (Titel mit beiden Stoffen, z. B. „co-supplementation“, „combined“, „co-ingestion“) gegen die Paare prüfen und Befunde, Art und Evidenz anpassen. Medikamenten-Wechselwirkungen werden nicht aufgenommen.
 - Der Stack-Baukasten liest Wirkungen, Einnahme (`rx`-Einträge mit „Dosis“, „Form“, „Zeitpunkt“, „Rhythmus“, „Dauer“), Warnhinweise und `DOSIS` aus den Themen; dort ist nichts zusätzlich zu pflegen.
 
+## Expertenkonsens, Verunreinigung und Studie im Fokus
+- `data/konsens.json`: je Supplement die Einstufung im IOC-Konsensus (Maughan et al., 2018) und im AIS-ABCD-System (`ais`: A, B, C oder null) sowie `abgleich` (passt, teilweise, abweichend, keine) mit kurzer Begründung `t`. Wenn sich die Einstufung eines Supplements auf der Seite deutlich ändert oder eine neue AIS-Fassung bzw. ein neuer IOC-Konsens erscheint, `abgleich` und `t` prüfen und anpassen. Neue Supplemente hier ergänzen. `verunreinigung` ist der allgemeine Hinweis zu verunreinigten Produkten (auf allen Supplement-Seiten und unter „Risiken“).
+- `data/fokus.json`: Bei jeder Aktualisierung, bei der mindestens eine neue Metaanalyse, ein Umbrella Review oder ein großes RCT aufgenommen wurde, die wichtigste davon als „Studie im Fokus“ vorn in `items` einfügen (neueste zuerst): `datum`, `thema`, `titel` (verständliche Überschrift), `quelle` (wie im Thema), `frage`, `methode`, `ergebnis`, `staerken`, `schwaechen`, `praxis`. Nur Angaben aus dem Abstract; Schwächen ehrlich benennen (Studienqualität, Überschneidung, fehlende Effektgrößen, Finanzierung, Population).
+- Die Evidenz-Karte auf der Supplement-Übersicht wird aus der Wirkungsübersicht berechnet; dort ist nichts zusätzlich zu pflegen.
+
 ## Rückzüge und Korrekturen
 `tools/rueckzug.py` (läuft mit jeder PubMed-Abfrage) prüft alle zitierten PMIDs und schreibt Treffer nach `data/kandidaten/_rueckzuege.json`. Jeder Treffer mit „Retracted Publication“ wird so behandelt:
 - Befunde, Wirkungsübersicht und Kurzfazit: Quelle entfernen; stützt sie einen Befund allein, den Befund entfernen.

@@ -6,10 +6,10 @@ const TOUR = [
   { t: "Wie eingeordnet wird", x: "Nicht jede Studie zählt gleich viel. Ganz oben stehen Umbrella Reviews und Positionspapiere, dann Metaanalysen, systematische Reviews, Einzelstudien und zuletzt narrative Übersichten. Sagt eine Metaanalyse A und eine Einzelstudie B, gilt vermutlich A. Ältere Studien bleiben im Forschungsverlauf sichtbar." },
   { t: "Bitte beachten", x: "Die Seite ist im Aufbau, und an vielem wird noch gearbeitet. Recherche und Zusammenfassung macht eine KI: Fehler sind möglich, es gibt keinen Anspruch auf Richtigkeit oder Vollständigkeit. Dosierungen und Empfehlungen setzt du auf eigene Gefahr um; es kann unbekannte Risiken geben. Keine Haftung für Folgen. <a href=\"#hinweis\" data-tour-end>Vollständiger Haftungsausschluss</a>" },
   { sel: "#q", menu: true, t: "Suche", x: "Durchsucht alle Themen, Befunde, Empfehlungen und Quellen auf einmal – zum Beispiel nach „Koffein“ oder „Schlaf“." },
-  { sel: "#nav-tools", menu: true, t: "Werkzeuge", x: "<b>Mein Ziel</b> stellt Themen und Supplemente zu deinem Ziel zusammen. <b>Mythen-Check</b> prüft verbreitete Behauptungen. <b>Neu</b> zeigt alle Änderungen, <b>Glossar</b> erklärt Fachbegriffe. Über <b>Hilfe</b> startest du diese Einführung erneut, über <b>Teilen</b> schickst du die App an Freunde." },
-  { sel: "#nav-topics > ul:first-of-type", menu: true, t: "Themen", x: "Drei Bereiche: Training (hier zu sehen), Ernährung und Supplemente. Ein Klick auf eine Gruppe klappt sie auf. Bei den Supplementen gibt es zusätzlich eine Übersicht, einen direkten Vergleich zweier Präparate, alle Risiken auf einen Blick, einen Wechselwirkungs-Check und den Stack-Baukasten für deine eigene Kombination." },
+  { sel: "#nav-tools", menu: true, t: "Werkzeuge", x: "<b>Mein Ziel</b> stellt Themen und Supplemente zu deinem Ziel zusammen. <b>Mythen-Check</b> prüft verbreitete Behauptungen. <b>Neu</b> zeigt alle Änderungen und die <b>Studie im Fokus</b>, <b>Glossar</b> erklärt Fachbegriffe. Über <b>Hilfe</b> startest du diese Einführung erneut, über <b>Teilen</b> schickst du die App an Freunde." },
+  { sel: "#nav-topics > ul:first-of-type", menu: true, t: "Themen", x: "Drei Bereiche: Training (hier zu sehen), Ernährung und Supplemente. Ein Klick auf eine Gruppe klappt sie auf. Bei den Supplementen gibt es zusätzlich eine Übersicht mit <b>Evidenz-Karte</b> (alle Supplemente als Ballons nach Effekt und Evidenz), einen direkten Vergleich zweier Präparate, alle Risiken auf einen Blick, einen Wechselwirkungs-Check und den Stack-Baukasten für deine eigene Kombination." },
   { page: "kreatin", sel: ".takeaways > :first-child", t: "Jede Themenseite: das Kurzfazit", x: "Oben stehen die wichtigsten Aussagen, jede als eigene Karte wie diese. Das Etikett zeigt, wie gut sie belegt sind: <b>hoch</b> (mehrere übereinstimmende Metaanalysen), <b>moderat</b> oder <b>niedrig</b> (wenige oder widersprüchliche Studien). Unterstrichene Fachbegriffe erklären sich beim Antippen." },
-  { page: "kreatin", sel: ["#wirkung .mx-cols", "#wirkung .mx-grp > summary", "#wirkung .mx-grp > .mx-row:nth-of-type(2)"], t: "Wirkungsübersicht", x: "Bei Supplementen und Ernährungsthemen, nach Zielen gruppiert (hier: Kraft). Der <b>Buchstabe</b> sagt, worauf eine Aussage beruht – A mindestens zwei Metaanalysen, B eine Metaanalyse, C systematische Reviews oder Positionspapiere, D nur Einzelstudien. Die <b>Farbe</b> zeigt den Effekt: dunkelgrün stark, hellgrün klein, grau kein Effekt, sandfarben uneinheitlich, rot ein Nachteil. Über <b>Zielgruppe</b> wählst du Einsteiger, Trainierte oder Ältere; zusammengefasste Zeilen lassen sich aufklappen und zeigen die einzelnen Befunde." },
+  { page: "kreatin", sel: ["#wirkung .mx-cols", "#wirkung .mx-grp > summary", "#wirkung .mx-grp > .mx-row:nth-of-type(2)"], t: "Wirkungsübersicht", x: "Bei Supplementen und Ernährungsthemen, nach Zielen gruppiert (hier: Kraft). Der <b>Buchstabe</b> sagt, worauf eine Aussage beruht – A mindestens zwei Metaanalysen, B eine Metaanalyse, C systematische Reviews oder Positionspapiere, D nur Einzelstudien. Die <b>Farbe</b> zeigt den Effekt: dunkelgrün stark, hellgrün klein, grau kein Effekt, sandfarben uneinheitlich, rot ein Nachteil. Über <b>Zielgruppe</b> wählst du Einsteiger, Trainierte oder Ältere; zusammengefasste Zeilen lassen sich aufklappen und zeigen die einzelnen Befunde. Unter den Ableitungen steht zudem ein <b>Abgleich mit Expertenkonsens</b> (IOC, AIS)." },
   { page: "kreatin", sel: "#ableitungen .rx > :first-child", t: "Ableitungen für die Praxis", x: "Was folgt daraus für Training und Ernährung? Dosierung, Zeitpunkt, für wen es sich lohnt – jeweils mit Quelle. Darunter rechnet „Für dich berechnet“ die Dosierungen auf dein Körpergewicht um; bei Kraft- und Ausdauerdiagnostik kannst du dort deine Testergebnisse auswerten." },
   { page: "kreatin", sel: "#variablen .findings > li:first-child", t: "Im Detail", x: "Jeder Abschnitt listet die Befunde nach Aussagekraft – wie hier: Studienart, Zahl der Studien und Jahr stehen über jedem Befund, Metaanalysen zuerst. Die Abbildungen zeigen Effektgrößen; beim Darüberfahren erscheinen Details, darunter gibt es jede Grafik als Tabelle. Die <b>kritische Einordnung</b> erklärt Schwächen und Widersprüche." },
   { page: "kreatin", sel: "#timeline > li:first-child", t: "Forschungsverlauf", x: "Wie hat sich die Einschätzung über die Jahre entwickelt? Die Zeitleiste – hier ihr erster Eintrag – markiert Bestätigungen und Widersprüche; bei einigen Themen zeigt ein Diagramm, wie sich der geschätzte Effekt mit neuen Metaanalysen verändert hat." },
@@ -246,6 +246,24 @@ function renderTimeline() {
       <div class="txt"><span class="t">${e.t}</span><p>${e.p}</p>
         <div class="tags"><span class="tag ${TAGS[e.tag][1]}">${TAGS[e.tag][0]}</span><a class="tag" href="#ref-${e.s}">${T.sources[e.s].short}</a></div>
       </div></li>`).join("");
+}
+/* ----- Abgleich mit Expertenkonsens und Verunreinigung (data/konsens.json) ----- */
+let KONSENS = null;
+const ABGLEICH = { passt: ["e1", "Stimmt überein"], teilweise: ["em", "Weitgehend gleich"], abweichend: ["e3", "Weicht ab"], keine: ["e0", "Nicht bewertet"] };
+async function loadKonsensData() { if (!KONSENS) KONSENS = await (await fetch("data/konsens.json")).json(); return KONSENS; }
+const ksSrc = (keys) => `<details class="ww-src"><summary>Quellen (${keys.length})</summary><ul>${keys.map(k => `<li>${KONSENS.sources[k].apa}${KONSENS.sources[k].doi ? ` <a href="https://doi.org/${KONSENS.sources[k].doi}">https://doi.org/${KONSENS.sources[k].doi}</a>` : ""} <small>${KONSENS.sources[k].type}</small></li>`).join("")}</ul></details>`;
+function verunreinigungHTML() {
+  const v = KONSENS.verunreinigung;
+  return `<details class="card konsens"><summary><h3>${v.titel}</h3></summary>${v.t.map(x => `<p>${x}</p>`).join("")}<p class="ww-rat"><b>Praxis:</b> ${v.rat}</p>${ksSrc(v.s)}</details>`;
+}
+async function loadKonsens(id) {
+  try { await loadKonsensData(); } catch (e) { return; }
+  const el = $("konsens"), k = KONSENS.items[id]; if (!el || !k) return;
+  const [c, lab] = ABGLEICH[k.abgleich];
+  el.innerHTML = `<div class="card konsens"><div class="myth-head"><h3>Abgleich mit Expertenkonsens</h3><span class="verdict ${c}">${lab}</span></div>
+    <p class="cap">${KONSENS.hinweis}</p>
+    <ul class="ks-list"><li><b>IOC (2018):</b> ${k.ioc_text}</li><li><b>AIS:</b> ${k.ais_text}</li></ul>
+    <p>${k.t}</p>${ksSrc(["maughan2018", "ais"])}</div>${verunreinigungHTML()}`;
 }
 function loadScreening(id) {
   fetch(`data/screening/${id}.json`).then(r => r.json()).then(reg => {

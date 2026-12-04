@@ -1,6 +1,6 @@
 /* Werkzeugseiten: Übersicht, Suche, Neu, Mein Ziel, Start, Vergleich, Risiken, Wechselwirkungen, Stack, Mythen, Teilen, Melden */
 /* ----- Übersicht aller Supplemente ----- */
-let supView = "sup", supArea = "alle", supQuery = "";
+let supView = "karte", supArea = "alle", supQuery = "";
 async function renderSupOverview() {
   $("toc").innerHTML = "";
   document.title = "Supplemente – TS Performance Science";
@@ -32,6 +32,28 @@ async function renderSupOverview() {
   drawSup();
   window.scrollTo(0, 0);
 }
+/* Evidenz-Karte („Ballonrennen“): je Supplement die stärkste Nutzen-Wirkung der aktuellen Auswahl
+   (ohne Blutwerte/Nährstoffstatus und Sicherheit). Höhe = Effektgröße, Ballongröße = Evidenz (A am größten). */
+function evidenzKarte(items) {
+  const score = (i) => (4 - "ABCD".indexOf(evLetter(i, i.top.sources))) * 10 + (i.m === -1 ? 1.5 : i.m); /* erst Evidenz, dann Effektgröße */
+  const best = {}, alle = new Set(items.filter(i => !["status", "sicherheit"].includes(i.grp.kat)).map(i => i.top.id));
+  items.filter(i => i.b === "nutzen" && i.m && i.g !== "0" && !["status", "sicherheit"].includes(i.grp.kat) && evLetter(i, i.top.sources) !== "–")
+    .forEach(i => { const cur = best[i.top.id]; if (!cur || score(i) > score(cur)) best[i.top.id] = i; });
+  const SIZE = { A: 84, B: 70, C: 58, D: 48 };
+  const ball = (i) => { const L = evLetter(i, i.top.sources), c = effClass(i);
+    return `<a class="ballon" href="#${i.top.id}" data-goto="wirkung" title="${esc(`${i.top.title}: ${i.grp.ziel} – ${i.n} (${effLabel(i)}, Evidenz ${L})`)}">
+      <span class="b-kreis ${c}" style="width:${SIZE[L]}px;height:${SIZE[L]}px"><b>${L}</b></span>
+      <span class="b-name">${i.top.title.replace(/ \(.*\)$/, "")}</span><span class="b-wirk">${i.n}</span></a>`; };
+  const reihen = [[4, "Großer Nutzen"], [3, "Mittlerer Nutzen"], [2, "Kleiner Nutzen"], [1, "Sehr kleiner Nutzen"], [-1, "Nutzen, Größe nicht angegeben"]].map(([m, lab]) => {
+    const its = Object.values(best).filter(i => i.m === m).sort((a, b) => score(b) - score(a) || a.top.title.localeCompare(b.top.title, "de"));
+    return its.length ? `<div class="b-reihe"><div class="b-lab"><b>${lab}</b></div><div class="b-feld">${its.map(ball).join("")}</div></div>` : ""; }).join("");
+  const ohne = [...alle].filter(id => !best[id]).sort((a, b) => findTitle(a).localeCompare(findTitle(b), "de"));
+  return `<div class="card b-karte">
+    <p class="cap">Je Supplement die am besten belegte Wirkung mit Nutzen in der aktuellen Auswahl (bei gleicher Evidenz die größte) (Bereich, Suche, Zielgruppe), ohne reine Blutwerte. <b>Höhe</b> = Effektgröße, <b>Ballongröße und Buchstabe</b> = Evidenz (A = mehrere Metaanalysen, groß; D = Einzelstudien, klein). Antippen öffnet das Thema. Für ein Ziel oben „Leistung“ wählen oder einen Suchbegriff eingeben, z. B. „Kraft“ oder „Schlaf“.</p>
+    ${reihen || `<p class="cap">Keine Wirkung mit Nutzen in dieser Auswahl.</p>`}
+    ${ohne.length ? `<div class="b-reihe b-ohne"><div class="b-lab"><b>Kein belegter Nutzen</b></div><div class="b-feld">${ohne.map(id => `<a class="b-chip" href="#${id}">${findTitle(id).replace(/ \(.*\)$/, "")}</a>`).join("")}</div></div>` : ""}
+  </div>`;
+}
 function supItems() {
   const q = supQuery.trim().toLowerCase();
   const out = [];
@@ -48,11 +70,12 @@ function supOpt() {
     more: (it) => `<a class="more" href="#${it.top.id}" data-goto="var-${it.v}">Zu ${it.top.title} →</a>` };
 }
 function drawSup() {
-  $("sup-view-btns").innerHTML = [["sup", "Nach Supplement"], ["ziel", "Nach Ziel"]].map(([k, l]) => `<button type="button" data-f="${k}" aria-pressed="${k === supView}">${l}</button>`).join("");
+  $("sup-view-btns").innerHTML = [["karte", "Evidenz-Karte"], ["sup", "Nach Supplement"], ["ziel", "Nach Ziel"]].map(([k, l]) => `<button type="button" data-f="${k}" aria-pressed="${k === supView}">${l}</button>`).join("");
   $("sup-area-btns").innerHTML = AREAS.map(([k, l]) => `<button type="button" data-f="${k}" aria-pressed="${k === supArea}">${l}</button>`).join("");
   const items = supItems();
   if (!items.length) { $("sup-out").innerHTML = `<div class="card mx-empty">Keine passenden Wirkungen gefunden.</div>`; return; }
-  if (supView === "sup") {
+  if (supView === "karte") $("sup-out").innerHTML = evidenzKarte(items);
+  else if (supView === "sup") {
     $("sup-out").innerHTML = `<div class="sup-grid">${supList().map(id => {
       const t = cache[id]; const mine = items.filter(i => i.top.id === id); if (!mine.length) return "";
       const pos = mine.filter(i => i.b === "nutzen" && i.m !== 0).sort((a, b) => rank(a) - rank(b)).slice(0, 4);
@@ -157,10 +180,23 @@ document.addEventListener("submit", (e) => {
 /* --- Was ist neu? --- */
 const parseDE = (d) => { const m = String(d).match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/); return m ? new Date(+m[3], +m[2] - 1, +m[1]) : new Date(0); };
 let seenBefore = null;
+/* Studie im Fokus (data/fokus.json): neueste Besprechung offen, ältere eingeklappt */
+function fokusHTML(F) {
+  const one = (f, open) => `<details class="card fokus"${open ? " open" : ""}><summary><span class="label">Studie im Fokus · ${fmtDate(f.datum)} · <a href="#${f.thema}">${findTitle(f.thema)}</a></span><h3>${f.titel}</h3></summary>
+    <p class="cap">${f.quelle.short} · ${f.quelle.type} · ausgewertet: ${f.quelle.basis}</p>
+    <h4>Fragestellung</h4><p>${f.frage}</p>
+    <h4>Vorgehen</h4><ul>${f.methode.map(x => `<li>${x}</li>`).join("")}</ul>
+    <h4>Ergebnisse</h4><ul>${f.ergebnis.map(x => `<li>${x}</li>`).join("")}</ul>
+    <div class="fokus-sw"><div><h4>Stärken</h4><ul>${f.staerken.map(x => `<li>${x}</li>`).join("")}</ul></div><div><h4>Schwächen</h4><ul>${f.schwaechen.map(x => `<li>${x}</li>`).join("")}</ul></div></div>
+    <p class="ww-rat"><b>Was heißt das für die Praxis?</b> ${f.praxis}</p>
+    <details class="ww-src"><summary>Quelle</summary><ul><li>${f.quelle.apa}${f.quelle.doi ? ` <a href="https://doi.org/${f.quelle.doi}">https://doi.org/${f.quelle.doi}</a>` : ""}</li></ul></details></details>`;
+  const [neu, ...alt] = F.items;
+  return `<h2 style="margin-top:6px">Studie im Fokus</h2><p class="cap">${F.hinweis}</p>${one(neu, true)}${alt.length ? `<details class="table-view" style="margin:8px 0 18px"><summary>Frühere Besprechungen (${alt.length})</summary>${alt.map(f => one(f, false)).join("")}</details>` : ""}<h2>Alle Änderungen</h2>`;
+}
 async function renderNews() {
   page("Was ist neu?");
   $("main").innerHTML = `<section><h1>Was ist neu?</h1><p class="cap">Wird geladen …</p></section>`;
-  const tops = await loadAll();
+  const [tops, fokus] = await Promise.all([loadAll(), fetch("data/fokus.json").then(r => r.json()).catch(() => null)]);
   if (seenBefore === null) { try { seenBefore = +(localStorage.getItem("fs-neu-gesehen") || 0); localStorage.setItem("fs-neu-gesehen", String(Date.now())); } catch (e) { seenBefore = 0; } }
   const items = [];
   tops.forEach(t => (t.changelog || []).forEach(c => items.push({ t, d: parseDE(c.d), ds: c.d, text: c.t })));
@@ -171,6 +207,7 @@ async function renderNews() {
     <p class="lead">Alle Änderungen an der Website, neueste zuerst: neue Studien, geänderte Einschätzungen und neue Themen. Einträge seit deinem letzten Besuch sind markiert; Änderungen, bei denen frühere Aussagen relativiert oder widerlegt wurden, sind hervorgehoben.</p>
     <div class="filters" role="group" aria-label="Filter" id="n-f"><button type="button" data-f="alle" aria-pressed="true">Alle</button><button type="button" data-f="wichtig" aria-pressed="false">Nur geänderte Einschätzungen</button></div>
     <ul class="news" id="n-list" style="margin-top:14px"></ul></section>`;
+  if (fokus && fokus.items.length) $("n-f").insertAdjacentHTML("beforebegin", fokusHTML(fokus));
   const draw = (only) => {
     $("n-list").innerHTML = items.filter(i => !only || flag(i)).map(i => `<li><span class="d">${i.ds}</span><span class="what"><span><a href="#${i.t.id}">${i.t.title}</a>${seenBefore && i.d.getTime() + 86400000 > seenBefore ? '<span class="fresh">neu</span>' : ""}${flag(i) ? '<span class="contra">Einschätzung geändert</span>' : ""}</span><span>${i.text}</span></span></li>`).join("") || `<li><span></span><span>Keine Einträge.</span></li>`;
   };
@@ -287,7 +324,7 @@ const RISK_RX = /nicht|vorsicht|sicherheit|rechtlich|magen|neigung|kribbeln|warn
 async function renderSicherheit() {
   page("Risiken und Gegenanzeigen");
   $("main").innerHTML = `<section><h1>Risiken und Gegenanzeigen</h1><p class="cap">Wird geladen …</p></section>`;
-  await loadAll();
+  await Promise.all([loadAll(), loadKonsensData().catch(() => null)]);
   const ids = supList().filter(id => cache[id] && cache[id].matrix);
   const cards = ids.map(id => {
     const t = cache[id];
@@ -305,6 +342,7 @@ async function renderSicherheit() {
     ${zgButtons("sich-zg")}
     ${disclaimerHTML(true)}
     <div class="card" role="note"><h3>Allgemein gilt</h3><p>Bei Erkrankungen, Medikamenteneinnahme, Schwangerschaft oder Stillzeit vor der Einnahme ärztlich abklären.</p></div>
+    ${KONSENS ? verunreinigungHTML() : ""}
     <div class="sup-grid" style="margin-top:14px">${cards}</div>
   </section>`;
   window.scrollTo(0, 0);

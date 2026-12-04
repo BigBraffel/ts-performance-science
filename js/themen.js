@@ -121,6 +121,7 @@ function renderTopic(t) {
     <p class="lead">${t.rxlead}</p>
     <div class="rx">${t.rx.map(c => `<div class="card"><span class="label">${c.label}</span><span class="value">${c.value}</span><p>${c.text}</p><span class="cite">[${c.cite}]</span></div>`).join("")}</div>
     ${t.note ? `<p class="note">${t.note}</p>` : ""}
+    ${SUPPS.includes(t.id) ? `<div id="konsens"></div>` : ""}
   </section>
   ${selbstHTML(t)}
   <section id="variablen">
@@ -192,6 +193,7 @@ function renderTopic(t) {
   t.vars.forEach(v => (v.figs || []).forEach(f => CHARTS[f.type](f.id, f.data, f.opts || {})));
   (t.trend || []).forEach(f => CHARTS.trend(f.id, f.data.map(d => ({ ...d, sub: t.sources[d.s].short })), f.opts));
   loadScreening(t.id);
+  if (SUPPS.includes(t.id)) loadKonsens(t.id);
 }
 
 /* ----- Wirkungsübersicht ----- */

@@ -1,0 +1,260 @@
+{
+ "stand": "2026-12-04",
+ "hinweis": "Abgleich der Einstufung auf dieser Seite mit dem IOC-Konsensus (2018) und dem ABCD-System des Australian Institute of Sport (Version 5). Beide bewerten vor allem den Nutzen für die sportliche Leistung.",
+ "sources": {
+  "maughan2018": {
+   "short": "Maughan et al., 2018",
+   "year": 2018,
+   "type": "Konsenspapier (IOC)",
+   "basis": "Abstract",
+   "pmid": "29540367",
+   "apa": "Maughan, R. J., Burke, L. M., Dvorak, J., Larson-Meyer, D. E., Peeling, P., Phillips, S. M., Rawson, E. S., Walsh, N. P., Garthe, I., Geyer, H., Meeusen, R., van Loon, L. J. C., Shirreffs, S. M., Spriet, L. L., Stuart, M., Vernec, A., Currell, K., Ali, V. M., Budgett, R. G., … Engebretsen, L. (2018). IOC consensus statement: Dietary supplements and the high-performance athlete. <em>British Journal of Sports Medicine, 52</em>(7), 439–455.",
+   "doi": "10.1136/bjsports-2018-099027"
+  },
+  "ais": {
+   "short": "Australian Institute of Sport, o. D.",
+   "year": null,
+   "type": "Expertenklassifikation (AIS)",
+   "basis": "Volltext",
+   "apa": "Australian Institute of Sport. (o. D.). <i>AIS Sports Supplement Framework: ABCD classification system</i> (Version 5) [Infografik]. https://www.ais.gov.au/__data/assets/pdf_file/0006/1082517/AIS-Supplement-Framework-ABCD-System_v5.pdf"
+  },
+  "geyer2004": {
+   "short": "Geyer et al., 2004",
+   "year": 2004,
+   "type": "Laboranalyse",
+   "basis": "Abstract",
+   "pmid": "14986195",
+   "apa": "Geyer, H., Parr, M. K., Mareck, U., Reinhart, U., Schrader, Y. &amp; Schänzer, W. (2004). Analysis of non-hormonal nutritional supplements for anabolic-androgenic steroids – Results of an international study. <em>International Journal of Sports Medicine, 25</em>(2), 124–129.",
+   "doi": "10.1055/s-2004-819955"
+  },
+  "duiven2021": {
+   "short": "Duiven et al., 2021",
+   "year": 2021,
+   "type": "Laboranalyse",
+   "basis": "Abstract",
+   "pmid": "34211326",
+   "apa": "Duiven, E., van Loon, L. J. C., Spruijt, L., Koert, W. &amp; de Hon, O. M. (2021). Undeclared doping substances are highly prevalent in commercial sports nutrition supplements. <em>International Journal of Sport Nutrition and Exercise Metabolism, 20</em>(2), 328–338.",
+   "doi": "10.52082/jssm.2021.328"
+  },
+  "jagim2023": {
+   "short": "Jagim et al., 2023",
+   "year": 2023,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "37841887",
+   "apa": "Jagim, A. R., Harty, P. S., Erickson, J. L., Tinsley, G. M., Garner, D. &amp; Galpin, A. J. (2023). Prevalence of adulteration in dietary supplements and recommendations for safe supplement practices in sport. <em>Journal of the International Society of Sports Nutrition, 5</em>, Artikel 1239121.",
+   "doi": "10.3389/fspor.2023.1239121"
+  },
+  "alsaad2026": {
+   "short": "Al-Saad et al., 2026",
+   "year": 2026,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "41908212",
+   "apa": "Al-Saad, N., Aljaal, S., Alessa, J. &amp; Santhosh, M. E. (2026). Systematic review of undeclared prohibited substances and pharmacological adulterants in dietary supplements: Prevalence, detection, and risks in sport. <em>Frontiers in Sports and Active Living, 8</em>, Artikel 1740663.",
+   "doi": "10.3389/fspor.2026.1740663"
+  }
+ },
+ "items": {
+  "kreatin": {
+   "ais": "A",
+   "ioc": true,
+   "abgleich": "passt",
+   "t": "Deckt sich: Auch hier ist Kreatin eines der am besten belegten Supplemente, vor allem für Kraft.",
+   "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
+   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "koffein": {
+   "ais": "A",
+   "ioc": true,
+   "abgleich": "passt",
+   "t": "Deckt sich: Leistungssteigerung mit guter Evidenz, vor allem in Ausdauer und Kraftausdauer.",
+   "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
+   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "beta-alanin": {
+   "ais": "A",
+   "ioc": true,
+   "abgleich": "passt",
+   "t": "Deckt sich: belegter Nutzen bei Belastungen von etwa 30 Sekunden bis 10 Minuten (im IOC-Konsensus als Puffersubstanz genannt).",
+   "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
+   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "natriumbicarbonat": {
+   "ais": "A",
+   "ioc": true,
+   "abgleich": "passt",
+   "t": "Deckt sich: belegter Nutzen bei hochintensiven Belastungen (im IOC-Konsensus als Puffersubstanz genannt). Hier zusätzlich: häufige Magen-Darm-Beschwerden.",
+   "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
+   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "nitrat": {
+   "ais": "A",
+   "ioc": true,
+   "abgleich": "teilweise",
+   "t": "Weitgehend deckungsgleich. Hier etwas vorsichtiger: Die Zeit bis zur Erschöpfung verlängert sich, die Zeitfahrleistung aber nicht nachweisbar, und bei gut trainierten Athleten zeigt sich kein signifikanter Effekt.",
+   "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
+   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "protein": {
+   "ais": "A",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Proteinpräparate führt das AIS als Sportnahrung in Gruppe A, also als bequeme Proteinquelle. Das deckt sich mit dem kleinen bis mittleren Nutzen für den Muskelaufbau hier.",
+   "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "vitamin-d-k2": {
+   "ais": "A",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Das AIS führt Vitamin D als medizinisches Supplement zur Behandlung oder Vorbeugung eines Mangels. Das deckt sich: Bei Sportlern allgemein zeigt sich hier kein Leistungsnutzen; sinnvoll ist Vitamin D vor allem zum Ausgleich eines Mangels.",
+   "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "eisen": {
+   "ais": "A",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Das AIS führt Eisen als medizinisches Supplement bei festgestelltem Mangel. Das deckt sich: Hier nützt Eisen der Ausdauer nur bei niedrigem Eisenstatus.",
+   "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "calcium": {
+   "ais": "A",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Das AIS führt Calcium als medizinisches Supplement, wenn die Zufuhr über die Ernährung nicht reicht. Hier: kleiner Nutzen für die Knochendichte, keine Leistungswirkung untersucht.",
+   "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "zink": {
+   "ais": "A",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Das AIS führt Zink als medizinisches Supplement (Mangel, Erkältung). Das deckt sich mit der verkürzten Erkältungsdauer hier; eine Leistungswirkung ist nicht belegt.",
+   "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "b-vitamine": {
+   "ais": "A",
+   "ioc": false,
+   "abgleich": "teilweise",
+   "t": "Das AIS führt nur Folat als medizinisches Supplement bei Mangel. Hier geht es vor allem um Vitamin B12 bei veganer Ernährung; eine Leistungswirkung ist in beiden Fällen nicht belegt.",
+   "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "vitamin-c": {
+   "ais": "B",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Gruppe B beim AIS deckt sich mit der Einordnung hier: einzelne Gesundheitseffekte, kein Leistungsnutzen.",
+   "ais_text": "Gruppe B: erste Hinweise, weitere Forschung nötig",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "omega-3": {
+   "ais": "B",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Gruppe B beim AIS deckt sich: Hinweise auf weniger Muskelkater und bessere Erholung, kein gesicherter Leistungsnutzen.",
+   "ais_text": "Gruppe B: erste Hinweise, weitere Forschung nötig",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "kollagen": {
+   "ais": "B",
+   "ioc": false,
+   "abgleich": "teilweise",
+   "t": "Das AIS ist zurückhaltender (Gruppe B). Hier zeigen Metaanalysen weniger Gelenkschmerz und etwas mehr fettfreie Masse; für die Muskelproteinsynthese ist Kollagen hochwertigem Protein aber nicht überlegen.",
+   "ais_text": "Gruppe B: erste Hinweise, weitere Forschung nötig",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "magnesium": {
+   "ais": "C",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Gruppe C beim AIS deckt sich: kein Leistungsnutzen ohne Mangel. Die Gesundheitseffekte hier (Blutdruck, Schlaf) bewertet das AIS nicht.",
+   "ais_text": "Gruppe C: kein Nutzen belegt oder nicht ausreichend untersucht",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "hmb": {
+   "ais": "C",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Gruppe C beim AIS deckt sich: Bei Trainierten und Sportlern zeigt sich auch hier kein Nutzen; kleine Effekte gibt es nur bei Untrainierten.",
+   "ais_text": "Gruppe C: kein Nutzen belegt oder nicht ausreichend untersucht",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "aminosaeuren": {
+   "ais": "C",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Gruppe C (BCAA und Leucin) beim AIS deckt sich: kein Leistungsnutzen; hier nur weniger Muskelkater.",
+   "ais_text": "Gruppe C: kein Nutzen belegt oder nicht ausreichend untersucht",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "citrullin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "abweichend",
+   "t": "Weder AIS noch IOC führen Citrullin als belegtes Leistungs-Supplement. Die Metaanalysen hier zeigen einen kleinen Nutzen bei hochintensiver Kraftleistung, aber keinen bei Ausdauer und Maximalkraft. Die Einstufung daher vorsichtig lesen.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "ashwagandha": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "abweichend",
+   "t": "Weder AIS noch IOC führen Ashwagandha als belegtes Leistungs-Supplement. Die Krafteffekte hier stammen aus Metaanalysen weniger, kleiner Studien und halten einer strengeren Korrektur nicht stand; die Einstufung daher vorsichtig lesen. Pflanzliche Präparate sind zudem häufiger verunreinigt (siehe unten).",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "melatonin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Melatonin wird von AIS und IOC nicht als Supplement bewertet. Hier geht es um Schlaf und Jetlag, nicht um Leistung.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "multivitamin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "In der aktuellen AIS-Fassung nicht eindeutig zugeordnet. Hier: kein Leistungsnutzen.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "probiotika": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "In der aktuellen AIS-Fassung nicht eindeutig zugeordnet, im IOC-Konsensus nicht als Leistungs-Supplement genannt. Die kleinen Ausdauereffekte hier daher vorsichtig lesen.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  },
+  "curcumin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "In der aktuellen AIS-Fassung nicht eindeutig zugeordnet. Hier: entzündungshemmende Effekte, aber kein belegter Leistungsnutzen.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+  }
+ },
+ "verunreinigung": {
+  "titel": "Verunreinigung und Doping-Risiko",
+  "t": [
+   "Nicht jedes Präparat enthält nur, was auf dem Etikett steht. In einer internationalen Analyse enthielten 94 von 634 Supplementen (14,8 %) nicht deklarierte anabole Steroide (Geyer et al., 2004).",
+   "Ein systematischer Review fand in Analysestudien bei etwa 9 bis 15 % der Produkte verbotene Substanzen oder nicht zugelassene Wirkstoffe, vor allem Stimulanzien und anabole Stoffe; am häufigsten in Pre-Workout-, Abnehm- und Muskelaufbaupräparaten (Al-Saad et al., 2026). Bei gezielt ausgewählten Risikoprodukten waren es 25 von 66 (38 %) (Duiven et al., 2021).",
+   "Verunreinigungen können zu einem positiven Dopingtest führen; der IOC-Konsensus nennt das als bekanntes Risiko (Maughan et al., 2018)."
+  ],
+  "rat": "Nur nehmen, was nötig ist, die empfohlene Dosis einhalten, Inhaltsstoffe mit der Dopingliste abgleichen und Produkte mit unabhängiger Prüfung bevorzugen (Jagim et al., 2023). In Deutschland listet z. B. die Kölner Liste® auf Dopingsubstanzen getestete Produkte; einen vollständigen Schutz gibt es nicht.",
+  "s": [
+   "geyer2004",
+   "alsaad2026",
+   "duiven2021",
+   "maughan2018",
+   "jagim2023"
+  ]
+ }
+}

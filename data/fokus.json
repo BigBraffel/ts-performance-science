@@ -1,0 +1,41 @@
+{
+ "hinweis": "Bei jeder Aktualisierung wird eine wichtige neue Arbeit ausführlicher besprochen: Was wurde untersucht, wie belastbar ist es, was folgt daraus? Grundlage ist der Abstract, sofern nicht anders angegeben.",
+ "items": [
+  {
+   "datum": "2026-12-04",
+   "thema": "kreatin",
+   "titel": "Kreatin: Was 45 Übersichtsarbeiten zusammen aussagen – und warum das weniger ist, als es klingt",
+   "quelle": {
+    "short": "Almeida et al., 2026",
+    "year": 2026,
+    "type": "Umbrella Review",
+    "basis": "Abstract",
+    "pmid": "43092893",
+    "apa": "Almeida, N. R., Santos, M. A. F., Fernandes, J. R., Brito, M. A., Costa, K. F., Soto, D. A. S., Pérez, D. V., Aedo-Muñoz, E., Aidar, F. J., Barreto, L. B. M., Nóbrega, O. T. &amp; Brito, C. J. (2026). Creatine supplementation across health and performance outcomes: An umbrella review of systematic reviews and meta-analyses. <em>Nutrients, 18</em>(22), Artikel 3776.",
+    "doi": "10.3390/nu18223776"
+   },
+   "frage": "Welche Wirkungen von Kreatin auf Gesundheit und Leistung sind über alle bisherigen systematischen Reviews und Metaanalysen hinweg belegt, und wie gut sind diese Übersichtsarbeiten gemacht?",
+   "methode": [
+    "Umbrella Review: fasst systematische Reviews mit Metaanalyse der letzten 20 Jahre zusammen (PubMed, Scopus, Web of Science), vorab registriert (PROSPERO) und nach PRIOR-Leitlinie berichtet.",
+    "Qualität der Reviews mit AMSTAR-2 bewertet; Überschneidung der Einzelstudien mit der „Corrected Covered Area“ (CCA) gemessen.",
+    "45 Reviews in sieben Themenbereichen; überwiegend gesunde, aktive oder sportliche Personen, etwa ein Fünftel mit Patientengruppen (z. B. COPD, Herzinsuffizienz, Nierenerkrankung, Depression)."
+   ],
+   "ergebnis": [
+    "Günstige Effekte auf ausgewählte Maße von Kraft, Schnellkraft, Magermasse und körperlicher Funktion – am beständigsten in Kombination mit Krafttraining.",
+    "Hinweise auf bessere Leistungen in einzelnen Maßen von Gedächtnis, Aufmerksamkeit und Verarbeitungsgeschwindigkeit.",
+    "Ausdauer, Erholung, Entzündung und psychische Gesundheit: uneinheitlich oder nur für einzelne Endpunkte.",
+    "Nieren: Kreatinin im Blut stieg, die genau gemessene Filtrationsrate und Marker für Nierenschäden änderten sich nicht; zur Langzeitsicherheit gibt es wenig Daten."
+   ],
+   "staerken": [
+    "Registriert und nach anerkannter Leitlinie berichtet.",
+    "Bewertet nicht nur Ergebnisse, sondern auch die Qualität der Reviews und wie oft dieselben Studien mehrfach gezählt werden."
+   ],
+   "schwaechen": [
+    "Keiner der 45 Reviews erreichte hohe AMSTAR-2-Qualität, fast die Hälfte wurde als „kritisch niedrig“ eingestuft.",
+    "395 Einzelstudien wurden 1001-mal in Reviews verwendet: Wenn viele Reviews übereinstimmen, heißt das nicht, dass der Befund unabhängig mehrfach bestätigt wurde.",
+    "Der Abstract nennt keine Effektgrößen; wie groß die Wirkungen sind, muss man den einzelnen Metaanalysen entnehmen (siehe Thema Kreatin)."
+   ],
+   "praxis": "Kreatin bleibt das am besten belegte Supplement für Kraft und Muskelmasse, vor allem zusammen mit Krafttraining. Die Belege sind aber weniger unabhängig, als die große Zahl an Metaanalysen vermuten lässt. Für Ausdauer, Erholung und Psyche sollte man keinen verlässlichen Nutzen erwarten. Für die Nieren gibt es bei Gesunden kurzfristig keine Warnzeichen; ein erhöhter Kreatininwert im Blutbild ist unter Kreatin zu erwarten und allein kein Hinweis auf einen Nierenschaden."
+  }
+ ]
+}

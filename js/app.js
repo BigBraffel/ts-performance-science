@@ -5,7 +5,7 @@ window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); inst
 const appText = () => { const o = offlineInfo(); return o ? `Offline gespeichert am ${new Date(o.datum).toLocaleDateString("de-DE")} (${o.ok} Dateien); wird bei jedem Besuch mit Internet aktualisiert.` : "Speichert alle Themen auf dem Gerät, damit die Seite auch ohne Internet funktioniert."; };
 function offlineInfo() { try { return JSON.parse(localStorage.getItem("fs-offline") || "null"); } catch (e) { return null; } }
 function speichernAlles() {
-  const urls = ["./", "index.html", "css/style.css", "js/grundlagen.js", "js/themen.js", "js/seiten.js", "js/werkzeuge.js", "js/diagramme.js", "js/app.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "logo-ts.png", "data/mythen.json", "data/wechselwirkungen.json", ...AVAILABLE.flatMap(id => [`data/topics/${id}.json`, `data/screening/${id}.json`])];
+  const urls = ["./", "index.html", "css/style.css", "js/grundlagen.js", "js/themen.js", "js/seiten.js", "js/werkzeuge.js", "js/diagramme.js", "js/app.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "logo-ts.png", "data/mythen.json", "data/wechselwirkungen.json", "data/konsens.json", "data/fokus.json", ...AVAILABLE.flatMap(id => [`data/topics/${id}.json`, `data/screening/${id}.json`])];
   navigator.serviceWorker.ready.then(reg => reg.active.postMessage({ type: "alles-speichern", urls }));
 }
 async function appButton() {

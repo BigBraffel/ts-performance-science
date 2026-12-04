@@ -83,6 +83,22 @@ for i in ww['items']:
             if not any(ww['sources'][k]['short'].replace('&', '&amp;') == sh or ww['sources'][k]['short'] == sh for k in i['s']): fehler.append(f'{nm}: Zitat "({sh})" ohne passende Quelle')
 
 # Die Seite besteht aus index.html (Gerüst), css/style.css und js/*.js (in der Reihenfolge der <script>-Tags).
+ks = json.load(open(os.path.join(ROOT, 'data', 'konsens.json')))
+for t, k in ks['items'].items():
+    if not os.path.exists(os.path.join(ROOT, 'data', 'topics', t + '.json')): fehler.append(f'konsens.json: unbekanntes Thema "{t}"')
+    if k.get('abgleich') not in ('passt', 'teilweise', 'abweichend', 'keine'): fehler.append(f'konsens.json: {t}: unbekannter Abgleich "{k.get("abgleich")}"')
+for k in ks['verunreinigung']['s']:
+    if k not in ks['sources']: fehler.append(f'konsens.json: Verunreinigung zitiert fehlende Quelle "{k}"')
+for x in ks['verunreinigung']['t'] + [ks['verunreinigung']['rat']]:
+    for sh in re.findall(r'\(([^()]*?, \d{4})\)', x):
+        if not any(ks['sources'][k]['short'].replace('&', '&amp;') == sh or ks['sources'][k]['short'] == sh for k in ks['verunreinigung']['s']): fehler.append(f'konsens.json: Zitat "({sh})" ohne passende Quelle')
+fk = json.load(open(os.path.join(ROOT, 'data', 'fokus.json')))
+for f in fk['items']:
+    if not os.path.exists(os.path.join(ROOT, 'data', 'topics', f['thema'] + '.json')): fehler.append(f'fokus.json: unbekanntes Thema "{f["thema"]}"')
+    for feld in ('titel', 'quelle', 'frage', 'methode', 'ergebnis', 'staerken', 'schwaechen', 'praxis'):
+        if not f.get(feld): fehler.append(f'fokus.json: {f.get("datum")}: Feld "{feld}" fehlt')
+if [f['datum'] for f in fk['items']] != sorted((f['datum'] for f in fk['items']), reverse=True): fehler.append('fokus.json: Einträge nicht nach Datum absteigend sortiert')
+
 html = open(os.path.join(ROOT, 'index.html')).read()
 JS = re.findall(r'<script src="(js/[\w-]+\.js)"></script>', html)
 for f in sorted(os.listdir(os.path.join(ROOT, 'js'))):
