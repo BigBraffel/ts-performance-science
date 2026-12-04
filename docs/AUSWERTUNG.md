@@ -9,7 +9,7 @@ Diese Regeln gelten für jeden Aktualisierungslauf, ob automatisch oder von Hand
 - `rx` (Ableitungen): label, value, text, cite. `cite` ist ein reiner Anzeigetext.
 - `takeaways`: t, ev (hoch/moderat/niedrig), p, s. `s` ist eine Liste von Quellenschlüsseln.
 - `vars`: id, name, q, ev, key[], critic, figs[], s[].
-- `figs`: id, title, cap, type (forest, bars, lineci, dots, tiers), data, opts. Bei Verhältnismaßen (RR, OR) gilt `opts.ref = 1`. Die genauen Formate stehen im Kommentar „Diagrammtypen“ in `index.html`.
+- `figs`: id, title, cap, type (forest, bars, lineci, dots, tiers), data, opts. Bei Verhältnismaßen (RR, OR) gilt `opts.ref = 1`. Die genauen Formate stehen im Kommentar „Diagrammtypen“ in `js/diagramme.js`.
 - `sources`: Schlüssel → short, year, type, basis („Abstract“/„Volltext“), pmid, doi, apa, optional flag.
 - `timeline`: y, t, p, tag (neu/conf/rel/contra), s.
 - `changelog`: d (TT.MM.JJJJ), t. Der neueste Eintrag steht zuerst.
@@ -17,7 +17,7 @@ Diese Regeln gelten für jeden Aktualisierungslauf, ob automatisch oder von Hand
 - `def` (optional, Trainingsthemen): Definition am Seitenanfang, {t, s}; nur mit wissenschaftlicher Quelle.
 - Die Reihenfolge der Befunde in `key` ist egal: Die Seite ordnet sie automatisch nach Aussagekraft der zitierten Quelle (Positionspapier/Umbrella > Metaanalyse > systematischer Review > Einzelstudie > narrativer Review), innerhalb einer Stufe nach Studienzahl („N Studien“ im Text) und Jahr. Jeder Befund muss deshalb seine Quelle im Text nennen (Nachname et al., Jahr).
 
-`index.html` wird nur geändert, wenn ein neues Thema hinzukommt (NAV und AVAILABLE; ein neues Supplement zusätzlich in SUPPS).
+`js/grundlagen.js` wird nur geändert, wenn ein neues Thema hinzukommt (NAV und AVAILABLE; ein neues Supplement zusätzlich in SUPPS).
 
 ## Wirkungsübersicht (nur Supplemente, Feld `matrix`)
 
@@ -61,10 +61,10 @@ Bei Rohwerten (kg, mmHg, Tage) wird die Größe nach praktischer Bedeutung einge
 
 - **Suche, „Was ist neu?“ und Glossar** lesen die Themen-JSON direkt. „Was ist neu?“ zeigt die `changelog`-Einträge aller Themen. Ein Eintrag gilt als „Einschätzung geändert“, wenn er Wörter wie „widerlegt“, „relativiert“, „abgestuft“, „korrigiert“ oder „zurückgezogen“ enthält. Solche Änderungen deshalb im Changelog ausdrücklich so benennen.
 - **Hinweis auf veraltete Studienlage:** Ist die neueste Quelle einer Wirkung oder eines Abschnitts älter als 8 Jahre, erscheint „Stand der Forschung: Jahr“. Neue Metaanalysen zu solchen Punkten haben Vorrang.
-- **Für dich berechnet:** Die Werte stehen in `index.html` (`DOSIS`) und müssen zu den `rx` der Themen passen. Ändert sich eine Dosisempfehlung, `DOSIS` mit anpassen.
+- **Für dich berechnet:** Die Werte stehen in `js/werkzeuge.js` (`DOSIS`) und müssen zu den `rx` der Themen passen. Ändert sich eine Dosisempfehlung, `DOSIS` mit anpassen.
 
 ## Navigation (neue Themen einordnen)
-Die Seitenleiste hat drei Bereiche mit aufklappbaren Gruppen (`NAV` in `index.html`):
+Die Seitenleiste hat drei Bereiche mit aufklappbaren Gruppen (`NAV` in `js/grundlagen.js`):
 - **Training:** Krafttraining · Ausdauertraining · Trainingsplanung · Regeneration und Prävention
 - **Ernährung:** Makronährstoffe · Ernährungspraxis
 - **Supplemente:** Übersicht · Vergleich · Risiken · Leistung · Vitamine und Mineralstoffe · Weitere (innerhalb der Gruppen automatisch alphabetisch)
@@ -74,10 +74,10 @@ Zusätzlich: Startseite (`#start`) und „Mein Ziel“ (`#ziel`). Neue Themen in
 Ein neues Thema kommt in die passende bestehende Gruppe; eine neue Gruppe nur, wenn mindestens drei Themen hineinpassen. Supplemente zusätzlich in `SUPPS` eintragen. Der Titel in `NAV` soll dem Feld `title` der Themendatei entsprechen (bestimmt die Sortierung der Supplement-Übersicht). Der Haftungsausschluss (`DISCLAIMER`) steht auf der Supplement-Übersicht, in jedem Abschnitt „Für dich berechnet“ und unter `#hinweis`.
 
 ## Einführung (Tour)
-`TOUR` in `index.html`: Schritte mit optionaler Seite (`page`), hervorzuhebendem Element (`sel`) und Text. Startet beim ersten Besuch, sonst über „? Hilfe“. Bei neuen Hauptfunktionen einen Schritt ergänzen bzw. Texte anpassen; ändert sich die Tour stark, `TOUR_KEY` hochzählen, damit alle sie neu sehen.
+`TOUR` in `js/werkzeuge.js`: Schritte mit optionaler Seite (`page`), hervorzuhebendem Element (`sel`) und Text. Startet beim ersten Besuch, sonst über „? Hilfe“. Bei neuen Hauptfunktionen einen Schritt ergänzen bzw. Texte anpassen; ändert sich die Tour stark, `TOUR_KEY` hochzählen, damit alle sie neu sehen.
 
 ## Für dich berechnet und App
-- „Für dich berechnet“ (`DOSIS` in `index.html`): Dosierungen nach Körpergewicht direkt im Thema, unter den Ableitungen. Nur Werte, die in den Ableitungen des Themas mit Quelle stehen; widersprüchliche oder nicht gewichtsbezogene Angaben nicht umrechnen. Testauswertungen (`TESTS`) stehen in Kraft- bzw. Ausdauerdiagnostik; Formeln nur, wenn sie wörtlich im Abstract stehen.
+- „Für dich berechnet“ (`DOSIS` in `js/werkzeuge.js`): Dosierungen nach Körpergewicht direkt im Thema, unter den Ableitungen. Nur Werte, die in den Ableitungen des Themas mit Quelle stehen; widersprüchliche oder nicht gewichtsbezogene Angaben nicht umrechnen. Testauswertungen (`TESTS`) stehen in Kraft- bzw. Ausdauerdiagnostik; Formeln nur, wenn sie wörtlich im Abstract stehen.
 - App/Offline (nur GitHub Pages): `sw.js` speichert auf Knopfdruck alle Themen und Register und erneuert sie bei jedem Online-Besuch. Bei Änderungen an `sw.js` die Konstante `CACHE` hochzählen.
 
 ## Profil „diagnostik“ im Register
@@ -115,7 +115,9 @@ Jede Wirkung in `matrix` hat `pop` (Zielgruppe der Studien: `alle`, `einsteiger`
 - Changelog-Eintrag. Bei Korrekturen (Erratum) und „Expression of Concern“ das Abstract erneut prüfen und im Bericht nennen.
 
 ## Code sauber halten
-`tools/pruefen.py` meldet ungenutzte Funktionen, Konstanten und CSS-Klassen in `index.html`. Ungenutzten Code löschen, nicht auskommentieren; doppelte Regeln zusammenführen. Bei neuen Funktionen bestehende Hilfsfunktionen wiederverwenden.
+Aufbau: `index.html` ist nur das Gerüst; Gestaltung in `css/style.css`, Programmcode in `js/` (`grundlagen` → `themen` → `seiten` → `werkzeuge` → `diagramme` → `app`, in dieser Reihenfolge geladen; `app.js` startet die Seite und bleibt die letzte). Neue Dateien in `index.html`, `sw.js` und der Liste in `js/app.js` (`speichernAlles`) eintragen und `CACHE` in `sw.js` hochzählen.
+Graphify: Das Repository ist bei Graphify indexiert (Codegraph aus Funktionen, Aufrufen und Abhängigkeiten). Vor dem Löschen oder Umbauen einer Funktion mit `graphify_callers` bzw. `graphify_impact` prüfen, wer sie nutzt; der Graph beschreibt den Stand des angegebenen Commits, bei neueren Änderungen die Datei selbst lesen. Ist Graphify nicht verfügbar, genügt `tools/pruefen.py` plus Textsuche.
+`tools/pruefen.py` meldet ungenutzte Funktionen, Konstanten (in `js/*.js`) und CSS-Klassen (in `css/style.css`) mit Dateiname. Ungenutzten Code löschen, nicht auskommentieren; doppelte Regeln zusammenführen. Bei neuen Funktionen bestehende Hilfsfunktionen wiederverwenden.
 
 ## Ablauf je Thema
 

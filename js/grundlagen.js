@@ -1,0 +1,95 @@
+/* Konfiguration (Navigation, Themenliste), Hilfsfunktionen und globaler Zustand */
+/* ===== Themenverzeichnis: neue Themen hier eintragen (Datei data/topics/<id>.json, Register data/screening/<id>.json) ===== */
+const NAV = [
+  { group: "Training", items: [
+    { title: "Krafttraining", children: [
+      { id: "maximalkraft", title: "Maximalkraft" },
+      { id: "hypertrophie", title: "Hypertrophie (Muskelaufbau)" },
+      { id: "kraftausdauer", title: "Kraftausdauer" },
+      { id: "koerpergewicht", title: "Körpergewichtstraining (Calisthenics)" },
+      { id: "kraftdiagnostik", title: "Kraftdiagnostik und Tests" } ] },
+    { title: "Ausdauertraining", children: [
+      { id: "ausdauer", title: "Überblick und Zonenmodell" },
+      { id: "zone-1", title: "Zone 1 · Regeneration", topic: "ausdauer", var: "zone1" },
+      { id: "zone-2", title: "Zone 2 · Grundlage", topic: "ausdauer", var: "zone2" },
+      { id: "zone-3", title: "Zone 3 · Tempo", topic: "ausdauer", var: "zone3" },
+      { id: "zone-4", title: "Zone 4 · Schwelle", topic: "ausdauer", var: "zone4" },
+      { id: "zone-5", title: "Zone 5 · VO₂max", topic: "ausdauer", var: "zone5" },
+      { id: "hiit", title: "HIIT und Sprintintervalle" },
+      { id: "ausdauerdiagnostik", title: "Ausdauerdiagnostik und Tests" } ] },
+    { title: "Trainingsplanung", sort: true, children: [
+      { id: "aufwaermen", title: "Aufwärmen" },
+      { id: "interferenz", title: "Kraft und Ausdauer kombiniert" },
+      { id: "periodisierung", title: "Periodisierung" },
+      { id: "alter", title: "Training im Alter" },
+      { id: "tapering", title: "Tapering vor Wettkämpfen" },
+      { id: "zyklus", title: "Training und Menstruationszyklus" } ] },
+    { title: "Regeneration und Prävention", children: [
+      { id: "regeneration", title: "Regeneration nach Krafttraining" },
+      { id: "schlaf", title: "Schlaf" },
+      { id: "dehnen", title: "Dehnen und Beweglichkeit" },
+      { id: "verletzungspraevention", title: "Verletzungsprävention" } ] } ] },
+  { group: "Ernährung", items: [
+    { title: "Makronährstoffe", children: [
+      { id: "protein", title: "Protein" },
+      { id: "kohlenhydrate", title: "Kohlenhydrate" },
+      { id: "fette", title: "Fette" } ] },
+    { title: "Ernährungspraxis", children: [
+      { id: "energiebilanz", title: "Energiebilanz und Abnehmen" },
+      { id: "fluessigkeit", title: "Flüssigkeit und Elektrolyte" },
+      { id: "timing", title: "Nährstoff-Timing" },
+      { id: "vegan", title: "Vegetarisch und vegan" },
+      { id: "alkohol", title: "Alkohol und Training" } ] } ] },
+  /* Supplemente: innerhalb jeder Gruppe automatisch alphabetisch (sort: true) */
+  { group: "Supplemente", items: [
+    { id: "supplemente", title: "Übersicht aller Supplemente" },
+    { id: "vergleich", title: "Zwei Supplemente vergleichen" },
+    { id: "sicherheit", title: "Risiken und Gegenanzeigen" },
+    { id: "wechselwirkungen", title: "Wechselwirkungs-Check" },
+    { id: "stack", title: "Stack-Baukasten" },
+    { title: "Leistung", sort: true, children: [
+      { id: "aminosaeuren", title: "BCAA und EAA" },
+      { id: "beta-alanin", title: "Beta-Alanin" },
+      { id: "citrullin", title: "Citrullin" },
+      { id: "hmb", title: "HMB" },
+      { id: "koffein", title: "Koffein" },
+      { id: "kreatin", title: "Kreatin" },
+      { id: "natriumbicarbonat", title: "Natriumbicarbonat" },
+      { id: "nitrat", title: "Nitrat (Rote-Bete-Saft)" } ] },
+    { title: "Vitamine und Mineralstoffe", sort: true, children: [
+      { id: "b-vitamine", title: "B-Vitamine (inkl. Vitamin B12)" },
+      { id: "calcium", title: "Calcium" },
+      { id: "eisen", title: "Eisen" },
+      { id: "magnesium", title: "Magnesium" },
+      { id: "multivitamin", title: "Multivitamin-Präparate" },
+      { id: "vitamin-c", title: "Vitamin C" },
+      { id: "vitamin-d-k2", title: "Vitamin D3 und K2" },
+      { id: "zink", title: "Zink" } ] },
+    { title: "Weitere", sort: true, children: [
+      { id: "ashwagandha", title: "Ashwagandha" },
+      { id: "curcumin", title: "Curcumin (Kurkuma)" },
+      { id: "kollagen", title: "Kollagen" },
+      { id: "melatonin", title: "Melatonin" },
+      { id: "omega-3", title: "Omega-3-Fettsäuren" },
+      { id: "probiotika", title: "Probiotika" } ] } ] }
+];
+/* Werkzeuge: als kompakte Leiste unter der Suche */
+const TOOLS = [{ id: "start", title: "Start" }, { id: "ziel", title: "Mein Ziel" }, { id: "mythen", title: "Mythen-Check" }, { id: "neu", title: "Neu" }, { id: "glossar", title: "Glossar" }];
+NAV.forEach(g => g.items.forEach(it => { if (it.sort) it.children.sort((x, y) => x.title.localeCompare(y.title, "de")); }));
+const AVAILABLE = ["maximalkraft", "hypertrophie", "ausdauer", "regeneration", "protein", "kreatin", "omega-3", "zink", "magnesium", "vitamin-d-k2", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "kollagen", "multivitamin", "vitamin-c", "eisen", "calcium", "ashwagandha", "b-vitamine", "probiotika", "kohlenhydrate", "fette", "dehnen", "aufwaermen", "verletzungspraevention", "koerpergewicht", "tapering", "zyklus", "schlaf", "energiebilanz", "fluessigkeit", "timing", "natriumbicarbonat", "citrullin", "hmb", "melatonin", "curcumin", "interferenz", "periodisierung", "hiit", "alter", "vegan", "alkohol", "kraftdiagnostik", "ausdauerdiagnostik", "kraftausdauer"];
+
+const PAGES = ["start", "ziel", "mythen", "vergleich", "sicherheit", "wechselwirkungen", "stack", "supplemente", "suche", "neu", "glossar", "hinweis"]; /* Seiten ohne eigene Themendatei */
+const SUPPS = ["protein", "kreatin", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "natriumbicarbonat", "citrullin", "hmb", "vitamin-d-k2", "vitamin-c", "b-vitamine", "multivitamin", "magnesium", "zink", "eisen", "calcium", "omega-3", "kollagen", "probiotika", "ashwagandha", "melatonin", "curcumin"]; /* Supplemente mit Wirkungsübersicht */
+const supList = () => SUPPS.filter(id => AVAILABLE.includes(id)).sort((a, b) => findTitle(a).localeCompare(findTitle(b), "de"));
+const $ = (id) => document.getElementById(id);
+const evLabel = { hoch: "Evidenz hoch", moderat: "Evidenz moderat", niedrig: "Evidenz niedrig" };
+const TAGS = { neu: ["Neuer Befund", ""], conf: ["Bestätigt", "conf"], rel: ["Relativiert", "rel"], contra: ["Widerspricht", "contra"] };
+const fmt = (n) => n.toFixed(2).replace(".", ",");
+const fmt1 = (n) => n.toFixed(1).replace(".", ",");
+const fmtN = (n) => Number.isInteger(n) ? String(n) : fmt(n);
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const fmtK = (x, d = 0) => Number(x).toLocaleString("de-DE", { minimumFractionDigits: d, maximumFractionDigits: d });
+const fmtDate = (s) => s.split("-").reverse().join(".");
+const cache = {};
+let T = null, active = "alle", pendingScroll = null, mxArea = "alle";
+

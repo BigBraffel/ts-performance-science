@@ -2,7 +2,7 @@ name: Daten prüfen
 
 on:
   push:
-    paths: ['data/**', 'index.html', 'tools/**']
+    paths: ['data/**', 'index.html', 'js/**', 'css/**', 'tools/**']
   pull_request:
   workflow_dispatch:
 

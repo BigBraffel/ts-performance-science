@@ -4,13 +4,15 @@
 
 Eine sich selbst aktualisierende Website, die den Forschungsstand zu Trainings- und Ernährungswissenschaft auf Deutsch zusammenfasst. Sie stützt sich ausschließlich auf wissenschaftliche Quellen, bewertet sie kritisch und zitiert sie nach APA 7 (deutsche Fassung).
 
-**Themen:** Training (u. a. Maximalkraft, Hypertrophie, Ausdauer, Regeneration, Schlaf, Verletzungsprävention), Ernährung (Makronährstoffe, Energiebilanz, Flüssigkeit, Timing) und über 20 Supplemente. Jedes Thema ist eine Datei in `data/topics/`; welche davon sichtbar sind, steht in `index.html` unter `NAV` und `AVAILABLE`.
+**Themen:** Training (u. a. Maximalkraft, Hypertrophie, Ausdauer, Regeneration, Schlaf, Verletzungsprävention), Ernährung (Makronährstoffe, Energiebilanz, Flüssigkeit, Timing) und über 20 Supplemente. Jedes Thema ist eine Datei in `data/topics/`; welche davon sichtbar sind, steht in `js/grundlagen.js` unter `NAV` und `AVAILABLE`.
 
 ## Aufbau
 
 | Pfad | Inhalt |
 |---|---|
-| `index.html` | Die komplette Website (Navigation, Darstellung, Diagramme). Keine externen Abhängigkeiten außer Schriftarten. |
+| `index.html` | Gerüst der Website; lädt `css/style.css` und die Skripte in `js/`. Keine externen Abhängigkeiten außer Schriftarten. |
+| `js/` | Programmcode, nach Aufgaben getrennt: `grundlagen` (Navigation, Hilfsfunktionen), `themen` (Themenseite, Wirkungsübersicht), `seiten` (Werkzeugseiten), `werkzeuge` (Tour, Glossar, Dosierungen), `diagramme`, `app` (Offline-App, Start). |
+| `css/style.css` | Gestaltung. |
 | `data/topics/<thema>.json` | Inhalt je Thema: Ableitungen, Kernaussagen, Variablen mit Abbildungen, kritische Einordnung, Quellen, Forschungsverlauf, Änderungsprotokoll. |
 | `data/screening/<thema>.json` | Screening-Register: jede PubMed-Arbeit zur Suchanfrage des Themas mit Entscheidung (A aufgenommen, X geprüft/nicht im Fokus, S/P/E/C/M/K regelbasiert). Bereits gesichtete Arbeiten werden nie erneut geprüft. |
 | `data/kandidaten/<thema>.json` | Von der automatischen Abfrage gefundene neue oder geänderte Arbeiten, die inhaltlich bewertet werden müssen. `"bearbeitet": true`, sobald ausgewertet. |
