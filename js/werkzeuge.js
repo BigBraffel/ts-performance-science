@@ -249,6 +249,7 @@ function renderTimeline() {
 }
 function loadScreening(id) {
   fetch(`data/screening/${id}.json`).then(r => r.json()).then(reg => {
+    if (!$("scr-meta")) return; // Seite wurde inzwischen gewechselt (z. B. durch die Einführung)
     const n = {}; Object.values(reg.r).forEach(c => n[c] = (n[c] || 0) + 1);
     const total = Object.keys(reg.r).length, order = ["A", "V", "X", "S", "P", "E", "C", "M", "K"];
     $("scr-meta").textContent = `${total.toLocaleString("de-DE")} PubMed-Einträge zur Suchanfrage gesichtet, Stand ${fmtDate(reg.meta.stand)}. Bei jeder Aktualisierung werden nur neue oder geänderte Einträge geprüft. ${reg.meta.hinweis}`;
@@ -258,6 +259,6 @@ function loadScreening(id) {
       .map(([k, v]) => [`<a href="https://pubmed.ncbi.nlm.nih.gov/${k}/">${v.t}</a>${v.n ? ` <span class="cite">(${v.n})</span>` : ""}`, v.y]);
     $("scr-v").innerHTML = table(["Titel (englisch, wie in PubMed)", "Jahr"], rows("V"));
     $("scr-a").innerHTML = table(["Titel (englisch, wie in PubMed)", "Jahr"], rows("A"));
-  }).catch(() => { $("scr-meta").textContent = "Das Screening-Register konnte nicht geladen werden."; });
+  }).catch(() => { const m = $("scr-meta"); if (m) m.textContent = "Das Screening-Register konnte nicht geladen werden."; });
 }
 

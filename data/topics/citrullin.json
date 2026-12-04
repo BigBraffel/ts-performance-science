@@ -1,7 +1,7 @@
 {
  "id": "citrullin",
  "title": "Citrullin",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Verbessert Citrullin die Kraftausdauer, die Ausdauerleistung oder die Erholung, wirkt es auf Blutdruck und Gefäße, und wie schneidet es im Vergleich zu Arginin ab? Zusammengefasst aus Metaanalysen und systematischen Reviews.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene. Citrullin wird im Körper zu Arginin umgebaut und dient der Stickstoffmonoxid-Bildung. Die Leistungseffekte sind klein und unsicher.",
@@ -237,9 +237,10 @@
     "Mittleres und höheres Alter (15 Studien, 415 Personen): systolisch −4,02 mmHg [−6,54; −1,50], diastolisch −2,54 mmHg [−4,27; −0,81]; zusammen mit Arginin −10,44 mmHg (Luo et al., 2025).",
     "8 Studien, 176 Personen: flussvermittelte Gefäßerweiterung +1,81 [0,76; 2,85], Pulswellengeschwindigkeit nicht signifikant (−0,14 [−0,45; 0,17]) (Luo et al., 2025).",
     "Wassermelone (16 Studien): systolisch −5,53 mmHg [−8,99; −2,06], diastolisch −2,55 mmHg; hohe Heterogenität (I² = 89,7 %), niedrige Evidenzsicherheit (Lei et al., 2026).",
-    "Frauen nach der Menopause (12 Studien, 360 Frauen): meist niedrigerer systolischer Blutdruck, uneinheitliche Effekte auf Gefäßsteifigkeit und Stoffwechsel, keine Nebenwirkungen berichtet (Bahari et al., 2026)."
+    "Frauen nach der Menopause (12 Studien, 360 Frauen): meist niedrigerer systolischer Blutdruck, uneinheitliche Effekte auf Gefäßsteifigkeit und Stoffwechsel, keine Nebenwirkungen berichtet (Bahari et al., 2026).",
+    "Blutdruck nach dem Training (6 RCTs, überwiegend Bluthochdruck-Patienten mit Ausdauertraining): Citrullinmalat vor dem Training senkte den systolischen Blutdruck in der ersten Stunde danach um zusätzlich 9,02 mmHg [−16,22; −1,82] und im 24-Stunden-Mittel um 8,80 mmHg (systolisch) bzw. 7,08 mmHg (diastolisch); Messungen nach 5 und 10 Minuten uneinheitlich; zu reinem L-Citrullin nur 1 Studie (Xiao et al., 2026)."
    ],
-   "critic": "Die erste Analyse mit nur 5 Interventionen fand keinen Effekt; alle späteren, größeren Analysen fanden eine Senkung des systolischen Blutdrucks um etwa 4 mmHg. Die neueren Befunde sind wahrscheinlicher, sie stützen sich aber zum Teil auf ähnliche, kleine Studien, oft bei Älteren oder Übergewichtigen. Eine weitere Metaanalyse zum Blutdruck wurde zurückgezogen und ist nicht berücksichtigt. Für junge, normotensive Sportler ist der Nutzen kaum untersucht.",
+   "critic": "Die erste Analyse mit nur 5 Interventionen fand keinen Effekt; alle späteren, größeren Analysen fanden eine Senkung des systolischen Blutdrucks um etwa 4 mmHg. Die neueren Befunde sind wahrscheinlicher, sie stützen sich aber zum Teil auf ähnliche, kleine Studien, oft bei Älteren oder Übergewichtigen. Eine weitere Metaanalyse zum Blutdruck wurde zurückgezogen und ist nicht berücksichtigt. Für junge, normotensive Sportler ist der Nutzen kaum untersucht. Die verstärkte Blutdrucksenkung nach dem Training (Xiao et al., 2026) ist deutlich größer als die Dauereffekte, beruht aber auf 6 kleinen Akutstudien fast nur bei medikamentös behandelten Bluthochdruck-Patienten; für gesunde Sportler ist sie nicht belegt.",
    "figs": [
     {
      "id": "cit-blutdruck",
@@ -314,6 +315,79 @@
       "leftLab": "niedriger",
       "rightLab": "höher"
      }
+    },
+    {
+     "id": "cit-peh",
+     "title": "Citrullinmalat vor dem Training: Blutdruck danach",
+     "cap": "Gewichtete mittlere Differenz in mmHg mit 95-%-KI gegenüber Placebo plus Training; 6 RCTs, überwiegend Bluthochdruck-Patienten (Xiao et al., 2026).",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Systolisch, 0–60 min nach Training",
+       "sub": "Xiao et al., 2026",
+       "es": -9.02,
+       "lo": -16.22,
+       "hi": -1.82
+      },
+      {
+       "l": "Systolisch, 24 h",
+       "sub": "Xiao et al., 2026",
+       "es": -8.8,
+       "lo": -16.66,
+       "hi": -0.95
+      },
+      {
+       "l": "Diastolisch, 24 h",
+       "sub": "Xiao et al., 2026",
+       "es": -7.08,
+       "lo": -11.01,
+       "hi": -3.16
+      },
+      {
+       "l": "Systolisch, tagsüber",
+       "sub": "Xiao et al., 2026",
+       "es": -9.31,
+       "lo": -16.92,
+       "hi": -1.71
+      },
+      {
+       "l": "Diastolisch, tagsüber",
+       "sub": "Xiao et al., 2026",
+       "es": -7.5,
+       "lo": -11.36,
+       "hi": -3.64
+      },
+      {
+       "l": "Systolisch, nachts",
+       "sub": "Xiao et al., 2026",
+       "es": -7.78,
+       "lo": -15.14,
+       "hi": -0.42
+      },
+      {
+       "l": "Diastolisch, nachts",
+       "sub": "Xiao et al., 2026",
+       "es": -4.01,
+       "lo": -7.81,
+       "hi": -0.21
+      }
+     ],
+     "opts": {
+      "min": -18,
+      "max": 2,
+      "ticks": [
+       -18,
+       -15,
+       -12,
+       -9,
+       -6,
+       -3,
+       0
+      ],
+      "unit": "mmHg",
+      "leftLab": "niedriger",
+      "rightLab": "höher"
+     }
     }
    ],
    "s": [
@@ -324,7 +398,8 @@
     "luo2025b",
     "luo2025g",
     "lei2026",
-    "bahari2026"
+    "bahari2026",
+    "xiao2026"
    ]
   },
   {
@@ -555,9 +630,20 @@
    "p": "Blutdrucksenkung, keine Nebenwirkungen.",
    "tag": "neu",
    "s": "bahari2026"
+  },
+  {
+   "y": 2026,
+   "t": "Citrullinmalat verstärkt Blutdrucksenkung nach dem Training",
+   "p": "Erste Metaanalyse (6 RCTs): systolisch rund −9 mmHg zusätzlich, vor allem bei Bluthochdruck.",
+   "tag": "neu",
+   "s": "xiao2026"
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "PubMed: 2 neue Einträge gesichtet, 1 aufgenommen. Neu: Metaanalyse zur Blutdrucksenkung nach dem Training mit Citrullinmalat (Xiao et al., 2026) mit Abbildung und neuer Wirkung „Blutdrucksenkung nach dem Training“ (Bewertung C)."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -818,6 +904,21 @@
      "t": "−0,14, nicht signifikant; bei Frauen nach der Menopause uneinheitlich.",
      "v": "gefaesse",
      "pop": "aelter"
+    },
+    {
+     "n": "Blutdrucksenkung nach dem Training (Citrullinmalat, v. a. Bluthochdruck)",
+     "g": "C",
+     "d": "ab",
+     "m": 3,
+     "b": "nutzen",
+     "k": 6,
+     "p": null,
+     "s": [
+      "xiao2026"
+     ],
+     "t": "Systolisch −9,02 mmHg in der ersten Stunde und −8,80 mmHg im 24-Stunden-Mittel zusätzlich zum Trainingseffekt; klinisch bedeutsame Größe (daher Stufe „mittel“), aber nur 6 kleine Akutstudien, fast nur bei behandeltem Bluthochdruck.",
+     "v": "gefaesse",
+     "pop": "alle"
     },
     {
      "n": "Vergleich: Blutdrucksenkung durch Arginin",
@@ -1121,6 +1222,15 @@
    "pmid": "41588439",
    "apa": "Bahari, H., Ramezani, E. &amp; Malekahmadi, M. (2026). Citrulline supplementation in postmenopausal women: A systematic review of vascular, muscular, and metabolic effects. <em>BMC Women's Health, 26</em>(1), Artikel 116.",
    "doi": "10.1186/s12905-026-04277-6"
+  },
+  "xiao2026": {
+   "short": "Xiao et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "43097609",
+   "apa": "Xiao, J., Luo, P. &amp; Gao, Z. (2026). Can oral L-citrulline or L-citrulline malate augment the post-exercise hypotension response? A systematic review and meta-analysis of randomized controlled trials. <em>Blood Pressure, 35</em>(1), Artikel 2762598.",
+   "doi": "10.1080/08037051.2026.2762598"
   }
  }
 }

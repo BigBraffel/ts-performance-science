@@ -1,7 +1,7 @@
 {
  "id": "nitrat",
  "title": "Nitrat (Rote-Bete-Saft)",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Verbessert Nitrat aus Rote-Bete-Saft Ausdauer, Sauerstoffökonomie, Kraft und Blutdruck, und profitieren davon auch gut trainierte Sportler? Zusammengefasst aus Umbrella Reviews und Metaanalysen.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene. Nitrat wirkt am ehesten bei Freizeitsportlern und bei Belastungen von wenigen Minuten bis zur Erschöpfung.",
@@ -278,9 +278,10 @@
     "53 Studien: Nitrat verbesserte die Leistung von Nichtsportlern (ES 0,25 [0,11; 0,38]), besonders in langen Tests bis zur Erschöpfung (ES 0,47), nicht aber von Sportlern (ES 0,04 [−0,05; 0,15]) (Campos et al., 2018).",
     "80 Studien: insgesamt d = 0,174 [0,120; 0,229]; kein Effekt bei gut trainierten Ausdauerathleten (VO₂max ≥ 65 ml/kg/min; d = 0,021) und in Studien nur mit Frauen (d = 0,116, nicht signifikant) (Senefeld et al., 2020).",
     "45 Studien mit 659 Athleten: kein signifikanter Effekt auf Spitzen- oder Durchschnittsleistung, VO₂max, Herzfrequenz, Laktat oder Anstrengungsempfinden (Xie et al., 2026).",
-    "Umbrella Review: bei Profisportlern kleiner Kraftvorteil (SMD 0,27), bei Nichtsportlern Ausdauervorteil (SMD 0,26) (Tian et al., 2025)."
+    "Umbrella Review: bei Profisportlern kleiner Kraftvorteil (SMD 0,27), bei Nichtsportlern Ausdauervorteil (SMD 0,26) (Tian et al., 2025).",
+    "Mannschaftssportler (24 Studien, 365 Athleten): kleiner Gesamteffekt g = 0,075 [0,026; 0,124]; in sportartspezifischen Tests g = 0,143 [0,041; 0,245] bei geringer Heterogenität und moderater Evidenzsicherheit; Einzelsprints und die meisten Stoffwechselmarker ohne konsistenten Vorteil (Szymocha et al., 2026)."
    ],
-   "critic": "Mehrere unabhängige Analysen kommen zum selben Ergebnis: Je besser trainiert, desto geringer der Nutzen. Eine Erklärung ist, dass Hochtrainierte bereits mehr Stickstoffmonoxid bilden. Ein Nullbefund ist aber kein Beweis für fehlende Wirkung; kleine Effekte im Wettkampf lassen sich mit den kleinen Studien nicht ausschließen. Frauen sind in den Daten unterrepräsentiert.",
+   "critic": "Mehrere unabhängige Analysen kommen zum selben Ergebnis: Je besser trainiert, desto geringer der Nutzen. Eine Erklärung ist, dass Hochtrainierte bereits mehr Stickstoffmonoxid bilden. Ein Nullbefund ist aber kein Beweis für fehlende Wirkung; kleine Effekte im Wettkampf lassen sich mit den kleinen Studien nicht ausschließen. Frauen sind in den Daten unterrepräsentiert. Bei Mannschaftssportlern fanden Szymocha et al. (2026) einen kleinen, aber signifikanten Vorteil in sportartspezifischen Tests. Das widerspricht dem Muster nicht grundsätzlich: Teamsportler sind meist weniger ausdauertrainiert als die Hochtrainierten in den Nullbefunden, und der Effekt ist sehr klein.",
    "figs": [
     {
      "id": "nit-trainiert",
@@ -322,6 +323,20 @@
        "es": 0.116,
        "lo": -0.126,
        "hi": 0.358
+      },
+      {
+       "l": "Mannschaftssportler, alle Leistungsmaße",
+       "sub": "Szymocha et al., 2026",
+       "es": 0.075,
+       "lo": 0.026,
+       "hi": 0.124
+      },
+      {
+       "l": "Mannschaftssportler, sportartspezifische Tests",
+       "sub": "Szymocha et al., 2026",
+       "es": 0.143,
+       "lo": 0.041,
+       "hi": 0.245
       }
      ],
      "opts": {
@@ -343,7 +358,8 @@
     "campos2018",
     "senefeld2020",
     "xie2026",
-    "tian2025"
+    "tian2025",
+    "szymocha2026"
    ]
   },
   {
@@ -358,7 +374,8 @@
     "Kurze hochintensive Belastungen (23 Studien): Zeit bis zur Spitzenleistung (SMD 0,75), mittlere Leistung (SMD 0,20) und Yo-Yo-Test (SMD 0,17) verbessert (Alsharif et al., 2023).",
     "Sprints (21 Studien, 401 Personen): kein Effekt auf Sprungkraft, Spitzen- oder Durchschnittsleistung und 10- bzw. 20-m-Sprint; Evidenzqualität niedrig bis sehr niedrig (Eroglu et al., 2026).",
     "Frauen: Power SMD 0,38 [0,06; 0,69], Kraft (0,10) und Sprint (0,14) nicht signifikant (Meng et al., 2025).",
-    "Umbrella Review: Kraftausdauer SMD 0,48 [0,23; 0,74], Spitzenleistung SMD 0,25 [0,10; 0,39] (Poon et al., 2025)."
+    "Umbrella Review: Kraftausdauer SMD 0,48 [0,23; 0,74], Spitzenleistung SMD 0,25 [0,10; 0,39] (Poon et al., 2025).",
+    "Mannschaftssportler: kein konsistenter Vorteil bei Einzelsprints; schwache Hinweise bei wiederholten hochintensiven Belastungen (sehr niedrige Evidenzsicherheit) (Szymocha et al., 2026)."
    ],
    "critic": "Nitrat verbessert eher die Geschwindigkeit der Kraftentfaltung und die Kraftausdauer als die Maximalkraft. Bei Sprints widersprechen sich die Analysen teilweise: Alsharif et al. (2023) fanden kleine Vorteile, Eroglu et al. (2026) mit neueren Studien keine bei Sprintzeiten. Da beide nur niedrige Evidenzqualität erreichen, ist ein relevanter Sprintvorteil unwahrscheinlich. Die Analysen zum Krafttraining beruhen auf wenigen Studien mit Männern.",
    "figs": [
@@ -442,7 +459,8 @@
     "alsharif2023",
     "eroglu2026",
     "meng2025",
-    "poon2025"
+    "poon2025",
+    "szymocha2026"
    ]
   },
   {
@@ -454,7 +472,8 @@
     "Akut am wirksamsten 5–14,9 mmol mindestens 150 Minuten vor der Belastung; bei mehrtägiger Einnahme 5–9,9 mmol pro Tag; Rote-Bete-Saft und nitratreiche Ernährung wirkten, Nitratsalze nicht signifikant; Mundspülungen schwächten den Effekt (Silva et al., 2022).",
     "Bei der Zeit bis zur Erschöpfung stärkere Effekte ab 6 mmol (372 mg) pro Tag und bei Einnahme über mehr als 3 Tage (Poon et al., 2025).",
     "Einnahme 2–3 Stunden vorher oder über mindestens 3 Tage wirksam; akut SMD 0,20, mehrtägig 0,13; 8,3–16,4 mmol (515–1017 mg) empfohlen (Tian et al., 2025).",
-    "VO₂max: am beständigsten bei 6,4–12,8 mmol und mindestens 3 Tagen Einnahme (Qin &amp; Kim, 2026)."
+    "VO₂max: am beständigsten bei 6,4–12,8 mmol und mindestens 3 Tagen Einnahme (Qin &amp; Kim, 2026).",
+    "Mannschaftssportler: mehrtägige Einnahme (letzte Dosis 2–3 Stunden vorher) g = 0,145 [0,076; 0,214], Einmalgabe ohne klaren Effekt; der Unterschied war bei vorsichtigeren Annahmen nicht robust, Dosis-Wirkungs-Analysen ohne konsistenten Trend (Szymocha et al., 2026)."
    ],
    "critic": "Ob eine einmalige oder mehrtägige Einnahme besser ist, beantworten die Analysen unterschiedlich: Für Muskelleistung wirkte die Einmalgabe stärker (Coggan et al., 2021), für Zeitfahren und VO₂max die mehrtägige Einnahme (Wong et al., 2022; Qin &amp; Kim, 2026). Praktisch spricht nichts dagegen, beides zu kombinieren: einige Tage vorher beginnen und am Wettkampftag 2–3 Stunden vorher einnehmen. Die Dosisbereiche der Analysen überlappen bei etwa 6–15 mmol.",
    "figs": [],
@@ -464,7 +483,8 @@
     "tian2025",
     "qin2026",
     "coggan2021",
-    "wong2022"
+    "wong2022",
+    "szymocha2026"
    ]
   },
   {
@@ -755,9 +775,20 @@
    "p": "Keine signifikante Blutdrucksenkung.",
    "tag": "contra",
    "s": "forster2026"
+  },
+  {
+   "y": 2026,
+   "t": "Kleiner Vorteil bei Mannschaftssportlern",
+   "p": "24 Studien: g = 0,14 in sportartspezifischen Tests, kein Effekt bei Einzelsprints.",
+   "tag": "neu",
+   "s": "szymocha2026"
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "PubMed: 3 neue Einträge gesichtet, 1 aufgenommen. Neu: Metaanalyse zu Mannschaftssportlern (Szymocha et al., 2026) mit neuer Wirkung „Mannschaftssportler: sportartspezifische Tests“ (B, kleiner Effekt) und Ergänzungen zu Dosis und Sprints."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -947,6 +978,21 @@
      "v": "trainiert",
      "w": "Sportliche Leistung",
      "pop": "trainiert"
+    },
+    {
+     "n": "Mannschaftssportler: sportartspezifische Tests",
+     "g": "B",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 24,
+     "p": 365,
+     "s": [
+      "szymocha2026"
+     ],
+     "t": "g = 0,143 [0,041; 0,245] in sportartspezifischen Tests, insgesamt g = 0,075; am deutlichsten bei mehrtägiger Einnahme; moderate Evidenzsicherheit.",
+     "v": "trainiert",
+     "pop": "trainiert"
     }
    ]
   },
@@ -1049,7 +1095,8 @@
      "p": 401,
      "s": [
       "eroglu2026",
-      "alsharif2023"
+      "alsharif2023",
+      "szymocha2026"
      ],
      "t": "Kein Effekt auf Sprintzeiten oder Spitzenleistung; nur die Zeit bis zur Spitzenleistung verbesserte sich.",
      "v": "kraft",
@@ -1372,6 +1419,15 @@
    "pmid": "42931603",
    "apa": "Xie, Y., Han, Y., Du, Q. &amp; Xu, K. (2026). Dietary nitrate supplementation and exercise performance in athletes: A systematic review and meta-analysis of randomised controlled trials. <em>Sports, 14</em>(10), Artikel 466.",
    "doi": "10.3390/sports14100466"
+  },
+  "szymocha2026": {
+   "short": "Szymocha et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "43059093",
+   "apa": "Szymocha, M., Nowaczyk, P. M., Adamczewski, J. &amp; Durkalec-Michalski, K. (2026). Effects of dietary nitrate supplementation in team sport athletes: A systematic review and meta-analysis. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), Artikel 2751378.",
+   "doi": "10.1080/15502783.2026.2751378"
   }
  }
 }

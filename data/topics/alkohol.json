@@ -1,7 +1,7 @@
 {
  "id": "alkohol",
  "title": "Alkohol und Training",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Wie stark beeinträchtigt Alkohol Leistung, Regeneration, Muskelaufbau, Hormone und Schlaf, ab welcher Menge, und ist „moderates“ Trinken gesund? Zusammengefasst aus Metaanalysen, Umbrella Reviews, systematischen Reviews und einer Schlüsselstudie zur Muskelproteinsynthese.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde, trainierende Erwachsene. Zu akuten Effekten auf Training und Regeneration gibt es nur wenige kleine Studien und keine Metaanalyse; die Gesundheitsaussagen beruhen auf großen Kohorten- und Genanalysen.",
@@ -314,16 +314,17 @@
   },
   {
    "id": "krankheit",
-   "name": "Krebs, Vorhofflimmern und Muskelabbau",
+   "name": "Krebs, Vorhofflimmern, Muskelabbau und Gehirn",
    "q": "Welche Krankheitsrisiken hängen schon an geringen Mengen?",
    "ev": "moderat",
    "key": [
     "139 Kohortenstudien (106 in der Metaanalyse): geringer Konsum war nicht mit Krebs insgesamt verbunden (RR 1,02 [0,99; 1,04]), aber mit mehr Speiseröhren-, Darm- und Brustkrebs; mit steigender Menge nahm das Risiko für fast alle Krebsarten zu (Jun et al., 2023).",
     "Umbrella Review: Brustkrebs schon bei geringem Konsum leicht erhöht (RR 1,05); Leberzirrhose bei 40 g/Tag stark erhöht (RR 9,35 bei Frauen, 2,82 bei Männern) (Dionisi et al., 2026).",
     "Vorhofflimmern: hoher Konsum erhöhte das Risiko (HR 1,34 [1,20; 1,49]), moderater bei Männern (HR 1,26 [1,04; 1,54]), nicht bei Frauen (HR 1,03 [0,86; 1,25]); bis 1 Getränk pro Tag kein Zusammenhang (HR 0,95 [0,85; 1,06]) (Gallagher et al., 2017).",
-    "62 Studien mit 454 643 Personen: Alkohol war insgesamt nicht mit Sarkopenie verbunden (OR 0,964 [0,912; 1,019]); einen möglichen Schutzeffekt bewerteten die Autoren zurückhaltend (Bu et al., 2024)."
+    "62 Studien mit 454 643 Personen: Alkohol war insgesamt nicht mit Sarkopenie verbunden (OR 0,964 [0,912; 1,019]); einen möglichen Schutzeffekt bewerteten die Autoren zurückhaltend (Bu et al., 2024).",
+    "20 Kohortenstudien mit 78 657 Personen: Ab 67 g pro Tag schlechtere kognitive Leistung als ohne Alkohol (SMD −0,18 [−0,36; −0,00]); ein Schutzeffekt geringer Mengen ist nicht belegt. In Studien, die die Ausgangsleistung berücksichtigten, schon ab 28 g pro Tag (SMD −0,08 [−0,15; −0,01]; 9 Studien) (Choi &amp; Je, 2026)."
    ],
-   "critic": "Krebsrisiken steigen ohne erkennbare Schwelle; bei geringem Konsum betrifft das einzelne Krebsarten, nicht die Gesamtrate. Vorhofflimmern ist für Ausdauersportler relevant, die ohnehin ein erhöhtes Grundrisiko haben; der Effekt bei moderatem Konsum zeigte sich nur bei Männern. Der fehlende Zusammenhang mit Sarkopenie beruht auf Beobachtungsdaten älterer Menschen und lässt sich nicht auf den Muskelaufbau bei Sportlern übertragen.",
+   "critic": "Krebsrisiken steigen ohne erkennbare Schwelle; bei geringem Konsum betrifft das einzelne Krebsarten, nicht die Gesamtrate. Vorhofflimmern ist für Ausdauersportler relevant, die ohnehin ein erhöhtes Grundrisiko haben; der Effekt bei moderatem Konsum zeigte sich nur bei Männern. Der fehlende Zusammenhang mit Sarkopenie beruht auf Beobachtungsdaten älterer Menschen und lässt sich nicht auf den Muskelaufbau bei Sportlern übertragen. Für die Kognition sind die Effekte klein und beruhen auf Beobachtungsdaten; aussagekräftiger sind die Studien mit Berücksichtigung der Ausgangsleistung, die schon ab etwa 28 g pro Tag (rund zwei Getränke) einen Nachteil zeigen.",
    "figs": [
     {
      "id": "alk-risiken",
@@ -394,7 +395,8 @@
     "jun2023",
     "dionisi2026",
     "gallagher2017",
-    "bu2024"
+    "bu2024",
+    "choi2026"
    ]
   }
  ],
@@ -566,9 +568,20 @@
    "p": "Umbrella Review: keine sichere Grenze, mehr Verletzungen.",
    "tag": "conf",
    "s": "dionisi2026"
+  },
+  {
+   "y": 2026,
+   "t": "Alkohol und kognitive Leistung",
+   "p": "Dosis-Wirkungs-Analyse: Nachteil ab 67 g/Tag, in strengeren Studien ab 28 g/Tag; kein belegter Schutz geringer Mengen.",
+   "tag": "neu",
+   "s": "choi2026"
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "PubMed: 3 neue Einträge gesichtet, 1 aufgenommen. Neu: Dosis-Wirkungs-Metaanalyse zu Alkohol und kognitiver Leistung (Choi &amp; Je, 2026) mit neuer Gruppe „Gehirn“ in der Wirkungsübersicht."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -865,6 +878,45 @@
      "pop": "alle"
     }
    ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Hoher Konsum (ab 67 g/Tag)",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "schaden",
+     "k": 20,
+     "p": 78657,
+     "s": [
+      "choi2026"
+     ],
+     "t": "SMD −0,18 [−0,36; −0,00] gegenüber keinem Alkohol; 20 Kohortenstudien.",
+     "v": "krankheit",
+     "w": "Kognitive Leistung",
+     "pop": "alle"
+    },
+    {
+     "n": "Ab 28 g/Tag (mit Berücksichtigung der Ausgangsleistung)",
+     "g": "C",
+     "d": "ab",
+     "m": 1,
+     "b": "schaden",
+     "k": 9,
+     "p": 23385,
+     "s": [
+      "choi2026"
+     ],
+     "t": "SMD −0,08 [−0,15; −0,01]; in Studien ohne diese Berücksichtigung kein Zusammenhang (SMD 0,13, nicht signifikant).",
+     "v": "krankheit",
+     "w": "Kognitive Leistung",
+     "pop": "alle"
+    }
+   ]
   }
  ],
  "sources": {
@@ -1084,6 +1136,15 @@
    "pmid": "38232346",
    "apa": "Bu, Y. L., Wang, C., Zhao, C., Lu, X. &amp; Gao, W. (2024). The association of alcohol consumption with the risk of sarcopenia: A dose-response meta-analysis. <em>The American Journal of Drug and Alcohol Abuse, 50</em>(3), 305–320.",
    "doi": "10.1080/00952990.2023.2300049"
+  },
+  "choi2026": {
+   "short": "Choi &amp; Je, 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42517285",
+   "apa": "Choi, S. &amp; Je, Y. (2026). Alcohol consumption and cognitive function: A systematic review and dose-response meta-analysis of 20 cohort studies. <em>Addiction, 121</em>(12), 3177–3193.",
+   "doi": "10.1111/add.70558"
   }
  }
 }

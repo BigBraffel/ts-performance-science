@@ -1,7 +1,7 @@
 {
  "id": "energiebilanz",
  "title": "Energiebilanz und Abnehmen",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Wie verliert man Fett, ohne Muskeln und Leistung zu opfern? Zusammengefasst aus Metaanalysen und Positionspapieren zu Defizitgröße, Fastenformen, Abnehmtempo, Training und geringer Energieverfügbarkeit (RED-S).",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene und Sportler, die Körperfett reduzieren wollen. Viele Daten stammen aus Studien mit Übergewicht; für schlanke Trainierte ist die Evidenz dünner.",
@@ -106,9 +106,10 @@
     "Krafttraining im Energiedefizit: geringerer Magermassezuwachs als ohne Defizit (ES −0,57), aber gleicher Kraftzuwachs (ES −0,31; nicht signifikant); ab rund 500 kcal Defizit pro Tag kein Magermassezuwachs mehr (Murphy &amp; Koehler, 2022). Mehr dazu im Thema <a href=\"#hypertrophie\">Hypertrophie</a>.",
     "18 Studien: Proteinzufuhr über der Basisempfehlung von 0,8 g/kg verringerte den Magermasseverlust in der Diät um 0,36 kg [0,06; 0,67]; ohne Diät und ohne Training brachte sie nichts (Hudson et al., 2020).",
     "Positionspapier: Krafttraining und ausreichend Protein sind unverzichtbar; 1,6–2,2 g/kg mit Krafttraining, bei schlanken Trainierten im Defizit 1,9–3,2 g/kg. Sehr niedrige Kalorienzufuhr (unter 800 kcal) bringt kurzfristig mehr Gewichtsverlust, aber keinen langfristigen Vorteil (Aragon et al., 2026).",
-    "Systematische Reviews bei Trainierten: Gruppen mit hohem Trainingsumfang (ab 10 Sätzen pro Muskel und Woche) verloren wenig oder keine Magermasse (Roth et al., 2022); bei schlanken Kraftsportlern werden 2,3–3,1 g Protein pro kg fettfreier Masse vorgeschlagen (Helms et al., 2014)."
+    "Systematische Reviews bei Trainierten: Gruppen mit hohem Trainingsumfang (ab 10 Sätzen pro Muskel und Woche) verloren wenig oder keine Magermasse (Roth et al., 2022); bei schlanken Kraftsportlern werden 2,3–3,1 g Protein pro kg fettfreier Masse vorgeschlagen (Helms et al., 2014).",
+    "11 randomisierte Vergleiche bei Übergewicht: Abnehmprogramme mit Training erhielten 1,115 kg [0,479; 1,751] mehr Magermasse (I² = 60,3 %; Vorhersageintervall −0,63 bis 2,86 kg; niedrige Evidenzsicherheit); Kraft war in 7 von 9 Schätzungen, körperliche Funktion nur in 4 von 14 günstig (nicht gepoolt) (Eun &amp; Yoo, 2026)."
    ],
-   "critic": "Die Schutzwirkung von Training ist über drei Jahrzehnte konsistent belegt (Ballor &amp; Poehlman, 1994; Deller et al., 2026), allerdings fast nur bei Übergewicht. Fettfreie Masse enthält Wasser und Glykogen; direkt gemessene Muskelmasse berichteten nur 2 Studien bei Deller et al. Die 500-kcal-Schwelle stammt aus einer einzigen Metaregression und ist als Orientierung zu verstehen. Die hohen Proteinempfehlungen für schlanke Athleten beruhen auf wenigen kleinen Studien (Helms et al., 2014: 6 Studien).",
+   "critic": "Die Schutzwirkung von Training ist über drei Jahrzehnte konsistent belegt (Ballor &amp; Poehlman, 1994; Deller et al., 2026), allerdings fast nur bei Übergewicht. Fettfreie Masse enthält Wasser und Glykogen; direkt gemessene Muskelmasse berichteten nur 2 Studien bei Deller et al. Die 500-kcal-Schwelle stammt aus einer einzigen Metaregression und ist als Orientierung zu verstehen. Die hohen Proteinempfehlungen für schlanke Athleten beruhen auf wenigen kleinen Studien (Helms et al., 2014: 6 Studien). Eun &amp; Yoo (2026) bestätigen den Erhalt der Magermasse in ähnlicher Größe, zeigen aber, dass mehr Magermasse nicht immer mit besserer Funktion einhergeht.",
    "figs": [
     {
      "id": "eb-ffm",
@@ -176,7 +177,8 @@
     "hudson2020",
     "aragon2026",
     "roth2022",
-    "helms2014"
+    "helms2014",
+    "eun2026"
    ]
   },
   {
@@ -656,9 +658,20 @@
    "p": "Geringere Magermassezuwächse und Leistungen.",
    "tag": "conf",
    "s": "dejong2026"
+  },
+  {
+   "y": 2026,
+   "t": "Magermasse ja, Funktion nicht immer",
+   "p": "Training in der Diät erhielt 1,1 kg Magermasse; Funktionsverbesserungen uneinheitlich.",
+   "tag": "conf",
+   "s": "eun2026"
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "PubMed: 5 neue Einträge gesichtet, 1 aufgenommen. Neu: Metaanalyse zur Qualität des Gewichtsverlusts (Eun &amp; Yoo, 2026) bestätigt den Erhalt der Magermasse durch Training."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -684,9 +697,10 @@
      "p": 1455,
      "s": [
       "deller2026",
-      "ballor1994"
+      "ballor1994",
+      "eun2026"
      ],
-     "t": "+0,87 kg [0,59; 1,16] gegenüber Diät ohne Training; 45,7 % weniger Verlust (daher Stufe „mittel“). Schon 1994 halbierte Training den Anteil der fettfreien Masse am Gewichtsverlust.",
+     "t": "+0,87 kg [0,59; 1,16] gegenüber Diät ohne Training; 45,7 % weniger Verlust (daher Stufe „mittel“). Schon 1994 halbierte Training den Anteil der fettfreien Masse am Gewichtsverlust. Eine weitere Analyse fand +1,1 kg (11 Vergleiche).",
      "v": "muskelerhalt",
      "pop": "alle"
     },
@@ -1200,6 +1214,15 @@
    "pmid": "34643754",
    "apa": "Yazdanpanah, Z., Beigrezaei, S., Mohseni-Takalloo, S., Soltani, S., Rajaie, S. H., Zohrabi, T., Kaviani, M., Forbes, S. C., Baker, J. S. &amp; Salehi-Abargouei, A. (2022). Does exercise affect bone mineral density and content when added to a calorie-restricted diet? A systematic review and meta-analysis of controlled clinical trials. <em>Osteoporosis International, 33</em>(2), 339–354.",
    "doi": "10.1007/s00198-021-06187-9"
+  },
+  "eun2026": {
+   "short": "Eun &amp; Yoo, 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "43092995",
+   "apa": "Eun, H. B. &amp; Yoo, S. K. (2026). Structural and functional quality of weight loss: A systematic review and meta-analysis of lean mass, strength, physical function, and cardiorespiratory fitness. <em>Nutrients, 18</em>(22), Artikel 3878.",
+   "doi": "10.3390/nu18223878"
   }
  }
 }

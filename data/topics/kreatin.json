@@ -1,7 +1,7 @@
 {
  "id": "kreatin",
  "title": "Kreatin",
- "stand": "2026-11-23",
+ "stand": "2026-12-04",
  "lead": "Was bewirkt Kreatin bei Kraft, Muskelmasse, Ausdauer und Gehirnleistung, welche Dosis und Form sind sinnvoll, und ist es sicher? Zusammengefasst aus Metaanalysen und dem ISSN-Positionspapier.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene, die Krafttraining betreiben. Kreatin ist eines der am besten untersuchten Supplemente; die Wirkung entsteht vor allem in Kombination mit Training.",
@@ -113,9 +113,10 @@
     "53 Studien: Kreatin verbesserte die Kraft der oberen Extremität (ES 0,32 [0,19; 0,45]; Bankdrücken 0,27 [0,13; 0,40]), unabhängig von Alter, Geschlecht, Aktivitätsniveau, Dosis und Dauer (Lanhers et al., 2017).",
     "Kreatin steigerte die Kraft; in Subgruppen profitierten Untrainierte mehr als Trainierte, niedrige bis moderate Dosen wirkten besser als hohe, und hochintensives Training verstärkte den Effekt; Unterschied zwischen Jüngeren und Älteren unklar (Zhang et al., 2025).",
     "Netzwerk-Metaanalyse bei Trainierten (35 Studien, 1 211 Personen, mindestens 6 Monate Training): Kreatin war für Muskelkraft das wirksamste der verglichenen Supplemente (Protein, Kreatin, Omega-3; SMD 0,46 [0,29; 0,63]) (Z. Wang et al., 2026).",
-    "Alterseffekt (ältere Frauen, 10 Studien mit 211 Personen): Kreatin plus Krafttraining steigerte die Oberkörperkraft; bei Studien ab 24 Wochen auch die Unterkörperkraft, keine Wirkung auf Muskelmasse (Dos Santos et al., 2021)."
+    "Alterseffekt (ältere Frauen, 10 Studien mit 211 Personen): Kreatin plus Krafttraining steigerte die Oberkörperkraft; bei Studien ab 24 Wochen auch die Unterkörperkraft, keine Wirkung auf Muskelmasse (Dos Santos et al., 2021).",
+    "Umbrella Review (45 systematische Reviews mit Metaanalyse): günstige Effekte auf ausgewählte Maße von Kraft, Schnellkraft, fettfreier Masse und körperlicher Funktion, am beständigsten zusammen mit Krafttraining; keine Übersicht erreichte hohes Vertrauen nach AMSTAR-2, fast die Hälfte „kritisch niedrig“ (Almeida et al., 2026)."
    ],
-   "critic": "Sehr konsistent über viele Studien (53 bis 63 Studien je Analyse) und auch bei Trainierten (Netzwerk-Metaanalyse). Ob Trainingsstatus, Alter oder Dosis den Effekt verändern, ist uneinheitlich: Eine Analyse fand größere Effekte bei Untrainierten und Jüngeren (Zhang et al., 2025; H. Wang et al., 2026), andere fanden keine solchen Moderatoren (Lanhers et al., 2017; Desai et al., 2024). Da diese Subgruppenbefunde explorativ und ungleich verteilt sind, ist die robustere Aussage: Kreatin wirkt breit, die Unterschiede zwischen Gruppen sind unsicher. Bei Frauen beruhen die Daten auf wenigen, kleinen Studien; die Analysen bei älteren Frauen zeigen, dass Kreatin wirkt, wenn Dosis und Trainingsdauer (≥ 24 Wochen) ausreichen. Mehrere Autoren haben Verbindungen zu Kreatinherstellern.",
+   "critic": "Sehr konsistent über viele Studien (53 bis 63 Studien je Analyse) und auch bei Trainierten (Netzwerk-Metaanalyse). Ob Trainingsstatus, Alter oder Dosis den Effekt verändern, ist uneinheitlich: Eine Analyse fand größere Effekte bei Untrainierten und Jüngeren (Zhang et al., 2025; H. Wang et al., 2026), andere fanden keine solchen Moderatoren (Lanhers et al., 2017; Desai et al., 2024). Da diese Subgruppenbefunde explorativ und ungleich verteilt sind, ist die robustere Aussage: Kreatin wirkt breit, die Unterschiede zwischen Gruppen sind unsicher. Bei Frauen beruhen die Daten auf wenigen, kleinen Studien; die Analysen bei älteren Frauen zeigen, dass Kreatin wirkt, wenn Dosis und Trainingsdauer (≥ 24 Wochen) ausreichen. Mehrere Autoren haben Verbindungen zu Kreatinherstellern. Das Umbrella Review von Almeida et al. (2026) bestätigt die Kraftwirkung, weist aber darauf hin, dass 395 Einzelstudien insgesamt 1001-mal in Übersichten eingingen: Übereinstimmende Metaanalysen sind daher keine unabhängigen Wiederholungen.",
    "figs": [
     {
      "id": "k-kraft",
@@ -162,7 +163,8 @@
     "lanhers2017",
     "zhang2025",
     "wangz2026",
-    "dossantos2021"
+    "dossantos2021",
+    "almeida2026"
    ]
   },
   {
@@ -333,7 +335,8 @@
    "q": "Wirkt Kreatin auf die Gehirnleistung?",
    "ev": "moderat",
    "key": [
-    "Kreatin verbesserte das Gedächtnis gesunder Menschen; deutlich bei 66- bis 76-Jährigen (SMD 0,88 [0,22; 1,55]), nicht bei 11- bis 31-Jährigen (SMD 0,03 [−0,14; 0,20]) (Prokopidis et al., 2023)."
+    "Kreatin verbesserte das Gedächtnis gesunder Menschen; deutlich bei 66- bis 76-Jährigen (SMD 0,88 [0,22; 1,55]), nicht bei 11- bis 31-Jährigen (SMD 0,03 [−0,14; 0,20]) (Prokopidis et al., 2023).",
+    "Umbrella Review: Hinweise auf Verbesserungen ausgewählter Maße von Gedächtnis, Aufmerksamkeit und Verarbeitungsgeschwindigkeit; Ausdauer, Erholung, Entzündung und psychische Gesundheit uneinheitlich (Almeida et al., 2026)."
    ],
    "critic": "Wenige Studien mit sehr unterschiedlicher Dauer (5 Tage bis 24 Wochen) und hoher Heterogenität bei Älteren. Plausibel, aber noch nicht gesichert.",
    "figs": [
@@ -371,7 +374,8 @@
     }
    ],
    "s": [
-    "prokopidis2023"
+    "prokopidis2023",
+    "almeida2026"
    ]
   },
   {
@@ -402,7 +406,8 @@
     "26 Studien: Kreatin erhöhte das Serumkreatinin (+0,14 mg/dl) und senkte die kreatininbasiert geschätzte Filtrationsrate; mit direkter Messung (Cr-EDTA) kein Unterschied (de Souza Almeida et al., 2026).",
     "Frauen: keine erhöhten Risiken für Nebenwirkungen, Nieren- oder Leberkomplikationen (de Guingand et al., 2020).",
     "Alternative Kreatinformen: keine konsistenten Leistungsvorteile, kaum direkte Vergleiche mit Monohydrat (Fazio et al., 2022).",
-    "Alterseffekt (ältere Erwachsene mit Krafttraining): Kreatin steigerte magere Masse und Kraft unabhängig von der Dosierung; Kraftvorteile zeigten sich vor allem in Studien mit Ladephase (≥ 20 g/Tag für 5–7 Tage); Einnahme nur an Trainingstagen war ebenfalls wirksam (Forbes et al., 2021)."
+    "Alterseffekt (ältere Erwachsene mit Krafttraining): Kreatin steigerte magere Masse und Kraft unabhängig von der Dosierung; Kraftvorteile zeigten sich vor allem in Studien mit Ladephase (≥ 20 g/Tag für 5–7 Tage); Einnahme nur an Trainingstagen war ebenfalls wirksam (Forbes et al., 2021).",
+    "Umbrella Review: Serumkreatinin stieg, die mit Cr-EDTA gemessene Filtrationsrate und Urinmarker für Nierenschäden blieben unverändert; Daten zur langfristigen Nierensicherheit begrenzt (Almeida et al., 2026)."
    ],
    "critic": "Die scheinbare Verschlechterung der Nierenwerte ist ein Messartefakt, weil Kreatin zu Kreatinin abgebaut wird; mit direkten Verfahren zeigt sich kein Unterschied. Langzeitdaten über Jahrzehnte fehlen, und für Menschen mit Nierenerkrankung gilt die Sicherheitsaussage nicht. Zur Dosierung: Größere Dosen bringen offenbar keinen Zusatznutzen (Zhang et al., 2025; H. Wang et al., 2026); bei Älteren hingen die Kraftvorteile teilweise von einer Ladephase ab (Forbes et al., 2021). Mehrere Autoren dieser Dosisanalysen haben Verbindungen zu Kreatinherstellern.",
    "figs": [
@@ -447,7 +452,8 @@
     "kidney2026",
     "deguingand2020",
     "fazio2022",
-    "forbes2021"
+    "forbes2021",
+    "almeida2026"
    ]
   }
  ],
@@ -626,9 +632,20 @@
    "p": "Narrativer Review zählt Kreatin zu den interessantesten Erholungssupplementen; die Metaanalyse zu Entzündungsmarkern bleibt ohne Effekt.",
    "tag": "contra",
    "s": "conti2026"
+  },
+  {
+   "y": 2026,
+   "t": "Umbrella Review über 45 Metaanalysen",
+   "p": "Nutzen für Kraft, Schnellkraft und fettfreie Masse bestätigt; Qualität der Übersichten meist niedrig, viele Studien mehrfach gezählt.",
+   "tag": "conf",
+   "s": "almeida2026"
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "PubMed: 4 neue Einträge gesichtet, 1 aufgenommen. Neu: Umbrella Review (Almeida et al., 2026) bestätigt Kraft-, Masse- und Nierenbefunde; Hinweis auf geringe Qualität und Mehrfachzählung der Studien in den Übersichtsarbeiten ergänzt."
+  },
   {
    "d": "23.11.2026",
    "t": "Dosis-Ableitung präzisiert: Die Angabe „7 g bzw. 0,3 g/kg“ aus Desai et al. (2024) ist in sich widersprüchlich; empfohlen bleiben 3–5 g pro Tag."
@@ -875,6 +892,15 @@
    "pmid": "43056250",
    "apa": "Conti, F., Garner, D. &amp; Galpin, A. J. (2026). Train hard, recover smart: The supplement framework to enhance exercise recovery in recreational and elite-level athletes. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), Artikel 2763838.",
    "doi": "10.1080/15502783.2026.2763838"
+  },
+  "almeida2026": {
+   "short": "Almeida et al., 2026",
+   "year": 2026,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "43092893",
+   "apa": "Almeida, N. R., Santos, M. A. F., Fernandes, J. R., Brito, M. A., Costa, K. F., Soto, D. A. S., Pérez, D. V., Aedo-Muñoz, E., Aidar, F. J., Barreto, L. B. M., Nóbrega, O. T. &amp; Brito, C. J. (2026). Creatine supplementation across health and performance outcomes: An umbrella review of systematic reviews and meta-analyses. <em>Nutrients, 18</em>(22), Artikel 3776.",
+   "doi": "10.3390/nu18223776"
   }
  },
  "matrix": [
@@ -987,7 +1013,8 @@
       "pashayee2024",
       "ashtary2025",
       "desai2024",
-      "wang2026"
+      "wang2026",
+      "almeida2026"
      ],
      "t": "+0,82 kg (143 Studien) bis +1,39 kg (61 Studien); fettfreie Masse enthält auch eingelagertes Wasser.",
      "v": "masse",
@@ -1219,9 +1246,10 @@
      "p": 1036,
      "s": [
       "kidney2026",
-      "kreider2017"
+      "kreider2017",
+      "almeida2026"
      ],
-     "t": "Das Serumkreatinin stieg um 0,14 mg/dL. Das ist ein Messeffekt, weil Kreatin zu Kreatinin abgebaut wird. Mit einer kreatininunabhängigen Methode (Cr-EDTA) blieb die Filtrationsrate unverändert.",
+     "t": "Das Serumkreatinin stieg um 0,14 mg/dL. Das ist ein Messeffekt, weil Kreatin zu Kreatinin abgebaut wird. Mit einer kreatininunabhängigen Methode (Cr-EDTA) blieb die Filtrationsrate unverändert. Ein Umbrella Review (45 Übersichten) bestätigt das (Almeida et al., 2026).",
      "v": "sicherheit",
      "pop": "alle"
     },

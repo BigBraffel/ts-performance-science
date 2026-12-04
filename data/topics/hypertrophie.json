@@ -1,7 +1,7 @@
 {
  "id": "hypertrophie",
  "title": "Hypertrophie",
- "stand": "2026-11-16",
+ "stand": "2026-12-04",
  "lead": "Welche Trainingsgestaltung lässt die Muskulatur am stärksten wachsen? Zusammengefasst aus Metaanalysen, Netzwerk-Metaanalysen und dem ACSM-Positionspapier 2026. Gemessen wird Muskelwachstum über Muskeldicke, Querschnitt oder fettfreie Masse.",
  "rxlead": "Für gesunde Erwachsene mit Trainingserfahrung. Die Werte sind Orientierungsbereiche; entscheidend sind ausreichendes Volumen, Anstrengung nahe am Versagen und Regelmäßigkeit.",
  "rx": [
@@ -493,9 +493,10 @@
     "Ab einem Defizit von etwa 500 kcal pro Tag blieb der Zuwachs an fettfreier Masse aus (Metaregression) (Murphy &amp; Koehler, 2022).",
     "Absolut wuchsen die Muskeln bei Männern etwas stärker (SMD 0,19), relativ zum Ausgangswert waren Frauen und Männer gleich (Refalo et al., 2025).",
     "10 Studien: Männer und Frauen erzielten mit demselben Programm ein gleich großes relatives Wachstum (ES 0,07 ± 0,06; nicht signifikant) (Roberts et al., 2020).",
-    "11 Studien: Training morgens oder abends führte zu gleichem Muskelwachstum und gleichem Kraftzuwachs (Grgic et al., 2019)."
+    "11 Studien: Training morgens oder abends führte zu gleichem Muskelwachstum und gleichem Kraftzuwachs (Grgic et al., 2019).",
+    "570 Hypertrophiestudien: 72,2 % nur mit Männern, 11,0 % nur mit Frauen, 16,8 % mit beiden; nur 8,9 % der Studien mit Frauen berichteten oder berücksichtigten die Zyklusphase; seit 2020 leichte Verbesserung (Dias et al., 2026)."
    ],
-   "critic": "Fettfreie Masse ist ein grobes Maß (enthält Wasser und Glykogen), daher moderat. Zwei Analysen (Roberts et al., 2020; Refalo et al., 2025) zeigen: Relativ wachsen Frauen und Männer gleich, absolut Männer etwas mehr. Trainingsempfehlungen müssen sich daher nicht grundsätzlich unterscheiden. Die Tageszeit spielt für das Wachstum keine Rolle; sie kann nach Alltag gewählt werden.",
+   "critic": "Fettfreie Masse ist ein grobes Maß (enthält Wasser und Glykogen), daher moderat. Zwei Analysen (Roberts et al., 2020; Refalo et al., 2025) zeigen: Relativ wachsen Frauen und Männer gleich, absolut Männer etwas mehr. Trainingsempfehlungen müssen sich daher nicht grundsätzlich unterscheiden. Die Tageszeit spielt für das Wachstum keine Rolle; sie kann nach Alltag gewählt werden. Einschränkend stammen die meisten Hypertrophiedaten von Männern (Dias et al., 2026); Aussagen für Frauen stützen sich auf deutlich weniger Studien.",
    "figs": [
     {
      "id": "h-rahmen",
@@ -535,7 +536,8 @@
     "murphy2022",
     "refalo2025",
     "roberts2020",
-    "grgic2019"
+    "grgic2019",
+    "dias2026"
    ]
   },
   {
@@ -930,9 +932,20 @@
    "p": "Morgen- und Abendtraining bringen gleiches Wachstum.",
    "tag": "neu",
    "s": "grgic2019"
+  },
+  {
+   "y": 2026,
+   "t": "Frauen in der Hypertrophieforschung unterrepräsentiert",
+   "p": "570 Studien: knapp drei Viertel nur mit Männern.",
+   "tag": "neu",
+   "s": "dias2026"
   }
  ],
  "changelog": [
+  {
+   "d": "04.12.2026",
+   "t": "PubMed: 2 neue Einträge gesichtet, 1 aufgenommen. Neu: Systematischer Review zur Unterrepräsentation von Frauen in der Hypertrophieforschung (Dias et al., 2026) als Einschränkung im Abschnitt „Energiebilanz, Geschlecht, Tageszeit“."
+  },
   {
    "d": "20.11.2026",
    "t": "Definition am Seitenanfang ergänzt (Haun et al., 2019)."
@@ -1264,6 +1277,15 @@
    "pmid": "30930796",
    "apa": "Haun, C. T., Vann, C. G., Roberts, B. M., Vigotsky, A. D., Schoenfeld, B. J. &amp; Roberts, M. D. (2019). A critical evaluation of the biological construct skeletal muscle hypertrophy: Size matters but so does the measurement. <em>Frontiers in Physiology, 10</em>, Artikel 247.",
    "doi": "10.3389/fphys.2019.00247"
+  },
+  "dias2026": {
+   "short": "Dias et al., 2026",
+   "year": 2026,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "42879811",
+   "apa": "Dias, N., Silva, D., Camargo, J., Nacafucasaco, E., Chaves, T. &amp; Libardi, C. (2026). Where are the female participants in resistance training and muscle hypertrophy research? A review of gender/sex representation. <em>Applied Physiology, Nutrition, and Metabolism, 51</em>, 1–10.",
+   "doi": "10.1139/apnm-2026-0087"
   }
  },
  "def": {
