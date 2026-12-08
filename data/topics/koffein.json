@@ -101,7 +101,7 @@
    "ev": "hoch",
    "key": [
     "Frühe Metaanalyse (40 Studien): Koffein verbesserte Testergebnisse um 12,3 % [9,1; 15,4] (ES 0,41 [0,31; 0,51]), am stärksten in Tests bis zur Erschöpfung (Doherty &amp; Smith, 2004).",
-    "46 Studien zum Zeitfahren: mittlere Leistung +3,03 % (ES 0,23), Zeitfahrdauer um 2,22 % verbessert (ES 0,41); in einzelnen Studien waren Teilnehmende mit Koffein langsamer (Southward et al., 2018).",
+    "44 Studien zum Zeitfahren: mittlere Leistung +2,92 % (ES 0,22), Zeitfahrdauer um 2,26 % verbessert (ES 0,28); in einzelnen Studien waren Teilnehmende mit Koffein langsamer (Southward et al., 2018; Werte nach der Korrektur der Autoren).",
     "Laufen (21 Studien, 254 Personen): Zeit bis zur Erschöpfung verlängert (g = 0,392 [0,214; 0,571]), Zeitfahrdauer leicht verkürzt (g = −0,101 [−0,190; −0,012]); Effekt bei Freizeit- und trainierten Läufern (Wang et al., 2022).",
     "Netzwerk-Metaanalyse (48 Studien, 612 Personen): Niedrig dosierte Kapseln (≤ 3 mg/kg) verkürzten die Zeitfahrdauer am stärksten (SMD −0,34 [−0,62; −0,06]), gefolgt von moderat dosierten Kapseln (−0,31) und Kaugummi (−0,30) (Xue et al., 2025).",
     "Dosis-Wirkungs-Analyse (48 Studien, 689 Personen): niedrige Dosen SMD −0,27 [−0,44; −0,11], moderate Dosen (4–6 mg/kg) SMD −0,52 [−0,77; −0,28]; ähnliche Wirkung bei Trainierten und Hochtrainierten (Martins et al., 2026).",
@@ -673,8 +673,8 @@
   },
   {
    "y": 2018,
-   "t": "Ausdauer: 46 Studien",
-   "p": "Kleiner, klarer Effekt im Zeitfahren.",
+   "t": "Ausdauer: 44 Studien",
+   "p": "Kleiner, klarer Effekt im Zeitfahren. Die Autoren korrigierten die Analyse noch 2018 (44 statt 46 Studien, Effektstärke Zeitfahrdauer 0,28 statt 0,41).",
    "tag": "conf",
    "s": "southward2018"
   },
@@ -895,7 +895,7 @@
       "southward2018",
       "grgic2020"
      ],
-     "t": "SMD −0,27 bei niedriger und −0,52 bei moderater Dosis (48 Studien); Zeitfahrdauer im Mittel um 2,22 % verbessert (Southward et al., 2018).",
+     "t": "SMD −0,27 bei niedriger und −0,52 bei moderater Dosis (48 Studien); Zeitfahrdauer im Mittel um 2,26 % verbessert (Southward et al., 2018; Werte nach der Korrektur der Autoren).",
      "v": "ausdauer",
      "pop": "alle"
     },
@@ -1321,7 +1321,7 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "29876876",
-   "apa": "Southward, K., Rutherfurd-Markwick, K. J. &amp; Ali, A. (2018). The effect of acute caffeine ingestion on endurance performance: A systematic review and meta-analysis. <em>Sports Medicine, 48</em>(8), 1913–1928.",
+   "apa": "Southward, K., Rutherfurd-Markwick, K. J. &amp; Ali, A. (2018). The effect of acute caffeine ingestion on endurance performance: A systematic review and meta-analysis. <em>Sports Medicine, 48</em>(8), 1913–1928. (Korrektur veröffentlicht 2018, <em>Sports Medicine, 48</em>(10), 2425–2441, https://doi.org/10.1007/s40279-018-0967-4)",
    "doi": "10.1007/s40279-018-0939-8"
   },
   "wang2022": {

@@ -1323,7 +1323,8 @@
    "year": 1962,
    "type": "Einzelstudie",
    "basis": "Abstract",
-   "apa": "Berger, R. A. (1962). Effect of varied weight training programs on strength. <em>Research Quarterly, 33</em>(2), 168–181."
+   "apa": "Berger, R. A. (1962). Effect of varied weight training programs on strength. <em>Research Quarterly, 33</em>(2), 168–181.",
+   "doi": "10.1080/10671188.1962.10613188"
   },
   "carpinelli2002": {
    "short": "Carpinelli, 2002",
@@ -1411,7 +1412,8 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "15142003",
-   "apa": "Peterson, M. D., Rhea, M. R. &amp; Alvar, B. A. (2004). Maximizing strength development in athletes: A meta-analysis to determine the dose-response relationship. <em>Journal of Strength and Conditioning Research, 18</em>(2), 377–382."
+   "apa": "Peterson, M. D., Rhea, M. R. &amp; Alvar, B. A. (2004). Maximizing strength development in athletes: A meta-analysis to determine the dose-response relationship. <em>Journal of Strength and Conditioning Research, 18</em>(2), 377–382.",
+   "doi": "10.1519/R-12842.1"
   },
   "ralston2017": {
    "short": "Ralston et al., 2017",
@@ -1688,7 +1690,7 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "25968227",
-   "apa": "Soria-Gila, M. A., Chirosa, I. J., Bautista, I. J., Baena, S. &amp; Chirosa, L. J. (2015). Effects of variable resistance training on maximal strength: A meta-analysis. <em>Journal of Strength and Conditioning Research, 29</em>(11), 3260–3270.",
+   "apa": "Soria-Gila, M. A., Chirosa, I. J., Bautista, I. J., Baena, S. &amp; Chirosa, L. J. (2015). Effects of variable resistance training on maximal strength: A meta-analysis. <em>Journal of Strength and Conditioning Research, 29</em>(11), 3260–3270. (Rückzug veröffentlicht 2018, <em>Journal of Strength and Conditioning Research, 32</em>(11), e56)",
    "doi": "10.1519/JSC.0000000000000971",
    "flag": "Zurückgezogen laut PubMed (Retracted Publication, geprüft 21.11.2026); wird nicht mehr als Beleg verwendet."
   },
