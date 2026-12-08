@@ -33,28 +33,60 @@ async function renderSupOverview() {
   drawSup();
   window.scrollTo(0, 0);
 }
-/* Evidenz-Karte („Ballonrennen“): je Supplement die stärkste Nutzen-Wirkung der aktuellen Auswahl
-   (ohne Blutwerte/Nährstoffstatus und Sicherheit). Höhe = Effektgröße, Ballongröße = Evidenz (A am größten). */
+/* Evidenz-Karte („Ballonrennen“): ein Ballon je Supplement in einer Grafik.
+   Rechts = bessere Evidenz (D → A), oben = größerer Effekt (stärkste Nutzen-Wirkung, etwas höher bei mehreren belegten Nutzen),
+   Größe = Zahl der belegten Nutzen. Spalten mit mehr Supplementen sind breiter; innerhalb einer Spalte steht weiter rechts, wessen Nutzen-Wirkungen häufiger diese Evidenzstufe erreichen. Ohne belegten Nutzen bleibt der Ballon am Boden. Ohne Blutwerte/Nährstoffstatus und Sicherheit. */
 function evidenzKarte(items) {
-  const score = (i) => (4 - "ABCD".indexOf(evLetter(i, i.top.sources))) * 10 + (i.m === -1 ? 1.5 : i.m); /* erst Evidenz, dann Effektgröße */
-  const best = {}, alle = new Set(items.filter(i => !["status", "sicherheit"].includes(i.grp.kat)).map(i => i.top.id));
-  items.filter(i => i.b === "nutzen" && i.m && i.g !== "0" && !["status", "sicherheit"].includes(i.grp.kat) && evLetter(i, i.top.sources) !== "–")
-    .forEach(i => { const cur = best[i.top.id]; if (!cur || score(i) > score(cur)) best[i.top.id] = i; });
-  const SIZE = { A: 84, B: 70, C: 58, D: 48 };
-  const ball = (i) => { const L = evLetter(i, i.top.sources), c = effClass(i);
-    return `<a class="ballon" href="#${i.top.id}" data-goto="wirkung" title="${esc(`${i.top.title}: ${i.grp.ziel} – ${i.n} (${effLabel(i)}, Evidenz ${L})`)}">
-      <span class="b-kreis ${c}" style="width:${SIZE[L]}px;height:${SIZE[L]}px"><b>${L}</b></span>
-      <span class="b-name">${i.top.title.replace(/ \(.*\)$/, "")}</span><span class="b-wirk">${i.n}</span></a>`; };
-  const reihen = [[4, "Großer Nutzen"], [3, "Mittlerer Nutzen"], [2, "Kleiner Nutzen"], [1, "Sehr kleiner Nutzen"], [-1, "Nutzen, Größe nicht angegeben"]].map(([m, lab]) => {
-    const its = Object.values(best).filter(i => i.m === m).sort((a, b) => score(b) - score(a) || a.top.title.localeCompare(b.top.title, "de"));
-    return its.length ? `<div class="b-reihe"><div class="b-lab"><b>${lab}</b></div><div class="b-feld">${its.map(ball).join("")}</div></div>` : ""; }).join("");
-  const ohne = [...alle].filter(id => !best[id]).sort((a, b) => findTitle(a).localeCompare(findTitle(b), "de"));
+  const L = (i) => evLetter(i, i.top.sources), ok = items.filter(i => !["status", "sicherheit"].includes(i.grp.kat) && L(i) !== "–");
+  const score = (i) => (4 - "ABCD".indexOf(L(i))) * 10 + (i.m === -1 ? 1.5 : i.m); /* erst Evidenz, dann Effektgröße */
+  const per = {};
+  ok.forEach(i => { const p = per[i.top.id] || (per[i.top.id] = { top: i.top, best: null, nutzen: 0, alle: [] }); p.alle.push(i);
+    if (i.b === "nutzen" && i.m && i.g !== "0") { p.nutzen++; if (!p.best || score(i) > score(p.best)) p.best = i; } });
+  const balls = Object.values(per).map(p => {
+    const i = p.best || p.alle.sort((a, b) => score(b) - score(a))[0], m = p.best ? (i.m === -1 ? 1.5 : i.m) : 0;
+    const harm = p.alle.find(x => x.b === "schaden" && x.m), c = p.best ? effClass(i) : harm ? effClass(harm) : "e0";
+    return { id: p.top.id, name: p.top.title.replace(/ \(.*\)$/, ""), L: L(i), c, n: p.nutzen,
+      f: 0.2 + 0.6 * (p.best ? p.alle.filter(x => x.b === "nutzen" && x.m && "ABCD".indexOf(L(x)) <= "ABCD".indexOf(L(i))).length / p.nutzen : 0.5), y: p.best ? Math.min(0.92, 0.1 + (m - 1) * 0.24 + Math.min(p.nutzen - 1, 8) * 0.04) : 0.02,
+      tip: p.best ? `${p.top.title}: ${i.n} (${effLabel(i)}, Evidenz ${L(i)}); ${p.nutzen} belegte${p.nutzen === 1 ? "r" : ""} Nutzen` : `${p.top.title}: kein belegter Nutzen in dieser Auswahl` };
+  });
+  if (!balls.length) return `<div class="card"><p class="cap">Keine Wirkung in dieser Auswahl.</p></div>`;
   return `<div class="card b-karte">
-    <p class="cap">Je Supplement die am besten belegte Wirkung mit Nutzen in der aktuellen Auswahl (bei gleicher Evidenz die größte) (Bereich, Suche, Zielgruppe), ohne reine Blutwerte. <b>Höhe</b> = Effektgröße, <b>Ballongröße und Buchstabe</b> = Evidenz (A = mehrere Metaanalysen, groß; D = Einzelstudien, klein). Antippen öffnet das Thema. Für ein Ziel oben „Leistung“ wählen oder einen Suchbegriff eingeben, z. B. „Kraft“ oder „Schlaf“.</p>
-    ${reihen || `<p class="cap">Keine Wirkung mit Nutzen in dieser Auswahl.</p>`}
-    ${ohne.length ? `<div class="b-reihe b-ohne"><div class="b-lab"><b>Kein belegter Nutzen</b></div><div class="b-feld">${ohne.map(id => `<a class="b-chip" href="#${id}">${findTitle(id).replace(/ \(.*\)$/, "")}</a>`).join("")}</div></div>` : ""}
-  </div>`;
+    <p class="cap">Ein Ballon je Supplement in der aktuellen Auswahl (Bereich, Suche, Zielgruppe), ohne reine Blutwerte. <b>Rechts</b> = bessere Evidenz (D = Einzelstudien bis A = mehrere Metaanalysen), <b>oben</b> = größerer Effekt der am besten belegten Nutzen-Wirkung, <b>Größe</b> = Zahl der belegten Nutzen, <b>Farbe</b> wie in den Tabellen. Ohne belegten Nutzen bleibt der Ballon am Boden. Antippen öffnet das Thema.<span class="b-hint"> Am Handy seitlich wischen, um alle Spalten zu sehen.</span></p>
+    <div class="b-scroll"><div class="b-plot" id="b-plot" role="list" aria-label="Supplemente nach Evidenz und Effekt">
+      <span class="b-ax b-ay">Effekt ↑</span><span class="b-ax b-axx">Evidenz →</span>
+      ${["D", "C", "B", "A"].map(k => `<span class="b-col" data-l="${k}"><b>${k}</b></span>`).join("")}
+      ${balls.map(b => `<a class="ballon ${b.c}" role="listitem" href="#${b.id}" data-goto="wirkung" data-l="${b.L}" data-f="${b.f.toFixed(3)}" data-y="${b.y}" data-r="${Math.round(13 + 5 * Math.sqrt(b.n))}" title="${esc(b.tip)}" aria-label="${esc(b.tip)}"><span class="b-kreis"><b>${b.L}</b></span><span class="b-name">${esc(b.name)}</span></a>`).join("")}
+    </div></div></div>`;
 }
+/* Ballons anordnen: Zielposition aus Evidenz und Effekt, Überlappungen werden auseinandergeschoben (seitlich innerhalb der Evidenzspalte) */
+function ballonLayout() {
+  const box = $("b-plot"); if (!box) return;
+  const W = box.clientWidth, H = box.clientHeight, pad = 22, bs = [...box.querySelectorAll(".ballon")], LS = ["D", "C", "B", "A"];
+  const n = LS.map(l => bs.filter(el => el.dataset.l === l).length), w = n.map(k => Math.max(0.1, k / bs.length)), sum = w.reduce((a, b) => a + b, 0);
+  const C = {}; let left = 0; LS.forEach((l, k) => { C[l] = { x: left * W, w: w[k] / sum * W }; left += w[k] / sum; });
+  box.querySelectorAll(".b-col").forEach(el => { const c = C[el.dataset.l]; el.style.left = `${c.x}px`; el.style.width = `${c.w}px`; });
+  const P = bs.map((el, k) => { const c = C[el.dataset.l], r = +el.dataset.r * (W < 500 ? 0.8 : 1), x0 = c.x + +el.dataset.f * c.w, y0 = H - pad - 14 - +el.dataset.y * (H - 2 * pad - 40);
+    return { el, r, x0, y0, c, x: x0 + ((k * 37) % 21 - 10), y: y0 }; });
+  for (let it = 0; it < 320; it++) { /* Rechteck-Abstand: Ballon plus Name darunter */
+    for (let a = 0; a < P.length; a++) for (let b = a + 1; b < P.length; b++) {
+      const p = P[a], q = P[b], dx = q.x - p.x, dy = q.y - p.y, ox = p.r + q.r + 30 - Math.abs(dx), oy = p.r + q.r + 26 - Math.abs(dy);
+      if (ox > 0 && oy > 0) { if (ox < oy) { const s = (dx >= 0 ? 1 : -1) * ox / 2; p.x -= s; q.x += s; } else { const s = (dy >= 0 ? 1 : -1) * oy / 2; p.y -= s; q.y += s; } } }
+    P.forEach(p => { p.x += (p.x0 - p.x) * 0.01; p.y += (p.y0 - p.y) * 0.015;
+      p.x = Math.max(p.c.x + p.r + 2, Math.min(p.c.x + p.c.w - p.r - 2, p.x)); p.y = Math.max(p.r + 10, Math.min(H - pad - p.r, p.y)); });
+  }
+  P.forEach(p => { p.el.style.left = `${p.x}px`; p.el.style.top = `${p.y}px`; p.el.style.setProperty("--r", `${p.r}px`); });
+}
+/* Antippen: Ballon steigt an den oberen Bildschirmrand, platzt, dann öffnet sich das Thema */
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("#b-plot .ballon"); if (!a || e.metaKey || e.ctrlKey) return;
+  e.preventDefault(); pendingScroll = a.dataset.goto;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { location.hash = a.getAttribute("href"); return; }
+  const k = a.querySelector(".b-kreis"), up = k.getBoundingClientRect().bottom;
+  a.classList.add("fliegt"); a.style.setProperty("--hoch", `${-up}px`);
+  setTimeout(() => { a.classList.add("platzt"); }, 650);
+  setTimeout(() => { location.hash = a.getAttribute("href"); }, 900);
+});
+addEventListener("resize", () => { clearTimeout(ballonLayout.t); ballonLayout.t = setTimeout(ballonLayout, 150); });
 function supItems() {
   const q = supQuery.trim().toLowerCase();
   const out = [];
@@ -75,7 +107,7 @@ function drawSup() {
   $("sup-area-btns").innerHTML = AREAS.map(([k, l]) => `<button type="button" data-f="${k}" aria-pressed="${k === supArea}">${l}</button>`).join("");
   const items = supItems();
   if (!items.length) { $("sup-out").innerHTML = `<div class="card mx-empty">Keine passenden Wirkungen gefunden.</div>`; return; }
-  if (supView === "karte") $("sup-out").innerHTML = evidenzKarte(items);
+  if (supView === "karte") { $("sup-out").innerHTML = evidenzKarte(items); ballonLayout(); }
   else if (supView === "sup") {
     $("sup-out").innerHTML = `<div class="sup-grid">${supList().map(id => {
       const t = cache[id]; const mine = items.filter(i => i.top.id === id); if (!mine.length) return "";
