@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-21",
+ "stand": "2026-12-08",
  "items": [
   {
    "m": "Nach dem Training hast du nur 30 Minuten für dein Protein (anaboles Fenster).",
@@ -213,15 +213,63 @@
   {
    "m": "Mit veganer Ernährung kann man keine Leistung bringen.",
    "v": "falsch",
-   "t": "Vegetarische und vegane Ernährung verschlechterte die Kraft nicht, insgesamt war die Leistung unverändert; die Studien sind allerdings klein. Kritisch sind einzelne Nährstoffe wie B12, Eisen, Zink und Calcium.",
+   "t": "Vegane Ernährung verschlechterte die Kraft nicht, insgesamt war die Leistung unverändert; bei gleicher, ausreichender Proteinmenge bauten Veganer in RCTs gleich viel Muskel auf. Kritisch sind einzelne Nährstoffe wie B12, Jod und Calcium.",
    "topic": "vegan",
    "s": [
     "damasceno2024",
     "hernandez2023",
-    "niklewicz2024",
-    "haider2018"
+    "hevia2021",
+    "niklewicz2024"
    ],
    "ev": "niedrig"
+  },
+  {
+   "m": "Vegan baut man weniger Muskeln auf.",
+   "v": "teilweise",
+   "t": "Bei gleicher, ausreichend hoher Proteinmenge (1,6–2 g/kg/Tag) bauten Veganer in randomisierten Studien gleich viel Muskel und Kraft auf. Ganze vegane Ernährungsformen schnitten schlechter ab, vor allem, weil die Proteinzufuhr ohne Planung sinkt.",
+   "topic": "vegan",
+   "s": [
+    "hevia2021",
+    "monteyne2023",
+    "reidmccann2025",
+    "domic2026"
+   ],
+   "ev": "moderat"
+  },
+  {
+   "m": "Vegetarier bekommen keinen B12-Mangel, weil sie Milch und Eier essen.",
+   "v": "falsch",
+   "t": "Auch Lacto- und Lacto-ovo-Vegetarier hatten im Mittel niedrigeres B12 und höheres Homocystein als Mischköstler, wenn auch weniger ausgeprägt als Veganer. Mit angereicherten Lebensmitteln oder Supplementen ließ sich das vermeiden.",
+   "topic": "vegetarisch",
+   "s": [
+    "obersby2013",
+    "oussalah2020",
+    "janko2025"
+   ],
+   "ev": "moderat"
+  },
+  {
+   "m": "Wer Histamin nicht verträgt, muss eine lange Liste von Lebensmitteln meiden.",
+   "v": "falsch",
+   "t": "Veröffentlichte histaminarme Diäten unterscheiden sich stark; nur fermentierte Lebensmittel meiden alle, und nur etwa ein Drittel der gemiedenen Lebensmittel ist tatsächlich histaminreich. In verblindeten Tests bestätigte sich die Intoleranz zudem nur bei einer Minderheit der Verdachtsfälle.",
+   "topic": "histamin",
+   "s": [
+    "sanchezperez2021",
+    "bent2023"
+   ],
+   "ev": "niedrig"
+  },
+  {
+   "m": "Antihistaminika vor dem Training schaden nicht.",
+   "v": "teilweise",
+   "t": "Für Krafttraining zeigte sich kein Nachteil. Beim Ausdauertraining halbierten H1/H2-Blocker vor jeder Einheit dagegen den Leistungszuwachs und dämpften Mitochondrien- und Gefäßanpassungen, weil Histamin aus dem Muskel ein Trainingssignal ist.",
+   "topic": "histamin",
+   "s": [
+    "sieck2025",
+    "vanderstede2021",
+    "vandeloock2025"
+   ],
+   "ev": "moderat"
   }
  ]
 }

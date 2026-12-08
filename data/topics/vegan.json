@@ -1,98 +1,107 @@
 {
  "id": "vegan",
- "title": "Vegetarische und vegane Ernährung im Sport",
- "stand": "2026-11-23",
- "lead": "Leisten Vegetarier und Veganer genauso viel wie Mischköstler, bauen sie mit pflanzlichem Protein gleich viel Muskeln auf, welche Nährstoffe werden knapp, und was bedeutet die Ernährungsform für Herz, Knochen und Lebenserwartung? Zusammengefasst aus Metaanalysen, Umbrella Reviews und systematischen Reviews.",
- "kurz": "Vegetarische und vegane Ernährung verschlechtert die Leistung nicht, B12, Eisen, Zink und Calcium sind aber kritisch, und pflanzliches Protein bringt etwas weniger Muskelzuwachs.",
+ "title": "Vegane Ernährung im Sport",
+ "stand": "2026-12-08",
+ "lead": "Funktioniert vegane Ernährung für Muskelaufbau und Ausdauer, welche Nährstoffe müssen ergänzt werden, und was bedeutet sie für Gewicht, Herz und Knochen? Zusammengefasst aus Metaanalysen, Umbrella Reviews und randomisierten Trainingsstudien.",
+ "kurz": "Vegane Ernährung verschlechtert die Leistung nicht und baut bei gleicher, ausreichender Proteinmenge gleich viel Muskel auf; B12 muss ergänzt werden, Jod und Calcium sind kritisch, und das Frakturrisiko ist erhöht.",
  "rxtitle": "Ableitungen für Ernährung und Training",
- "rxlead": "Für gesunde, trainierende Erwachsene, die sich vegetarisch oder vegan ernähren oder umstellen wollen. Die Leistungsdaten stammen aus wenigen kleinen Studien; die Daten zu Nährstoffen und Gesundheit überwiegend aus Beobachtungsstudien.",
+ "rxlead": "Für gesunde, trainierende Erwachsene, die sich vegan ernähren oder umstellen wollen. Die Muskeldaten stammen aus RCTs, die Nährstoff- und Gesundheitsdaten überwiegend aus Beobachtungsstudien.",
  "rx": [
   {
    "label": "Vitamin B12",
-   "value": "bei veganer Ernährung immer ergänzen",
-   "text": "Veganer hatten niedrigeres B12 und höheres Homocystein; mit Supplementen waren alle Biomarker besser. Positionspapiere fordern eine verlässliche B12-Quelle. Details unter <a href=\"#b-vitamine\">B-Vitamine</a>.",
-   "cite": "Niklewicz et al. 2024; Agnoli et al. 2017"
+   "value": "immer ergänzen",
+   "text": "Ohne Supplement oder angereicherte Lebensmittel ist ein Mangel wahrscheinlich; mit Supplementen waren alle Biomarker besser. Details unter <a href=\"#b-vitamine\">B-Vitamine</a>.",
+   "cite": "Niklewicz et al. 2024; Bakaloudi et al. 2021"
   },
   {
    "label": "Protein",
-   "value": "Menge und Qualität planen",
-   "text": "Pflanzliches Protein baute etwas weniger Muskelmasse auf als tierisches; Soja war Milchprotein gleichwertig. Mischungen (z. B. Erbse und Reis) in ausreichender Dosis nutzen. Details unter <a href=\"#protein\">Protein</a>.",
-   "cite": "Reid-McCann et al. 2025; Messina et al. 2018; Govindasamy et al. 2025"
+   "value": "1,6–2 g/kg/Tag, Soja oder Mischungen",
+   "text": "Bei dieser Menge bauten Veganer gleich viel Muskel auf wie Mischköstler. Ohne bewusste Planung sinkt die Zufuhr, und Muskel geht verloren. Details unter <a href=\"#protein\">Protein</a>.",
+   "cite": "Hevia-Larraín et al. 2021; Monteyne et al. 2023; Domić et al. 2026"
+  },
+  {
+   "label": "Jod",
+   "value": "Jodsalz verwenden, Algen meiden",
+   "text": "Veganer hatten den niedrigsten Jodstatus; Algen liefern unberechenbare, teils zu hohe Mengen.",
+   "cite": "Eveleigh et al. 2023; Eveleigh et al. 2020"
+  },
+  {
+   "label": "Calcium und Vitamin D",
+   "value": "angereicherte Pflanzendrinks, calciumreiches Mineralwasser",
+   "text": "Die Calciumzufuhr lag deutlich unter der von Mischköstlern und Vegetariern; zusammen mit dem höheren Frakturrisiko ist das für Läufer und Sportlerinnen mit Stressfrakturrisiko wichtig. Siehe <a href=\"#calcium\">Calcium</a>.",
+   "cite": "Bickelmann et al. 2023; Ballarin et al. 2026"
+  },
+  {
+   "label": "Eisen, Zink, Omega-3",
+   "value": "Status kontrollieren, gezielt ergänzen",
+   "text": "Ferritin und Zink lagen niedriger; Algenöl hob den DHA-Spiegel. Siehe <a href=\"#eisen\">Eisen</a>, <a href=\"#zink\">Zink</a>, <a href=\"#omega-3\">Omega-3</a>.",
+   "cite": "Haider et al. 2018; Foster et al. 2013; Craddock et al. 2017"
   },
   {
    "label": "Kreatin",
    "value": "für Kraft- und Schnellkraftsportler erwägen",
-   "text": "Vegetarier haben niedrigere Kreatinspeicher; Supplemente füllten sie oft über das Niveau von Mischköstlern auf. Details unter <a href=\"#kreatin\">Kreatin</a>.",
+   "text": "Ohne Fleisch sind die Speicher niedriger; Supplemente füllten sie auf. Siehe <a href=\"#kreatin\">Kreatin</a>.",
    "cite": "Kaviani et al. 2020"
   },
   {
-   "label": "Eisen, Zink, Calcium, Omega-3",
-   "value": "Status kontrollieren, gezielt ergänzen",
-   "text": "Ferritin, Zink und (bei Veganern) die Calciumzufuhr lagen niedriger; Algenöl hob den DHA-Spiegel. Siehe <a href=\"#eisen\">Eisen</a>, <a href=\"#zink\">Zink</a>, <a href=\"#calcium\">Calcium</a>, <a href=\"#omega-3\">Omega-3</a>.",
-   "cite": "Haider et al. 2018; Foster et al. 2013; Bickelmann et al. 2023; Craddock et al. 2017"
-  },
-  {
-   "label": "Knochen",
-   "value": "Calcium, Vitamin D und Protein sichern",
-   "text": "Veganer hatten eine niedrigere Knochendichte und ein höheres Frakturrisiko. Bei Sportarten mit Stressfrakturrisiko besonders auf Calcium und <a href=\"#vitamin-d-k2\">Vitamin D</a> achten.",
-   "cite": "Iguacel et al. 2019; Ballarin et al. 2026"
+   "label": "Energie",
+   "value": "genug essen",
+   "text": "Vegane Kost ist oft energieärmer und ballaststoffreich; bei hohem Trainingsumfang auf ausreichend Kalorien achten.",
+   "cite": "Termannsen et al. 2022; Benatar &amp; Stewart 2018"
   }
  ],
- "note": "<b>Hinweis:</b> Die Gesundheitsvorteile hängen von der Qualität der Pflanzenkost ab. Eine pflanzenbetonte Ernährung mit überwiegend ungesunden pflanzlichen Lebensmitteln war mit höherer Sterblichkeit verbunden, eine mit gesunden mit geringerer (Etesami et al., 2025). „Vegan“ allein sagt daher wenig über die Ernährungsqualität aus.",
+ "note": "<b>Hinweis:</b> Die Gesundheitsvorteile hängen von der Qualität der Pflanzenkost ab; ungesunde pflanzenbetonte Ernährung war mit höherer Sterblichkeit verbunden (Etesami et al., 2025). Zur vegetarischen Ernährung mit Milch und Ei siehe <a href=\"#vegetarisch\">Vegetarische Ernährung</a>.",
  "varstitle": "Wirkungen im Detail",
  "takeaways": [
   {
    "t": "Leistung nicht schlechter",
    "ev": "niedrig",
-   "p": "Vegetarische und vegane Ernährung verschlechterte die Kraft nicht und verbesserte in wenigen Studien die Ausdauerleistung; insgesamt war die Leistung unverändert.",
+   "p": "Kraft unverändert, Ausdauer in wenigen Studien besser, insgesamt kein Effekt.",
    "s": [
     "damasceno2024",
     "hernandez2023"
    ]
   },
   {
-   "t": "Etwas weniger Muskelzuwachs mit pflanzlichem Protein",
+   "t": "Gleicher Muskelaufbau bei gleicher Proteinmenge",
    "ev": "moderat",
-   "p": "Gegenüber tierischem Protein war der Muskelzuwachs leicht geringer; Soja war Milchprotein gleichwertig, die Kraft unterschied sich nicht.",
+   "p": "Mit 1,6–2 g/kg/Tag bauten Veganer in RCTs gleich viel Muskel und Kraft auf; ohne Planung sinkt die Proteinzufuhr und damit der Muskel.",
    "s": [
+    "hevia2021",
+    "monteyne2023",
     "reidmccann2025",
-    "messina2018",
-    "mendes2026"
+    "domic2026"
    ]
   },
   {
-   "t": "B12, Eisen, Zink und Calcium sind kritisch",
+   "t": "B12 muss ergänzt werden, Jod und Calcium sind kritisch",
    "ev": "hoch",
-   "p": "Vegetarier und besonders Veganer hatten niedrigere B12-, Ferritin- und Zinkwerte sowie (vegan) eine geringere Calciumzufuhr. B12 muss supplementiert werden.",
+   "p": "Ohne Supplement niedrigeres B12 und höheres Homocystein; niedrigster Jodstatus und deutlich weniger Calcium als andere Gruppen.",
    "s": [
     "niklewicz2024",
-    "haider2018",
-    "foster2013",
-    "bickelmann2023",
-    "neufingerl2021"
+    "bakaloudi2021",
+    "eveleigh2023",
+    "bickelmann2023"
    ]
   },
   {
-   "t": "Günstiger für Herz und Krebsrisiko, ungünstiger für Knochen",
+   "t": "Weniger Gewicht, besserer Blutzucker und LDL",
    "ev": "moderat",
-   "p": "Weniger koronare Herzkrankheit, niedrigeres LDL-Cholesterin und weniger Krebs; dagegen geringere Knochendichte und mehr Hüftfrakturen, vor allem bei Veganern.",
+   "p": "In RCTs −4,1 kg, HbA1c −0,18 Prozentpunkte, LDL −0,24 mmol/l; Blutdruck nur bei erhöhten Werten gesenkt.",
    "s": [
-    "dybvik2023",
-    "koch2023",
-    "aune2026",
-    "iguacel2019",
-    "ballarin2026"
+    "termannsen2022",
+    "lopez2019",
+    "koch2023"
    ]
   },
   {
-   "t": "Kein klarer Unterschied in der Gesamtsterblichkeit",
+   "t": "Weniger Krebs, aber mehr Frakturen",
    "ev": "niedrig",
-   "p": "Die Gesamtsterblichkeit war nicht sicher niedriger; ein Vorteil zeigte sich vor allem bei Siebenten-Tags-Adventisten und bei gesunder Pflanzenkost.",
+   "p": "Krebsrisiko RR 0,77; Hüftfrakturen HR 1,75 bei sehr geringer Vertrauenswürdigkeit.",
    "s": [
-    "dinu2017",
-    "kwok2014",
-    "selinger2023",
-    "etesami2025"
+    "aune2026",
+    "ballarin2026",
+    "selinger2023"
    ]
   }
  ],
@@ -100,13 +109,13 @@
   {
    "id": "leistung",
    "name": "Kraft- und Ausdauerleistung",
-   "q": "Leisten Vegetarier und Veganer weniger?",
+   "q": "Leisten Veganer weniger?",
    "ev": "niedrig",
    "key": [
-    "Metaanalyse mit 4 Studien zur Ausdauer und 6 Studien zu Kraft und Schnellkraft: pflanzenbasierte Ernährung verbesserte die aerobe Leistung (0,55 [0,29; 0,81]), hatte keinen Effekt auf Kraft und Schnellkraft (−0,30 [−0,67; 0,07]) und insgesamt keinen Effekt auf die Leistung (0,01 [−0,21; 0,22]); der BMI sank leicht (−0,27 [−0,40; −0,15]) (Damasceno et al., 2024).",
-    "Systematischer Review mit 6 Studien an Sportlern: keine signifikanten Unterschiede zwischen Vegetariern und Mischköstlern bei VO₂max, Muskelleistung und Sprint; Vegetarier nahmen mehr Kohlenhydrate und weniger Protein auf (Hernández-Lougedo et al., 2023)."
+    "Metaanalyse zu pflanzenbasierter Ernährung: bessere aerobe Leistung (0,55 [0,29; 0,81]; 4 Studien), kein Effekt auf Kraft und Schnellkraft (−0,30 [−0,67; 0,07]; 6 Studien), insgesamt kein Effekt (0,01 [−0,21; 0,22]); der BMI sank leicht (Damasceno et al., 2024).",
+    "Systematischer Review mit 6 Studien an Sportlern: keine Leistungsunterschiede zwischen Vegetariern und Mischköstlern (Hernández-Lougedo et al., 2023)."
    ],
-   "critic": "Die Datenlage ist sehr dünn: 4 bis 6 kleine Studien je Zielgröße, überwiegend Querschnittsvergleiche. Der Ausdauervorteil bei Damasceno et al. (2024) beruht auf nur 4 Studien und kann durch Unterschiede in Kohlenhydratzufuhr, Körpergewicht oder Trainingsstand verzerrt sein; der systematische Review fand keinen Unterschied. Wahrscheinlichste Lesart: Eine gut geplante vegetarische oder vegane Ernährung verschlechtert die Leistung nicht, ein echter Leistungsvorteil ist nicht belegt.",
+   "critic": "Rein vegane Leistungsstudien sind sehr selten; die Analysen fassen meist vegetarische und vegane Kost zusammen. Der Ausdauervorteil beruht auf 4 kleinen Studien. Wahrscheinlichste Lesart: Gut geplante vegane Ernährung verschlechtert die Leistung nicht, ein Vorteil ist nicht belegt.",
    "figs": [
     {
      "id": "veg-leistung",
@@ -165,90 +174,86 @@
   },
   {
    "id": "muskel",
-   "name": "Muskelaufbau mit pflanzlichem Protein",
-   "q": "Baut pflanzliches Protein genauso viel Muskel auf wie tierisches?",
+   "name": "Muskelaufbau: Es kommt auf die Proteinmenge an",
+   "q": "Baut man vegan genauso viel Muskel auf?",
    "ev": "moderat",
    "key": [
-    "Kurzfassung, ausführlich unter <a href=\"#protein\">Protein</a>: 30 RCTs: pflanzliches Protein führte zu etwas weniger Muskelmasse als tierisches (SMD −0,20 [−0,37; −0,03]); Soja gegenüber Milchprotein ohne Unterschied (−0,02 [−0,20; 0,16]; 17 Studien), andere Pflanzenproteine (Reis, Chia, Hafer, Kartoffel) schwächer (−0,58 [−1,06; −0,09]; 5 Studien), ganze pflanzenbasierte Ernährungsformen ebenfalls (−0,51 [−0,91; −0,11]; 7 Studien); keine Unterschiede bei Kraft (14 Studien) und körperlicher Funktion (Reid-McCann et al., 2025).",
-    "9 Studien mit 266 Personen: Soja- und Molkenprotein steigerten Kraft und fettfreie Masse bei Krafttraining gleich stark (Messina et al., 2018).",
-    "12 Studien: Die Muskelproteinsynthese war mit tierischem Protein nur minimal höher (Effekt 0,004 [−0,002; 0,011]); bei Personen ab 65 Jahren etwas deutlicher, bei Jüngeren ähnlich (Mendes et al., 2026).",
-    "Systematischer Review mit 24 Studien zur Erholung nach Krafttraining: Einzelne Pflanzenproteine waren Molke meist unterlegen; Mischungen (z. B. Erbse, Reis, Raps) mit mindestens 30 g und etwa 2,5 g Leucin stimulierten die Muskelproteinsynthese vergleichbar (Govindasamy et al., 2025)."
+    "30 RCTs: ganze pflanzenbasierte Ernährungsformen führten zu weniger Muskelmasse als tierisch geprägte (SMD −0,51 [−0,91; −0,11]; 7 Studien); Soja gegen Milchprotein ohne Unterschied (−0,02 [−0,20; 0,16]); keine Unterschiede bei der Kraft (Reid-McCann et al., 2025).",
+    "RCT mit 38 jungen Männern, 12 Wochen Krafttraining, Protein bei beiden auf 1,6 g/kg/Tag angeglichen (Veganer mit Soja, Mischköstler mit Molke): gleicher Zuwachs an Beinmuskelmasse (je 1,2 kg), Muskelquerschnitt und Beinpresse-1RM (Hevia-Larraín et al., 2021).",
+    "RCT über 10 Wochen intensives Krafttraining mit etwa 2 g/kg/Tag Protein: Vegane (Mykoprotein-reiche) und gemischte Kost steigerten fettfreie Masse (3,1 gegenüber 2,6 kg), Oberschenkelvolumen (je 8,3 %) und Kraft gleich stark (Monteyne et al., 2023).",
+    "RCT bei jungen Erwachsenen: Die Muskelproteinsynthese nach Krafttraining unterschied sich zwischen veganer und gemischter Kost nicht (Askow et al., 2025).",
+    "RCT bei gesunden Älteren über 12 Wochen: Eine selbst zusammengestellte vegane Ernährung senkte die Proteinzufuhr um bis zu 27,7 g/Tag und führte zu Muskelverlust (−1,15 kg appendikuläre Magermasse); Krafttraining milderte den Verlust (Domić et al., 2026).",
+    "Bei Älteren mit gut geplanter, eiweißgleicher veganer Kost unterschied sich die Muskelproteinsynthese nicht von gemischter Kost (Domić et al., 2025; Wall et al., 2026).",
+    "Systematischer Review: Proteinmischungen (z. B. Erbse und Reis) mit mindestens 30 g und etwa 2,5 g Leucin stimulierten die Muskelproteinsynthese vergleichbar mit Molke (Govindasamy et al., 2025)."
    ],
-   "critic": "Die Metaanalysen stimmen in der Richtung überein: Ein kleiner Vorteil für tierisches Protein beim Muskelzuwachs, aber kein Unterschied bei der Kraft. Der Nachteil betrifft vor allem Nicht-Soja-Proteine und ganze Ernährungsformen, bei denen oft auch die Proteinmenge geringer war. Govindasamy et al. (2025) weisen auf kleine Stichproben, mäßiges bis hohes Verzerrungsrisiko und unterschiedliche Protokolle hin. Wahrscheinlichste Lesart: Mit ausreichender Menge, Soja oder Proteinmischungen ist der Nachteil gering.",
+   "critic": "Die Studien fügen sich zu einem klaren Bild: Bei gleicher, ausreichend hoher Proteinmenge (1,6–2 g/kg) baut vegane Kost gleich viel Muskel auf. Der Nachteil ganzer veganer Ernährungsformen in der Metaanalyse und der Muskelverlust bei Älteren erklären sich vor allem durch eine geringere Proteinzufuhr. Die RCTs sind klein (16 bis 40 Personen) und teils von Herstellern pflanzlicher Proteine mitfinanziert; das ändert nichts an der Richtung.",
    "figs": [
     {
-     "id": "veg-muskel",
-     "title": "Pflanzliches gegenüber tierischem Protein: Muskelmasse",
-     "cap": "Standardisierte Mittelwertdifferenz mit 95-%-KI; negative Werte bedeuten weniger Muskelmasse mit pflanzlichem Protein (Reid-McCann et al., 2025).",
-     "type": "forest",
+     "id": "vegan-ms",
+     "title": "Gleiche Proteinmenge, gleicher Muskelzuwachs",
+     "cap": "Mittlerer Zuwachs der Magermasse in kg nach Krafttraining. (A) Hevia-Larraín et al. (2021): Beine, 12 Wochen, 1,6 g/kg/Tag; (B) Monteyne et al. (2023): Ganzkörper, 10 Wochen, etwa 2 g/kg/Tag. Unterschiede jeweils nicht signifikant.",
+     "type": "bars",
      "data": [
       {
-       "l": "Pflanzlich gesamt",
-       "sub": "30 RCTs",
-       "es": -0.2,
-       "lo": -0.37,
-       "hi": -0.03
+       "l": "Vegan (A)",
+       "es": 1.2
       },
       {
-       "l": "Soja gegen Milch",
-       "sub": "17 RCTs",
-       "es": -0.02,
-       "lo": -0.2,
-       "hi": 0.16
+       "l": "Gemischt (A)",
+       "es": 1.2
       },
       {
-       "l": "Andere Pflanzenproteine",
-       "sub": "5 RCTs",
-       "es": -0.58,
-       "lo": -1.06,
-       "hi": -0.09
+       "l": "Vegan (B)",
+       "es": 3.1
       },
       {
-       "l": "Pflanzenbasierte Ernährung",
-       "sub": "7 RCTs",
-       "es": -0.51,
-       "lo": -0.91,
-       "hi": -0.11
+       "l": "Gemischt (B)",
+       "es": 2.6
       }
      ],
      "opts": {
-      "min": -1.2,
-      "max": 0.4,
+      "max": 4,
       "ticks": [
-       -1.2,
-       -0.8,
-       -0.4,
        0,
-       0.4
+       1,
+       2,
+       3,
+       4
       ],
-      "leftLab": "zugunsten tierisch",
-      "rightLab": "zugunsten pflanzlich"
+      "unit": "kg",
+      "xlab": "Zuwachs der Magermasse (kg)",
+      "src": "Hevia-Larraín et al., 2021; Monteyne et al., 2023"
      }
     }
    ],
    "s": [
     "reidmccann2025",
-    "messina2018",
+    "hevia2021",
+    "monteyne2023",
+    "askow2025",
+    "domic2026",
+    "domic2025",
+    "wall2026",
+    "govindasamy2025",
     "mendes2026",
-    "govindasamy2025"
+    "messina2018"
    ]
   },
   {
    "id": "naehrstoffe",
-   "name": "Nährstoffstatus: B12, Eisen, Zink, Calcium, Vitamin D, Omega-3",
-   "q": "Welche Nährstoffe werden bei vegetarischer und veganer Ernährung knapp?",
+   "name": "Nährstoffe: B12, Jod, Calcium, Zink, Eisen, Omega-3",
+   "q": "Welche Nährstoffe werden bei veganer Ernährung knapp?",
    "ev": "hoch",
    "key": [
-    "B12, ausführlich unter <a href=\"#b-vitamine\">B-Vitamine</a>: 17 Studien: Veganer hatten gegenüber Mischköstlern niedrigeres Serum-B12 (−0,72 [−1,26; −0,18]) und höheres Homocystein (0,57 [0,26; 0,89]); Veganer mit B12-Supplementen hatten in allen Biomarkern bessere Werte (Niklewicz et al., 2024).",
-    "Eisen, siehe <a href=\"#eisen\">Eisen</a>: 24 Querschnittsstudien: Vegetarier hatten niedrigeres Ferritin (−29,71 µg/l [−39,69; −19,73]), bei Männern deutlicher (−61,88 µg/l) als bei Frauen (−13,50 µg/l) (Haider et al., 2018).",
-    "Zink, siehe <a href=\"#zink\">Zink</a>: 26 Studien: Vegetarier nahmen weniger Zink auf (−0,88 mg/Tag) und hatten niedrigeres Serumzink (−0,93 µmol/l), stärker bei Frauen und Veganern (Foster et al., 2013).",
-    "Calcium, siehe <a href=\"#calcium\">Calcium</a>: Veganer nahmen deutlich weniger Calcium auf als Mischköstler (SMD −0,70) und Vegetarier (SMD −0,57); zwischen Vegetariern und Mischköstlern kein Unterschied (0,07 [−0,04; 0,19]) (Bickelmann et al., 2023).",
-    "141 Studien: Zufuhr und Status von B12, Vitamin D, Eisen, Zink, Jod und Calcium lagen bei pflanzlicher Ernährung niedriger, ebenso EPA und DHA; Mischköstler hatten dafür häufiger zu wenig Ballaststoffe, Folat, Vitamin E und Magnesium (Neufingerl &amp; Eilander, 2021).",
-    "48 europäische Studien: Veganer nahmen weniger Protein, B2, B3, B12, Vitamin D, Jod, Zink, Calcium, Kalium und Selen auf; die B12-Zufuhr ohne Ergänzung lag bei 0,24–0,49 µg statt empfohlener 2,4 µg (Bakaloudi et al., 2021).",
-    "Omega-3, siehe <a href=\"#omega-3\">Omega-3</a>: 6 Studien: DHA aus Algen erhöhte bei Vegetariern die DHA-Spiegel und den Omega-3-Index; der Omega-3-Index von Vegetariern lag bis zu 60 % unter dem von Fischessern (Craddock et al., 2017).",
-    "Positionspapier: Gut geplante vegetarische Ernährung mit verlässlicher B12-Quelle ist bedarfsdeckend; wegen geringerer Verdaulichkeit pflanzlicher Proteine kann eine etwas höhere Proteinzufuhr sinnvoll sein (Agnoli et al., 2017)."
+    "B12, ausführlich unter <a href=\"#b-vitamine\">B-Vitamine</a>: 17 Studien, Veganer hatten niedrigeres Serum-B12 (−0,72 [−1,26; −0,18]) und höheres Homocystein (0,57 [0,26; 0,89]); Veganer mit B12-Supplementen hatten in allen Biomarkern bessere Werte (Niklewicz et al., 2024).",
+    "48 europäische Studien: Veganer nahmen ohne Ergänzung nur 0,24–0,49 µg B12 auf (empfohlen 2,4 µg) und zu wenig Protein, B2, B3, Vitamin D, Jod, Zink, Calcium, Kalium und Selen (Bakaloudi et al., 2021).",
+    "Jod: Veganer hatten den niedrigsten Jodstatus (mediane Jodausscheidung 12,2 µg/l, optimal 100–200 µg/l) und die geringste Zufuhr (17,3 µg/Tag) (Eveleigh et al., 2023); einzelne Veganerinnen nahmen über Algen dagegen extrem viel Jod auf (Eveleigh et al., 2020).",
+    "Calcium, siehe <a href=\"#calcium\">Calcium</a>: Veganer nahmen deutlich weniger auf als Mischköstler (SMD −0,70) und als Vegetarier (SMD −0,57) (Bickelmann et al., 2023).",
+    "Zink und Eisen: niedrigeres Serumzink, stärker bei Veganern (Foster et al., 2013); niedrigeres Ferritin bei pflanzlicher Ernährung (Haider et al., 2018).",
+    "Omega-3: Algen-DHA erhöhte die DHA-Spiegel und den Omega-3-Index (Craddock et al., 2017).",
+    "141 Studien: Mischköstler hatten dafür häufiger zu wenig Ballaststoffe, Folat, Vitamin E und Magnesium (Neufingerl &amp; Eilander, 2021)."
    ],
-   "critic": "Die Richtung ist über viele Analysen einheitlich, die Evidenz stammt aber fast nur aus Querschnittsstudien. Niedrigere Ferritin- und Zinkwerte bedeuten nicht automatisch einen Mangel; Haider et al. (2018) weisen darauf hin, dass hohe Eisenspeicher selbst ein Risikofaktor sind. Die Übersicht von Neufingerl &amp; Eilander (2021) wurde von Unilever-Mitarbeiterinnen verfasst; ihre Kernaussagen decken sich aber mit unabhängigen Analysen. Für B12 ist die Lage eindeutig: Ohne Supplement oder angereicherte Lebensmittel ist ein Mangel bei Veganern wahrscheinlich.",
+   "critic": "Die Richtung ist über viele Analysen einheitlich. Bei B12 ist die Lage eindeutig: Ohne Supplement oder angereicherte Lebensmittel ist ein Mangel wahrscheinlich. Jod ist der am häufigsten übersehene Nährstoff; Algen sind keine verlässliche Quelle, weil ihr Jodgehalt stark schwankt und zu hohe Mengen möglich sind. Die Übersicht von Neufingerl &amp; Eilander (2021) stammt von Unilever-Mitarbeiterinnen, deckt sich aber mit unabhängigen Analysen.",
    "figs": [
     {
      "id": "veg-naehrstoffe",
@@ -310,41 +315,41 @@
    ],
    "s": [
     "niklewicz2024",
-    "haider2018",
-    "foster2013",
-    "bickelmann2023",
-    "neufingerl2021",
     "bakaloudi2021",
+    "eveleigh2023",
+    "eveleigh2020",
+    "bickelmann2023",
+    "foster2013",
+    "haider2018",
     "craddock2017",
-    "agnoli2017"
+    "neufingerl2021"
    ]
   },
   {
    "id": "kreatin",
-   "name": "Kreatinspeicher",
-   "q": "Profitieren Vegetarier stärker von Kreatin?",
+   "name": "Kreatin",
+   "q": "Profitieren Veganer stärker von Kreatin?",
    "ev": "niedrig",
    "key": [
-    "Systematischer Review mit 9 Studien: Kreatin erhöhte bei Vegetariern Gesamtkreatin und Phosphokreatin im Muskel, oft über das Niveau von Mischköstlern; fettfreie Masse, Typ-II-Faserfläche, Kraft, Kraftausdauer und mittlere Wingate-Leistung stiegen. Ob Vegetarier stärker profitieren als Mischköstler, war uneinheitlich (Kaviani et al., 2020). Ausführlich unter <a href=\"#kreatin\">Kreatin</a>."
+    "Systematischer Review mit 9 Studien an Vegetariern (einschließlich Veganern): Kreatin füllte die niedrigeren Speicher auf, oft über das Niveau von Mischköstlern; Kraft und Wingate-Leistung stiegen (Kaviani et al., 2020). Ausführlich unter <a href=\"#kreatin\">Kreatin</a>."
    ],
-   "critic": "Wenige kleine Studien mit mäßigem bis hohem Verzerrungsrisiko. Plausibel ist ein größerer Effekt bei niedrigen Ausgangsspeichern, der direkte Vergleich mit Mischköstlern ist aber nicht eindeutig.",
-   "figs": [],
+   "critic": "Wenige kleine Studien; ob der Vorteil größer ist als bei Mischköstlern, ist nicht eindeutig.",
    "s": [
     "kaviani2020"
    ]
   },
   {
    "id": "knochen",
-   "name": "Knochendichte und Frakturen",
-   "q": "Schadet vegetarische oder vegane Ernährung den Knochen?",
+   "name": "Knochen und Frakturen",
+   "q": "Schadet vegane Ernährung den Knochen?",
    "ev": "moderat",
    "key": [
-    "9 Studien mit 2 749 Personen: Knochendichte bei Vegetariern etwa 4 % niedriger, bei Veganern an der Lendenwirbelsäule 6 %; die Autoren hielten die Größe für klinisch unbedeutend (Ho-Pham et al., 2009).",
-    "20 Studien mit 37 134 Personen: niedrigere Knochendichte an Schenkelhals und Lendenwirbelsäule; Veganer hatten zudem mehr Frakturen (Iguacel et al., 2019).",
-    "4 Kohorten mit 529 672 Personen: Hüftfrakturrisiko bei Vegetariern um 25 % höher (HR 1,25 [1,11; 1,39]; geringe Vertrauenswürdigkeit), bei Veganern um 75 % (HR 1,75 [1,17; 2,63]; sehr geringe Vertrauenswürdigkeit) (Ballarin et al., 2026).",
+    "9 Studien: Knochendichte an der Lendenwirbelsäule bei Veganern etwa 6 % niedriger (Ho-Pham et al., 2009).",
+    "20 Studien mit 37 134 Personen: niedrigere Knochendichte; Veganer hatten zudem mehr Frakturen (Iguacel et al., 2019).",
+    "4 Kohorten mit 529 672 Personen: Hüftfrakturrisiko bei Veganern um 75 % höher (HR 1,75 [1,17; 2,63]; sehr geringe Vertrauenswürdigkeit), bei Vegetariern um 25 % (Ballarin et al., 2026).",
     "Umbrella Review: vegane Ernährung mit höherem Frakturrisiko verbunden (SRR 1,46 [1,03; 2,07]; 3 Studien) (Selinger et al., 2023)."
    ],
-   "critic": "Ältere Analysen sahen nur eine kleine Differenz der Knochendichte (Ho-Pham et al., 2009); neuere Kohortendaten zeigen aber ein höheres Frakturrisiko, besonders bei Veganern. Die Frakturdaten stammen aus wenigen Kohorten (vor allem EPIC-Oxford), die Vertrauenswürdigkeit ist gering, und Körpergewicht sowie Calcium- und Proteinzufuhr können den Zusammenhang erklären. Für Sportler mit Stressfrakturrisiko ist die Richtung dennoch relevant.",
+   "critic": "Die Frakturdaten stammen aus wenigen Kohorten (vor allem EPIC-Oxford) mit geringer Vertrauenswürdigkeit; niedrigeres Körpergewicht sowie weniger Calcium und Protein können den Zusammenhang erklären. Die Richtung ist aber einheitlich und für Sportler mit Stressfrakturrisiko relevant.",
    "figs": [
     {
      "id": "veg-knochen",
@@ -400,85 +405,72 @@
   },
   {
    "id": "gesundheit",
-   "name": "Herz-Kreislauf, Krebs und Sterblichkeit",
-   "q": "Leben Vegetarier und Veganer gesünder oder länger?",
+   "name": "Gewicht, Blutzucker, Cholesterin, Blutdruck, Herz und Krebs",
+   "q": "Ist vegane Ernährung gesünder?",
    "ev": "moderat",
    "key": [
-    "86 Querschnitts- und 10 Kohortenstudien: niedrigere BMI-, Cholesterin- und Blutzuckerwerte; weniger koronare Herzkrankheit (RR 0,75 [0,68; 0,82]) und Krebs (RR 0,92 [0,87; 0,98]), aber kein Unterschied bei Gesamtsterblichkeit, Herz-Kreislauf-Erkrankungen insgesamt und Krebssterblichkeit (Dinu et al., 2017).",
-    "8 Studien mit 183 321 Personen: der Vorteil stammte vor allem aus Studien an Siebenten-Tags-Adventisten (Gesamtsterblichkeit RR 0,68 [0,45; 1,02]); in anderen Kohorten keine Senkung (RR 1,04 [0,98; 1,10]) (Kwok et al., 2014).",
-    "13 Kohorten mit 844 175 Personen: Vegetarier hatten weniger Herz-Kreislauf-Erkrankungen (RR 0,85 [0,79; 0,92]) und koronare Herzkrankheit (RR 0,79 [0,71; 0,88]), aber nicht weniger Schlaganfälle (RR 0,90 [0,77; 1,05]) (Dybvik et al., 2023).",
-    "30 RCTs: vegetarische und vegane Ernährung senkte Gesamtcholesterin (−0,34 mmol/l), LDL-Cholesterin (−0,30 mmol/l) und Apolipoprotein B (−12,92 mg/dl); Triglyzeride unverändert (Koch et al., 2023).",
-    "7 prospektive Studien: Vegetarier hatten weniger Krebs (RR 0,87 [0,84; 0,91]), Veganer ebenfalls (RR 0,77 [0,70; 0,85]); der BMI erklärte einen Teil des Zusammenhangs (Aune et al., 2026).",
-    "Umbrella Review: Vegane Ernährung senkte in 8 RCTs das Körpergewicht (−2,52 kg); Gesamtsterblichkeit nur tendenziell niedriger (SRR 0,87 [0,75; 1,01]) (Selinger et al., 2023).",
-    "25 Kohorten: gesunde pflanzenbetonte Ernährung mit geringerer Sterblichkeit (RR 0,86 [0,82; 0,90]; 21 Studien), ungesunde pflanzenbetonte Ernährung mit höherer (RR 1,20 [1,13; 1,27]; 19 Studien) (Etesami et al., 2025)."
+    "11 RCTs mit 796 Personen mit Übergewicht oder Typ-2-Diabetes, mindestens 12 Wochen: vegane Ernährung senkte Gewicht (−4,1 kg), HbA1c (−0,18 Prozentpunkte), Gesamt- und LDL-Cholesterin (−0,24 mmol/l), nicht aber den Blutdruck (Termannsen et al., 2022).",
+    "RCTs mit 983 Personen: Blutdruck insgesamt nicht signifikant gesenkt (−1,33/−1,21 mmHg); bei erhöhtem Ausgangswert (ab 130 mmHg) −4,10/−4,01 mmHg (Lopez et al., 2019).",
+    "12 RCTs: Gewichtsabnahme mit veganer Kost −2,52 kg gegenüber nicht-vegetarischer (Huang et al., 2016).",
+    "40 Beobachtungsstudien mit 12 619 Veganern: niedrigerer BMI (−1,72), LDL (−0,49 mmol/l), Nüchternblutzucker und Blutdruck; in großen Studien aus Taiwan aber kein Vorteil (Benatar &amp; Stewart, 2018).",
+    "Koronare Herzkrankheit bei Veganern: RR 0,82 [0,68; 1,00] (6 Kohorten), knapp nicht signifikant (Dybvik et al., 2023).",
+    "Krebs bei Veganern: RR 0,77 [0,70; 0,85] (Aune et al., 2026); RR 0,85 [0,75; 0,95] (Dinu et al., 2017).",
+    "Umbrella Review: Gesamtsterblichkeit nur tendenziell niedriger (SRR 0,87 [0,75; 1,01]) (Selinger et al., 2023). Ungesunde pflanzenbetonte Ernährung war mit höherer Sterblichkeit verbunden (RR 1,20) (Etesami et al., 2025)."
    ],
-   "critic": "Die Befunde zu Cholesterin stammen aus RCTs und sind belastbar. Herz- und Krebsrisiko beruhen auf Beobachtungsstudien: Vegetarier rauchen seltener, trinken weniger und sind schlanker; ein Teil des Vorteils kann daher auf den Lebensstil zurückgehen (Kwok et al., 2014; Aune et al., 2026). Dass sich die Gesamtsterblichkeit nicht sicher unterscheidet, passt zu den gegenläufigen Risiken (Herz und Krebs gegen Knochen). Entscheidend ist die Lebensmittelqualität: Ungesunde Pflanzenkost war mit höherer Sterblichkeit verbunden.",
+   "critic": "Gewicht, Blutzucker und LDL sind durch RCTs belegt; Termannsen et al. (2022) weisen aber darauf hin, dass die vegane Kost oft weniger Energie lieferte, ein Teil des Effekts also der Kalorienreduktion zuzuschreiben ist. Herz- und Krebsdaten beruhen auf Beobachtungsstudien mit Lebensstil als möglichem Störfaktor. Entscheidend ist die Qualität: Pommes und Limonade sind auch vegan.",
    "figs": [
     {
-     "id": "veg-herz",
-     "title": "Vegetarische und vegane Ernährung: Herz, Krebs, Sterblichkeit",
-     "cap": "Relatives Risiko gegenüber Mischköstlern bzw. hoher gegenüber niedriger Indexwerte mit 95-%-KI. Werte unter 1 bedeuten ein geringeres Risiko.",
+     "id": "vegan-risk",
+     "title": "Vegane Ernährung: Herz, Krebs, Sterblichkeit, Frakturen",
+     "cap": "Relatives Risiko bzw. Hazard Ratio gegenüber Mischköstlern mit 95-%-KI. Werte unter 1 bedeuten ein geringeres Risiko.",
      "type": "forest",
      "data": [
       {
        "l": "Koronare Herzkrankheit",
        "sub": "Dybvik et al., 2023",
-       "es": 0.79,
-       "lo": 0.71,
-       "hi": 0.88
+       "es": 0.82,
+       "lo": 0.68,
+       "hi": 1.0
       },
       {
-       "l": "Schlaganfall",
-       "sub": "Dybvik et al., 2023",
-       "es": 0.9,
-       "lo": 0.77,
-       "hi": 1.05
-      },
-      {
-       "l": "Krebs, vegetarisch",
-       "sub": "Aune et al., 2026",
-       "es": 0.87,
-       "lo": 0.84,
-       "hi": 0.91
-      },
-      {
-       "l": "Krebs, vegan",
+       "l": "Krebs",
        "sub": "Aune et al., 2026",
        "es": 0.77,
        "lo": 0.7,
        "hi": 0.85
       },
       {
-       "l": "Sterblichkeit, vegan",
+       "l": "Gesamtsterblichkeit",
        "sub": "Selinger et al., 2023",
        "es": 0.87,
        "lo": 0.75,
        "hi": 1.01
       },
       {
-       "l": "Sterblichkeit, gesunde Pflanzenkost",
-       "sub": "Etesami et al., 2025",
-       "es": 0.86,
-       "lo": 0.82,
-       "hi": 0.9
+       "l": "Frakturen",
+       "sub": "Selinger et al., 2023",
+       "es": 1.46,
+       "lo": 1.03,
+       "hi": 2.07
       },
       {
-       "l": "Sterblichkeit, ungesunde Pflanzenkost",
-       "sub": "Etesami et al., 2025",
-       "es": 1.2,
-       "lo": 1.13,
-       "hi": 1.27
+       "l": "Hüftfrakturen",
+       "sub": "Ballarin et al., 2026",
+       "es": 1.75,
+       "lo": 1.17,
+       "hi": 2.63
       }
      ],
      "opts": {
-      "min": 0.6,
-      "max": 1.4,
+      "min": 0.5,
+      "max": 3,
       "ticks": [
-       0.6,
-       0.8,
+       0.5,
        1,
-       1.2,
-       1.4
+       1.5,
+       2,
+       2.5,
+       3
       ],
       "ref": 1,
       "leftLab": "geringeres Risiko",
@@ -487,70 +479,89 @@
     }
    ],
    "s": [
-    "dinu2017",
-    "kwok2014",
-    "dybvik2023",
+    "termannsen2022",
+    "lopez2019",
+    "huang2016",
+    "benatar2018",
     "koch2023",
+    "dybvik2023",
     "aune2026",
+    "dinu2017",
     "selinger2023",
     "etesami2025"
+   ]
+  },
+  {
+   "id": "psyche",
+   "name": "Psyche und Essverhalten",
+   "q": "Hängt vegane Ernährung mit Depression oder Essstörungen zusammen?",
+   "ev": "niedrig",
+   "key": [
+    "13 Studien: Vegetarier und Veganer zusammen hatten ein höheres Depressionsrisiko (OR 2,14 [1,11; 4,15]) und niedrigere Angstwerte (Iguacel et al., 2021).",
+    "24 Studien: keine Unterschiede bei Essstörungssymptomen (Díaz-Goñi et al., 2026a); 26 Studien: mehr Orthorexie-Symptome (d = 0,46), bei Veganern ähnlich wie bei Vegetariern (Díaz-Goñi et al., 2026b)."
+   ],
+   "critic": "Nur Querschnittsdaten; Ursache und Wirkung lassen sich nicht trennen. Für Sportler gilt: Wenn vegane Ernährung vor allem dem Weglassen dient, kann die Energiezufuhr zu gering werden – das ist dann kein Problem der Ernährungsform, sondern des Essverhaltens.",
+   "s": [
+    "iguacel2021",
+    "diazgoni2026a",
+    "diazgoni2026b"
    ]
   }
  ],
  "timeline": [
   {
    "y": 2009,
-   "t": "Knochendichte etwas niedriger",
-   "p": "Etwa 4 % bei Vegetariern, laut Autoren klinisch unbedeutend.",
+   "t": "Knochendichte niedriger",
+   "p": "Lendenwirbelsäule etwa 6 %.",
    "tag": "neu",
    "s": "hopham2009"
   },
   {
    "y": 2013,
    "t": "Niedrigerer Zinkstatus",
-   "p": "Weniger Zinkzufuhr und niedrigeres Serumzink.",
+   "p": "Stärker bei Veganern.",
    "tag": "neu",
    "s": "foster2013"
   },
   {
-   "y": 2014,
-   "t": "Herzvorteil vor allem bei Adventisten",
-   "p": "Außerhalb dieser Kohorten keine niedrigere Sterblichkeit.",
-   "tag": "rel",
-   "s": "kwok2014"
+   "y": 2016,
+   "t": "Gewichtsabnahme mit veganer Kost",
+   "p": "−2,52 kg in RCTs.",
+   "tag": "neu",
+   "s": "huang2016"
   },
   {
    "y": 2017,
-   "t": "Weniger koronare Herzkrankheit und Krebs",
-   "p": "Große Metaanalyse; Gesamtsterblichkeit unverändert.",
+   "t": "Weniger Krebs bei Veganern",
+   "p": "RR 0,85.",
    "tag": "neu",
    "s": "dinu2017"
   },
   {
    "y": 2017,
-   "t": "Algen-DHA für Vegetarier",
-   "p": "DHA-Spiegel und Omega-3-Index stiegen.",
+   "t": "Algen-DHA hebt Omega-3-Index",
+   "p": "6 Studien.",
    "tag": "neu",
    "s": "craddock2017"
   },
   {
-   "y": 2017,
-   "t": "Positionspapier zur vegetarischen Ernährung",
-   "p": "Bedarfsdeckend mit verlässlicher B12-Quelle.",
-   "tag": "neu",
-   "s": "agnoli2017"
-  },
-  {
    "y": 2018,
    "t": "Soja so wirksam wie Molke",
-   "p": "Gleicher Kraft- und Muskelzuwachs bei Krafttraining.",
+   "p": "Gleicher Kraft- und Muskelzuwachs.",
    "tag": "neu",
    "s": "messina2018"
   },
   {
    "y": 2018,
+   "t": "Günstigeres Risikoprofil",
+   "p": "Niedrigerer BMI, LDL und Blutdruck; nicht in Taiwan.",
+   "tag": "neu",
+   "s": "benatar2018"
+  },
+  {
+   "y": 2018,
    "t": "Niedrigere Eisenspeicher",
-   "p": "Ferritin bei Vegetariern deutlich niedriger.",
+   "p": "Ferritin niedriger bei pflanzlicher Kost.",
    "tag": "neu",
    "s": "haider2018"
   },
@@ -562,18 +573,32 @@
    "s": "iguacel2019"
   },
   {
+   "y": 2019,
+   "t": "Blutdruck nur bei erhöhten Werten gesenkt",
+   "p": "Insgesamt kein signifikanter Effekt.",
+   "tag": "rel",
+   "s": "lopez2019"
+  },
+  {
    "y": 2020,
-   "t": "Kreatin für Vegetarier",
-   "p": "Speicher und Leistung stiegen; Vorteil gegenüber Mischköstlern unklar.",
+   "t": "Jod: niedrigster Status bei Veganern",
+   "p": "Algen als unberechenbare Quelle.",
+   "tag": "neu",
+   "s": "eveleigh2020"
+  },
+  {
+   "y": 2020,
+   "t": "Kreatin für Vegetarier und Veganer",
+   "p": "Speicher und Leistung stiegen.",
    "tag": "neu",
    "s": "kaviani2020"
   },
   {
    "y": 2021,
-   "t": "Nährstoffprofil im Vergleich",
-   "p": "Niedrigerer Status bei B12, Vitamin D, Eisen, Zink, Jod und Calcium.",
-   "tag": "conf",
-   "s": "neufingerl2021"
+   "t": "Gleicher Muskelaufbau mit 1,6 g/kg",
+   "p": "Veganer mit Soja wie Mischköstler mit Molke.",
+   "tag": "neu",
+   "s": "hevia2021"
   },
   {
    "y": 2021,
@@ -583,18 +608,39 @@
    "s": "bakaloudi2021"
   },
   {
-   "y": 2023,
-   "t": "Herz-Kreislauf-Risiko geringer",
-   "p": "13 Kohorten: weniger KHK, nicht weniger Schlaganfälle.",
+   "y": 2021,
+   "t": "Nährstoffprofil im Vergleich",
+   "p": "Mischköstler dafür mit weniger Ballaststoffen und Magnesium.",
    "tag": "conf",
-   "s": "dybvik2023"
+   "s": "neufingerl2021"
+  },
+  {
+   "y": 2021,
+   "t": "Depression und Angst",
+   "p": "Uneinheitliche Querschnittsdaten.",
+   "tag": "neu",
+   "s": "iguacel2021"
+  },
+  {
+   "y": 2022,
+   "t": "Gewicht, Blutzucker und LDL in RCTs gesenkt",
+   "p": "11 RCTs, mindestens 12 Wochen.",
+   "tag": "neu",
+   "s": "termannsen2022"
   },
   {
    "y": 2023,
-   "t": "LDL-Cholesterin in RCTs gesenkt",
-   "p": "30 randomisierte Studien.",
+   "t": "Auch bei 2 g/kg gleicher Muskelzuwachs",
+   "p": "10 Wochen intensives Krafttraining.",
    "tag": "conf",
-   "s": "koch2023"
+   "s": "monteyne2023"
+  },
+  {
+   "y": 2023,
+   "t": "Jodzufuhr nur 17,3 µg pro Tag",
+   "p": "Metaanalyse.",
+   "tag": "conf",
+   "s": "eveleigh2023"
   },
   {
    "y": 2023,
@@ -605,10 +651,24 @@
   },
   {
    "y": 2023,
-   "t": "Geringere Calciumzufuhr bei Veganern",
-   "p": "Vegetarier unterschieden sich nicht von Mischköstlern.",
+   "t": "Geringere Calciumzufuhr",
+   "p": "Deutlich unter Mischköstlern und Vegetariern.",
    "tag": "neu",
    "s": "bickelmann2023"
+  },
+  {
+   "y": 2023,
+   "t": "KHK bei Veganern knapp nicht signifikant",
+   "p": "RR 0,82 [0,68; 1,00].",
+   "tag": "neu",
+   "s": "dybvik2023"
+  },
+  {
+   "y": 2023,
+   "t": "LDL-Cholesterin in RCTs gesenkt",
+   "p": "30 randomisierte Studien.",
+   "tag": "conf",
+   "s": "koch2023"
   },
   {
    "y": 2023,
@@ -633,15 +693,29 @@
   },
   {
    "y": 2025,
-   "t": "Etwas weniger Muskelzuwachs mit Pflanzenprotein",
-   "p": "Nachteil vor allem bei Nicht-Soja-Proteinen.",
+   "t": "Muskelproteinsynthese gleich",
+   "p": "Junge Erwachsene nach Krafttraining.",
+   "tag": "conf",
+   "s": "askow2025"
+  },
+  {
+   "y": 2025,
+   "t": "Gut geplant auch im Alter gleichwertig",
+   "p": "Eiweißgleiche vegane Kost bei Älteren.",
+   "tag": "conf",
+   "s": "domic2025"
+  },
+  {
+   "y": 2025,
+   "t": "Weniger Muskelzuwachs mit ganzer Pflanzenkost",
+   "p": "Nachteil vor allem ohne Soja.",
    "tag": "rel",
    "s": "reidmccann2025"
   },
   {
    "y": 2025,
    "t": "Proteinmischungen für die Erholung",
-   "p": "Mischungen in ausreichender Dosis ähnlich wirksam wie Molke.",
+   "p": "Ausreichende Dosis ähnlich wie Molke.",
    "tag": "neu",
    "s": "govindasamy2025"
   },
@@ -654,27 +728,59 @@
   },
   {
    "y": 2026,
+   "t": "Ungeplant vegan: Muskelverlust im Alter",
+   "p": "Weniger Protein, weniger Muskel; Krafttraining milderte.",
+   "tag": "contra",
+   "s": "domic2026"
+  },
+  {
+   "y": 2026,
+   "t": "Muskelproteinsynthese bei Älteren gleich",
+   "p": "Bei Zufuhr nach Empfehlung.",
+   "tag": "conf",
+   "s": "wall2026"
+  },
+  {
+   "y": 2026,
    "t": "Muskelproteinsynthese kaum verschieden",
-   "p": "Kleiner Vorteil für tierisches Protein bei Älteren.",
+   "p": "Metaanalyse; Vorteil tierisch bei Älteren.",
    "tag": "conf",
    "s": "mendes2026"
   },
   {
    "y": 2026,
    "t": "Höheres Hüftfrakturrisiko",
-   "p": "Vegetarier +25 %, Veganer +75 %.",
+   "p": "Veganer +75 %.",
    "tag": "conf",
    "s": "ballarin2026"
   },
   {
    "y": 2026,
-   "t": "Weniger Krebs bei Vegetariern und Veganern",
-   "p": "Prospektive Studien; BMI erklärt einen Teil.",
+   "t": "Weniger Krebs bei Veganern",
+   "p": "RR 0,77.",
    "tag": "conf",
    "s": "aune2026"
+  },
+  {
+   "y": 2026,
+   "t": "Essstörungen nicht häufiger",
+   "p": "Orthorexie-Symptome aber häufiger.",
+   "tag": "neu",
+   "s": "diazgoni2026a"
+  },
+  {
+   "y": 2026,
+   "t": "Mehr Orthorexie-Symptome",
+   "p": "d = 0,46.",
+   "tag": "neu",
+   "s": "diazgoni2026b"
   }
  ],
  "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Aufgeteilt: Vegetarische Ernährung hat jetzt ein eigenes Thema. Vegane Seite ausführlicher: 6 randomisierte Trainingsstudien zum Muskelaufbau, Jod, RCTs zu Gewicht, Blutzucker und Blutdruck, Psyche und Essverhalten; 38 Quellen."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -702,19 +808,12 @@
       "damasceno2024",
       "hernandez2023"
      ],
-     "t": "Effekt 0,55 [0,29; 0,81] in 4 Studien; ein systematischer Review fand bei der VO₂max keinen Unterschied. Sehr kleine Datenbasis.",
+     "t": "Effekt 0,55 [0,29; 0,81] in 4 Studien (vegetarisch und vegan zusammen); sehr kleine Datenbasis.",
      "v": "leistung",
      "pop": "alle"
-    }
-   ]
-  },
-  {
-   "bereich": "Leistung",
-   "ziel": "Kraft und Muskel",
-   "kat": "kraft",
-   "items": [
+    },
     {
-     "n": "Kraft und Schnellkraft (Ernährungsform)",
+     "n": "Kraft und Schnellkraft",
      "g": "C",
      "d": null,
      "m": 0,
@@ -722,27 +821,10 @@
      "k": 6,
      "p": null,
      "s": [
-      "damasceno2024",
-      "hernandez2023"
+      "damasceno2024"
      ],
-     "t": "Kein signifikanter Unterschied (−0,30 [−0,67; 0,07]; 6 Studien).",
+     "t": "Kein signifikanter Unterschied (−0,30 [−0,67; 0,07]).",
      "v": "leistung",
-     "pop": "alle"
-    },
-    {
-     "n": "Muskelkraft (pflanzliches statt tierisches Protein)",
-     "g": "B",
-     "d": null,
-     "m": 0,
-     "b": "neutral",
-     "k": 14,
-     "p": null,
-     "s": [
-      "reidmccann2025",
-      "messina2018"
-     ],
-     "t": "Kein Unterschied bei der Kraft (14 RCTs); Soja und Molke steigerten Bankdrücken und Kniebeuge gleich stark.",
-     "v": "muskel",
      "pop": "alle"
     }
    ]
@@ -753,53 +835,51 @@
    "kat": "masse",
    "items": [
     {
-     "n": "Alle Altersgruppen",
-     "g": "B",
-     "d": "ab",
-     "m": 2,
-     "b": "schaden",
-     "k": 30,
-     "p": null,
-     "s": [
-      "reidmccann2025",
-      "messina2018"
-     ],
-     "t": "SMD −0,20 [−0,37; −0,03] in 30 RCTs; Soja gegen Milch ohne Unterschied, andere Pflanzenproteine −0,58.",
-     "v": "muskel",
-     "pop": "alle",
-     "w": "Muskelzuwachs (pflanzliches statt tierisches Protein)"
-    },
-    {
-     "g": "B",
-     "k": null,
-     "p": null,
-     "s": [
-      "reidmccann2025"
-     ],
-     "v": "muskel",
-     "n": "Jüngere Erwachsene (unter 60 Jahren)",
-     "pop": "einsteiger",
-     "m": 2,
-     "d": "ab",
-     "b": "schaden",
-     "t": "SMD −0,20 [−0,37; −0,03]: Der Nachteil zeigte sich bei Jüngeren.",
-     "w": "Muskelzuwachs (pflanzliches statt tierisches Protein)"
-    },
-    {
-     "g": "B",
-     "k": null,
-     "p": null,
-     "s": [
-      "reidmccann2025"
-     ],
-     "v": "muskel",
-     "n": "Ältere (ab 60 Jahren)",
-     "pop": "aelter",
-     "m": 0,
+     "n": "Bei gleicher, hoher Proteinmenge",
+     "g": "D",
      "d": null,
+     "m": 0,
      "b": "neutral",
-     "t": "SMD −0,05 [−0,32; 0,23], nicht signifikant.",
-     "w": "Muskelzuwachs (pflanzliches statt tierisches Protein)"
+     "k": 3,
+     "p": null,
+     "s": [
+      "hevia2021",
+      "monteyne2023",
+      "askow2025"
+     ],
+     "t": "Gleicher Zuwachs an Muskelmasse und Kraft mit 1,6–2 g/kg/Tag (RCTs).",
+     "v": "muskel",
+     "pop": "alle"
+    },
+    {
+     "n": "Ganze pflanzenbasierte Ernährungsform",
+     "g": "B",
+     "d": "ab",
+     "m": 2,
+     "b": "schaden",
+     "k": 7,
+     "p": null,
+     "s": [
+      "reidmccann2025"
+     ],
+     "t": "SMD −0,51 [−0,91; −0,11] in 7 RCTs; Proteinmenge oft geringer.",
+     "v": "muskel",
+     "pop": "alle"
+    },
+    {
+     "n": "Ältere, ungeplant vegan",
+     "g": "D",
+     "d": "ab",
+     "m": 2,
+     "b": "schaden",
+     "k": 1,
+     "p": null,
+     "s": [
+      "domic2026"
+     ],
+     "t": "−1,15 kg appendikuläre Magermasse in 12 Wochen; mit Krafttraining weniger Verlust.",
+     "v": "muskel",
+     "pop": "aelter"
     }
    ]
   },
@@ -809,7 +889,7 @@
    "kat": "status",
    "items": [
     {
-     "n": "Vitamin-B12-Status (vegan)",
+     "n": "Vitamin-B12-Status",
      "g": "A",
      "d": "ab",
      "m": 3,
@@ -818,26 +898,41 @@
      "p": null,
      "s": [
       "niklewicz2024",
-      "neufingerl2021",
       "bakaloudi2021"
      ],
-     "t": "Serum-B12 SMD −0,72, Homocystein +0,57 gegenüber Mischköstlern; mit Supplementen alle Biomarker besser.",
+     "t": "Serum-B12 SMD −0,72, Homocystein +0,57; mit Supplementen alle Biomarker besser.",
      "v": "naehrstoffe",
      "pop": "alle"
     },
     {
-     "n": "Eisenspeicher (Ferritin)",
+     "n": "Jodstatus",
      "g": "B",
      "d": "ab",
-     "m": 2,
+     "m": 3,
      "b": "schaden",
-     "k": 24,
+     "k": null,
      "p": null,
      "s": [
-      "haider2018",
-      "neufingerl2021"
+      "eveleigh2023",
+      "eveleigh2020"
      ],
-     "t": "−29,71 µg/l (24 Studien), bei Männern −61,88 µg/l, bei Frauen −13,50 µg/l; als klein bis mittel eingestuft, da niedrigere Werte nicht immer Mangel bedeuten.",
+     "t": "Niedrigster Status aller Gruppen; Zufuhr 17,3 µg/Tag.",
+     "v": "naehrstoffe",
+     "pop": "alle"
+    },
+    {
+     "n": "Calciumzufuhr",
+     "g": "B",
+     "d": "ab",
+     "m": 3,
+     "b": "schaden",
+     "k": 23,
+     "p": null,
+     "s": [
+      "bickelmann2023",
+      "bakaloudi2021"
+     ],
+     "t": "SMD −0,70 gegenüber Mischköstlern.",
      "v": "naehrstoffe",
      "pop": "alle"
     },
@@ -850,26 +945,9 @@
      "k": 26,
      "p": null,
      "s": [
-      "foster2013",
-      "neufingerl2021"
+      "foster2013"
      ],
-     "t": "Serumzink −0,93 µmol/l, Zufuhr −0,88 mg/Tag (26 Studien); kleiner Unterschied, stärker bei Veganern und Frauen.",
-     "v": "naehrstoffe",
-     "pop": "alle"
-    },
-    {
-     "n": "Calciumzufuhr (vegan)",
-     "g": "B",
-     "d": "ab",
-     "m": 3,
-     "b": "schaden",
-     "k": 23,
-     "p": null,
-     "s": [
-      "bickelmann2023",
-      "bakaloudi2021"
-     ],
-     "t": "SMD −0,70 gegenüber Mischköstlern (23 Studien an Veganern); Vegetarier ohne Unterschied.",
+     "t": "Niedriger, stärker bei Veganern.",
      "v": "naehrstoffe",
      "pop": "alle"
     },
@@ -877,15 +955,123 @@
      "n": "Kreatinspeicher mit Supplement",
      "g": "C",
      "d": "auf",
-     "m": -1,
+     "m": null,
      "b": "nutzen",
      "k": 9,
      "p": null,
      "s": [
       "kaviani2020"
      ],
-     "t": "Muskelkreatin und Phosphokreatin stiegen, oft über das Niveau von Mischköstlern; Größe nicht gepoolt.",
+     "t": "Speicher stiegen, oft über das Niveau von Mischköstlern.",
      "v": "kreatin",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Körpergewicht und Stoffwechsel",
+   "kat": "stoffwechsel",
+   "items": [
+    {
+     "n": "Körpergewicht",
+     "g": "A",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 11,
+     "p": 796,
+     "s": [
+      "termannsen2022",
+      "huang2016"
+     ],
+     "t": "−4,1 kg in 11 RCTs (Übergewicht, Typ-2-Diabetes); −2,52 kg in einer zweiten Analyse.",
+     "v": "gesundheit",
+     "pop": "alle"
+    },
+    {
+     "n": "HbA1c",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 11,
+     "p": 796,
+     "s": [
+      "termannsen2022"
+     ],
+     "t": "−0,18 Prozentpunkte.",
+     "v": "gesundheit",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "LDL-Cholesterin",
+     "g": "A",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 30,
+     "p": null,
+     "s": [
+      "koch2023",
+      "termannsen2022"
+     ],
+     "t": "−0,24 bis −0,30 mmol/l in RCTs.",
+     "v": "gesundheit",
+     "pop": "alle"
+    },
+    {
+     "n": "Blutdruck",
+     "g": "B",
+     "d": null,
+     "m": null,
+     "b": "neutral",
+     "k": null,
+     "p": 983,
+     "s": [
+      "lopez2019",
+      "termannsen2022"
+     ],
+     "t": "Insgesamt nicht signifikant; bei erhöhtem Ausgangswert −4,10/−4,01 mmHg.",
+     "v": "gesundheit",
+     "pop": "alle"
+    },
+    {
+     "n": "Koronare Herzkrankheit",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 6,
+     "p": null,
+     "s": [
+      "dybvik2023"
+     ],
+     "t": "RR 0,82 [0,68; 1,00], knapp nicht signifikant.",
+     "v": "gesundheit",
+     "pop": "alle"
+    },
+    {
+     "n": "Gesamtsterblichkeit",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "selinger2023",
+      "etesami2025"
+     ],
+     "t": "SRR 0,87 [0,75; 1,01]; ungesunde Pflanzenkost RR 1,20.",
+     "v": "gesundheit",
      "pop": "alle"
     }
    ]
@@ -895,22 +1081,6 @@
    "ziel": "Knochen",
    "kat": "knochen",
    "items": [
-    {
-     "n": "Knochendichte",
-     "g": "A",
-     "d": "ab",
-     "m": 1,
-     "b": "schaden",
-     "k": 20,
-     "p": 37134,
-     "s": [
-      "iguacel2019",
-      "hopham2009"
-     ],
-     "t": "Etwa 4 % niedriger bei Vegetariern, 6 % bei Veganern (Lendenwirbelsäule); einheitlich in zwei Analysen.",
-     "v": "knochen",
-     "pop": "alle"
-    },
     {
      "n": "Hüftfrakturen",
      "g": "C",
@@ -924,63 +1094,8 @@
       "selinger2023",
       "iguacel2019"
      ],
-     "t": "Vegetarier HR 1,25, Veganer HR 1,75; geringe bis sehr geringe Vertrauenswürdigkeit, wenige Kohorten.",
+     "t": "HR 1,75 [1,17; 2,63]; sehr geringe Vertrauenswürdigkeit.",
      "v": "knochen",
-     "pop": "alle"
-    }
-   ]
-  },
-  {
-   "bereich": "Gesundheit",
-   "ziel": "Herz-Kreislauf und Sterblichkeit",
-   "kat": "herz",
-   "items": [
-    {
-     "n": "Koronare Herzkrankheit",
-     "g": "A",
-     "d": "ab",
-     "m": 2,
-     "b": "nutzen",
-     "k": 13,
-     "p": 844175,
-     "s": [
-      "dybvik2023",
-      "dinu2017"
-     ],
-     "t": "RR 0,79 [0,71; 0,88] (13 Kohorten) bzw. 0,75 [0,68; 0,82]; Beobachtungsdaten, Lebensstil als Störfaktor möglich.",
-     "v": "gesundheit",
-     "pop": "alle"
-    },
-    {
-     "n": "Gesamtsterblichkeit",
-     "g": "C",
-     "d": null,
-     "m": 0,
-     "b": "neutral",
-     "k": 10,
-     "p": null,
-     "s": [
-      "dinu2017",
-      "kwok2014",
-      "selinger2023"
-     ],
-     "t": "Nicht sicher gesenkt (vegan SRR 0,87 [0,75; 1,01]); außerhalb von Adventisten-Kohorten RR 1,04 [0,98; 1,10].",
-     "v": "gesundheit",
-     "pop": "alle"
-    },
-    {
-     "n": "Sterblichkeit bei ungesunder Pflanzenkost",
-     "g": "B",
-     "d": "auf",
-     "m": 2,
-     "b": "schaden",
-     "k": 19,
-     "p": null,
-     "s": [
-      "etesami2025"
-     ],
-     "t": "RR 1,20 [1,13; 1,27] (19 Studien); gesunde Pflanzenkost dagegen RR 0,86.",
-     "v": "gesundheit",
      "pop": "alle"
     }
    ]
@@ -991,20 +1106,42 @@
    "kat": "sicherheit",
    "items": [
     {
-     "n": "Krebsrisiko gesamt",
+     "n": "Krebsrisiko",
      "g": "B",
      "d": "ab",
      "m": 2,
      "b": "nutzen",
-     "k": 4,
+     "k": null,
      "p": null,
      "s": [
       "aune2026",
-      "dinu2017",
-      "selinger2023"
+      "dinu2017"
      ],
-     "t": "Vegetarier RR 0,87 [0,84; 0,91], Veganer RR 0,77 [0,70; 0,85]; der BMI erklärte einen Teil.",
+     "t": "RR 0,77 [0,70; 0,85]; BMI erklärte einen Teil.",
      "v": "gesundheit",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Psyche",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Orthorexie-Symptome",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "schaden",
+     "k": 26,
+     "p": 23783,
+     "s": [
+      "diazgoni2026b",
+      "diazgoni2026a"
+     ],
+     "t": "d = 0,46 (vegetarisch und vegan); Essstörungssymptome insgesamt ohne Unterschied.",
+     "v": "psyche",
      "pop": "alle"
     }
    ]
@@ -1030,15 +1167,6 @@
    "doi": "10.3390/nu15214703",
    "pmcid": "PMC10647346"
   },
-  "messina2018": {
-   "short": "Messina et al., 2018",
-   "year": 2018,
-   "type": "Metaanalyse",
-   "basis": "Abstract",
-   "pmid": "29722584",
-   "apa": "Messina, M., Lynch, H., Dickinson, J. M. &amp; Reed, K. E. (2018). No difference between the effects of supplementing with soy protein versus animal protein on gains in muscle mass and strength in response to resistance exercise. <em>International Journal of Sport Nutrition and Exercise Metabolism, 28</em>(6), 674–685.",
-   "doi": "10.1123/ijsnem.2018-0071"
-  },
   "reidmccann2025": {
    "short": "Reid-McCann et al., 2025",
    "year": 2025,
@@ -1048,6 +1176,15 @@
    "apa": "Reid-McCann, R. J., Brennan, S. F., Ward, N. A., Logan, D., McKinley, M. C. &amp; McEvoy, C. T. (2025). Effect of plant versus animal protein on muscle mass, strength, physical performance, and sarcopenia: A systematic review and meta-analysis of randomized controlled trials. <em>Nutrition Reviews, 83</em>(7), e1581–e1603.",
    "doi": "10.1093/nutrit/nuae200",
    "pmcid": "PMC12166177"
+  },
+  "messina2018": {
+   "short": "Messina et al., 2018",
+   "year": 2018,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "29722584",
+   "apa": "Messina, M., Lynch, H., Dickinson, J. M. &amp; Reed, K. E. (2018). No difference between the effects of supplementing with soy protein versus animal protein on gains in muscle mass and strength in response to resistance exercise. <em>International Journal of Sport Nutrition and Exercise Metabolism, 28</em>(6), 674–685.",
+   "doi": "10.1123/ijsnem.2018-0071"
   },
   "mendes2026": {
    "short": "Mendes et al., 2026",
@@ -1068,15 +1205,59 @@
    "doi": "10.3390/nu17152571",
    "pmcid": "PMC12348865"
   },
-  "kaviani2020": {
-   "short": "Kaviani et al., 2020",
-   "year": 2020,
-   "type": "Systematischer Review",
+  "hevia2021": {
+   "short": "Hevia-Larraín et al., 2021",
+   "year": 2021,
+   "type": "RCT",
    "basis": "Abstract",
-   "pmid": "32349356",
-   "apa": "Kaviani, M., Shaw, K. &amp; Chilibeck, P. D. (2020). Benefits of creatine supplementation for vegetarians compared to omnivorous athletes: A systematic review. <em>International Journal of Environmental Research and Public Health, 17</em>(9), Artikel 3041.",
-   "doi": "10.3390/ijerph17093041",
-   "pmcid": "PMC7246861"
+   "pmid": "33599941",
+   "apa": "Hevia-Larraín, V., Gualano, B., Longobardi, I., Gil, S., Fernandes, A. L., Costa, L. A. R., Pereira, R. M. R., Artioli, G. G., Phillips, S. M. &amp; Roschel, H. (2021). High-protein plant-based diet versus a protein-matched omnivorous diet to support resistance training adaptations: A comparison between habitual vegans and omnivores. <em>Sports Medicine, 51</em>(6), 1317–1330.",
+   "doi": "10.1007/s40279-021-01434-9"
+  },
+  "monteyne2023": {
+   "short": "Monteyne et al., 2023",
+   "year": 2023,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "36822394",
+   "apa": "Monteyne, A. J., Coelho, M. O. C., Murton, A. J., Abdelrahman, D. R., Blackwell, J. R., Koscien, C. P., Knapp, K. M., Fulford, J., Finnigan, T. J. A., Dirks, M. L., Stephens, F. B. &amp; Wall, B. T. (2023). Vegan and omnivorous high protein diets support comparable daily myofibrillar protein synthesis rates and skeletal muscle hypertrophy in young adults. <em>The Journal of Nutrition, 153</em>(6), 1680–1695.",
+   "doi": "10.1016/j.tjnut.2023.02.023"
+  },
+  "askow2025": {
+   "short": "Askow et al., 2025",
+   "year": 2025,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "40197715",
+   "apa": "Askow, A. T., Barnes, T. M., Zupancic, Z., Deutz, M. T., Paulussen, K. J. M., McKenna, C. F., Salvador, A. F., Ulanov, A. V., Paluska, S. A., Willard, J. W., Petruzzello, S. J. &amp; Burd, N. A. (2025). Impact of vegan diets on resistance exercise-mediated myofibrillar protein synthesis in healthy young males and females: A randomized controlled trial. <em>Medicine &amp; Science in Sports &amp; Exercise, 57</em>(9), 1923–1934.",
+   "doi": "10.1249/MSS.0000000000003725"
+  },
+  "domic2026": {
+   "short": "Domić et al., 2026",
+   "year": 2026,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "42680254",
+   "apa": "Domić, J., Grootswagers, P., Pinckaers, P. J., Melchers, M., van Loon, L. J. &amp; de Groot, L. C. (2026). A self-selected vegan diet reduces skeletal muscle mass in healthy older adults: A randomized controlled trial. <em>The American Journal of Clinical Nutrition, 124</em>(3), 101416.",
+   "doi": "10.1016/j.ajcnut.2026.101416"
+  },
+  "domic2025": {
+   "short": "Domić et al., 2025",
+   "year": 2025,
+   "type": "RCT (Crossover)",
+   "basis": "Abstract",
+   "pmid": "39732437",
+   "apa": "Domić, J., Pinckaers, P. J., Grootswagers, P., Siebelink, E., Gerdessen, J. C., van Loon, L. J. &amp; de Groot, L. C. (2025). A well-balanced vegan diet does not compromise daily mixed muscle protein synthesis rates when compared with an omnivorous diet in active older adults: A randomized controlled cross-over trial. <em>The Journal of Nutrition, 155</em>(4), 1141–1150.",
+   "doi": "10.1016/j.tjnut.2024.12.019"
+  },
+  "wall2026": {
+   "short": "Wall et al., 2026",
+   "year": 2026,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "43098422",
+   "apa": "Wall, B. T., van der Heijden, I., Abdelrahman, D. R., Murton, A. J., Stephens, F. B. &amp; Monteyne, A. J. (2026). Free-living daily myofibrillar protein synthesis rates do not differ between vegan and omnivorous diets providing the RDA for protein in older adults. <em>The Journal of Nutrition, None</em>, 101955.",
+   "doi": "10.1016/j.tjnut.2026.101955"
   },
   "niklewicz2024": {
    "short": "Niklewicz et al., 2024",
@@ -1087,33 +1268,14 @@
    "apa": "Niklewicz, A., Hannibal, L., Warren, M. &amp; Ahmadi, K. R. (2024). A systematic review and meta-analysis of functional vitamin B12 status among adult vegans. <em>Nutrition Bulletin, 49</em>(4), 463–479.",
    "doi": "10.1111/nbu.12712"
   },
-  "haider2018": {
-   "short": "Haider et al., 2018",
-   "year": 2018,
-   "type": "Metaanalyse",
+  "bakaloudi2021": {
+   "short": "Bakaloudi et al., 2021",
+   "year": 2021,
+   "type": "Systematischer Review",
    "basis": "Abstract",
-   "pmid": "27880062",
-   "apa": "Haider, L. M., Schwingshackl, L., Hoffmann, G. &amp; Ekmekcioglu, C. (2018). The effect of vegetarian diets on iron status in adults: A systematic review and meta-analysis. <em>Critical Reviews in Food Science and Nutrition, 58</em>(8), 1359–1374.",
-   "doi": "10.1080/10408398.2016.1259210"
-  },
-  "foster2013": {
-   "short": "Foster et al., 2013",
-   "year": 2013,
-   "type": "Metaanalyse",
-   "basis": "Abstract",
-   "pmid": "23595983",
-   "apa": "Foster, M., Chu, A., Petocz, P. &amp; Samman, S. (2013). Effect of vegetarian diets on zinc status: A systematic review and meta-analysis of studies in humans. <em>Journal of the Science of Food and Agriculture, 93</em>(10), 2362–2371.",
-   "doi": "10.1002/jsfa.6179"
-  },
-  "bickelmann2023": {
-   "short": "Bickelmann et al., 2023",
-   "year": 2023,
-   "type": "Metaanalyse",
-   "basis": "Abstract",
-   "pmid": "38054787",
-   "apa": "Bickelmann, F. V., Leitzmann, M. F., Keller, M., Baurecht, H. &amp; Jochem, C. (2023). Calcium intake in vegan and vegetarian diets: A systematic review and meta-analysis. <em>Critical Reviews in Food Science and Nutrition, 63</em>(31), 10659–10677.",
-   "doi": "10.1080/10408398.2022.2084027",
-   "flag": "Das Konfidenzintervall für Veganer gegenüber Mischköstlern ist im Abstract als −0,95 bis −0,59 um SMD −0,70 angegeben und damit asymmetrisch; Wert unverändert übernommen."
+   "pmid": "33341313",
+   "apa": "Bakaloudi, D. R., Halloran, A., Rippin, H. L., Oikonomidou, A. C., Dardavesis, T. I., Williams, J., Wickramasinghe, K., Breda, J. &amp; Chourdakis, M. (2021). Intake and adequacy of the vegan diet. A systematic review of the evidence. <em>Clinical Nutrition, 40</em>(5), 3503–3521.",
+   "doi": "10.1016/j.clnu.2020.11.035"
   },
   "neufingerl2021": {
    "short": "Neufingerl & Eilander, 2021",
@@ -1126,14 +1288,51 @@
    "flag": "Beide Autorinnen sind bei Unilever angestellt, einem Hersteller angereicherter Lebensmittel und Nahrungsergänzungen.",
    "pmcid": "PMC8746448"
   },
-  "bakaloudi2021": {
-   "short": "Bakaloudi et al., 2021",
-   "year": 2021,
+  "bickelmann2023": {
+   "short": "Bickelmann et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38054787",
+   "apa": "Bickelmann, F. V., Leitzmann, M. F., Keller, M., Baurecht, H. &amp; Jochem, C. (2023). Calcium intake in vegan and vegetarian diets: A systematic review and meta-analysis. <em>Critical Reviews in Food Science and Nutrition, 63</em>(31), 10659–10677.",
+   "doi": "10.1080/10408398.2022.2084027",
+   "flag": "Das Konfidenzintervall für Veganer gegenüber Mischköstlern ist im Abstract als −0,95 bis −0,59 um SMD −0,70 angegeben und damit asymmetrisch; Wert unverändert übernommen."
+  },
+  "eveleigh2023": {
+   "short": "Eveleigh et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "36912094",
+   "apa": "Eveleigh, E. R., Coneyworth, L. &amp; Welham, S. J. M. (2023). Systematic review and meta-analysis of iodine nutrition in modern vegan and vegetarian diets. <em>British Journal of Nutrition, 130</em>(9), 1580–1594.",
+   "doi": "10.1017/S000711452300051X"
+  },
+  "eveleigh2020": {
+   "short": "Eveleigh et al., 2020",
+   "year": 2020,
    "type": "Systematischer Review",
    "basis": "Abstract",
-   "pmid": "33341313",
-   "apa": "Bakaloudi, D. R., Halloran, A., Rippin, H. L., Oikonomidou, A. C., Dardavesis, T. I., Williams, J., Wickramasinghe, K., Breda, J. &amp; Chourdakis, M. (2021). Intake and adequacy of the vegan diet. A systematic review of the evidence. <em>Clinical Nutrition, 40</em>(5), 3503–3521.",
-   "doi": "10.1016/j.clnu.2020.11.035"
+   "pmid": "32486114",
+   "apa": "Eveleigh, E. R., Coneyworth, L. J., Avery, A. &amp; Welham, S. J. M. (2020). Vegans, vegetarians, and omnivores: How does dietary choice influence iodine intake? A systematic review. <em>Nutrients, 12</em>(6), 1606.",
+   "doi": "10.3390/nu12061606"
+  },
+  "foster2013": {
+   "short": "Foster et al., 2013",
+   "year": 2013,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "23595983",
+   "apa": "Foster, M., Chu, A., Petocz, P. &amp; Samman, S. (2013). Effect of vegetarian diets on zinc status: A systematic review and meta-analysis of studies in humans. <em>Journal of the Science of Food and Agriculture, 93</em>(10), 2362–2371.",
+   "doi": "10.1002/jsfa.6179"
+  },
+  "haider2018": {
+   "short": "Haider et al., 2018",
+   "year": 2018,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "27880062",
+   "apa": "Haider, L. M., Schwingshackl, L., Hoffmann, G. &amp; Ekmekcioglu, C. (2018). The effect of vegetarian diets on iron status in adults: A systematic review and meta-analysis. <em>Critical Reviews in Food Science and Nutrition, 58</em>(8), 1359–1374.",
+   "doi": "10.1080/10408398.2016.1259210"
   },
   "craddock2017": {
    "short": "Craddock et al., 2017",
@@ -1144,23 +1343,15 @@
    "apa": "Craddock, J. C., Neale, E. P., Probst, Y. C. &amp; Peoples, G. E. (2017). Algal supplementation of vegetarian eating patterns improves plasma and serum docosahexaenoic acid concentrations and omega-3 indices: A systematic literature review. <em>Journal of Human Nutrition and Dietetics, 30</em>(6), 693–699.",
    "doi": "10.1111/jhn.12474"
   },
-  "agnoli2017": {
-   "short": "Agnoli et al., 2017",
-   "year": 2017,
-   "type": "Positionspapier (SINU)",
+  "kaviani2020": {
+   "short": "Kaviani et al., 2020",
+   "year": 2020,
+   "type": "Systematischer Review",
    "basis": "Abstract",
-   "pmid": "29174030",
-   "apa": "Agnoli, C., Baroni, L., Bertini, I., Ciappellano, S., Fabbri, A., Papa, M., Pellegrini, N., Sbarbati, R., Scarino, M. L., Siani, V. &amp; Sieri, S. (2017). Position paper on vegetarian diets from the working group of the Italian Society of Human Nutrition. <em>Nutrition, Metabolism and Cardiovascular Diseases, 27</em>(12), 1037–1052.",
-   "doi": "10.1016/j.numecd.2017.10.020"
-  },
-  "hopham2009": {
-   "short": "Ho-Pham et al., 2009",
-   "year": 2009,
-   "type": "Metaanalyse",
-   "basis": "Abstract",
-   "pmid": "19571226",
-   "apa": "Ho-Pham, L. T., Nguyen, N. D. &amp; Nguyen, T. V. (2009). Effect of vegetarian diets on bone mineral density: A Bayesian meta-analysis. <em>The American Journal of Clinical Nutrition, 90</em>(4), 943–950.",
-   "doi": "10.3945/ajcn.2009.27521"
+   "pmid": "32349356",
+   "apa": "Kaviani, M., Shaw, K. &amp; Chilibeck, P. D. (2020). Benefits of creatine supplementation for vegetarians compared to omnivorous athletes: A systematic review. <em>International Journal of Environmental Research and Public Health, 17</em>(9), Artikel 3041.",
+   "doi": "10.3390/ijerph17093041",
+   "pmcid": "PMC7246861"
   },
   "iguacel2019": {
    "short": "Iguacel et al., 2019",
@@ -1190,33 +1381,41 @@
    "apa": "Selinger, E., Neuenschwander, M., Koller, A., Gojda, J., Kühn, T., Schwingshackl, L., Barbaresko, J. &amp; Schlesinger, S. (2023). Evidence of a vegan diet for health benefits and risks - an umbrella review of meta-analyses of observational and clinical studies. <em>Critical Reviews in Food Science and Nutrition, 63</em>(29), 9926–9936.",
    "doi": "10.1080/10408398.2022.2075311"
   },
-  "dinu2017": {
-   "short": "Dinu et al., 2017",
-   "year": 2017,
+  "hopham2009": {
+   "short": "Ho-Pham et al., 2009",
+   "year": 2009,
    "type": "Metaanalyse",
    "basis": "Abstract",
-   "pmid": "26853923",
-   "apa": "Dinu, M., Abbate, R., Gensini, G. F., Casini, A. &amp; Sofi, F. (2017). Vegetarian, vegan diets and multiple health outcomes: A systematic review with meta-analysis of observational studies. <em>Critical Reviews in Food Science and Nutrition, 57</em>(17), 3640–3649.",
-   "doi": "10.1080/10408398.2016.1138447"
+   "pmid": "19571226",
+   "apa": "Ho-Pham, L. T., Nguyen, N. D. &amp; Nguyen, T. V. (2009). Effect of vegetarian diets on bone mineral density: A Bayesian meta-analysis. <em>The American Journal of Clinical Nutrition, 90</em>(4), 943–950.",
+   "doi": "10.3945/ajcn.2009.27521"
   },
-  "kwok2014": {
-   "short": "Kwok et al., 2014",
-   "year": 2014,
+  "termannsen2022": {
+   "short": "Termannsen et al., 2022",
+   "year": 2022,
    "type": "Metaanalyse",
    "basis": "Abstract",
-   "pmid": "25149402",
-   "apa": "Kwok, C. S., Umar, S., Myint, P. K., Mamas, M. A. &amp; Loke, Y. K. (2014). Vegetarian diet, Seventh Day Adventists and risk of cardiovascular mortality: A systematic review and meta-analysis. <em>International Journal of Cardiology, 176</em>(3), 680–686.",
-   "doi": "10.1016/j.ijcard.2014.07.080"
+   "pmid": "35672940",
+   "apa": "Termannsen, A. D., Clemmensen, K. K. B., Thomsen, J. M., Nørgaard, O., Díaz, L. J., Torekov, S. S., Quist, J. S. &amp; Faerch, K. (2022). Effects of vegan diets on cardiometabolic health: A systematic review and meta-analysis of randomized controlled trials. <em>Obesity Reviews, 23</em>(9), e13462.",
+   "doi": "10.1111/obr.13462"
   },
-  "dybvik2023": {
-   "short": "Dybvik et al., 2023",
-   "year": 2023,
+  "lopez2019": {
+   "short": "Lopez et al., 2019",
+   "year": 2019,
    "type": "Metaanalyse",
    "basis": "Abstract",
-   "pmid": "36030329",
-   "apa": "Dybvik, J. S., Svendsen, M. &amp; Aune, D. (2023). Vegetarian and vegan diets and the risk of cardiovascular disease, ischemic heart disease and stroke: A systematic review and meta-analysis of prospective cohort studies. <em>European Journal of Nutrition, 62</em>(1), 51–69.",
-   "doi": "10.1007/s00394-022-02942-8",
-   "pmcid": "PMC9899747"
+   "pmid": "30851264",
+   "apa": "Lopez, P. D., Cativo, E. H., Atlas, S. A. &amp; Rosendorff, C. (2019). The effect of vegan diets on blood pressure in adults: A meta-analysis of randomized controlled trials. <em>The American Journal of Medicine, 132</em>(7), 875–883.e7.",
+   "doi": "10.1016/j.amjmed.2019.01.044"
+  },
+  "benatar2018": {
+   "short": "Benatar & Stewart, 2018",
+   "year": 2018,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "30571724",
+   "apa": "Benatar, J. R. &amp; Stewart, R. A. H. (2018). Cardiometabolic risk factors in vegans; A meta-analysis of observational studies. <em>PLOS ONE, 13</em>(12), e0209086.",
+   "doi": "10.1371/journal.pone.0209086"
   },
   "koch2023": {
    "short": "Koch et al., 2023",
@@ -1228,14 +1427,33 @@
    "doi": "10.1093/eurheartj/ehad211",
    "pmcid": "PMC10361023"
   },
-  "etesami2025": {
-   "short": "Etesami et al., 2025",
-   "year": 2025,
+  "huang2016": {
+   "short": "Huang et al., 2016",
+   "year": 2016,
    "type": "Metaanalyse",
    "basis": "Abstract",
-   "pmid": "40018753",
-   "apa": "Etesami, E., Nikparast, A., Rahmani, J., Rezaei, M. &amp; Ghanavati, M. (2025). The association between overall, healthy, and unhealthy plant-based diet indexes and risk of all-cause and cause-specific mortality: A systematic review and dose-response meta-analysis of prospective cohort studies. <em>Food &amp; Function, 16</em>(6), 2194–2212.",
-   "doi": "10.1039/d4fo04741a"
+   "pmid": "26138004",
+   "apa": "Huang, R. Y., Huang, C. C., Hu, F. B. &amp; Chavarro, J. E. (2016). Vegetarian diets and weight reduction: A meta-analysis of randomized controlled trials. <em>Journal of General Internal Medicine, 31</em>(1), 109–16.",
+   "doi": "10.1007/s11606-015-3390-7"
+  },
+  "dybvik2023": {
+   "short": "Dybvik et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "36030329",
+   "apa": "Dybvik, J. S., Svendsen, M. &amp; Aune, D. (2023). Vegetarian and vegan diets and the risk of cardiovascular disease, ischemic heart disease and stroke: A systematic review and meta-analysis of prospective cohort studies. <em>European Journal of Nutrition, 62</em>(1), 51–69.",
+   "doi": "10.1007/s00394-022-02942-8",
+   "pmcid": "PMC9899747"
+  },
+  "dinu2017": {
+   "short": "Dinu et al., 2017",
+   "year": 2017,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "26853923",
+   "apa": "Dinu, M., Abbate, R., Gensini, G. F., Casini, A. &amp; Sofi, F. (2017). Vegetarian, vegan diets and multiple health outcomes: A systematic review with meta-analysis of observational studies. <em>Critical Reviews in Food Science and Nutrition, 57</em>(17), 3640–3649.",
+   "doi": "10.1080/10408398.2016.1138447"
   },
   "aune2026": {
    "short": "Aune et al., 2026",
@@ -1246,6 +1464,42 @@
    "apa": "Aune, D., Schlesinger, S. &amp; Sobiecki, J. G. (2026). Vegetarian and vegan diets and cancer incidence: A systematic review and meta-analysis of prospective studies. <em>European Journal of Epidemiology, 41</em>(5), 531–545.",
    "doi": "10.1007/s10654-026-01380-8",
    "pmcid": "PMC13332899"
+  },
+  "etesami2025": {
+   "short": "Etesami et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40018753",
+   "apa": "Etesami, E., Nikparast, A., Rahmani, J., Rezaei, M. &amp; Ghanavati, M. (2025). The association between overall, healthy, and unhealthy plant-based diet indexes and risk of all-cause and cause-specific mortality: A systematic review and dose-response meta-analysis of prospective cohort studies. <em>Food &amp; Function, 16</em>(6), 2194–2212.",
+   "doi": "10.1039/d4fo04741a"
+  },
+  "iguacel2021": {
+   "short": "Iguacel et al., 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32483598",
+   "apa": "Iguacel, I., Huybrechts, I., Moreno, L. A. &amp; Michels, N. (2021). Vegetarianism and veganism compared with mental health and cognitive outcomes: A systematic review and meta-analysis. <em>Nutrition Reviews, 79</em>(4), 361–381.",
+   "doi": "10.1093/nutrit/nuaa030"
+  },
+  "diazgoni2026a": {
+   "short": "Díaz-Goñi et al., 2026a",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42415481",
+   "apa": "Díaz-Goñi, V., Mesas, A. E., Jiménez-López, E., Olivo-Martins-de-Passos, T., Peral-Martínez, F., Peraile-Huerta, A. M., Visier-Alfonso, M. E., Garrido-Miguel, M. &amp; Bizzozero-Peroni, B. (2026a). Are vegetarian and vegan diets associated with eating disorder symptoms? A systematic review and meta-analysis. <em>International Journal of Eating Disorders, 59</em>(11), 2347–2363.",
+   "doi": "10.1002/eat.70158"
+  },
+  "diazgoni2026b": {
+   "short": "Díaz-Goñi et al., 2026b",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41230622",
+   "apa": "Díaz-Goñi, V., Bizzozero-Peroni, B., Visier-Alfonso, M. E., Jiménez-López, E., Fernández-Rodríguez, R., López-Gil, J. F., Martins-de-Passos, T. O., González, A. D., Martínez-Vizcaíno, V. &amp; Mesas, A. E. (2026b). The associations between vegetarian and vegan diets and orthorexia nervosa symptoms in adults: A systematic review and meta-analysis. <em>International Journal of Eating Disorders, 59</em>(3), 409–423.",
+   "doi": "10.1002/eat.24596"
   }
  }
 }

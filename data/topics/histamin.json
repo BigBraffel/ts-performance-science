@@ -1,0 +1,783 @@
+{
+ "id": "histamin",
+ "title": "Histaminarme Ernährung",
+ "stand": "2026-12-08",
+ "lead": "Was steckt hinter Histaminintoleranz, hilft eine histaminarme Diät, sind DAO-Kapseln sinnvoll – und was bedeutet Histamin für das Training? Zusammengefasst aus systematischen Reviews, placebokontrollierten Provokationen und randomisierten Trainingsstudien.",
+ "kurz": "Eine echte Histaminintoleranz bestätigt sich in verblindeten Tests nur bei einer Minderheit der Verdachtsfälle; eine histaminarme Diät lindert Beschwerden in offenen Studien, und für das Training ist Histamin aus dem eigenen Muskel ein wichtiges Signal, das Antihistaminika dämpfen können.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für trainierende Erwachsene, die Beschwerden auf Histamin zurückführen oder über eine histaminarme Ernährung nachdenken. Eine Diagnose stellt die Ärztin oder der Arzt; Allergien müssen vorher ausgeschlossen werden.",
+ "rx": [
+  {
+   "label": "Diagnose",
+   "value": "erst abklären, dann weglassen",
+   "text": "Ein eindeutiger Labortest fehlt, und in verblindeten Tests bestätigte sich die Intoleranz nur bei wenigen. Allergien und andere Ursachen vorher ärztlich ausschließen.",
+   "cite": "Jackson et al. 2025; Bent et al. 2023"
+  },
+  {
+   "label": "Diät",
+   "value": "befristeter Auslassversuch mit Wiedereinführung",
+   "text": "Die Diät ist zugleich Diagnosewerkzeug: einige Wochen streng, danach Lebensmittel einzeln wieder einführen und nur das meiden, was wiederholt Beschwerden macht.",
+   "cite": "Jackson et al. 2025; Rentzos et al. 2024"
+  },
+  {
+   "label": "Lebensmittel",
+   "value": "gereift, fermentiert, lange gelagert",
+   "text": "Begründet ist vor allem das Meiden fermentierter und lange gereifter Lebensmittel (z. B. gereifter Käse, Rohwurst, Sauerkraut, nicht frischer Fisch). Lange Verbotslisten aus dem Internet sind größtenteils nicht durch den Histamingehalt gedeckt.",
+   "cite": "Sánchez-Pérez et al. 2021"
+  },
+  {
+   "label": "Nährstoffe",
+   "value": "nicht dauerhaft einseitig",
+   "text": "Eine strenge Auslassdiät ohne gesicherte Diagnose schränkt die Lebensmittelauswahl unnötig ein. Wer langfristig verzichtet, sollte die Ernährung fachlich begleiten lassen, damit Energie und Protein fürs Training reichen.",
+   "cite": "Sánchez-Pérez et al. 2021"
+  },
+  {
+   "label": "DAO-Kapseln",
+   "value": "höchstens bei gesicherter Unverträglichkeit",
+   "text": "Kleine Studien zeigen etwas weniger Beschwerden, vor allem bei niedrigem DAO-Wert. Für Gesunde gibt es keinen Grund dafür.",
+   "cite": "Komericki et al. 2011; Yacoub et al. 2018"
+  },
+  {
+   "label": "Antihistaminika und Ausdauertraining",
+   "value": "nicht routinemäßig vor dem Training",
+   "text": "H1/H2-Blocker vor jeder Einheit halbierten in einer Studie den Leistungszuwachs durch Ausdauertraining. Ärztlich verordnete Medikamente nicht eigenmächtig absetzen, sondern das Timing besprechen.",
+   "cite": "Sieck et al. 2025; Van der Stede et al. 2021"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Histamin aus der Nahrung und Histamin, das der Muskel beim Training selbst bildet, sind zwei verschiedene Dinge. Eine histaminarme Ernährung senkt die Zufuhr über den Darm; das Trainingssignal im Muskel entsteht davon unabhängig. Medikamente, die Histamin-Rezeptoren blockieren, wirken dagegen auf beides.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Diagnose oft nicht bestätigt",
+   "ev": "niedrig",
+   "p": "In einer placebokontrollierten Provokation wurde die Intoleranz bei 84,7 % der Verdachtsfälle ausgeschlossen; 62,7 % reagierten auf Placebo. Einen geprüften Labortest gibt es nicht.",
+   "s": [
+    "bent2023",
+    "jackson2025",
+    "komericki2011"
+   ]
+  },
+  {
+   "t": "Diät lindert Beschwerden, aber nur in offenen Studien",
+   "ev": "niedrig",
+   "p": "Magen-Darm- und Hautbeschwerden gingen unter histaminarmer Kost zurück; verblindete Diätstudien fehlen, und der Effekt ist nicht sicher dem Histamin zuzuschreiben.",
+   "s": [
+    "rentzos2024",
+    "lackner2019",
+    "cornillier2019",
+    "siebenhaar2016"
+   ]
+  },
+  {
+   "t": "Lebensmittellisten sind kaum einheitlich",
+   "ev": "moderat",
+   "p": "Nur fermentierte Lebensmittel meiden alle Diäten; nur ein Drittel der gemiedenen Lebensmittel ist tatsächlich histaminreich.",
+   "s": [
+    "sanchezperez2021"
+   ]
+  },
+  {
+   "t": "DAO-Kapseln: kleiner Effekt in kleinen Studien",
+   "ev": "niedrig",
+   "p": "Weniger Beschwerden nach Histamin, bei Nesselsucht und Migräne; Studien klein und teils ohne Kontrolle.",
+   "s": [
+    "komericki2011",
+    "yacoub2018",
+    "izquierdo2019",
+    "schnedl2019"
+   ]
+  },
+  {
+   "t": "Antihistaminika bremsen Ausdaueranpassungen",
+   "ev": "moderat",
+   "p": "Histamin-Blocker vor dem Training dämpften Leistungszuwachs, Mitochondrien- und Gefäßanpassungen; beim Krafttraining zeigte sich kein Nachteil.",
+   "s": [
+    "sieck2025",
+    "vanderstede2021",
+    "vandeloock2025"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "diagnose",
+   "name": "Was ist Histaminintoleranz und wie sicher ist die Diagnose?",
+   "q": "Lässt sich eine Histaminintoleranz zuverlässig feststellen?",
+   "ev": "niedrig",
+   "key": [
+    "Histaminintoleranz gilt als Ungleichgewicht zwischen aufgenommenem Histamin und der Fähigkeit, es im Darm abzubauen, vor allem über das Enzym Diaminoxidase (DAO). Es gibt keinen geprüften Biomarker; die Diagnose stützt sich auf Beschwerden und auf das Ansprechen auf eine histaminarme Diät mit anschließender Wiedereinführung (Jackson et al., 2025).",
+    "59 Personen mit Verdacht auf Histaminintoleranz, einfach verblindete placebokontrollierte Histamin-Provokation: 62,7 % reagierten bereits auf Placebo; bei 84,7 % wurde die Intoleranz ausgeschlossen, nur 6,8 % hatten objektive Beschwerden nach Histamin, aber nicht nach Placebo. Der DAO-Wert im Blut war zu unzuverlässig, um die Diagnose zu stellen (Bent et al., 2023).",
+    "39 Personen, die auf eine offene Gabe von 75 mg Histamin reagiert hatten: In der doppelt verblindeten Wiederholung ließen sich die Leitsymptome nicht reproduzieren; die Reaktionen traten teils zufällig auf (Komericki et al., 2011).",
+    "10 gesunde Frauen ohne Unverträglichkeit, doppelt verblindet: 75 mg Histamin – eine Menge, die in normalen Mahlzeiten vorkommen kann – lösten bei 5 von 10 Beschwerden aus (z. B. Durchfall, Kopfschmerz, Juckreiz); auf Placebo reagierte niemand, statistisch unterschieden sich die beiden Provokationen dennoch nicht (Wöhrl et al., 2004).",
+    "157 Personen mit chronischer Nesselsucht: 34 % berichteten eine Histaminunverträglichkeit, 46 % sprachen auf die Diät an, 17 % reagierten auf die verblindete Histamin-Provokation – aber nur 2 von 157 waren in allen drei Punkten positiv (Siebenhaar et al., 2016)."
+   ],
+   "critic": "Die Studien widersprechen sich nicht, sondern zeichnen dasselbe Bild: Viele Betroffene sind sich sicher, dass Histamin ihre Beschwerden auslöst, in verblindeten Tests bestätigt sich das aber nur bei einer Minderheit. Die Stichproben sind klein, und die Provokationen nutzen reines Histamin in Flüssigkeit, nicht echte Mahlzeiten. Wahrscheinlichste Lesart: Eine echte Histaminintoleranz gibt es, sie ist aber deutlich seltener, als sie im Internet diagnostiziert wird. Eine Allergie oder eine anstrengungsabhängige Anaphylaxie (etwa die weizenabhängige, bei der Weizen nur zusammen mit Belastung eine schwere Reaktion auslöst; Scherf et al., 2016) ist etwas anderes und gehört ärztlich abgeklärt.",
+   "figs": [
+    {
+     "id": "hist-prov",
+     "title": "Verdacht auf Histaminintoleranz: Was die verblindete Provokation ergab",
+     "cap": "Anteil von 59 Personen mit Verdacht auf Histaminintoleranz in einer placebokontrollierten Histamin-Provokation: Reaktion auf Placebo, Intoleranz ausgeschlossen, „mögliche“ und „plausible“ Intoleranz (Bent et al., 2023).",
+     "type": "bars",
+     "data": [
+      {
+       "l": "Placebo-Reaktion",
+       "es": 62.7
+      },
+      {
+       "l": "Ausgeschlossen",
+       "es": 84.7
+      },
+      {
+       "l": "„Möglich“",
+       "es": 8.5
+      },
+      {
+       "l": "„Plausibel“",
+       "es": 6.8
+      }
+     ],
+     "opts": {
+      "max": 100,
+      "ticks": [
+       0,
+       20,
+       40,
+       60,
+       80,
+       100
+      ],
+      "unit": "%",
+      "xlab": "Anteil der Personen (%)",
+      "src": "Bent et al., 2023"
+     }
+    }
+   ],
+   "s": [
+    "jackson2025",
+    "bent2023",
+    "komericki2011",
+    "woehrl2004",
+    "siebenhaar2016",
+    "scherf2016"
+   ]
+  },
+  {
+   "id": "diaet",
+   "name": "Wirkt eine histaminarme Diät?",
+   "q": "Bessern sich Beschwerden mit histaminarmer Ernährung?",
+   "ev": "niedrig",
+   "key": [
+    "18 Personen mit Histaminintoleranz, randomisiertes Crossover: Während der histaminarmen Phase gingen Magen-Darm- und Hautbeschwerden deutlich zurück; der DAO-Wert im Blut änderte sich nicht anders als unter Mischkost (Rentzos et al., 2024).",
+    "101 Personen, rückblickende Auswertung nach median 13 Monaten: 50 von 63 Befragten hatten weniger oder keine Beschwerden mehr; der DAO-Wert stieg umso stärker, je strenger die Diät eingehalten wurde (Lackner et al., 2019).",
+    "Systematischer Review zur chronischen Nesselsucht (20 Berichte, 1 734 Personen): Mit histaminarmer Diät (223 Personen) vollständige Abheilung bei 11,7 %, teilweise bei 43,9 %; vergleichende randomisierte Diätstudien gab es nicht (Cornillier et al., 2019).",
+    "Systematischer Review mit 21 Studien zu natürlichen Nahrungsbestandteilen: Die stärksten Belege für eine histaminarme Diät gibt es bei chronischer Nesselsucht (Cooke et al., 2024).",
+    "Bei Nesselsucht besserten sich 46 % unter einer histamin- und pseudoallergenarmen Diät, das hing aber kaum mit der Reaktion auf Histamin zusammen; die Autoren vermuten, dass nicht das fehlende Histamin, sondern andere Bestandteile den Effekt erklären (Siebenhaar et al., 2016)."
+   ],
+   "critic": "Keine einzige Studie hat eine histaminarme Diät verblindet gegen eine Kontrolldiät mit gleichem Aufwand getestet; eine solche randomisierte, placebokontrollierte Studie ist erst angekündigt (Duelo et al., 2024). Die Besserungen stammen aus offenen Studien, in denen Erwartung und Placebo eine große Rolle spielen – in der Provokationsstudie von Bent et al. (2023) reagierten fast zwei Drittel auf Placebo. Dass Betroffene sich unter der Diät besser fühlen, ist gut belegt; dass das am Histamin liegt, nicht.",
+   "s": [
+    "rentzos2024",
+    "lackner2019",
+    "cornillier2019",
+    "cooke2024",
+    "siebenhaar2016",
+    "bent2023",
+    "duelo2024"
+   ]
+  },
+  {
+   "id": "lebensmittel",
+   "name": "Welche Lebensmittel? Die Listen im Vergleich",
+   "q": "Sind die Verbotslisten histaminarmer Diäten wissenschaftlich begründet?",
+   "ev": "moderat",
+   "key": [
+    "Vergleich von 10 veröffentlichten histaminarmen Diäten: Die Listen unterschieden sich stark. Nur fermentierte Lebensmittel wurden von allen ausgeschlossen. Nur 32 % der gemiedenen Lebensmittel enthalten tatsächlich viel Histamin; bei Zitrusfrüchten und Bananen kann Putrescin den Histaminabbau im Darm stören; für viele „Histaminliberatoren“ ist kein Mechanismus belegt (Sánchez-Pérez et al., 2021).",
+    "Histaminreiche Lebensmittel wie Käse, Wurst, Sauerkraut, Thunfisch, Tomaten und alkoholische Getränke können bis zu 500 mg Histamin pro Kilogramm enthalten (Wöhrl et al., 2004).",
+    "Doppelt verblindete Weinprovokation: Histaminreicher und histaminarmer Wein lösten gleich häufig Unverträglichkeiten aus; der Histamingehalt des Weins erklärte die Weinunverträglichkeit nicht (Kanny et al., 2001)."
+   ],
+   "critic": "Die Lebensmittellisten im Internet gehen weit über das hinaus, was sich mit Histamingehalten begründen lässt. Wer eine Auslassdiät ausprobiert, sollte sich auf die gut begründeten Gruppen (gereifte, fermentierte und lange gelagerte Lebensmittel, nicht frischer Fisch) beschränken, statt auf lange Verbotslisten. Der Weinbefund zeigt, dass Beschwerden nach Histaminquellen auch andere Ursachen haben können.",
+   "s": [
+    "sanchezperez2021",
+    "woehrl2004",
+    "kanny2001"
+   ]
+  },
+  {
+   "id": "dao",
+   "name": "DAO-Kapseln (Diaminoxidase)",
+   "q": "Helfen Enzymkapseln mit Diaminoxidase?",
+   "ev": "niedrig",
+   "key": [
+    "28 Personen mit Histaminintoleranz, offene Studie ohne Kontrollgruppe: Alle 22 abgefragten Beschwerden besserten sich in 4 Wochen mit DAO-Kapseln vor dem Essen und nahmen nach dem Absetzen wieder zu (Schnedl et al., 2019).",
+    "Verblindete Provokation: Mit DAO-Kapseln fiel die Summe der Beschwerden nach Histamin geringer aus als mit Placebo (P = 0,014) (Komericki et al., 2011).",
+    "20 Personen mit chronischer Nesselsucht, RCT: Bei niedrigem DAO-Ausgangswert sank der Beschwerdewert (UAS-7) um 3,8 Punkte mehr als mit Placebo; die Antihistaminikadosis ließ sich leicht senken (Yacoub et al., 2018).",
+    "Migräne mit DAO-Mangel, RCT über einen Monat: Die Attacken wurden mit DAO um 1,4 Stunden kürzer (von 6,14 auf 4,76 Stunden), Zahl und Stärke der Attacken änderten sich nicht anders als mit Placebo (Izquierdo-Casas et al., 2019).",
+    "Übersicht: Die Wirkung im Darm hängt von Herkunft des Enzyms und Kofaktoren ab; die klinischen Daten sind begrenzt, deuten aber auf einen Nutzen (Jackson et al., 2025)."
+   ],
+   "critic": "Die Studien sind klein, teils ohne Kontrollgruppe und überwiegend bei Erkrankungen wie Nesselsucht oder Migräne durchgeführt. Die Effekte in den RCTs sind klein. DAO-Kapseln sind daher höchstens ein Versuch für Menschen mit gesicherter Unverträglichkeit, kein Mittel für Gesunde.",
+   "s": [
+    "schnedl2019",
+    "komericki2011",
+    "yacoub2018",
+    "izquierdo2019",
+    "jackson2025"
+   ]
+  },
+  {
+   "id": "training",
+   "name": "Histamin und Training: Antihistaminika können Anpassungen bremsen",
+   "q": "Brauchen Muskeln Histamin, um sich an Training anzupassen?",
+   "ev": "moderat",
+   "key": [
+    "Beim Training schütten Mastzellen im Muskel selbst Histamin aus; dieses steuert über H1- und H2-Rezeptoren die Durchblutung nach der Belastung, die Wiederauffüllung des Muskelglykogens und einen großen Teil der Genantwort auf Training. Es handelt sich um eine normale Trainingsreaktion, keine allergische (Van der Stede et al., 2025; Luttrell &amp; Halliwill, 2017).",
+    "RCT über 6 Wochen Intervalltraining: Die dauerhafte Blockade von H1- und H2-Rezeptoren dämpfte die Anpassungen von Kapillaren und Mitochondrien; Leistungsfähigkeit, Blutzuckerkontrolle und Gefäßfunktion verbesserten sich weniger (Van der Stede et al., 2021).",
+    "RCT mit 16 Personen, 6 Wochen Ausdauertraining mit H1/H2-Blockern vor jeder Einheit: Die Spitzenleistung stieg nur um 1,62 % [0,85; 2,39] pro Woche statt 3,05 % [2,27; 3,82] mit Placebo; die VO₂peak stieg in beiden Gruppen gleich (Sieck et al., 2025).",
+    "Akut verlangsamten H1/H2-Blocker ein 10-km-Zeitfahren bei Radsportlern um 10,5 Sekunden (Ely et al., 2019).",
+    "RCT über 10 Wochen Krafttraining: Eine H1-Blockade beeinträchtigte Muskelzuwachs und Maximalkraft nicht; die Teilnehmenden aßen aber mehr Kohlenhydrate und nahmen mehr Fett zu (Van de Loock et al., 2025)."
+   ],
+   "critic": "Es sind wenige, kleine Studien einer Handvoll Arbeitsgruppen, die Richtung ist aber einheitlich: Für Ausdauer- und Intervalltraining ist Histamin ein Signalstoff der Anpassung, für Krafttraining offenbar nicht. Die Studien nutzten die Kombination aus H1- und H2-Blockern (gängige rezeptfreie Präparate); ob eine histaminarme Diät dieselbe Wirkung hat, ist nicht untersucht und unwahrscheinlich, weil das wirksame Histamin im Muskel selbst entsteht.",
+   "figs": [
+    {
+     "id": "hist-train",
+     "title": "Ausdauertraining mit und ohne Histamin-Blocker",
+     "cap": "Wöchentliche Steigerung der Spitzenleistung in % mit 95-%-KI über 6 Wochen Ausdauertraining (Sieck et al., 2025; 16 Personen).",
+     "type": "bars",
+     "data": [
+      {
+       "l": "Placebo",
+       "es": 3.05,
+       "lo": 2.27,
+       "hi": 3.82
+      },
+      {
+       "l": "H1/H2-Blocker",
+       "es": 1.62,
+       "lo": 0.85,
+       "hi": 2.39
+      }
+     ],
+     "opts": {
+      "max": 4,
+      "ticks": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "unit": "%",
+      "xlab": "Steigerung der Spitzenleistung pro Woche (%)",
+      "src": "Sieck et al., 2025"
+     }
+    }
+   ],
+   "s": [
+    "vanderstede2025",
+    "luttrell2017",
+    "vanderstede2021",
+    "sieck2025",
+    "ely2019",
+    "vandeloock2025"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2001,
+   "t": "Weinunverträglichkeit nicht durch Histamin erklärt",
+   "p": "Histaminreicher und -armer Wein lösten gleich oft Beschwerden aus.",
+   "tag": "contra",
+   "s": "kanny2001"
+  },
+  {
+   "y": 2004,
+   "t": "Histamin löst auch bei Gesunden Beschwerden aus",
+   "p": "5 von 10 gesunden Frauen reagierten auf 75 mg.",
+   "tag": "neu",
+   "s": "woehrl2004"
+  },
+  {
+   "y": 2011,
+   "t": "Symptome in Provokationen nicht wiederholbar",
+   "p": "Leitsymptome ließen sich verblindet nicht reproduzieren; DAO senkte die Beschwerdesumme.",
+   "tag": "neu",
+   "s": "komericki2011"
+  },
+  {
+   "y": 2016,
+   "t": "Nesselsucht: Histamin selten die Ursache",
+   "p": "Nur 2 von 157 in Anamnese, Diät und Provokation positiv.",
+   "tag": "rel",
+   "s": "siebenhaar2016"
+  },
+  {
+   "y": 2016,
+   "t": "Abgrenzung: weizenabhängige Belastungsanaphylaxie",
+   "p": "Allergie, die nur mit Belastung auftritt.",
+   "tag": "neu",
+   "s": "scherf2016"
+  },
+  {
+   "y": 2017,
+   "t": "Histamin als Trainingssignal",
+   "p": "Normale Reaktion des Muskels, keine Allergie.",
+   "tag": "neu",
+   "s": "luttrell2017"
+  },
+  {
+   "y": 2018,
+   "t": "DAO bei Nesselsucht",
+   "p": "Kleiner Vorteil bei niedrigem DAO-Wert.",
+   "tag": "neu",
+   "s": "yacoub2018"
+  },
+  {
+   "y": 2019,
+   "t": "Diät hebt DAO-Werte",
+   "p": "Je strenger die Diät, desto höher der DAO-Wert.",
+   "tag": "neu",
+   "s": "lackner2019"
+  },
+  {
+   "y": 2019,
+   "t": "DAO verkürzt Migräneattacken",
+   "p": "Um 1,4 Stunden.",
+   "tag": "neu",
+   "s": "izquierdo2019"
+  },
+  {
+   "y": 2019,
+   "t": "Blocker verlangsamen Zeitfahren",
+   "p": "+10,5 Sekunden über 10 km.",
+   "tag": "neu",
+   "s": "ely2019"
+  },
+  {
+   "y": 2019,
+   "t": "DAO offen getestet",
+   "p": "Alle Beschwerden besser, ohne Kontrollgruppe.",
+   "tag": "neu",
+   "s": "schnedl2019"
+  },
+  {
+   "y": 2019,
+   "t": "Diäten bei Nesselsucht",
+   "p": "Keine randomisierten Vergleichsstudien.",
+   "tag": "neu",
+   "s": "cornillier2019"
+  },
+  {
+   "y": 2021,
+   "t": "Verbotslisten uneinheitlich",
+   "p": "Nur fermentierte Lebensmittel überall ausgeschlossen.",
+   "tag": "neu",
+   "s": "sanchezperez2021"
+  },
+  {
+   "y": 2021,
+   "t": "Blocker dämpfen Trainingsanpassung",
+   "p": "Weniger Mitochondrien- und Kapillaranpassung.",
+   "tag": "neu",
+   "s": "vanderstede2021"
+  },
+  {
+   "y": 2023,
+   "t": "Provokation widerlegt die meisten Verdachtsfälle",
+   "p": "84,7 % ausgeschlossen, 62,7 % Placebo-Reaktionen.",
+   "tag": "contra",
+   "s": "bent2023"
+  },
+  {
+   "y": 2024,
+   "t": "Diät lindert Beschwerden, DAO-Wert kein Marker",
+   "p": "Randomisiertes Crossover mit 18 Personen.",
+   "tag": "neu",
+   "s": "rentzos2024"
+  },
+  {
+   "y": 2024,
+   "t": "Beste Belege bei Nesselsucht",
+   "p": "Systematischer Review mit 21 Studien.",
+   "tag": "conf",
+   "s": "cooke2024"
+  },
+  {
+   "y": 2025,
+   "t": "Mastzellen im Muskel als Quelle",
+   "p": "Histamin steuert Glykogen-Wiederauffüllung.",
+   "tag": "neu",
+   "s": "vanderstede2025"
+  },
+  {
+   "y": 2025,
+   "t": "Halbierter Leistungszuwachs mit Blockern",
+   "p": "Ausdauertraining, 16 Personen.",
+   "tag": "conf",
+   "s": "sieck2025"
+  },
+  {
+   "y": 2025,
+   "t": "Krafttraining nicht betroffen",
+   "p": "H1-Blockade ohne Nachteil für Muskel und Kraft.",
+   "tag": "rel",
+   "s": "vandeloock2025"
+  },
+  {
+   "y": 2025,
+   "t": "Kein geprüfter Biomarker",
+   "p": "Diagnose über Diät und Wiedereinführung.",
+   "tag": "conf",
+   "s": "jackson2025"
+  },
+  {
+   "y": 2024,
+   "t": "Erste verblindete Diätstudie angekündigt",
+   "p": "Studienprotokoll; Ergebnisse stehen aus.",
+   "tag": "neu",
+   "s": "duelo2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 375 Einträgen, 78 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 22 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer (unter Antihistaminika)",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Leistungszuwachs durch Ausdauertraining",
+     "g": "D",
+     "d": "ab",
+     "m": 2,
+     "b": "schaden",
+     "k": 2,
+     "p": 16,
+     "s": [
+      "sieck2025",
+      "vanderstede2021"
+     ],
+     "t": "Mit H1/H2-Blockern 1,62 % statt 3,05 % pro Woche; Mitochondrien- und Gefäßanpassungen gedämpft (2 RCTs).",
+     "v": "training",
+     "pop": "alle"
+    },
+    {
+     "n": "Zeitfahrleistung (akut)",
+     "g": "D",
+     "d": "ab",
+     "m": 1,
+     "b": "schaden",
+     "k": 1,
+     "p": null,
+     "s": [
+      "ely2019"
+     ],
+     "t": "10-km-Zeitfahren 10,5 Sekunden langsamer mit Blockern.",
+     "v": "training",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Kraft und Muskel (unter Antihistaminika)",
+   "kat": "kraft",
+   "items": [
+    {
+     "n": "Muskelzuwachs und Maximalkraft",
+     "g": "D",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 1,
+     "p": null,
+     "s": [
+      "vandeloock2025"
+     ],
+     "t": "H1-Blockade über 10 Wochen Krafttraining ohne Nachteil; mehr Kohlenhydratzufuhr und Fettmasse.",
+     "v": "training",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Beschwerden bei Histaminintoleranz",
+   "kat": "darm",
+   "items": [
+    {
+     "n": "Magen-Darm-Beschwerden (histaminarme Diät)",
+     "g": "D",
+     "d": "ab",
+     "m": null,
+     "b": "nutzen",
+     "k": 2,
+     "p": null,
+     "s": [
+      "rentzos2024",
+      "lackner2019"
+     ],
+     "t": "Deutlicher Rückgang in offenen Studien; keine verblindete Kontrolldiät.",
+     "v": "diaet",
+     "pop": "alle"
+    },
+    {
+     "n": "Beschwerden nach Histamin (DAO-Kapseln)",
+     "g": "D",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 2,
+     "p": null,
+     "s": [
+      "komericki2011",
+      "schnedl2019"
+     ],
+     "t": "Beschwerdesumme kleiner als mit Placebo (P = 0,014); offene Studie mit 28 Personen ebenfalls positiv.",
+     "v": "dao",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Haut",
+   "kat": "haut",
+   "items": [
+    {
+     "n": "Nesselsucht (histaminarme Diät)",
+     "g": "C",
+     "d": "ab",
+     "m": null,
+     "b": "nutzen",
+     "k": null,
+     "p": 223,
+     "s": [
+      "cornillier2019",
+      "cooke2024"
+     ],
+     "t": "Vollständige Abheilung bei 11,7 %, teilweise bei 43,9 %; keine randomisierten Vergleichsstudien.",
+     "v": "diaet",
+     "pop": "alle"
+    },
+    {
+     "n": "Nesselsucht (DAO-Kapseln)",
+     "g": "D",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 1,
+     "p": 20,
+     "s": [
+      "yacoub2018"
+     ],
+     "t": "UAS-7 um 3,8 Punkte stärker gesenkt als mit Placebo, nur bei niedrigem DAO-Wert.",
+     "v": "dao",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "jackson2025": {
+   "short": "Jackson et al., 2025",
+   "year": 2025,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "41009760",
+   "apa": "Jackson, K., Busse, W., Gálvez-Martín, P., Terradillos, A. &amp; Martínez-Puig, D. (2025). Evidence for dietary management of histamine intolerance. <em>International Journal of Molecular Sciences, 26</em>(18), 9198.",
+   "doi": "10.3390/ijms26189198"
+  },
+  "bent2023": {
+   "short": "Bent et al., 2023",
+   "year": 2023,
+   "type": "Einzelstudie (placebokontrollierte Provokation)",
+   "basis": "Abstract",
+   "pmid": "37648152",
+   "apa": "Bent, R. K., Kugler, C., Faihs, V., Darsow, U., Biedermann, T. &amp; Brockow, K. (2023). Placebo-controlled histamine challenge disproves suspicion of histamine intolerance. <em>The Journal of Allergy and Clinical Immunology: In Practice, 11</em>(12), 3724–3731.e11.",
+   "doi": "10.1016/j.jaip.2023.08.030"
+  },
+  "komericki2011": {
+   "short": "Komericki et al., 2011",
+   "year": 2011,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "21165702",
+   "apa": "Komericki, P., Klein, G., Reider, N., Hawranek, T., Strimitzer, T., Lang, R., Kranzelbinder, B. &amp; Aberer, W. (2011). Histamine intolerance: Lack of reproducibility of single symptoms by oral provocation with histamine: A randomised, double-blind, placebo-controlled cross-over study. <em>Wiener Klinische Wochenschrift, 123</em>(1-2), 15–20.",
+   "doi": "10.1007/s00508-010-1506-y"
+  },
+  "woehrl2004": {
+   "short": "Wöhrl et al., 2004",
+   "year": 2004,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "15603203",
+   "apa": "Wöhrl, S., Hemmer, W., Focke, M., Rappersberger, K. &amp; Jarisch, R. (2004). Histamine intolerance-like symptoms in healthy volunteers after oral provocation with liquid histamine. <em>Allergy and Asthma Proceedings, 25</em>(5), 305–11."
+  },
+  "siebenhaar2016": {
+   "short": "Siebenhaar et al., 2016",
+   "year": 2016,
+   "type": "Kohortenstudie mit Provokation",
+   "basis": "Abstract",
+   "pmid": "27329741",
+   "apa": "Siebenhaar, F., Melde, A., Magerl, M., Zuberbier, T., Church, M. K. &amp; Maurer, M. (2016). Histamine intolerance in patients with chronic spontaneous urticaria. <em>Journal of the European Academy of Dermatology and Venereology, 30</em>(10), 1774–1777.",
+   "doi": "10.1111/jdv.13778"
+  },
+  "scherf2016": {
+   "short": "Scherf et al., 2016",
+   "year": 2016,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "26381478",
+   "apa": "Scherf, K. A., Brockow, K., Biedermann, T., Koehler, P. &amp; Wieser, H. (2016). Wheat-dependent exercise-induced anaphylaxis. <em>Clinical and Experimental Allergy, 46</em>(1), 10–20.",
+   "doi": "10.1111/cea.12640"
+  },
+  "rentzos2024": {
+   "short": "Rentzos et al., 2024",
+   "year": 2024,
+   "type": "Einzelstudie (Crossover)",
+   "basis": "Abstract",
+   "pmid": "38769188",
+   "apa": "Rentzos, G., Weisheit, A., Ekerljung, L. &amp; van Odijk, J. (2024). Measurement of diamine oxidase (DAO) during low-histamine or ordinary diet in patients with histamine intolerance. <em>European Journal of Clinical Nutrition, 78</em>(8), 726–731.",
+   "doi": "10.1038/s41430-024-01448-2"
+  },
+  "lackner2019": {
+   "short": "Lackner et al., 2019",
+   "year": 2019,
+   "type": "Einzelstudie (retrospektiv)",
+   "basis": "Abstract",
+   "pmid": "30022117",
+   "apa": "Lackner, S., Malcher, V., Enko, D., Mangge, H., Holasek, S. J. &amp; Schnedl, W. J. (2019). Histamine-reduced diet and increase of serum diamine oxidase correlating to diet compliance in histamine intolerance. <em>European Journal of Clinical Nutrition, 73</em>(1), 102–104.",
+   "doi": "10.1038/s41430-018-0260-5"
+  },
+  "cornillier2019": {
+   "short": "Cornillier et al., 2019",
+   "year": 2019,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "30085322",
+   "apa": "Cornillier, H., Giraudeau, B., Samimi, M., Munck, S., Hacard, F., Jonville-Bera, A. P., Jegou, M. H., d'Acremont, G., Pham, B. N., Chosidow, O. &amp; Maruani, A. (2019). Effect of diet in chronic spontaneous urticaria: A systematic review. <em>Acta Dermato-Venereologica, 99</em>(2), 127–132.",
+   "doi": "10.2340/00015555-3015"
+  },
+  "cooke2024": {
+   "short": "Cooke et al., 2024",
+   "year": 2024,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "39236849",
+   "apa": "Cooke, Z., Lynam, K., Tuck, C. &amp; Trakman, G. L. (2024). Naturally occurring food chemical components and extraintestinal and gastrointestinal symptoms in adults: A systematic review. <em>Clinical and Experimental Allergy, 54</em>(11), 855–880.",
+   "doi": "10.1111/cea.14561"
+  },
+  "sanchezperez2021": {
+   "short": "Sánchez-Pérez et al., 2021",
+   "year": 2021,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "33919293",
+   "apa": "Sánchez-Pérez, S., Comas-Basté, O., Veciana-Nogués, M. T., Latorre-Moratalla, M. L. &amp; Vidal-Carou, M. C. (2021). Low-histamine diets: Is the exclusion of foods justified by their histamine content?. <em>Nutrients, 13</em>(5), 1395.",
+   "doi": "10.3390/nu13051395"
+  },
+  "duelo2024": {
+   "short": "Duelo et al., 2024",
+   "year": 2024,
+   "type": "Studienprotokoll (RCT)",
+   "basis": "Abstract",
+   "pmid": "39796463",
+   "apa": "Duelo, A., Sánchez-Pérez, S., Ruiz-Leon, A. M., Casanovas-Garriga, F., Pellicer-Roca, S., Iduriaga-Platero, I., Costa-Catala, J., Veciana-Nogués, M. T., Fernández-Solà, J., Muñoz-Cano, R. M., Bartra, J., Combalia, A., Comas-Basté, O., Casas, R., Latorre-Moratalla, M. L., Estruch, R. &amp; Vidal-Carou, M. C. (2024). Study protocol for a prospective, unicentric, double-blind, randomized, and placebo-controlled trial on the efficacy of a low-histamine diet and DAO enzyme supplementation in patients with histamine intolerance. <em>Nutrients, 17</em>(1), 29.",
+   "doi": "10.3390/nu17010029"
+  },
+  "kanny2001": {
+   "short": "Kanny et al., 2001",
+   "year": 2001,
+   "type": "Einzelstudie (Provokation)",
+   "basis": "Abstract",
+   "pmid": "11174207",
+   "apa": "Kanny, G., Gerbaux, V., Olszewski, A., Frémont, S., Empereur, F., Nabet, F., Cabanis, J. C. &amp; Moneret-Vautrin, D. A. (2001). No correlation between wine intolerance and histamine content of wine. <em>Journal of Allergy and Clinical Immunology, 107</em>(2), 375–8.",
+   "doi": "10.1067/mai.2001.112122"
+  },
+  "schnedl2019": {
+   "short": "Schnedl et al., 2019",
+   "year": 2019,
+   "type": "Einzelstudie (offen, ohne Kontrolle)",
+   "basis": "Abstract",
+   "pmid": "31807350",
+   "apa": "Schnedl, W. J., Schenk, M., Lackner, S., Enko, D., Mangge, H. &amp; Forster, F. (2019). Diamine oxidase supplementation improves symptoms in patients with histamine intolerance. <em>Food Science and Biotechnology, 28</em>(6), 1779–1784.",
+   "doi": "10.1007/s10068-019-00627-3"
+  },
+  "yacoub2018": {
+   "short": "Yacoub et al., 2018",
+   "year": 2018,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "29698966",
+   "apa": "Yacoub, M. R., Ramirez, G. A., Berti, A., Mercurio, G., Breda, D., Saporiti, N., Burastero, S., Dagna, L. &amp; Colombo, G. (2018). Diamine oxidase supplementation in chronic spontaneous urticaria: A randomized, double-blind placebo-controlled study. <em>International Archives of Allergy and Immunology, 176</em>(3-4), 268–271.",
+   "doi": "10.1159/000488142"
+  },
+  "izquierdo2019": {
+   "short": "Izquierdo-Casas et al., 2019",
+   "year": 2019,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "29475774",
+   "apa": "Izquierdo-Casas, J., Comas-Basté, O., Latorre-Moratalla, M. L., Lorente-Gascón, M., Duelo, A., Soler-Singla, L. &amp; Vidal-Carou, M. C. (2019). Diamine oxidase (DAO) supplement reduces headache in episodic migraine patients with DAO deficiency: A randomized double-blind trial. <em>Clinical Nutrition, 38</em>(1), 152–158.",
+   "doi": "10.1016/j.clnu.2018.01.013"
+  },
+  "vanderstede2021": {
+   "short": "Van der Stede et al., 2021",
+   "year": 2021,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "33853781",
+   "apa": "Van der Stede, T., Blancquaert, L., Stassen, F., Everaert, I., Van Thienen, R., Vervaet, C., Gliemann, L., Hellsten, Y. &amp; Derave, W. (2021). Histamine H1 and H2 receptors are essential transducers of the integrative exercise training response in humans. <em>Science Advances, 7</em>(16), eabf2856.",
+   "doi": "10.1126/sciadv.abf2856"
+  },
+  "sieck2025": {
+   "short": "Sieck et al., 2025",
+   "year": 2025,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "40372922",
+   "apa": "Sieck, D. C., Kobak, S. H., Larson, E. A., Dreyer, H. C., Fogarty, M. J., Sieck, G. C., Minson, C. T. &amp; Halliwill, J. R. (2025). Histamine is a molecular transducer of adaptation to endurance exercise training in humans. <em>Journal of Applied Physiology, 138</em>(6), 1398–1410.",
+   "doi": "10.1152/japplphysiol.00687.2024"
+  },
+  "vandeloock2025": {
+   "short": "Van de Loock et al., 2025",
+   "year": 2025,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "41243337",
+   "apa": "Van de Loock, A., Vandecauter, J., Ullrich, M., Lievens, E., Schroé, H., Moreno-Justicia, R., Weyns, A., Van Thienen, R., Calders, P., Deshmukh, A. S., Van der Stede, T. &amp; Derave, W. (2025). Histamine mediates food intake, but not muscle adaptations, following 10 weeks of resistance training in humans. <em>The Journal of Physiology, None</em>, 10.1113/JP289240.",
+   "doi": "10.1113/JP289240"
+  },
+  "ely2019": {
+   "short": "Ely et al., 2019",
+   "year": 2019,
+   "type": "RCT (Crossover)",
+   "basis": "Abstract",
+   "pmid": "30694974",
+   "apa": "Ely, M. R., Sieck, D. C., Mangum, J. E., Larson, E. A., Brito, L. C., Minson, C. T. &amp; Halliwill, J. R. (2019). Histamine-receptor antagonists slow 10-km cycling performance in competitive cyclists. <em>Medicine &amp; Science in Sports &amp; Exercise, 51</em>(7), 1487–1497.",
+   "doi": "10.1249/MSS.0000000000001911"
+  },
+  "vanderstede2025": {
+   "short": "Van der Stede et al., 2025",
+   "year": 2025,
+   "type": "Einzelstudie (Mechanismus)",
+   "basis": "Abstract",
+   "pmid": "39919738",
+   "apa": "Van der Stede, T., Van de Loock, A., Turiel, G., Hansen, C., Tamariz-Ellemann, A., Ullrich, M., Lievens, E., Spaas, J., Yigit, N., Anckaert, J., Nuytens, J., De Baere, S., Van Thienen, R., Weyns, A., De Wilde, L., Van Eenoo, P., Croubels, S., Halliwill, J. R., Mestdagh, P., … Derave, W. (2025). Cellular deconstruction of the human skeletal muscle microenvironment identifies an exercise-induced histaminergic crosstalk. <em>Cell Metabolism, 37</em>(4), 842–856.e7.",
+   "doi": "10.1016/j.cmet.2024.12.011"
+  },
+  "luttrell2017": {
+   "short": "Luttrell & Halliwill, 2017",
+   "year": 2017,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "27741023",
+   "apa": "Luttrell, M. J. &amp; Halliwill, J. R. (2017). The intriguing role of histamine in exercise responses. <em>Exercise and Sport Sciences Reviews, 45</em>(1), 16–23.",
+   "doi": "10.1249/JES.0000000000000093"
+  }
+ }
+}

@@ -279,7 +279,7 @@ const GOALS = [
   { id: "abnehmen", title: "Abnehmen und Körperfett", kat: ["koerper", "stoffwechsel"], topics: ["energiebilanz", "protein", "hiit", "timing", "fette", "kohlenhydrate", "alkohol"] },
   { id: "regeneration", title: "Regeneration und Verletzungsschutz", kat: ["regeneration", "entzuendung"], topics: ["regeneration", "schlaf", "verletzungspraevention", "dehnen", "aufwaermen", "alkohol"] },
   { id: "schlaf", title: "Besser schlafen", ziel: "Schlaf", kat: ["gehirn", "regeneration"], topics: ["schlaf", "regeneration", "alkohol", "koffein"] },
-  { id: "gesundheit", title: "Gesundheit und Älterwerden", kat: ["herz", "knochen", "gehirn", "infekte", "psyche", "status"], topics: ["alter", "koerpergewicht", "schlaf", "fette", "vegan", "alkohol", "ausdauer"] }];
+  { id: "gesundheit", title: "Gesundheit und Älterwerden", kat: ["herz", "knochen", "gehirn", "infekte", "psyche", "status"], topics: ["alter", "koerpergewicht", "schlaf", "fette", "vegetarisch", "vegan", "alkohol", "ausdauer"] }];
 let goalSel = "muskel";
 async function renderZiel() {
   page("Mein Ziel");
