@@ -59,7 +59,8 @@ async function load() {
   if (!AVAILABLE.includes(r.topic)) return renderPlanned(r.topic);
   if (!cache[r.topic]) {
     try { cache[r.topic] = await (await fetch(`data/topics/${r.topic}.json`)).json(); }
-    catch (e) { $("main").innerHTML = `<section><div class="card empty"><h2>Thema konnte nicht geladen werden</h2><p>Bitte die Seite neu laden.</p></div></section>`; return; }
+    catch (e) { $("main").innerHTML = navigator.onLine ? `<section><div class="card empty"><h2>Thema konnte nicht geladen werden</h2><p>Bitte die Seite neu laden.</p></div></section>`
+      : `<section><div class="card empty"><h2>Dieses Thema ist noch nicht offline gespeichert</h2><p>Sobald das Gerät wieder Internet hat, werden alle Themen automatisch gespeichert.</p></div></section>`; return; }
   }
   T = cache[r.topic]; active = "alle";
   renderTopic(T);

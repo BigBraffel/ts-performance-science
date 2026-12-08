@@ -573,3 +573,7 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .aw-codes dd { margin: 0; color: var(--ink-2); }
 .aw-legend { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: .9rem; color: var(--ink-2); }
 .aw-legend li { display: flex; align-items: center; gap: 10px; }
+
+/* ----- Offline-Hinweis ----- */
+.offline-bar { position: sticky; top: 0; z-index: 980; background: var(--warn-bg); color: var(--warn); font-size: .85rem; font-weight: 600; text-align: center; padding: 6px 12px; border-bottom: 1px solid var(--line); }
+.offline-bar[hidden] { display: none; }

@@ -10,6 +10,7 @@ async function renderSupOverview() {
   const tops = supList().map(id => cache[id]).filter(t => t.matrix);
   const nW = tops.reduce((a, t) => a + mxGroups(t).reduce((b, g) => b + g.items.length, 0), 0);
   const nS = tops.reduce((a, t) => a + Object.keys(t.sources).length, 0);
+  if (!tops.length) { $("main").innerHTML = `<section><h1>TS Performance Science</h1><div class="card empty"><h2>Noch nichts offline gespeichert</h2><p>Die Themen werden beim ersten Öffnen mit Internet automatisch auf dem Gerät gespeichert. Bitte einmal mit Internet öffnen.</p></div></section>`; return; }
   const stand = tops.map(t => t.stand).sort().pop();
   $("main").innerHTML = `
   <section id="ueberblick">
@@ -312,6 +313,7 @@ async function renderStart() {
   $("main").innerHTML = `<section><h1>TS Performance Science</h1><p class="cap">Wird geladen …</p></section>`;
   const [tops, fokus, mythen] = await Promise.all([loadAll(), fetch("data/fokus.json").then(r => r.json()).catch(() => null), fetch("data/mythen.json").then(r => r.json()).catch(() => null)]);
   const nS = new Set(tops.flatMap(t => Object.values(t.sources).map(s => s.pmid || s.apa))).size;
+  if (!tops.length) { $("main").innerHTML = `<section><h1>TS Performance Science</h1><div class="card empty"><h2>Noch nichts offline gespeichert</h2><p>Die Themen werden beim ersten Öffnen mit Internet automatisch auf dem Gerät gespeichert. Bitte einmal mit Internet öffnen.</p></div></section>`; return; }
   const stand = tops.map(t => t.stand).sort().pop();
   const best = tops.map(t => ({ t, k: (t.takeaways || []).find(k => k.ev === "hoch") })).filter(x => x.k)
     .sort((a, b) => (b.t.stand || "").localeCompare(a.t.stand || "") || a.t.title.localeCompare(b.t.title, "de")).slice(0, 9);
@@ -328,7 +330,7 @@ async function renderStart() {
     <div class="start-grid"><div class="start-main">
     <div class="hero"><img src="icon-192.png" alt="TS-Logo" width="96" height="96"><div><h1>TS Performance Science</h1><p class="hero-sub">Thesaurus Scientiae – Schatzkammer des Wissens für Training und Ernährung</p></div></div>
     <p class="lead">Was sagt die Wissenschaft zu Training, Ernährung und Supplementen? Jede Aussage stützt sich auf Studien – vor allem Metaanalysen und systematische Reviews –, ist kritisch eingeordnet und wird automatisch aktualisiert, wenn neue Forschung erscheint.</p>
-    <div class="start-cta"><a class="btn-primary" href="#ziel">Nach Ziel einsteigen →</a><a class="btn-line" href="#supplemente">Alle Supplemente vergleichen</a><button type="button" class="btn-line" data-share>↗ App teilen</button>${PWA ? `<button type="button" class="btn-line" data-app>📲 Als App installieren und offline speichern</button>` : ""}</div>
+    <div class="start-cta"><a class="btn-primary" href="#ziel">Nach Ziel einsteigen →</a><a class="btn-line" href="#supplemente">Alle Supplemente vergleichen</a><button type="button" class="btn-line" data-share>↗ App teilen</button>${PWA && !STANDALONE ? `<button type="button" class="btn-line" data-app>📲 Als App installieren</button>` : ""}</div>
     <h2>Bereiche</h2>
     <div class="area-grid">${NAV.map(g => {
       const n = g.items.reduce((a, it) => a + (it.children ? it.children.filter(c => !c.var).length : 0), 0);

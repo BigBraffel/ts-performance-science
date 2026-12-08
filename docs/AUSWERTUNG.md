@@ -79,7 +79,7 @@ Ein neues Thema kommt in die passende bestehende Gruppe; eine neue Gruppe nur, w
 
 ## Für dich berechnet und App
 - „Für dich berechnet“ (`DOSIS` in `js/werkzeuge.js`): Dosierungen nach Körpergewicht direkt im Thema, unter den Ableitungen. Nur Werte, die in den Ableitungen des Themas mit Quelle stehen; widersprüchliche oder nicht gewichtsbezogene Angaben nicht umrechnen. Testauswertungen (`TESTS`) stehen in Kraft- bzw. Ausdauerdiagnostik; Formeln nur, wenn sie wörtlich im Abstract stehen.
-- App/Offline (nur GitHub Pages): `sw.js` speichert auf Knopfdruck alle Themen und Register und erneuert sie bei jedem Online-Besuch. Bei Änderungen an `sw.js` die Konstante `CACHE` hochzählen.
+- App/Offline (nur GitHub Pages): `sw.js` hat zwei Speicher: `APP` (Programmdateien) und `DATEN` (alles unter `data/`, bleibt über Updates erhalten). Die Seite speichert beim ersten Besuch und danach höchstens täglich automatisch alle Dateien aus der Liste in `speichernAlles()` (`js/app.js`); neue Dateien dort eintragen. Bei Änderungen an Programmdateien `APP` in `sw.js` hochzählen, `DATEN` nie umbenennen.
 
 ## Profil „diagnostik“ im Register
 Für Diagnostik-Themen (Kraft-, Ausdauerdiagnostik) steht im Register `meta.profil = "diagnostik"`. Dann überspringt die Titelregel die Codes M (Messmethodik), C und K, weil gerade Reliabilitäts- und Validitätsstudien hier die Kernliteratur sind. Formeln zur Testauswertung nur, wenn sie wörtlich im Abstract der zitierten Quelle stehen; Gültigkeitsbereich und Schätzfehler dazuschreiben.
