@@ -3,6 +3,7 @@
  "title": "Ausdauerdiagnostik",
  "stand": "2026-11-21",
  "lead": "Wie lassen sich aerobe und anaerobe Leistungsfähigkeit verlässlich messen, im Labor und mit einfachen Feldtests, und wie gut stimmen die Verfahren überein? Zusammengefasst aus Metaanalysen, systematischen Reviews, methodischen Übersichten und den Grundlagenarbeiten zu den bekanntesten Tests. Bewertet werden vor allem Validität (Übereinstimmung mit dem Labor) und Reliabilität (Wiederholbarkeit).",
+ "kurz": "Einfache Lauftests schätzen die VO₂max brauchbar, Schwellenkonzepte sind aber nicht austauschbar, und Wearables liegen im Einzelfall oft daneben.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für Freizeit- und Leistungssportler, die ihre Ausdauer testen und ihr Training danach steuern wollen. Ein Feldtest ersetzt das Labor nicht, reicht für die Verlaufskontrolle aber oft aus, wenn er immer gleich durchgeführt wird.",
  "rx": [

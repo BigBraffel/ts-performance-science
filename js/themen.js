@@ -31,13 +31,30 @@ document.addEventListener("click", (e) => {
 });
 document.addEventListener("click", (e) => { const b = e.target.closest("[data-scroll]"); if (b) scrollToId(b.dataset.scroll); });
 
+/* Inhaltsverzeichnis: ab 1400 px als rechte Spalte, sonst in der Seitenleiste; der aktuelle Abschnitt wird markiert */
+const WIDE = matchMedia("(min-width: 1400px)");
+function placeToc() { (WIDE.matches ? $("rail") : $("toc-slot")).append($("toc-nav")); }
+WIDE.addEventListener("change", placeToc); placeToc();
+let spyEls = [], spyRaf = 0;
+function tocSpy() { spyEls = [...$("toc").querySelectorAll("[data-scroll]")].map(b => [$(b.dataset.scroll), b]).filter(([el]) => el); spyUpdate(); }
+function spyUpdate() {
+  let cur = null;
+  for (const [el, b] of spyEls) if (el.getBoundingClientRect().top < innerHeight * 0.3) cur = b;
+  spyEls.forEach(([, b]) => { b.classList.toggle("current", b === cur); if (b === cur) b.setAttribute("aria-current", "location"); else b.removeAttribute("aria-current"); });
+  if (cur && WIDE.matches) { const box = $("rail"), r = cur.getBoundingClientRect(), rb = box.getBoundingClientRect(); if (r.top < rb.top + 40 || r.bottom > rb.bottom - 40) box.scrollTop += r.top - rb.top - rb.height / 3; }
+}
+addEventListener("scroll", () => { if (!spyRaf) spyRaf = requestAnimationFrame(() => { spyRaf = 0; spyUpdate(); }); }, { passive: true });
+
 /* ----- Laden ----- */
 async function load() {
   const r = routeOf(location.hash);
   if (r.topic !== "suche") $("q").value = "";
   renderNav(location.hash.replace("#", "") || r.topic);
+  const bb = SUPPS.includes(r.topic) || ["vergleich", "sicherheit", "wechselwirkungen", "stack"].includes(r.topic) ? "supplemente" : r.topic;
+  document.querySelectorAll("[data-bb]").forEach(a => { const on = a.dataset.bb === bb; a.classList.toggle("active", on); if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  spyEls = [];
   const PAGE_FN = { supplemente: renderSupOverview, suche: renderSearch, neu: renderNews, glossar: renderGlossar, hinweis: renderHinweis,
-    start: renderStart, ziel: renderZiel, mythen: renderMythen, vergleich: renderVergleich, sicherheit: renderSicherheit, wechselwirkungen: renderWW, stack: renderStack };
+    start: renderStart, ziel: renderZiel, mythen: renderMythen, vergleich: renderVergleich, sicherheit: renderSicherheit, wechselwirkungen: renderWW, stack: renderStack, arbeitsweise: renderArbeitsweise };
   if (PAGE_FN[r.topic]) return PAGE_FN[r.topic]();
   if (!AVAILABLE.includes(r.topic)) return renderPlanned(r.topic);
   if (!cache[r.topic]) {
@@ -98,6 +115,7 @@ function renderTopic(t) {
       <span><b>Automatische Aktualisierung:</b> alle 2 Wochen freitags</span>
     </div>
     <h1>${t.title}</h1>
+    ${t.kurz ? `<p class="kurz"><span class="label">Kurz gesagt</span>${t.kurz}</p>` : ""}
     ${t.def ? `<div class="card def-box"><span class="label">Definition</span><p>${t.def.t}</p><span class="cite">${citeList(t.def.s)}</span></div>` : ""}
     <p class="lead">${t.lead}</p>
     ${intro}
@@ -187,6 +205,7 @@ function renderTopic(t) {
   $("toc").innerHTML = [["ueberblick", "Kurzfazit"], ...(t.matrix ? [["wirkung", "Wirkungsübersicht"]] : []), ["ableitungen", "Ableitungen"], ...(DOSIS[t.id] ? [["selbst", "Für dich berechnet"]] : TESTS[t.id] ? [["selbst", "Test auswerten"]] : []), ["variablen", t.varstitle || "Im Detail"]].map(([i, l]) => `<li><button type="button" data-scroll="${i}">${l}</button></li>`).join("")
     + `<li><ul class="toc sub">${t.vars.map(v => `<li><button type="button" data-scroll="var-${v.id}">${v.name}</button></li>`).join("")}</ul></li>`
     + [["verlauf", "Forschungsverlauf"], ["quellen", "Quellen"], ["methodik", "Methodik"]].map(([i, l]) => `<li><button type="button" data-scroll="${i}">${l}</button></li>`).join("");
+  tocSpy();
   if (t.matrix) { mxArea = "alle"; renderMx(); $("mx-filters").addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (!b) return; mxArea = b.dataset.f; renderMx(); }); }
   renderTimeline();
   $("tl-filters").addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (!b) return; active = b.dataset.f; renderTimeline(); });

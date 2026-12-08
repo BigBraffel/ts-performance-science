@@ -32,6 +32,8 @@ for sub in ('topics', 'screening', 'kandidaten'):
         if sub != 'topics':
             continue
         src = j.get('sources', {})
+        if not (j.get('kurz') or '').strip():
+            fehler.append(f'{sub}/{f}: Ein-Satz-Fazit "kurz" fehlt')
         for k in set(keys_in({x: j.get(x) for x in ('rx', 'takeaways', 'vars', 'timeline', 'def')})):
             if k not in src:
                 fehler.append(f'{sub}/{f}: Quelle "{k}" wird zitiert, fehlt aber in sources')

@@ -7,6 +7,7 @@ Diese Regeln gelten für jeden Aktualisierungslauf, ob automatisch oder von Hand
 **Themen-JSON** (`data/topics/<id>.json`):
 - Felder: id, title, stand (JJJJ-MM-TT), lead, intro (optional), rxtitle, rxlead, rx, note, varstitle, takeaways, vars, sources, timeline, changelog.
 - `rx` (Ableitungen): label, value, text, cite. `cite` ist ein reiner Anzeigetext.
+- `kurz`: ein Satz „Kurz gesagt“ ganz oben auf der Themenseite. Er fasst nur zusammen, was die `takeaways` belegen (keine neuen Aussagen, keine Zahlen ohne Quelle). Ändert sich eine Kernaussage, `kurz` mit anpassen.
 - `takeaways`: t, ev (hoch/moderat/niedrig), p, s. `s` ist eine Liste von Quellenschlüsseln.
 - `vars`: id, name, q, ev, key[], critic, figs[], s[].
 - `figs`: id, title, cap, type (forest, bars, lineci, dots, tiers), data, opts. Bei Verhältnismaßen (RR, OR) gilt `opts.ref = 1`. Die genauen Formate stehen im Kommentar „Diagrammtypen“ in `js/diagramme.js`.

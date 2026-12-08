@@ -5,8 +5,8 @@ const TOUR = [
   { t: "Wie recherchiert wird", x: "Grundlage sind ausschließlich wissenschaftliche Quellen aus PubMed, auch wenn nur der Abstract verfügbar ist. Alle zwei Wochen sucht eine KI automatisch nach neuen Studien, ordnet sie ein und aktualisiert die Seiten. Zurückgezogene Studien werden erkannt und entfernt. Zitiert wird nach APA 7." },
   { t: "Wie eingeordnet wird", x: "Nicht jede Studie zählt gleich viel. Ganz oben stehen Umbrella Reviews und Positionspapiere, dann Metaanalysen, systematische Reviews, Einzelstudien und zuletzt narrative Übersichten. Sagt eine Metaanalyse A und eine Einzelstudie B, gilt vermutlich A. Ältere Studien bleiben im Forschungsverlauf sichtbar." },
   { t: "Bitte beachten", x: "Die Seite ist im Aufbau, und an vielem wird noch gearbeitet. Recherche und Zusammenfassung macht eine KI: Fehler sind möglich, es gibt keinen Anspruch auf Richtigkeit oder Vollständigkeit. Dosierungen und Empfehlungen setzt du auf eigene Gefahr um; es kann unbekannte Risiken geben. Keine Haftung für Folgen. <a href=\"#hinweis\" data-tour-end>Vollständiger Haftungsausschluss</a>" },
-  { sel: "#q", menu: true, t: "Suche", x: "Durchsucht alle Themen, Befunde, Empfehlungen und Quellen auf einmal – zum Beispiel nach „Koffein“ oder „Schlaf“." },
-  { sel: "#nav-tools", menu: true, t: "Werkzeuge", x: "<b>Mein Ziel</b> stellt Themen und Supplemente zu deinem Ziel zusammen. <b>Mythen-Check</b> prüft verbreitete Behauptungen. <b>Neu</b> zeigt alle Änderungen und die <b>Studie im Fokus</b>, <b>Glossar</b> erklärt Fachbegriffe. Über <b>Hilfe</b> startest du diese Einführung erneut, über <b>Teilen</b> schickst du die App an Freunde." },
+  { sel: "#q", menu: true, t: "Suche", x: "Schon beim Tippen erscheinen passende Themen; Enter durchsucht alle Befunde, Empfehlungen und Quellen – zum Beispiel nach „Koffein“ oder „Schlaf“. Am Computer springt die Taste <b>/</b> direkt hierher, am Handy findest du die Suche in der Leiste unten. Der runde Knopf oben schaltet zwischen hellem, dunklem und automatischem Farbschema." },
+  { sel: "#nav-tools", menu: true, t: "Werkzeuge", x: "<b>Mein Ziel</b> stellt Themen und Supplemente zu deinem Ziel zusammen. <b>Mythen-Check</b> prüft verbreitete Behauptungen. <b>Neu</b> zeigt alle Änderungen und die <b>Studie im Fokus</b>, <b>Glossar</b> erklärt Fachbegriffe, <b>So arbeiten wir</b> zeigt, wie Studien gefunden und bewertet werden. Über <b>Hilfe</b> startest du diese Einführung erneut, über <b>Teilen</b> schickst du die App an Freunde." },
   { sel: "#nav-topics > ul:first-of-type", menu: true, t: "Themen", x: "Drei Bereiche: Training (hier zu sehen), Ernährung und Supplemente. Ein Klick auf eine Gruppe klappt sie auf. Bei den Supplementen gibt es zusätzlich eine Übersicht mit <b>Evidenz-Karte</b> (alle Supplemente als Ballons nach Effekt und Evidenz), einen direkten Vergleich zweier Präparate, alle Risiken auf einen Blick, einen Wechselwirkungs-Check und den Stack-Baukasten für deine eigene Kombination." },
   { page: "kreatin", sel: ".takeaways > :first-child", t: "Jede Themenseite: das Kurzfazit", x: "Oben stehen die wichtigsten Aussagen, jede als eigene Karte wie diese. Das Etikett zeigt, wie gut sie belegt sind: <b>hoch</b> (mehrere übereinstimmende Metaanalysen), <b>moderat</b> oder <b>niedrig</b> (wenige oder widersprüchliche Studien). Unterstrichene Fachbegriffe erklären sich beim Antippen." },
   { page: "kreatin", sel: ["#wirkung .mx-cols", "#wirkung .mx-grp > summary", "#wirkung .mx-grp > .mx-row:nth-of-type(2)"], t: "Wirkungsübersicht", x: "Bei Supplementen und Ernährungsthemen, nach Zielen gruppiert (hier: Kraft). Der <b>Buchstabe</b> sagt, worauf eine Aussage beruht – A mindestens zwei Metaanalysen, B eine Metaanalyse, C systematische Reviews oder Positionspapiere, D nur Einzelstudien. Die <b>Farbe</b> zeigt den Effekt: dunkelgrün stark, hellgrün klein, grau kein Effekt, sandfarben uneinheitlich, rot ein Nachteil. Über <b>Zielgruppe</b> wählst du Einsteiger, Trainierte oder Ältere; zusammengefasste Zeilen lassen sich aufklappen und zeigen die einzelnen Befunde. Unter den Ableitungen steht zudem ein <b>Abgleich mit Expertenkonsens</b> (IOC, AIS)." },
@@ -88,6 +88,93 @@ function renderHinweis() {
   $("main").innerHTML = `<section><h1>Hinweise und Haftungsausschluss</h1><p class="lead">Bitte vor der Nutzung der Inhalte lesen.</p>${disclaimerHTML(false)}</section>`;
   window.scrollTo(0, 0);
 }
+
+/* --- So arbeiten wir: Methodik der ganzen Seite --- */
+async function renderArbeitsweise() {
+  page("So arbeiten wir");
+  const tops = await loadAll();
+  const nS = new Set(tops.flatMap(t => Object.values(t.sources).map(s => s.pmid || s.apa))).size;
+  const lt = (L, c) => `<span class="lt ${c} small"><b>${L}</b></span>`;
+  const CODES = [["A", "Aufgenommen"], ["V", "Vorgemerkt: relevant, Auswertung folgt"], ["X", "Übersichtsarbeit geprüft, nicht im Fokus (andere Zielgröße, Methode oder Population)"], ["S", "Einzelstudie, durch Übersichtsarbeiten abgedeckt"], ["P", "Ausgeschlossen: Population (Erkrankte, Kinder und Jugendliche, Tiere)"], ["E, C, M, K", "Gehört zu einem anderen Thema oder ist eine Akut- bzw. Messmethodenstudie"]];
+  $("main").innerHTML = `<section id="aw-start">
+    <h1>So arbeiten wir</h1>
+    <p class="kurz"><span class="label">Kurz gesagt</span>Jede Aussage beruht auf wissenschaftlichen Studien, vor allem auf Metaanalysen; sie wird kritisch eingeordnet, mit Quelle belegt und alle zwei Wochen automatisch gegen neue Forschung geprüft.</p>
+    <div class="aw-zahlen"><div class="card"><b class="num">${tops.length}</b><span>Themen</span></div><div class="card"><b class="num">${fmtK(nS)}</b><span>zitierte Quellen</span></div><div class="card"><b class="num" id="aw-reg">…</b><span>gesichtete PubMed-Einträge</span></div><div class="card"><b class="num">14</b><span>Tage zwischen zwei Aktualisierungen</span></div></div>
+  </section>
+  <section id="aw-grundsaetze"><h2>Grundsätze</h2>
+    <ul class="aw-list">
+      <li><b>Nur wissenschaftliche Quellen.</b> Grundlage sind Studien aus PubMed und Positionspapiere von Fachgesellschaften. Ist nur der Abstract frei verfügbar, wird er genutzt und als „Abstract“ gekennzeichnet.</li>
+      <li><b>Zusammenfassung vor Einzelstudie.</b> Wo es Metaanalysen gibt, haben sie Vorrang. Widerspricht eine Einzelstudie einer Metaanalyse, gilt in der Regel die Metaanalyse – mit Begründung.</li>
+      <li><b>Kritisch statt werblich.</b> Zu jedem Abschnitt gehört eine Einordnung: Studienqualität, Studienzahl, Population, Interessenkonflikte, widersprüchliche Befunde.</li>
+      <li><b>Praxis ableiten.</b> Aus den Befunden folgen konkrete Ableitungen für Training und Ernährung – nur so weit, wie die Studien es tragen.</li>
+      <li><b>Geschichte bewahren.</b> Ältere Studien bleiben erhalten. Der Forschungsverlauf zeigt, wann ein Befund bestätigt, relativiert oder widerlegt wurde.</li>
+    </ul></section>
+  <section id="aw-suche"><h2>Wie Studien gefunden werden</h2>
+    <p class="lead">Jedes Thema hat eine feste PubMed-Suchanfrage. Jeder Treffer landet im Screening-Register des Themas und wird genau einmal gesichtet; das Register steht unten auf jeder Themenseite.</p>
+    <div class="card"><h3>Entscheidungen im Register</h3><dl class="aw-codes">${CODES.map(([c, t]) => `<dt>${c}</dt><dd>${t}</dd>`).join("")}</dl></div>
+    <p class="note">Übersichtsarbeiten werden nach Titel und bei Aufnahme nach Abstract geprüft. Ergänzend gibt es eine Websuche nach neuen Positionspapieren und ein Zitations-Radar über OpenAlex, das neue Übersichtsarbeiten findet, die die Suchanfrage verfehlt hat.</p></section>
+  <section id="aw-bewertung"><h2>Wie bewertet wird</h2>
+    <div class="method">
+      <div class="card"><h3>Evidenzhierarchie</h3><ol>
+        <li>Positionspapiere auf Basis von Übersichtsarbeiten, Umbrella Reviews</li>
+        <li>Netzwerk-Metaanalysen, Metaanalysen und Metaregressionen</li>
+        <li>Systematische Reviews ohne Metaanalyse</li>
+        <li>Randomisierte kontrollierte Einzelstudien</li>
+        <li>Sonstige Studien (nicht randomisiert, historisch)</li></ol></div>
+      <div class="card"><h3>Evidenzgrad einer Kernaussage</h3>
+        <p><span class="pill ev-hoch">Hoch</span> mehrere Metaanalysen stimmen überein, aktuelle Bestätigung.</p>
+        <p style="margin-top:8px"><span class="pill ev-moderat">Moderat</span> Metaanalysen vorhanden, aber Widersprüche, kleine Effekte oder methodische Grenzen.</p>
+        <p style="margin-top:8px"><span class="pill ev-niedrig">Niedrig</span> nur systematische Reviews ohne Metaanalyse oder wenige Studien.</p></div>
+      <div class="card"><h3>Wirkungsübersicht: Buchstabe und Farbe</h3>
+        <ul class="aw-legend">${["A", "B", "C", "D"].map(L => `<li>${lt(L, "e0")} ${LT_TEXT[L]}</li>`).join("")}</ul>
+        <ul class="aw-legend" style="margin-top:10px">${Object.entries(EFF_TEXT).map(([c, t]) => `<li>${lt("&nbsp;", c)} ${t}</li>`).join("")}</ul></div>
+    </div></section>
+  <section id="aw-aktualisierung"><h2>Wie aktualisiert wird</h2>
+    <ol class="aw-steps">
+      <li><b>Freitagmorgen, alle zwei Wochen:</b> Ein automatischer Prozess fragt PubMed für alle Themen ab und legt neue oder geänderte Einträge als Kandidaten ab.</li>
+      <li><b>Auswertung:</b> Eine KI (Claude von Anthropic) liest die Abstracts und arbeitet relevante Arbeiten ein – nach festen, <a href="${REPO}/blob/main/docs/AUSWERTUNG.md" target="_blank" rel="noopener">öffentlich einsehbaren Regeln</a>: Evidenzhierarchie, nur berichtete Zahlen, APA-Zitat, kritische Einordnung.</li>
+      <li><b>Prüfung:</b> Die Daten werden automatisch auf Vollständigkeit geprüft; jede Änderung steht im Änderungsprotokoll des Themas und unter <a href="#neu">Neu</a>.</li>
+      <li><b>Meldungen:</b> Hinweise über den Knopf „⚑ Melden“ werden bei der nächsten Aktualisierung gegen die Quellen geprüft – Meldende können sich irren, die KI auch.</li>
+    </ol></section>
+  <section id="aw-quellencheck"><h2>Quellen-Check</h2>
+    <p class="lead">Bei jeder Aktualisierung werden alle zitierten Arbeiten erneut geprüft.</p>
+    <div class="method">
+      <div class="card"><h3>Rückzüge und Korrekturen</h3><p>Zurückgezogene Arbeiten verlieren ihre Belegfunktion und bleiben nur im Forschungsverlauf, gekennzeichnet. Korrigieren Autoren ihre Zahlen, werden die Werte auf der Seite angepasst.</p></div>
+      <div class="card"><h3>Preprints</h3><p>Noch nicht begutachtete Arbeiten sind als Preprint markiert. Erscheinen sie in einer Fachzeitschrift, wird die begutachtete Fassung übernommen und verglichen.</p></div>
+      <div class="card"><h3>Widerspruchs-Radar</h3><p>Neue Übersichtsarbeiten, die zitierte Übersichtsarbeiten zitieren, werden gesichtet – so fallen Befunde auf, die später bestätigt oder widerlegt wurden.</p></div>
+    </div></section>
+  <section id="aw-zitieren"><h2>Zitieren und Nachprüfen</h2>
+    <p>Jede Aussage ist mit ihren Quellen verlinkt. Das Literaturverzeichnis jedes Themas folgt APA 7 (deutsche Fassung) und verlinkt auf PubMed bzw. die DOI. Zahlen stammen aus den Abstracts oder Volltexten und werden nicht selbst umgerechnet.</p></section>
+  <section id="aw-grenzen"><h2>Grenzen</h2>
+    <ul class="aw-list">
+      <li>Recherche und Zusammenfassung erstellt eine KI. Fehler sind möglich – bitte über „⚑ Melden“ hinweisen.</li>
+      <li>Überwiegend wurden Abstracts ausgewertet; Details aus Volltexten fehlen dann.</li>
+      <li>Im Fokus stehen gesunde Erwachsene und Sportler. Für Erkrankte, Schwangere, Kinder und Jugendliche gelten die Ableitungen nicht ohne Weiteres.</li>
+      <li>Die Seite ersetzt keine ärztliche oder ernährungswissenschaftliche Beratung. <a href="#hinweis">Haftungsausschluss</a></li>
+    </ul></section>`;
+  $("toc").innerHTML = [["aw-start", "Überblick"], ["aw-grundsaetze", "Grundsätze"], ["aw-suche", "Studien finden"], ["aw-bewertung", "Bewerten"], ["aw-aktualisierung", "Aktualisieren"], ["aw-quellencheck", "Quellen-Check"], ["aw-zitieren", "Zitieren"], ["aw-grenzen", "Grenzen"]]
+    .map(([i, l]) => `<li><button type="button" data-scroll="${i}">${l}</button></li>`).join("");
+  tocSpy(); applyGlossar($("main")); window.scrollTo(0, 0);
+  const regs = await Promise.all(AVAILABLE.map(id => fetch(`data/screening/${id}.json`).then(r => r.json()).catch(() => null)));
+  if ($("aw-reg")) $("aw-reg").textContent = fmtK(new Set(regs.filter(Boolean).flatMap(r => Object.keys(r.r))).size);
+}
+
+/* --- Farbschema: automatisch (Systemeinstellung), hell oder dunkel --- */
+const THEMES = [["", '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>', "Automatisch"],
+  ["light", '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>', "Hell"],
+  ["dark", '<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>', "Dunkel"]];
+function themeSet(v, save) {
+  const de = document.documentElement;
+  if (v) de.dataset.theme = v; else delete de.dataset.theme;
+  if (save) { try { if (v) localStorage.setItem("fs-theme", v); else localStorage.removeItem("fs-theme"); } catch (e) {} }
+  const [, ic, lab] = THEMES.find(t => t[0] === v) || THEMES[0];
+  $("theme-btn").innerHTML = ic;
+  $("theme-btn").setAttribute("aria-label", `Farbschema: ${lab}. Klicken zum Wechseln`); $("theme-btn").title = `Farbschema: ${lab} (klicken zum Wechseln)`;
+  const dark = v === "dark" || (!v && matchMedia("(prefers-color-scheme: dark)").matches);
+  document.querySelector('meta[name="theme-color"]').content = dark ? "#12151a" : "#f5f6f8";
+}
+$("theme-btn").addEventListener("click", () => { const i = THEMES.findIndex(t => t[0] === (document.documentElement.dataset.theme || "")); themeSet(THEMES[(i + 1) % THEMES.length][0], true); });
+themeSet(document.documentElement.dataset.theme || "", false);
 
 /* --- „Für dich berechnet“: Dosierungen nach Körpergewicht und Testauswertungen direkt im Thema --- */
 /* Nur Werte, die in den Ableitungen bzw. Abstracts des Themas stehen. f(kg) liefert den Wert. */

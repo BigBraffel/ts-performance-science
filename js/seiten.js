@@ -113,6 +113,7 @@ async function loadAll() {
 }
 /* Werkzeugseiten: Inhaltsverzeichnis leeren, Titel setzen */
 const page = (title, home) => { $("toc").innerHTML = ""; document.title = home ? `TS Performance Science – ${title}` : `${title} – TS Performance Science`; };
+const kuerzen = (x, n) => x.length > n ? x.slice(0, x.lastIndexOf(" ", n)) + " …" : x;
 const strip = (h) => String(h || "").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 const NOW_YEAR = new Date().getFullYear();
 const OLD_AFTER = 8;
@@ -171,6 +172,51 @@ async function renderSearch() {
   $("s-form").addEventListener("submit", (e) => { e.preventDefault(); run(); });
   run(); $("s-q").focus();
 }
+/* Vorschläge beim Tippen: Themen, Abschnitte, Werkzeuge und Glossar; Enter ohne Auswahl startet die Volltextsuche */
+const norm = (x) => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, " ").trim();
+let SUG = null, sugI = -1;
+function sugIndex() {
+  const out = [];
+  NAV.forEach(g => g.items.forEach(it => {
+    if (!it.children) out.push({ h: it.id, t: it.title, k: "Werkzeug" });
+    else it.children.forEach(c => out.push(c.var ? { h: c.id, t: c.title, k: `Abschnitt · ${findTitle(c.topic)}` } : { h: c.id, t: c.title, k: AVAILABLE.includes(c.id) ? g.group : "geplant" }));
+  }));
+  TOOLS.forEach(t => out.push({ h: t.id, t: t.title, k: "Seite" }));
+  GLOSSAR.forEach(([t]) => out.push({ h: "glossar", t, k: "Glossar" }));
+  return out.map(x => ({ ...x, n: norm(x.t) }));
+}
+function sugShow(list) {
+  const ul = $("q-sug"); sugI = -1;
+  ul.innerHTML = list.map((x, i) => `<li role="option" id="sug-${i}" data-h="${x.h}"><span>${esc(x.t)}</span><small>${esc(x.k)}</small></li>`).join("");
+  ul.hidden = !list.length; $("q").setAttribute("aria-expanded", String(!!list.length));
+}
+function sugUpdate() {
+  const q = norm($("q").value);
+  if (q.length < 2) return sugShow([]);
+  SUG = SUG || sugIndex();
+  const words = q.split(" ");
+  const score = (x) => x.n.startsWith(q) ? 0 : x.n.split(" ").some(w => w.startsWith(words[0])) ? 1 : 2;
+  const hits = SUG.filter(x => words.every(w => x.n.includes(w))).sort((a, b) => score(a) - score(b) || a.t.length - b.t.length).slice(0, 7);
+  sugShow([...hits, { h: "suche?q=" + encodeURIComponent($("q").value.trim()), t: `Alle Inhalte nach „${$("q").value.trim()}“ durchsuchen`, k: "Volltext" }]);
+}
+function sugGo(li) { $("q-sug").hidden = true; $("q").setAttribute("aria-expanded", "false"); $("q").value = ""; $("q").blur(); location.hash = "#" + li.dataset.h; }
+$("q").addEventListener("input", sugUpdate);
+$("q").addEventListener("blur", () => setTimeout(() => { $("q-sug").hidden = true; $("q").setAttribute("aria-expanded", "false"); }, 150));
+$("q").addEventListener("keydown", (e) => {
+  const items = [...$("q-sug").children]; if ($("q-sug").hidden || !items.length) return;
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    e.preventDefault(); sugI = (sugI + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length;
+    items.forEach((li, i) => li.classList.toggle("on", i === sugI)); $("q").setAttribute("aria-activedescendant", items[sugI].id);
+  } else if (e.key === "Enter" && sugI >= 0) { e.preventDefault(); sugGo(items[sugI]); }
+  else if (e.key === "Escape") { $("q-sug").hidden = true; }
+});
+$("q-sug").addEventListener("mousedown", (e) => { const li = e.target.closest("li"); if (li) { e.preventDefault(); sugGo(li); } });
+/* Taste „/“ springt in die Suche (am Handy auf die Suchseite) */
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || e.target.closest("input, textarea, select, [contenteditable]")) return;
+  e.preventDefault();
+  if (matchMedia("(max-width: 860px)").matches) location.hash = "#suche"; else $("q").focus();
+});
 document.addEventListener("submit", (e) => {
   if (e.target.id !== "q-form") return; e.preventDefault();
   searchQ = $("q").value.trim(); const nh = "#suche?q=" + encodeURIComponent(searchQ);
@@ -264,7 +310,7 @@ async function renderZiel() {
 async function renderStart() {
   page("Training und Ernährung evidenzbasiert", true);
   $("main").innerHTML = `<section><h1>TS Performance Science</h1><p class="cap">Wird geladen …</p></section>`;
-  const tops = await loadAll();
+  const [tops, fokus, mythen] = await Promise.all([loadAll(), fetch("data/fokus.json").then(r => r.json()).catch(() => null), fetch("data/mythen.json").then(r => r.json()).catch(() => null)]);
   const nS = new Set(tops.flatMap(t => Object.values(t.sources).map(s => s.pmid || s.apa))).size;
   const stand = tops.map(t => t.stand).sort().pop();
   const best = tops.map(t => ({ t, k: (t.takeaways || []).find(k => k.ev === "hoch") })).filter(x => x.k)
@@ -272,8 +318,14 @@ async function renderStart() {
   const news = [];
   tops.forEach(t => (t.changelog || []).forEach(c => news.push({ t, d: parseDE(c.d), ds: c.d, text: c.t })));
   news.sort((a, b) => b.d - a.d);
+  const f = fokus && fokus.items[0];
+  const zuletzt = news.filter((n, i) => news.findIndex(x => x.t.id === n.t.id) === i).slice(0, 5); /* je Thema nur die neueste Änderung */
+  const myths = mythen ? mythen.items.filter(m => cache[m.topic]) : [];
+  const tag = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 864e5);
+  const m = myths.length ? myths[tag % myths.length] : null;
   $("main").innerHTML = `<section>
-    <div class="status-bar"><span><b>Stand:</b> ${fmtDate(stand)}</span><span><b>Themen:</b> <span class="num">${tops.length}</span></span><span><b>Quellen:</b> <span class="num">${fmtK(nS)}</span></span><span><b>Aktualisierung:</b> alle 2 Wochen automatisch aus PubMed</span></div>
+    <div class="status-bar"><span><b>Stand:</b> ${fmtDate(stand)}</span><span><b>Themen:</b> <span class="num">${tops.length}</span></span><span><b>Quellen:</b> <span class="num">${fmtK(nS)}</span></span><span><b>Aktualisierung:</b> alle 2 Wochen automatisch aus PubMed</span><a href="#arbeitsweise">So arbeiten wir →</a></div>
+    <div class="start-grid"><div class="start-main">
     <div class="hero"><img src="icon-192.png" alt="TS-Logo" width="96" height="96"><div><h1>TS Performance Science</h1><p class="hero-sub">Thesaurus Scientiae – Schatzkammer des Wissens für Training und Ernährung</p></div></div>
     <p class="lead">Was sagt die Wissenschaft zu Training, Ernährung und Supplementen? Jede Aussage stützt sich auf Studien – vor allem Metaanalysen und systematische Reviews –, ist kritisch eingeordnet und wird automatisch aktualisiert, wenn neue Forschung erscheint.</p>
     <div class="start-cta"><a class="btn-primary" href="#ziel">Nach Ziel einsteigen →</a><a class="btn-line" href="#supplemente">Alle Supplemente vergleichen</a><button type="button" class="btn-line" data-share>↗ App teilen</button>${PWA ? `<button type="button" class="btn-line" data-app>📲 Als App installieren und offline speichern</button>` : ""}</div>
@@ -286,9 +338,15 @@ async function renderStart() {
         ${groups.map(it => `<div class="area-grp"><h4>${it.title}</h4><div class="area-chips">${it.children.filter(c => !c.var).map(c => `<a href="#${c.id}">${c.title}</a>`).join("")}</div></div>`).join("")}</div>`; }).join("")}</div>
     <h2>Gut belegte Kernaussagen</h2>
     <div class="goal-grid">${best.map(({ t, k }) => `<a class="card goal-card" href="#${t.id}"><span class="area">${t.title}</span><h3>${strip(k.t)}</h3>${k.p ? `<p>${strip(k.p)}</p>` : ""}</a>`).join("")}</div>
-    <h2>Zuletzt geändert</h2>
-    <ul class="news">${news.slice(0, 5).map(i => `<li><span class="d">${i.ds}</span><span class="what"><a href="#${i.t.id}">${i.t.title}</a><span>${i.text}</span></span></li>`).join("")}</ul>
-    <p><a href="#neu">Alle Änderungen →</a></p>
+    </div>
+    <aside class="start-side" aria-label="Aktuelles">
+      ${f ? `<a class="card side-card link-card" href="#neu"><span class="label">Studie im Fokus · ${fmtDate(f.datum)}</span><h3>${f.titel}</h3><p>${findTitle(f.thema)} · ${f.quelle.short}</p><span class="more">Zur Besprechung →</span></a>` : ""}
+      ${m ? `<a class="card side-card link-card" href="#mythen"><span class="label">Mythos des Tages</span><p class="myth-q">„${m.m}“</p><span class="verdict ${VERDICT[m.v][0]}">${VERDICT[m.v][1]}</span><span class="more">Zum Mythen-Check →</span></a>` : ""}
+      <div class="card side-card"><h2>Zuletzt geändert</h2>
+        <ul class="news compact">${zuletzt.map(i => `<li><span class="d">${i.ds}</span><span class="what"><a href="#${i.t.id}">${i.t.title}</a><span>${kuerzen(strip(i.text), 110)}</span></span></li>`).join("")}</ul>
+        <a href="#neu">Alle Änderungen →</a></div>
+      <a class="card side-card link-card" href="#arbeitsweise"><span class="label">Transparenz</span><h3>So arbeiten wir</h3><p>Wie Studien gefunden, bewertet und alle zwei Wochen geprüft werden.</p><span class="more">Mehr erfahren →</span></a>
+    </aside></div>
   </section>`;
   window.scrollTo(0, 0);
 }
