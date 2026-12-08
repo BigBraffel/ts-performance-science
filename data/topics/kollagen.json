@@ -838,7 +838,8 @@
    "basis": "Abstract",
    "pmid": "34491424",
    "apa": "Khatri, M., Naughton, R. J., Clifford, T., Harper, L. D. &amp; Corr, L. (2021). The effects of collagen peptide supplementation on body composition, collagen synthesis, and recovery from joint injury and exercise: A systematic review. <em>Amino Acids, 53</em>(10), 1493–1506.",
-   "doi": "10.1007/s00726-021-03072-x"
+   "doi": "10.1007/s00726-021-03072-x",
+   "pmcid": "PMC8521576"
   },
   "jalili2023": {
    "short": "Jalili et al., 2023",
@@ -856,7 +857,8 @@
    "basis": "Abstract",
    "pmid": "37717022",
    "apa": "Lin, C. R., Tsai, S. H. L., Huang, K. Y., Tsai, P. A., Chou, H. &amp; Chang, S. H. (2023). Analgesic efficacy of collagen peptide in knee osteoarthritis: A meta-analysis of randomized controlled trials. <em>Journal of Orthopaedic Surgery and Research, 18</em>(1), Artikel 694.",
-   "doi": "10.1186/s13018-023-04182-w"
+   "doi": "10.1186/s13018-023-04182-w",
+   "pmcid": "PMC10505327"
   },
   "pu2023": {
    "short": "Pu et al., 2023",
@@ -865,7 +867,8 @@
    "basis": "Abstract",
    "pmid": "37432180",
    "apa": "Pu, S. Y., Huang, Y. L., Pu, C. M., Kang, Y. N., Hoang, K. D., Chen, K. H. &amp; Chen, C. (2023). Effects of oral collagen for skin anti-aging: A systematic review and meta-analysis. <em>Nutrients, 15</em>(9), Artikel 2080.",
-   "doi": "10.3390/nu15092080"
+   "doi": "10.3390/nu15092080",
+   "pmcid": "PMC10180699"
   },
   "kumar2023": {
    "short": "Kumar et al., 2023",
@@ -873,7 +876,8 @@
    "type": "Review mit begrenzter Metaanalyse",
    "basis": "Abstract",
    "pmid": "37854210",
-   "apa": "Kumar, P., Bansal, P., Rajnish, R. K., Sharma, S., Dhillon, M. S., Patel, S. &amp; Kumar, V. (2023). Efficacy of undenatured collagen in knee osteoarthritis: Review of the literature with limited meta-analysis. <em>American Journal of Translational Research, 15</em>(9), 5545–5555."
+   "apa": "Kumar, P., Bansal, P., Rajnish, R. K., Sharma, S., Dhillon, M. S., Patel, S. &amp; Kumar, V. (2023). Efficacy of undenatured collagen in knee osteoarthritis: Review of the literature with limited meta-analysis. <em>American Journal of Translational Research, 15</em>(9), 5545–5555.",
+   "pmcid": "PMC10579002"
   },
   "bischof2024": {
    "short": "Bischof et al., 2024",
@@ -882,7 +886,8 @@
    "basis": "Abstract",
    "pmid": "39060741",
    "apa": "Bischof, K., Moitzi, A. M., Stafilidis, S. &amp; König, D. (2024). Impact of collagen peptide supplementation in combination with long-term physical training on strength, musculotendinous remodeling, functional recovery, and body composition in healthy adults: A systematic review with meta-analysis. <em>Sports Medicine, 54</em>(11), 2865–2888.",
-   "doi": "10.1007/s40279-024-02079-0"
+   "doi": "10.1007/s40279-024-02079-0",
+   "pmcid": "PMC11561013"
   },
   "simental2025": {
    "short": "Simental-Mendía et al., 2025",
@@ -918,7 +923,8 @@
    "basis": "Abstract",
    "pmid": "39980497",
    "apa": "Brueckheimer, P. J., Costa Silva, T., Rodrigues, L., Zague, V. &amp; Isaia Filho, C. (2025). The effects of Type I collagen hydrolysate supplementation on bones, muscles, and joints: A systematic review. <em>Orthopedic Reviews, 17</em>, Artikel 129086.",
-   "doi": "10.52965/001c.129086"
+   "doi": "10.52965/001c.129086",
+   "pmcid": "PMC11842160"
   },
   "sun2025": {
    "short": "Sun et al., 2025",
@@ -927,7 +933,8 @@
    "basis": "Abstract",
    "pmid": "41049371",
    "apa": "Sun, C., Yang, A., Teng, F. &amp; Xia, Y. (2025). Efficacy of collagen peptide supplementation on bone and muscle health: A meta-analysis. <em>Frontiers in Nutrition, 12</em>, Artikel 1646090.",
-   "doi": "10.3389/fnut.2025.1646090"
+   "doi": "10.3389/fnut.2025.1646090",
+   "pmcid": "PMC12488437"
   },
   "buchalski2026": {
    "short": "Buchalski et al., 2026",
@@ -936,7 +943,8 @@
    "basis": "Abstract",
    "pmid": "41900537",
    "apa": "Buchalski, A., Jeanfavre, M., Altorelli, C. &amp; Leff, G. (2026). Collagen supplementation on tendon-related structural and performance outcomes: A systematic review. <em>Journal of Functional Morphology and Kinesiology, 11</em>(1), Artikel 130.",
-   "doi": "10.3390/jfmk11010130"
+   "doi": "10.3390/jfmk11010130",
+   "pmcid": "PMC13028264"
   },
   "ravindran2026": {
    "short": "Ravindran et al., 2026",
@@ -945,7 +953,8 @@
    "basis": "Abstract",
    "pmid": "41809116",
    "apa": "Ravindran, R., Pizzol, D., López-Gil, J. F., Rahmati, M., Boyer, L., Fond, G., Butler, L., Stellato, A., Gawronska, J., Barnett, Y., Keyes, H., Soysal, P., Eren, R., Onal, B., Yon, D. K. &amp; Smith, L. (2026). Collagen supplementation for skin and musculoskeletal health: An umbrella review of meta-analyses on elasticity, hydration, and structural outcomes. <em>Aesthetic Surgery Journal Open Forum, 8</em>, ojag018.",
-   "doi": "10.1093/asjof/ojag018"
+   "doi": "10.1093/asjof/ojag018",
+   "pmcid": "PMC12968778"
   },
   "bassila2026": {
    "short": "Bassila et al., 2026",

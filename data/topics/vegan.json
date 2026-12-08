@@ -1027,7 +1027,8 @@
    "basis": "Abstract",
    "pmid": "37960356",
    "apa": "Hernández-Lougedo, J., Maté-Muñoz, J. L., García-Fernández, P., Úbeda-D'Ocasar, E., Hervás-Pérez, J. P. &amp; Pedauyé-Rueda, B. (2023). The relationship between vegetarian diet and sports performance: A systematic review. <em>Nutrients, 15</em>(21), Artikel 4703.",
-   "doi": "10.3390/nu15214703"
+   "doi": "10.3390/nu15214703",
+   "pmcid": "PMC10647346"
   },
   "messina2018": {
    "short": "Messina et al., 2018",
@@ -1045,7 +1046,8 @@
    "basis": "Abstract",
    "pmid": "39813010",
    "apa": "Reid-McCann, R. J., Brennan, S. F., Ward, N. A., Logan, D., McKinley, M. C. &amp; McEvoy, C. T. (2025). Effect of plant versus animal protein on muscle mass, strength, physical performance, and sarcopenia: A systematic review and meta-analysis of randomized controlled trials. <em>Nutrition Reviews, 83</em>(7), e1581–e1603.",
-   "doi": "10.1093/nutrit/nuae200"
+   "doi": "10.1093/nutrit/nuae200",
+   "pmcid": "PMC12166177"
   },
   "mendes2026": {
    "short": "Mendes et al., 2026",
@@ -1063,7 +1065,8 @@
    "basis": "Abstract",
    "pmid": "40806155",
    "apa": "Govindasamy, K., Parpa, K., Katanic, B., Clark, C. C. T., Elayaraja, M., Kambitta Valappil, I. N., Dulceanu, C., Geantă, V. A., Tolan, G. A. &amp; Zouhal, H. (2025). Effect of plant-based proteins on recovery from resistance exercise-induced muscle damage in healthy young adults – A systematic review. <em>Nutrients, 17</em>(15), Artikel 2571.",
-   "doi": "10.3390/nu17152571"
+   "doi": "10.3390/nu17152571",
+   "pmcid": "PMC12348865"
   },
   "kaviani2020": {
    "short": "Kaviani et al., 2020",
@@ -1072,7 +1075,8 @@
    "basis": "Abstract",
    "pmid": "32349356",
    "apa": "Kaviani, M., Shaw, K. &amp; Chilibeck, P. D. (2020). Benefits of creatine supplementation for vegetarians compared to omnivorous athletes: A systematic review. <em>International Journal of Environmental Research and Public Health, 17</em>(9), Artikel 3041.",
-   "doi": "10.3390/ijerph17093041"
+   "doi": "10.3390/ijerph17093041",
+   "pmcid": "PMC7246861"
   },
   "niklewicz2024": {
    "short": "Niklewicz et al., 2024",
@@ -1119,7 +1123,8 @@
    "pmid": "35010904",
    "apa": "Neufingerl, N. &amp; Eilander, A. (2021). Nutrient intake and status in adults consuming plant-based diets compared to meat-eaters: A systematic review. <em>Nutrients, 14</em>(1), Artikel 29.",
    "doi": "10.3390/nu14010029",
-   "flag": "Beide Autorinnen sind bei Unilever angestellt, einem Hersteller angereicherter Lebensmittel und Nahrungsergänzungen."
+   "flag": "Beide Autorinnen sind bei Unilever angestellt, einem Hersteller angereicherter Lebensmittel und Nahrungsergänzungen.",
+   "pmcid": "PMC8746448"
   },
   "bakaloudi2021": {
    "short": "Bakaloudi et al., 2021",
@@ -1173,7 +1178,8 @@
    "basis": "Abstract",
    "pmid": "41275510",
    "apa": "Ballarin, R. S., Lazzarin, T., Minicucci, M. F., Azevedo, P. S., Dos Santos Nunes Nogueira, V., Schoberer, D., Hoedl, M. &amp; Eglseer, D. (2026). Vegetarian and vegan diets and the risk of hip fracture in adults: A systematic review and meta-analysis. <em>Nutrition Reviews, 84</em>(11), 2232–2239.",
-   "doi": "10.1093/nutrit/nuaf241"
+   "doi": "10.1093/nutrit/nuaf241",
+   "pmcid": "PMC13659002"
   },
   "selinger2023": {
    "short": "Selinger et al., 2023",
@@ -1209,7 +1215,8 @@
    "basis": "Abstract",
    "pmid": "36030329",
    "apa": "Dybvik, J. S., Svendsen, M. &amp; Aune, D. (2023). Vegetarian and vegan diets and the risk of cardiovascular disease, ischemic heart disease and stroke: A systematic review and meta-analysis of prospective cohort studies. <em>European Journal of Nutrition, 62</em>(1), 51–69.",
-   "doi": "10.1007/s00394-022-02942-8"
+   "doi": "10.1007/s00394-022-02942-8",
+   "pmcid": "PMC9899747"
   },
   "koch2023": {
    "short": "Koch et al., 2023",
@@ -1218,7 +1225,8 @@
    "basis": "Abstract",
    "pmid": "37226630",
    "apa": "Koch, C. A., Kjeldsen, E. W. &amp; Frikke-Schmidt, R. (2023). Vegetarian or vegan diets and blood lipids: A meta-analysis of randomized trials. <em>European Heart Journal, 44</em>(28), 2609–2622.",
-   "doi": "10.1093/eurheartj/ehad211"
+   "doi": "10.1093/eurheartj/ehad211",
+   "pmcid": "PMC10361023"
   },
   "etesami2025": {
    "short": "Etesami et al., 2025",
@@ -1236,7 +1244,8 @@
    "basis": "Abstract",
    "pmid": "41879966",
    "apa": "Aune, D., Schlesinger, S. &amp; Sobiecki, J. G. (2026). Vegetarian and vegan diets and cancer incidence: A systematic review and meta-analysis of prospective studies. <em>European Journal of Epidemiology, 41</em>(5), 531–545.",
-   "doi": "10.1007/s10654-026-01380-8"
+   "doi": "10.1007/s10654-026-01380-8",
+   "pmcid": "PMC13332899"
   }
  }
 }

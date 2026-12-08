@@ -1118,7 +1118,8 @@
    "basis": "Abstract",
    "pmid": "20671013",
    "apa": "Bolland, M. J., Avenell, A., Baron, J. A., Grey, A., MacLennan, G. S., Gamble, G. D. &amp; Reid, I. R. (2010). Effect of calcium supplements on risk of myocardial infarction and cardiovascular events: Meta-analysis. <em>BMJ, 341</em>, Artikel c3691.",
-   "doi": "10.1136/bmj.c3691"
+   "doi": "10.1136/bmj.c3691",
+   "pmcid": "PMC2912459"
   },
   "tenforde2010": {
    "short": "Tenforde et al., 2010",
@@ -1136,7 +1137,8 @@
    "basis": "Abstract",
    "pmid": "21505219",
    "apa": "Bolland, M. J., Grey, A., Avenell, A., Gamble, G. D. &amp; Reid, I. R. (2011). Calcium supplements with or without vitamin D and risk of cardiovascular events: Reanalysis of the Women's Health Initiative limited access dataset and meta-analysis. <em>BMJ, 342</em>, Artikel d2040.",
-   "doi": "10.1136/bmj.d2040"
+   "doi": "10.1136/bmj.d2040",
+   "pmcid": "PMC3079822"
   },
   "tai2015": {
    "short": "Tai et al., 2015",
@@ -1145,7 +1147,8 @@
    "basis": "Abstract",
    "pmid": "26420598",
    "apa": "Tai, V., Leung, W., Grey, A., Reid, I. R. &amp; Bolland, M. J. (2015). Calcium intake and bone mineral density: Systematic review and meta-analysis. <em>BMJ, 351</em>, Artikel h4183.",
-   "doi": "10.1136/bmj.h4183"
+   "doi": "10.1136/bmj.h4183",
+   "pmcid": "PMC4784773"
   },
   "bolland2015": {
    "short": "Bolland et al., 2015",
@@ -1154,7 +1157,8 @@
    "basis": "Abstract",
    "pmid": "26420387",
    "apa": "Bolland, M. J., Leung, W., Tai, V., Bastin, S., Gamble, G. D., Grey, A. &amp; Reid, I. R. (2015). Calcium intake and risk of fracture: Systematic review. <em>BMJ, 351</em>, Artikel h4580.",
-   "doi": "10.1136/bmj.h4580"
+   "doi": "10.1136/bmj.h4580",
+   "pmcid": "PMC4784799"
   },
   "silk2015": {
    "short": "Silk et al., 2015",
@@ -1182,7 +1186,8 @@
    "pmid": "26510847",
    "apa": "Weaver, C. M., Alexander, D. D., Boushey, C. J., Dawson-Hughes, B., Lappe, J. M., LeBoff, M. S., Liu, S., Looker, A. C., Wallace, T. C. &amp; Wang, D. D. (2016). Calcium plus vitamin D supplementation and risk of fractures: An updated meta-analysis from the National Osteoporosis Foundation. <em>Osteoporosis International, 27</em>(1), 367–376.",
    "doi": "10.1007/s00198-015-3386-5",
-   "flag": "Im Auftrag der National Osteoporosis Foundation; nutzt Subgruppendaten der WHI-Studie."
+   "flag": "Im Auftrag der National Osteoporosis Foundation; nutzt Subgruppendaten der WHI-Studie.",
+   "pmcid": "PMC4715837"
   },
   "chung2016": {
    "short": "Chung et al., 2016",
@@ -1210,7 +1215,8 @@
    "basis": "Abstract",
    "pmid": "29279934",
    "apa": "Zhao, J. G., Zeng, X. T., Wang, J. &amp; Liu, L. (2017). Association between calcium or vitamin D supplementation and fracture incidence in community-dwelling older adults: A systematic review and meta-analysis. <em>JAMA, 318</em>(24), 2466–2482.",
-   "doi": "10.1001/jama.2017.19344"
+   "doi": "10.1001/jama.2017.19344",
+   "pmcid": "PMC5820727"
   },
   "kahwati2018": {
    "short": "Kahwati et al., 2018",
@@ -1219,7 +1225,8 @@
    "basis": "Abstract",
    "pmid": "29677308",
    "apa": "Kahwati, L. C., Weber, R. P., Pan, H., Gourlay, M., LeBlanc, E., Coker-Schwimmer, M. &amp; Viswanathan, M. (2018). Vitamin D, calcium, or combined supplementation for the primary prevention of fractures in community-dwelling adults: Evidence report and systematic review for the US Preventive Services Task Force. <em>JAMA, 319</em>(15), 1600–1612.",
-   "doi": "10.1001/jama.2017.21640"
+   "doi": "10.1001/jama.2017.21640",
+   "pmcid": "PMC13818684"
   },
   "yao2019": {
    "short": "Yao et al., 2019",
@@ -1228,7 +1235,8 @@
    "basis": "Abstract",
    "pmid": "31860103",
    "apa": "Yao, P., Bennett, D., Mafham, M., Lin, X., Chen, Z., Armitage, J. &amp; Clarke, R. (2019). Vitamin D and calcium for the prevention of fracture: A systematic review and meta-analysis. <em>JAMA Network Open, 2</em>(12), Artikel e1917789.",
-   "doi": "10.1001/jamanetworkopen.2019.17789"
+   "doi": "10.1001/jamanetworkopen.2019.17789",
+   "pmcid": "PMC6991219"
   },
   "khan2019": {
    "short": "Khan et al., 2019",
@@ -1237,7 +1245,8 @@
    "basis": "Abstract",
    "pmid": "31284304",
    "apa": "Khan, S. U., Khan, M. U., Riaz, H., Valavoor, S., Zhao, D., Vaughan, L., Okunrintemi, V., Riaz, I. B., Khan, M. S., Kaluski, E., Murad, M. H., Blaha, M. J., Guallar, E. &amp; Michos, E. D. (2019). Effects of nutritional supplements and dietary interventions on cardiovascular outcomes: An umbrella review and evidence map. <em>Annals of Internal Medicine, 171</em>(3), 190–198.",
-   "doi": "10.7326/M19-0341"
+   "doi": "10.7326/M19-0341",
+   "pmcid": "PMC7261374"
   },
   "arslan2021": {
    "short": "Arslan et al., 2021",
@@ -1255,7 +1264,8 @@
    "basis": "Abstract",
    "pmid": "33530332",
    "apa": "Myung, S. K., Kim, H. B., Lee, Y. J., Choi, Y. J. &amp; Oh, S. W. (2021). Calcium supplements and risk of cardiovascular disease: A meta-analysis of clinical trials. <em>Nutrients, 13</em>(2), Artikel 368.",
-   "doi": "10.3390/nu13020368"
+   "doi": "10.3390/nu13020368",
+   "pmcid": "PMC7910980"
   },
   "cormick2022": {
    "short": "Cormick et al., 2022",
@@ -1264,7 +1274,8 @@
    "basis": "Abstract",
    "pmid": "35014026",
    "apa": "Cormick, G., Ciapponi, A., Cafferata, M. L., Cormick, M. S. &amp; Belizán, J. M. (2022). Calcium supplementation for prevention of primary hypertension. <em>Cochrane Database of Systematic Reviews</em>(1), Artikel CD010037.",
-   "doi": "10.1002/14651858.CD010037.pub4"
+   "doi": "10.1002/14651858.CD010037.pub4",
+   "pmcid": "PMC8748265"
   },
   "liu2022": {
    "short": "Liu et al., 2022",
@@ -1273,7 +1284,8 @@
    "basis": "Abstract",
    "pmid": "36164828",
    "apa": "Liu, Y., Le, S., Liu, Y., Jiang, H., Ruan, B., Huang, Y., Ao, X., Shi, X., Fu, X. &amp; Wang, S. (2022). The effect of calcium supplementation in people under 35 years old: A systematic review and meta-analysis of randomized controlled trials. <em>eLife, 11</em>, Artikel e79002.",
-   "doi": "10.7554/eLife.79002"
+   "doi": "10.7554/eLife.79002",
+   "pmcid": "PMC9514846"
   },
   "mendez2023": {
    "short": "Méndez-Sánchez et al., 2023",
@@ -1282,7 +1294,8 @@
    "basis": "Abstract",
    "pmid": "36705288",
    "apa": "Méndez-Sánchez, L., Clark, P., Winzenberg, T. M., Tugwell, P., Correa-Burrows, P. &amp; Costello, R. (2023). Calcium and vitamin D for increasing bone mineral density in premenopausal women. <em>Cochrane Database of Systematic Reviews</em>(1), Artikel CD012664.",
-   "doi": "10.1002/14651858.CD012664.pub2"
+   "doi": "10.1002/14651858.CD012664.pub2",
+   "pmcid": "PMC9881395"
   },
   "huo2023": {
    "short": "Huo et al., 2023",
@@ -1291,7 +1304,8 @@
    "basis": "Abstract",
    "pmid": "37181938",
    "apa": "Huo, X., Clarke, R., Halsey, J., Jackson, R., Lehman, A., Prince, R., Lewis, J., Baron, J. A., Kroger, H., Sund, R., Armitage, J. &amp; Calcium Supplements Treatment Trialists’ Collaboration (2023). Calcium supplements and risk of CVD: A meta-analysis of randomized trials. <em>Current Developments in Nutrition, 7</em>(3), Artikel 100046.",
-   "doi": "10.1016/j.cdnut.2023.100046"
+   "doi": "10.1016/j.cdnut.2023.100046",
+   "pmcid": "PMC10111600"
   },
   "bai2025": {
    "short": "Bai et al., 2025",
@@ -1300,7 +1314,8 @@
    "basis": "Abstract",
    "pmid": "41470812",
    "apa": "Bai, J., Huang, W., Yan, R. &amp; Du, X. (2025). Effects of combined exercise and Calcium/Vitamin D supplementation on bone mineral density in postmenopausal women: A systematic review and meta-analysis. <em>Nutrients, 17</em>(24), Artikel 3866.",
-   "doi": "10.3390/nu17243866"
+   "doi": "10.3390/nu17243866",
+   "pmcid": "PMC12735737"
   },
   "masse2026": {
    "short": "Massé et al., 2026",
@@ -1309,7 +1324,8 @@
    "basis": "Abstract",
    "pmid": "42161415",
    "apa": "Massé, O., Mercurio, C. M., Dupuis, S., Al Sahwi, M., Arruda, A., Dallaire, G., Desforges, K., Dugré, N. &amp; Williamson, D. (2026). Calcium, vitamin D, or combined supplementation to prevent fractures and falls: Systematic review and meta-analysis. <em>BMJ, 393</em>, Artikel e088050.",
-   "doi": "10.1136/bmj-2025-088050"
+   "doi": "10.1136/bmj-2025-088050",
+   "pmcid": "PMC13188451"
   },
   "tan2024": {
    "short": "Tan et al., 2024",
@@ -1318,7 +1334,8 @@
    "basis": "Abstract",
    "pmid": "38698349",
    "apa": "Tan, L., He, R. &amp; Zheng, X. (2024). Effect of vitamin D, calcium, or combined supplementation on fall prevention: A systematic review and updated network meta-analysis. <em>BMC Geriatrics, 24</em>(1), Artikel 390.",
-   "doi": "10.1186/s12877-024-05009-x"
+   "doi": "10.1186/s12877-024-05009-x",
+   "pmcid": "PMC11064304"
   },
   "wu2017": {
    "short": "Wu & Sun, 2017",

@@ -607,7 +607,8 @@
    "basis": "Abstract",
    "pmid": "39810703",
    "apa": "Jäger, R., Heileson, J. L., Abou Sawan, S., Dickerson, B. L., Leonard, M., Kreider, R. B., Kerksick, C. M., Cornish, S. M., Candow, D. G., Cordingley, D. M., Forbes, S. C., Tinsley, G. M., Bongiovanni, T., Cannataro, R., Campbell, B. I., Arent, S. M., Stout, J. R., Kalman, D. S. &amp; Antonio, J. (2025). International Society of Sports Nutrition position stand: Long-Chain Omega-3 polyunsaturated fatty acids. <em>Journal of the International Society of Sports Nutrition, 22</em>(1), Artikel 2441775.",
-   "doi": "10.1080/15502783.2024.2441775"
+   "doi": "10.1080/15502783.2024.2441775",
+   "pmcid": "PMC11737053"
   },
   "li2026": {
    "short": "Li & Zhang, 2026",
@@ -625,7 +626,8 @@
    "basis": "Abstract",
    "pmid": "36811583",
    "apa": "Santo André, H. C., Esteves, G. P., Barreto, G. H. C., Longhini, F., Dolan, E. &amp; Benatti, F. B. (2023). The influence of n-3PUFA supplementation on muscle strength, mass, and function: A systematic review and meta-analysis. <em>Advances in Nutrition, 14</em>(1), 115–127.",
-   "doi": "10.1016/j.advnut.2022.11.005"
+   "doi": "10.1016/j.advnut.2022.11.005",
+   "pmcid": "PMC10103001"
   },
   "delpino2021": {
    "short": "Delpino & Figueiredo, 2021",
@@ -643,7 +645,8 @@
    "basis": "Abstract",
    "pmid": "38777807",
    "apa": "Therdyothin, A., Prokopidis, K., Galli, F., Witard, O. C. &amp; Isanejad, M. (2025). The effects of omega-3 polyunsaturated fatty acids on muscle and whole-body protein synthesis: A systematic review and meta-analysis. <em>Nutrition Reviews, 83</em>(2), e131–e143.",
-   "doi": "10.1093/nutrit/nuae055"
+   "doi": "10.1093/nutrit/nuae055",
+   "pmcid": "PMC11723138"
   },
   "khan2021": {
    "short": "Khan et al., 2021",
@@ -652,7 +655,8 @@
    "basis": "Abstract",
    "pmid": "34505026",
    "apa": "Khan, S. U., Lone, A. N., Khan, M. S., Virani, S. S., Blumenthal, R. S., Nasir, K., Miller, M., Michos, E. D., Ballantyne, C. M., Boden, W. E. &amp; Bhatt, D. L. (2021). Effect of omega-3 fatty acids on cardiovascular outcomes: A systematic review and meta-analysis. <em>EClinicalMedicine, 38</em>, Artikel 100997.",
-   "doi": "10.1016/j.eclinm.2021.100997"
+   "doi": "10.1016/j.eclinm.2021.100997",
+   "pmcid": "PMC8413259"
   },
   "bernasconi2021": {
    "short": "Bernasconi et al., 2021",
@@ -670,7 +674,8 @@
    "basis": "Abstract",
    "pmid": "41901084",
    "apa": "Wang, Z., Qin, G. &amp; Kim, B. M. (2026). Comparative effects of dietary protein, creatine, and Omega-3 supplementation on muscle strength, endurance, and recovery in trained athletes: A systematic review and network meta-analysis. <em>Nutrients, 18</em>(6), Artikel 909.",
-   "doi": "10.3390/nu18060909"
+   "doi": "10.3390/nu18060909",
+   "pmcid": "PMC13029179"
   },
   "cornish2022": {
    "short": "Cornish et al., 2022",
@@ -679,7 +684,8 @@
    "basis": "Abstract",
    "pmid": "35684018",
    "apa": "Cornish, S. M., Cordingley, D. M., Shaw, K. A., Forbes, S. C., Leonhardt, T., Bristol, A., Candow, D. G. &amp; Chilibeck, P. D. (2022). Effects of Omega-3 supplementation alone and combined with resistance exercise on skeletal muscle in older adults: A systematic review and meta-analysis. <em>Nutrients, 14</em>(11), Artikel 2221.",
-   "doi": "10.3390/nu14112221"
+   "doi": "10.3390/nu14112221",
+   "pmcid": "PMC9182791"
   },
   "ma2021": {
    "short": "Ma et al., 2021",
@@ -697,7 +703,8 @@
    "basis": "Abstract",
    "pmid": "33291698",
    "apa": "Huang, Y. H., Chiu, W. C., Hsu, Y. P., Lo, Y. L. &amp; Wang, Y. H. (2020). Effects of Omega-3 fatty acids on muscle mass, muscle strength and muscle performance among the elderly: A meta-analysis. <em>Nutrients, 12</em>(12), Artikel 3739.",
-   "doi": "10.3390/nu12123739"
+   "doi": "10.3390/nu12123739",
+   "pmcid": "PMC7761957"
   },
   "rondanelli2021": {
    "short": "Rondanelli et al., 2021",
@@ -715,7 +722,8 @@
    "basis": "Abstract",
    "pmid": "37630768",
    "apa": "Timraz, M., Binmahfoz, A., Quinn, T. J., Combet, E. &amp; Gray, S. R. (2023). The effect of long chain n-3 fatty acid supplementation on muscle strength in older adults: A systematic review and meta-analysis. <em>Nutrients, 15</em>(16), Artikel 3579.",
-   "doi": "10.3390/nu15163579"
+   "doi": "10.3390/nu15163579",
+   "pmcid": "PMC10458650"
   },
   "hu2019": {
    "short": "Hu et al., 2019",
@@ -724,7 +732,8 @@
    "basis": "Abstract",
    "pmid": "31567003",
    "apa": "Hu, Y., Hu, F. B. &amp; Manson, J. E. (2019). Marine Omega-3 supplementation and cardiovascular disease: An updated meta-analysis of 13 randomized controlled trials involving 127 477 participants. <em>Journal of the American Heart Association, 8</em>(19), Artikel e013543.",
-   "doi": "10.1161/JAHA.119.013543"
+   "doi": "10.1161/JAHA.119.013543",
+   "pmcid": "PMC6806028"
   },
   "rizos2021": {
    "short": "Rizos et al., 2021",
@@ -760,7 +769,8 @@
    "basis": "Abstract",
    "pmid": "43056250",
    "apa": "Conti, F., Garner, D. &amp; Galpin, A. J. (2026). Train hard, recover smart: The supplement framework to enhance exercise recovery in recreational and elite-level athletes. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), Artikel 2763838.",
-   "doi": "10.1080/15502783.2026.2763838"
+   "doi": "10.1080/15502783.2026.2763838",
+   "pmcid": "PMC13786342"
   },
   "silva2027": {
    "short": "Silva et al., 2027",
@@ -778,7 +788,8 @@
    "basis": "Abstract",
    "pmid": "40836005",
    "apa": "Shahinfar, H., Yazdian, Z., Avini, N. A., Torabinasab, K. &amp; Shab-Bidar, S. (2025). A systematic review and dose response meta analysis of omega 3 supplementation on cognitive function. <em>Scientific Reports, 15</em>(1), Artikel 30610.",
-   "doi": "10.1038/s41598-025-16129-8"
+   "doi": "10.1038/s41598-025-16129-8",
+   "pmcid": "PMC12368174"
   },
   "bafkar2024": {
    "short": "Bafkar et al., 2024",
@@ -787,7 +798,8 @@
    "basis": "Abstract",
    "pmid": "38890670",
    "apa": "Bafkar, N., Zeraattalab-Motlagh, S., Jayedi, A. &amp; Shab-Bidar, S. (2024). Efficacy and safety of omega-3 fatty acids supplementation for anxiety symptoms: A systematic review and dose-response meta-analysis of randomized controlled trials. <em>BMC Psychiatry, 24</em>(1), Artikel 455.",
-   "doi": "10.1186/s12888-024-05881-2"
+   "doi": "10.1186/s12888-024-05881-2",
+   "pmcid": "PMC11186166"
   },
   "arabi2024": {
    "short": "Arabi et al., 2024",

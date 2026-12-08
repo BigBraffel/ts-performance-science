@@ -577,3 +577,6 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 /* ----- Offline-Hinweis ----- */
 .offline-bar { position: sticky; top: 0; z-index: 980; background: var(--warn-bg); color: var(--warn); font-size: .85rem; font-weight: 600; text-align: center; padding: 6px 12px; border-bottom: 1px solid var(--line); }
 .offline-bar[hidden] { display: none; }
+.pill.oa { color: var(--good); background: var(--good-bg); text-decoration: none; }
+.pill.oa::before { display: none; }
+.pill.oa:hover { text-decoration: underline; }

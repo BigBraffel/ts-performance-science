@@ -986,7 +986,8 @@
    "basis": "Abstract",
    "pmid": "41843416",
    "apa": "Currier, B. S., D’Souza, A. C., Singh, M. A. F., Lowisz, C. V., Rawson, E. S., Schoenfeld, B. J., Smith-Ryan, A. E., Steen, J. P., Thomas, G. A., Triplett, N. T., Washington, T. A., Werner, T. J. &amp; Phillips, S. M. (2026). American College of Sports Medicine position stand. Resistance training prescription for muscle function, hypertrophy, and physical performance in healthy adults: An overview of reviews. <em>Medicine &amp; Science in Sports &amp; Exercise, 58</em>(4), 851–872.",
-   "doi": "10.1249/MSS.0000000000003897"
+   "doi": "10.1249/MSS.0000000000003897",
+   "pmcid": "PMC12965823"
   },
   "currier2023": {
    "short": "Currier et al., 2023",
@@ -995,7 +996,8 @@
    "basis": "Abstract",
    "pmid": "37414459",
    "apa": "Currier, B. S., Mcleod, J. C., Banfield, L., Beyene, J., Welton, N. J., D’Souza, A. C., Keogh, J. A. J., Lin, L., Coletta, G., Yang, A., Colenso-Semple, L., Lau, K. J., Verboom, A. &amp; Phillips, S. M. (2023). Resistance training prescription for muscle strength and hypertrophy in healthy adults: A systematic review and Bayesian network meta-analysis. <em>British Journal of Sports Medicine, 57</em>(18), 1211–1220.",
-   "doi": "10.1136/bjsports-2023-106807"
+   "doi": "10.1136/bjsports-2023-106807",
+   "pmcid": "PMC10579494"
   },
   "schoenfeld2017": {
    "short": "Schoenfeld et al., 2017",
@@ -1013,7 +1015,8 @@
    "basis": "Abstract",
    "pmid": "33433148",
    "apa": "Lopez, P., Radaelli, R., Taaffe, D. R., Newton, R. U., Galvão, D. A., Trajano, G. S., Teodoro, J. L., Kraemer, W. J., Häkkinen, K. &amp; Pinto, R. S. (2021). Resistance training load effects on muscle hypertrophy and strength gain: Systematic review and network meta-analysis. <em>Medicine &amp; Science in Sports &amp; Exercise, 53</em>(6), 1206–1216.",
-   "doi": "10.1249/MSS.0000000000002585"
+   "doi": "10.1249/MSS.0000000000002585",
+   "pmcid": "PMC8126497"
   },
   "schoenfeld2019": {
    "short": "Schoenfeld et al., 2019",
@@ -1031,7 +1034,8 @@
    "basis": "Abstract",
    "pmid": "36334240",
    "apa": "Refalo, M. C., Helms, E. R., Trexler, E. T., Hamilton, D. L. &amp; Fyfe, J. J. (2023). Influence of resistance training proximity-to-failure on skeletal muscle hypertrophy: A systematic review with meta-analysis. <em>Sports Medicine, 53</em>(3), 649–665.",
-   "doi": "10.1007/s40279-022-01784-y"
+   "doi": "10.1007/s40279-022-01784-y",
+   "pmcid": "PMC9935748"
   },
   "grgic2022": {
    "short": "Grgic et al., 2022",
@@ -1040,7 +1044,8 @@
    "basis": "Abstract",
    "pmid": "33497853",
    "apa": "Grgic, J., Schoenfeld, B. J., Orazem, J. &amp; Sabol, F. (2022). Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: A systematic review and meta-analysis. <em>Journal of Sport and Health Science, 11</em>(2), 202–211.",
-   "doi": "10.1016/j.jshs.2021.01.007"
+   "doi": "10.1016/j.jshs.2021.01.007",
+   "pmcid": "PMC9068575"
   },
   "robinson2024": {
    "short": "Robinson et al., 2024",
@@ -1058,7 +1063,8 @@
    "basis": "Abstract",
    "pmid": "39205815",
    "apa": "Singer, A., Wolf, M., Generoso, L., Arias, E., Delcastillo, K., Echevarria, E., Martinez, A., Androulakis Korakakis, P., Refalo, M. C., Swinton, P. A. &amp; Schoenfeld, B. J. (2024). Give it a rest: A systematic review with Bayesian meta-analysis on the effect of inter-set rest interval duration on muscle hypertrophy. <em>Frontiers in Sports and Active Living, 6</em>, Artikel 1429789.",
-   "doi": "10.3389/fspor.2024.1429789"
+   "doi": "10.3389/fspor.2024.1429789",
+   "pmcid": "PMC11349676"
   },
   "pallares2021": {
    "short": "Pallarés et al., 2021",
@@ -1130,7 +1136,8 @@
    "basis": "Abstract",
    "pmid": "40028215",
    "apa": "Refalo, M. C., Nuckols, G., Galpin, A. J., Gallagher, I. J., Hamilton, D. L. &amp; Fyfe, J. J. (2025). Sex differences in absolute and relative changes in muscle size following resistance training in healthy adults: A systematic review with Bayesian meta-analysis. <em>PeerJ, 13</em>, Artikel e19042.",
-   "doi": "10.7717/peerj.19042"
+   "doi": "10.7717/peerj.19042",
+   "pmcid": "PMC11869894"
   },
   "bazvalle2021": {
    "short": "Baz-Valle et al., 2021",
@@ -1148,7 +1155,8 @@
    "basis": "Abstract",
    "pmid": "32079265",
    "apa": "Benito, P. J., Cupeiro, R., Ramos-Campo, D. J., Alcaraz, P. E. &amp; Rubio-Arias, J. Á. (2020). A systematic review with meta-analysis of the effect of resistance training on whole-body muscle growth in healthy adult males. <em>International Journal of Environmental Research and Public Health, 17</em>(4), Artikel 1285.",
-   "doi": "10.3390/ijerph17041285"
+   "doi": "10.3390/ijerph17041285",
+   "pmcid": "PMC7068252"
   },
   "polito2021": {
    "short": "Polito et al., 2021",
@@ -1222,7 +1230,8 @@
    "basis": "Abstract",
    "pmid": "31817252",
    "apa": "Krzysztofik, M., Wilk, M., Wojdała, G. &amp; Gołaś, A. (2019). Maximizing muscle hypertrophy: A systematic review of advanced resistance training techniques and methods. <em>International Journal of Environmental Research and Public Health, 16</em>(24), Artikel 4897.",
-   "doi": "10.3390/ijerph16244897"
+   "doi": "10.3390/ijerph16244897",
+   "pmcid": "PMC6950543"
   },
   "soares2024": {
    "short": "Soares et al., 2024",
@@ -1277,7 +1286,8 @@
    "basis": "Abstract",
    "pmid": "30930796",
    "apa": "Haun, C. T., Vann, C. G., Roberts, B. M., Vigotsky, A. D., Schoenfeld, B. J. &amp; Roberts, M. D. (2019). A critical evaluation of the biological construct skeletal muscle hypertrophy: Size matters but so does the measurement. <em>Frontiers in Physiology, 10</em>, Artikel 247.",
-   "doi": "10.3389/fphys.2019.00247"
+   "doi": "10.3389/fphys.2019.00247",
+   "pmcid": "PMC6423469"
   },
   "dias2026": {
    "short": "Dias et al., 2026",

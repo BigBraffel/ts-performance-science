@@ -788,7 +788,8 @@
    "basis": "Abstract",
    "pmid": "22270875",
    "apa": "Hobson, R. M., Saunders, B., Ball, G., Harris, R. C. &amp; Sale, C. (2012). Effects of β-alanine supplementation on exercise performance: A meta-analysis. <em>Amino Acids, 43</em>(1), 25–37.",
-   "doi": "10.1007/s00726-011-1200-z"
+   "doi": "10.1007/s00726-011-1200-z",
+   "pmcid": "PMC3374095"
   },
   "quesnele2014": {
    "short": "Quesnele et al., 2014",
@@ -806,7 +807,8 @@
    "basis": "Abstract",
    "pmid": "26175657",
    "apa": "Trexler, E. T., Smith-Ryan, A. E., Stout, J. R., Hoffman, J. R., Wilborn, C. D., Sale, C., Kreider, R. B., Jäger, R., Earnest, C. P., Bannock, L., Campbell, B., Kalman, D., Ziegenfuss, T. N. &amp; Antonio, J. (2015). International Society of Sports Nutrition position stand: Beta-alanine. <em>Journal of the International Society of Sports Nutrition, 12</em>, Artikel 30.",
-   "doi": "10.1186/s12970-015-0090-y"
+   "doi": "10.1186/s12970-015-0090-y",
+   "pmcid": "PMC4501114"
   },
   "saunders2017": {
    "short": "Saunders et al., 2017",
@@ -833,7 +835,8 @@
    "basis": "Abstract",
    "pmid": "30980076",
    "apa": "Dolan, E., Swinton, P. A., Painelli, V. S., Stephens Hemingway, B., Mazzolani, B., Infante Smaira, F., Saunders, B., Artioli, G. G. &amp; Gualano, B. (2019). A systematic risk assessment and meta-analysis on the use of oral β-alanine supplementation. <em>Advances in Nutrition, 10</em>(3), 452–463.",
-   "doi": "10.1093/advances/nmy115"
+   "doi": "10.1093/advances/nmy115",
+   "pmcid": "PMC6520041"
   },
   "rezende2020": {
    "short": "Rezende et al., 2020",
@@ -842,7 +845,8 @@
    "basis": "Abstract",
    "pmid": "32922303",
    "apa": "Rezende, N. S., Swinton, P., de Oliveira, L. F., da Silva, R. P., da Eira Silva, V., Nemezio, K., Yamaguchi, G., Artioli, G. G., Gualano, B., Saunders, B. &amp; Dolan, E. (2020). The muscle carnosine response to beta-alanine supplementation: A systematic review with Bayesian individual and aggregate data E-Max model and meta-analysis. <em>Frontiers in Physiology, 11</em>, Artikel 913.",
-   "doi": "10.3389/fphys.2020.00913"
+   "doi": "10.3389/fphys.2020.00913",
+   "pmcid": "PMC7456894"
   },
   "huertaojeda2020": {
    "short": "Huerta Ojeda et al., 2020",
@@ -851,7 +855,8 @@
    "basis": "Abstract",
    "pmid": "32824885",
    "apa": "Huerta Ojeda, Á., Tapia Cerda, C., Poblete Salvatierra, M. F., Barahona-Fuentes, G. &amp; Jorquera Aguilera, C. (2020). Effects of beta-alanine supplementation on physical performance in aerobic-anaerobic transition zones: A systematic review and meta-analysis. <em>Nutrients, 12</em>(9), Artikel 2490.",
-   "doi": "10.3390/nu12092490"
+   "doi": "10.3390/nu12092490",
+   "pmcid": "PMC7551186"
   },
   "esteves2021": {
    "short": "Esteves et al., 2021",
@@ -878,7 +883,8 @@
    "basis": "Abstract",
    "pmid": "35813845",
    "apa": "Ashtary-Larky, D., Bagheri, R., Ghanavati, M., Asbaghi, O., Wong, A., Stout, J. R. &amp; Suzuki, K. (2022). Effects of beta-alanine supplementation on body composition: A GRADE-assessed systematic review and meta-analysis. <em>Journal of the International Society of Sports Nutrition, 19</em>(1), 196–218.",
-   "doi": "10.1080/15502783.2022.2079384"
+   "doi": "10.1080/15502783.2022.2079384",
+   "pmcid": "PMC9261744"
   },
   "georgiou2024": {
    "short": "Georgiou et al., 2024",
@@ -896,7 +902,8 @@
    "basis": "Abstract",
    "pmid": "38952910",
    "apa": "Curran-Bowen, T., Guedes da Silva, A., Barreto, G., Buckley, J. &amp; Saunders, B. (2024). Sodium bicarbonate and beta-alanine supplementation: Is combining both better than either alone? A systematic review and meta-analysis. <em>Biology of Sport, 41</em>(3), 79–87.",
-   "doi": "10.5114/biolsport.2024.132997"
+   "doi": "10.5114/biolsport.2024.132997",
+   "pmcid": "PMC11167468"
   },
   "decamargo2025": {
    "short": "de Camargo & Brigatto, 2025",
@@ -914,7 +921,8 @@
    "basis": "Abstract",
    "pmid": "40995761",
    "apa": "Ong, S. W., Chen, W. L., Chien, K. Y. &amp; Hsu, C. W. (2025). Dosing strategies for β-alanine supplementation in strength and power performance: A systematic review. <em>Journal of the International Society of Sports Nutrition, 22</em>(1), Artikel 2566368.",
-   "doi": "10.1080/15502783.2025.2566368"
+   "doi": "10.1080/15502783.2025.2566368",
+   "pmcid": "PMC12466178"
   },
   "liang2026": {
    "short": "Liang et al., 2026",
@@ -923,7 +931,8 @@
    "basis": "Abstract",
    "pmid": "41971372",
    "apa": "Liang, W., Kong, D., Wang, Y., Yu, T., Chen, M. &amp; Huang, W. (2026). No ergogenic effect of β-alanine on repeated sprint ability: A systematic review and multilevel meta-analysis of randomized controlled trials. <em>Frontiers in Nutrition, 13</em>, Artikel 1818755.",
-   "doi": "10.3389/fnut.2026.1818755"
+   "doi": "10.3389/fnut.2026.1818755",
+   "pmcid": "PMC13061858"
   },
   "gu2026": {
    "short": "Gu et al., 2026",
@@ -932,7 +941,8 @@
    "basis": "Abstract",
    "pmid": "42370349",
    "apa": "Gu, J., Wei, Y., Huang, J., Bu, Y. &amp; Xie, S. (2026). Effects of beta-alanine supplementation on exercise performance and related physiological outcomes in women: A systematic review and meta-analysis. <em>Frontiers in Nutrition, 13</em>, Artikel 1857513.",
-   "doi": "10.3389/fnut.2026.1857513"
+   "doi": "10.3389/fnut.2026.1857513",
+   "pmcid": "PMC13294097"
   }
  }
 }

@@ -1054,7 +1054,8 @@
    "basis": "Abstract",
    "pmid": "24073413",
    "apa": "Driss, T. &amp; Vandewalle, H. (2013). The measurement of maximal (anaerobic) power output on a cycle ergometer: A critical review. <em>BioMed Research International, 2013</em>, Artikel 589361.",
-   "doi": "10.1155/2013/589361"
+   "doi": "10.1155/2013/589361",
+   "pmcid": "PMC3773392"
   },
   "noordhof2013": {
    "short": "Noordhof et al., 2013",
@@ -1089,7 +1090,8 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "26336340",
-   "apa": "Mayorga-Vega, D., Aguilar-Soto, P. &amp; Viciana, J. (2015). Criterion-related validity of the 20-m shuttle run test for estimating cardiorespiratory fitness: A meta-analysis. <em>Journal of Sports Science &amp; Medicine, 14</em>(3), 536–547."
+   "apa": "Mayorga-Vega, D., Aguilar-Soto, P. &amp; Viciana, J. (2015). Criterion-related validity of the 20-m shuttle run test for estimating cardiorespiratory fitness: A meta-analysis. <em>Journal of Sports Science &amp; Medicine, 14</em>(3), 536–547.",
+   "pmcid": "PMC4541117"
   },
   "andrade2015": {
    "short": "Andrade et al., 2015",
@@ -1107,7 +1109,8 @@
    "basis": "Abstract",
    "pmid": "26987118",
    "apa": "Mayorga-Vega, D., Bocanegra-Parrilla, R., Ornelas, M. &amp; Viciana, J. (2016). Criterion-related validity of the distance- and time-based walk/run field tests for estimating cardiorespiratory fitness: A systematic review and meta-analysis. <em>PLOS ONE, 11</em>(3), Artikel e0151671.",
-   "doi": "10.1371/journal.pone.0151671"
+   "doi": "10.1371/journal.pone.0151671",
+   "pmcid": "PMC4795745"
   },
   "pallares2016": {
    "short": "Pallarés et al., 2016",
@@ -1116,7 +1119,8 @@
    "basis": "Abstract",
    "pmid": "27657502",
    "apa": "Pallarés, J. G., Morán-Navarro, R., Ortega, J. F., Fernández-Elías, V. E. &amp; Mora-Rodriguez, R. (2016). Validity and reliability of ventilatory and blood lactate thresholds in well-trained cyclists. <em>PLOS ONE, 11</em>(9), Artikel e0163389.",
-   "doi": "10.1371/journal.pone.0163389"
+   "doi": "10.1371/journal.pone.0163389",
+   "pmcid": "PMC5033582"
   },
   "muniz2019": {
    "short": "Muniz-Pumares et al., 2019",
@@ -1162,7 +1166,8 @@
    "basis": "Abstract",
    "pmid": "33596256",
    "apa": "Costa, V. A. B., Midgley, A. W., Carroll, S., Astorino, T. A., de Paula, T., Farinatti, P. &amp; Cunha, F. A. (2021). Is a verification phase useful for confirming maximal oxygen uptake in apparently healthy adults? A systematic review and meta-analysis. <em>PLOS ONE, 16</em>(2), Artikel e0247057.",
-   "doi": "10.1371/journal.pone.0247057"
+   "doi": "10.1371/journal.pone.0247057",
+   "pmcid": "PMC7888616"
   },
   "grgic2021": {
    "short": "Grgic et al., 2021",
@@ -1171,7 +1176,8 @@
    "basis": "Abstract",
    "pmid": "32422345",
    "apa": "Grgic, J., Lazinica, B. &amp; Pedisic, Z. (2021). Test-retest reliability of the 30-15 intermittent fitness test: A systematic review. <em>Journal of Sport and Health Science, 10</em>(4), 413–418.",
-   "doi": "10.1016/j.jshs.2020.04.010"
+   "doi": "10.1016/j.jshs.2020.04.010",
+   "pmcid": "PMC8343059"
   },
   "mackey2021": {
    "short": "Mackey & Horner, 2021",
@@ -1198,7 +1204,8 @@
    "basis": "Abstract",
    "pmid": "35072942",
    "apa": "Molina-Garcia, P., Notbohm, H. L., Schumann, M., Argent, R., Hetherington-Rauth, M., Stang, J., Bloch, W., Cheng, S., Ekelund, U., Sardinha, L. B., Caulfield, B., Brønd, J. C., Grøntved, A. &amp; Ortega, F. B. (2022). Validity of estimating the maximal oxygen consumption by consumer wearables: A systematic review with meta-analysis and expert statement of the INTERLIVE network. <em>Sports Medicine, 52</em>(7), 1577–1597.",
-   "doi": "10.1007/s40279-021-01639-y"
+   "doi": "10.1007/s40279-021-01639-y",
+   "pmcid": "PMC9213394"
   },
   "cuenca2022": {
    "short": "Cuenca-Garcia et al., 2022",
@@ -1243,7 +1250,8 @@
    "basis": "Abstract",
    "pmid": "39080098",
    "apa": "Doherty, C., Baldwin, M., Keogh, A., Caulfield, B. &amp; Argent, R. (2024). Keeping pace with wearables: A living umbrella review of systematic reviews evaluating the accuracy of consumer wearable technologies in health measurement. <em>Sports Medicine, 54</em>(11), 2907–2926.",
-   "doi": "10.1007/s40279-024-02077-2"
+   "doi": "10.1007/s40279-024-02077-2",
+   "pmcid": "PMC11560992"
   },
   "tan2025": {
    "short": "Tan et al., 2025",
@@ -1261,7 +1269,8 @@
    "basis": "Abstract",
    "pmid": "40220211",
    "apa": "Asimakidis, N. D., Bishop, C., Beato, M. &amp; Turner, A. N. (2025). Assessment of aerobic fitness and repeated sprint ability in elite male soccer: A systematic review of test protocols used in practice and research. <em>Sports Medicine, 55</em>(5), 1233–1264.",
-   "doi": "10.1007/s40279-025-02188-4"
+   "doi": "10.1007/s40279-025-02188-4",
+   "pmcid": "PMC12106594"
   },
   "lipkova2025": {
    "short": "Lipková et al., 2025",
@@ -1270,7 +1279,8 @@
    "basis": "Abstract",
    "pmid": "40134905",
    "apa": "Lipková, L., Struhár, I., Krajňák, J., Puda, D. &amp; Kumstát, M. (2025). Field-based tests for determining critical speed among runners and its practical application: A systematic review. <em>Frontiers in Sports and Active Living, 7</em>, Artikel 1520914.",
-   "doi": "10.3389/fspor.2025.1520914"
+   "doi": "10.3389/fspor.2025.1520914",
+   "pmcid": "PMC11933073"
   },
   "zeleznik2025": {
    "short": "Železnik Mežan, 2025",
@@ -1279,7 +1289,8 @@
    "basis": "Abstract",
    "pmid": "41477023",
    "apa": "Železnik Mežan, L. (2025). Accuracy of wearables for determining the maximal oxygen uptake and lactate threshold: A qualitative systematic review. <em>Frontiers in Sports and Active Living, 7</em>, Artikel 1707991.",
-   "doi": "10.3389/fspor.2025.1707991"
+   "doi": "10.3389/fspor.2025.1707991",
+   "pmcid": "PMC12748164"
   },
   "micheli2025": {
    "short": "Micheli et al., 2025",
@@ -1288,7 +1299,8 @@
    "basis": "Abstract",
    "pmid": "40124604",
    "apa": "Micheli, L., Lucertini, F., Grossi, T., Pogliaghi, S., Keir, D. A. &amp; Ferri Marini, C. (2025). Analysis of the factors influencing the proximity and agreement between critical power and maximal lactate steady state: A systematic review and meta-analyses. <em>PeerJ, 13</em>, Artikel e19060.",
-   "doi": "10.7717/peerj.19060"
+   "doi": "10.7717/peerj.19060",
+   "pmcid": "PMC11927562"
   },
   "quittmann2026": {
    "short": "Quittmann & Piehl, 2026",
@@ -1297,7 +1309,8 @@
    "basis": "Abstract",
    "pmid": "42479066",
    "apa": "Quittmann, O. J. &amp; Piehl, M. A. (2026). The 3-min all-out test in cycling: A systematic review and meta-analysis on its reliability and validity. <em>European Journal of Applied Physiology, 126</em>(9), 4673–4691.",
-   "doi": "10.1007/s00421-026-06356-w"
+   "doi": "10.1007/s00421-026-06356-w",
+   "pmcid": "PMC13541879"
   },
   "maffulli2026": {
    "short": "Maffulli et al., 2026",
@@ -1306,7 +1319,8 @@
    "basis": "Abstract",
    "pmid": "42872971",
    "apa": "Maffulli, N., Padulo, J. &amp; Oliva, F. (2026). Noninvasive assessment of the anaerobic threshold in endurance athletes: An evidence-based narrative review of methods, validity, and field feasibility. <em>British Medical Bulletin, 160</em>(1), ldag037.",
-   "doi": "10.1093/bmb/ldag037"
+   "doi": "10.1093/bmb/ldag037",
+   "pmcid": "PMC13662803"
   }
  }
 }

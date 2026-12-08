@@ -1311,7 +1311,8 @@
    "basis": "Abstract",
    "pmid": "32936597",
    "apa": "Senefeld, J. W., Wiggins, C. C., Regimbal, R. J., Dominelli, P. B., Baker, S. E. &amp; Joyner, M. J. (2020). Ergogenic effect of nitrate supplementation: A systematic review and meta-analysis. <em>Medicine &amp; Science in Sports &amp; Exercise, 52</em>(10), 2250–2261.",
-   "doi": "10.1249/MSS.0000000000002363"
+   "doi": "10.1249/MSS.0000000000002363",
+   "pmcid": "PMC7494956"
   },
   "zamani2021": {
    "short": "Zamani et al., 2021",
@@ -1329,7 +1330,8 @@
    "basis": "Abstract",
    "pmid": "34243756",
    "apa": "Gao, C., Gupta, S., Adli, T., Hou, W., Coolsaet, R., Hayes, A., Kim, K., Pandey, A., Gordon, J., Chahil, G., Belley-Cote, E. P. &amp; Whitlock, R. P. (2021). The effects of dietary nitrate supplementation on endurance exercise performance and cardiorespiratory measures in healthy adults: A systematic review and meta-analysis. <em>Journal of the International Society of Sports Nutrition, 18</em>(1), Artikel 55.",
-   "doi": "10.1186/s12970-021-00450-4"
+   "doi": "10.1186/s12970-021-00450-4",
+   "pmcid": "PMC8268374"
   },
   "coggan2021": {
    "short": "Coggan et al., 2021",
@@ -1338,7 +1340,8 @@
    "basis": "Abstract",
    "pmid": "34625064",
    "apa": "Coggan, A. R., Baranauskas, M. N., Hinrichs, R. J., Liu, Z. &amp; Carter, S. J. (2021). Effect of dietary nitrate on human muscle power: A systematic review and individual participant data meta-analysis. <em>Journal of the International Society of Sports Nutrition, 18</em>(1), Artikel 66.",
-   "doi": "10.1186/s12970-021-00463-z"
+   "doi": "10.1186/s12970-021-00463-z",
+   "pmcid": "PMC8501726"
   },
   "alvares2022": {
    "short": "Alvares et al., 2022",
@@ -1356,7 +1359,8 @@
    "basis": "Abstract",
    "pmid": "35580578",
    "apa": "Silva, K. V. C., Costa, B. D., Gomes, A. C., Saunders, B. &amp; Mota, J. F. (2022). Factors that moderate the effect of nitrate ingestion on exercise performance in adults: A systematic review with meta-analyses and meta-regressions. <em>Advances in Nutrition, 13</em>(5), 1866–1881.",
-   "doi": "10.1093/advances/nmac054"
+   "doi": "10.1093/advances/nmac054",
+   "pmcid": "PMC9526841"
   },
   "wong2022": {
    "short": "Wong et al., 2022",
@@ -1365,7 +1369,8 @@
    "basis": "Abstract",
    "pmid": "35892115",
    "apa": "Wong, T. H., Sim, A. &amp; Burns, S. F. (2022). The effects of nitrate ingestion on high-intensity endurance time-trial performance: A systematic review and meta-analysis. <em>Journal of Exercise Science and Fitness, 20</em>(4), 305–316.",
-   "doi": "10.1016/j.jesf.2022.06.004"
+   "doi": "10.1016/j.jesf.2022.06.004",
+   "pmcid": "PMC9287610"
   },
   "tan2023": {
    "short": "Tan et al., 2023",
@@ -1374,7 +1379,8 @@
    "basis": "Abstract",
    "pmid": "37299456",
    "apa": "Tan, R., Pennell, A., Karl, S. T., Cass, J. K., Go, K., Clifford, T., Bailey, S. J. &amp; Perkins Storm, C. (2023). Effects of dietary nitrate supplementation on back squat and bench press performance: A systematic review and meta-analysis. <em>Nutrients, 15</em>(11), Artikel 2493.",
-   "doi": "10.3390/nu15112493"
+   "doi": "10.3390/nu15112493",
+   "pmcid": "PMC10255616"
   },
   "alsharif2023": {
    "short": "Alsharif et al., 2023",
@@ -1383,7 +1389,8 @@
    "basis": "Abstract",
    "pmid": "37371924",
    "apa": "Alsharif, N. S., Clifford, T., Alhebshi, A., Rowland, S. N. &amp; Bailey, S. J. (2023). Effects of dietary nitrate supplementation on performance during single and repeated bouts of short-duration high-intensity exercise: A systematic review and meta-analysis of randomised controlled trials. <em>Antioxidants, 12</em>(6), Artikel 1194.",
-   "doi": "10.3390/antiox12061194"
+   "doi": "10.3390/antiox12061194",
+   "pmcid": "PMC10294948"
   },
   "hogwood2023": {
    "short": "Hogwood et al., 2023",
@@ -1392,7 +1399,8 @@
    "basis": "Abstract",
    "pmid": "37697072",
    "apa": "Hogwood, A. C., Anderson, K. C., Ortiz de Zevallos, J., Paterson, C., Weltman, A. &amp; Allen, J. D. (2023). Limited effects of inorganic nitrate supplementation on exercise training responses: A systematic review and meta-analysis. <em>Sports Medicine – Open, 9</em>(1), Artikel 84.",
-   "doi": "10.1186/s40798-023-00632-1"
+   "doi": "10.1186/s40798-023-00632-1",
+   "pmcid": "PMC10495291"
   },
   "benjamim2024": {
    "short": "Benjamim et al., 2024",
@@ -1411,7 +1419,8 @@
    "basis": "Abstract",
    "pmid": "40085422",
    "apa": "Poon, E. T., Iu, J. C., Sum, W. M., Wong, P. S., Lo, K. K., Ali, A., Burns, S. F. &amp; Trexler, E. T. (2025). Dietary nitrate supplementation and exercise performance: An umbrella review of 20 published systematic reviews with meta-analyses. <em>Sports Medicine, 55</em>(5), 1213–1231.",
-   "doi": "10.1007/s40279-025-02194-6"
+   "doi": "10.1007/s40279-025-02194-6",
+   "pmcid": "PMC12106159"
   },
   "tian2025": {
    "short": "Tian et al., 2025",
@@ -1420,7 +1429,8 @@
    "basis": "Abstract",
    "pmid": "40573069",
    "apa": "Tian, C., Jiang, Q., Han, M., Guo, L., Huang, R., Zhao, L. &amp; Mao, S. (2025). Effects of beetroot juice on physical performance in professional athletes and healthy individuals: An umbrella review. <em>Nutrients, 17</em>(12), Artikel 1958.",
-   "doi": "10.3390/nu17121958"
+   "doi": "10.3390/nu17121958",
+   "pmcid": "PMC12195723"
   },
   "norouzzadeh2025": {
    "short": "Norouzzadeh et al., 2025",
@@ -1429,7 +1439,8 @@
    "basis": "Abstract",
    "pmid": "40128734",
    "apa": "Norouzzadeh, M., Hasan Rashedi, M., Ghaemi, S., Saber, N., Mirdar Harijani, A., Habibi, H., Mostafavi, S., Sarv, F., Farhadnejad, H., Teymoori, F., Khaleghian, M. &amp; Mirmiran, P. (2025). Plasma nitrate, dietary nitrate, blood pressure, and vascular health biomarkers: A GRADE-assessed systematic review and dose-response meta-analysis of randomized controlled trials. <em>Nutrition Journal, 24</em>(1), Artikel 47.",
-   "doi": "10.1186/s12937-025-01114-8"
+   "doi": "10.1186/s12937-025-01114-8",
+   "pmcid": "PMC11931885"
   },
   "meng2025": {
    "short": "Meng et al., 2025",
@@ -1438,7 +1449,8 @@
    "basis": "Abstract",
    "pmid": "41010367",
    "apa": "Meng, F., Liu, Y., Qiu, B. &amp; Li, J. (2025). Does nitrate supplementation improve muscle strength, power, and sprint performance in females? A systematic review and meta-analysis. <em>Life, 15</em>(9), Artikel 1425.",
-   "doi": "10.3390/life15091425"
+   "doi": "10.3390/life15091425",
+   "pmcid": "PMC12471447"
   },
   "forster2026": {
    "short": "Forster et al., 2026",
@@ -1456,7 +1468,8 @@
    "basis": "Abstract",
    "pmid": "42523624",
    "apa": "Qin, G. &amp; Kim, S. (2026). Effects of beetroot juice supplementation on maximal oxygen uptake during aerobic exercise: A systematic review and meta-analysis. <em>Frontiers in Nutrition, 13</em>, Artikel 1858216.",
-   "doi": "10.3389/fnut.2026.1858216"
+   "doi": "10.3389/fnut.2026.1858216",
+   "pmcid": "PMC13407101"
   },
   "eroglu2026": {
    "short": "Eroglu et al., 2026",
@@ -1465,7 +1478,8 @@
    "basis": "Abstract",
    "pmid": "42588136",
    "apa": "Eroglu, M. N., Pancar, S., López-Torres, O. &amp; Fernández-Elías, V. E. (2026). The effects of beetroot juice supplementation on performance and fatigue during single and repeated sprints: A systematic review and meta-analysis. <em>Nutrients, 18</em>(15), Artikel 2513.",
-   "doi": "10.3390/nu18152513"
+   "doi": "10.3390/nu18152513",
+   "pmcid": "PMC13467929"
   },
   "xie2026": {
    "short": "Xie et al., 2026",
@@ -1474,7 +1488,8 @@
    "basis": "Abstract",
    "pmid": "42931603",
    "apa": "Xie, Y., Han, Y., Du, Q. &amp; Xu, K. (2026). Dietary nitrate supplementation and exercise performance in athletes: A systematic review and meta-analysis of randomised controlled trials. <em>Sports, 14</em>(10), Artikel 466.",
-   "doi": "10.3390/sports14100466"
+   "doi": "10.3390/sports14100466",
+   "pmcid": "PMC13709359"
   },
   "szymocha2026": {
    "short": "Szymocha et al., 2026",
@@ -1483,7 +1498,8 @@
    "basis": "Abstract",
    "pmid": "43059093",
    "apa": "Szymocha, M., Nowaczyk, P. M., Adamczewski, J. &amp; Durkalec-Michalski, K. (2026). Effects of dietary nitrate supplementation in team sport athletes: A systematic review and meta-analysis. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), Artikel 2751378.",
-   "doi": "10.1080/15502783.2026.2751378"
+   "doi": "10.1080/15502783.2026.2751378",
+   "pmcid": "PMC13794745"
   },
   "evangelista2024": {
    "short": "Evangelista et al., 2024",

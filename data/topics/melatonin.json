@@ -906,7 +906,8 @@
    "basis": "Abstract",
    "pmid": "16423108",
    "apa": "Buscemi, N., Vandermeer, B., Hooton, N., Pandya, R., Tjosvold, L., Hartling, L., Baker, G., Klassen, T. P. &amp; Vohra, S. (2005). The efficacy and safety of exogenous melatonin for primary sleep disorders. A meta-analysis. <em>Journal of General Internal Medicine, 20</em>(12), 1151–1158.",
-   "doi": "10.1111/j.1525-1497.2005.0243.x"
+   "doi": "10.1111/j.1525-1497.2005.0243.x",
+   "pmcid": "PMC1490287"
   },
   "buscemi2006": {
    "short": "Buscemi et al., 2006",
@@ -915,7 +916,8 @@
    "basis": "Abstract",
    "pmid": "16473858",
    "apa": "Buscemi, N., Vandermeer, B., Hooton, N., Pandya, R., Tjosvold, L., Hartling, L., Vohra, S., Klassen, T. P. &amp; Baker, G. (2006). Efficacy and safety of exogenous melatonin for secondary sleep disorders and sleep disorders accompanying sleep restriction: Meta-analysis. <em>BMJ, 332</em>(7538), 385–393.",
-   "doi": "10.1136/bmj.38731.532766.F6"
+   "doi": "10.1136/bmj.38731.532766.F6",
+   "pmcid": "PMC1370968"
   },
   "ferraciolioda2013": {
    "short": "Ferracioli-Oda et al., 2013",
@@ -924,7 +926,8 @@
    "basis": "Abstract",
    "pmid": "23691095",
    "apa": "Ferracioli-Oda, E., Qawasmi, A. &amp; Bloch, M. H. (2013). Meta-analysis: Melatonin for the treatment of primary sleep disorders. <em>PLOS ONE, 8</em>(5), Artikel e63773.",
-   "doi": "10.1371/journal.pone.0063773"
+   "doi": "10.1371/journal.pone.0063773",
+   "pmcid": "PMC3656905"
   },
   "liira2014": {
    "short": "Liira et al., 2014",
@@ -933,7 +936,8 @@
    "basis": "Abstract",
    "pmid": "25113164",
    "apa": "Liira, J., Verbeek, J. H., Costa, G., Driscoll, T. R., Sallinen, M., Isotalo, L. K. &amp; Ruotsalainen, J. H. (2014). Pharmacological interventions for sleepiness and sleep disturbances caused by shift work. <em>Cochrane Database of Systematic Reviews, 2014</em>(8), CD009776.",
-   "doi": "10.1002/14651858.CD009776.pub2"
+   "doi": "10.1002/14651858.CD009776.pub2",
+   "pmcid": "PMC10025070"
   },
   "tortorolo2015": {
    "short": "Tortorolo et al., 2015",
@@ -1032,7 +1036,8 @@
    "basis": "Abstract",
    "pmid": "37892543",
    "apa": "Almendros-Ruiz, A., Lopez-Moro, A., Conde-Pipò, J., Santalla, A., Requena, B. &amp; Mariscal-Arcas, M. (2023). The effects of melatonin supplementation on professional football player performance: A systematic review. <em>Nutrients, 15</em>(20), Artikel 4467.",
-   "doi": "10.3390/nu15204467"
+   "doi": "10.3390/nu15204467",
+   "pmcid": "PMC10610359"
   },
   "drummond2024": {
    "short": "Drummond et al., 2024",
@@ -1050,7 +1055,8 @@
    "basis": "Abstract",
    "pmid": "36872593",
    "apa": "Faria, V. S., Messias, L. H. D., Pejon, T. M. M. &amp; Beck, W. R. (2024). Influence of acute melatonin administration on human physical performance: A systematic review. <em>Sports Health, 16</em>(1), 70–78.",
-   "doi": "10.1177/19417381231155142"
+   "doi": "10.1177/19417381231155142",
+   "pmcid": "PMC10732111"
   },
   "celorriosanmiguel2024": {
    "short": "Celorrio San Miguel et al., 2024",
@@ -1059,7 +1065,8 @@
    "basis": "Abstract",
    "pmid": "38613044",
    "apa": "Celorrio San Miguel, A. M., Roche, E., Herranz-López, M., Celorrio San Miguel, M., Mielgo-Ayuso, J. &amp; Fernández-Lázaro, D. (2024). Impact of melatonin supplementation on sports performance and circulating biomarkers in highly trained athletes: A systematic review of randomized controlled trials. <em>Nutrients, 16</em>(7), Artikel 1011.",
-   "doi": "10.3390/nu16071011"
+   "doi": "10.3390/nu16071011",
+   "pmcid": "PMC11013451"
   },
   "cruzsanabria2024": {
    "short": "Cruz-Sanabria et al., 2024",
@@ -1078,7 +1085,8 @@
    "pmid": "41769636",
    "apa": "Guo, J., Zhou, L., Gu, J., Sun, J., Liu, G. &amp; Wei, C. (2026). Timing-dependent effects of melatonin supplementation on exercise performance and exercise-induced muscle damage: A systematic review and meta-analysis. <em>Frontiers in Nutrition, 13</em>, Artikel 1742464.",
    "doi": "10.3389/fnut.2026.1742464",
-   "flag": "Die Senkung der Kreatinkinase wird im Abstract als positive SMD (0,59) angegeben; hier als Senkung wiedergegeben."
+   "flag": "Die Senkung der Kreatinkinase wird im Abstract als positive SMD (0,59) angegeben; hier als Senkung wiedergegeben.",
+   "pmcid": "PMC12946080"
   },
   "hadi2019": {
    "short": "Hadi et al., 2019",
@@ -1096,7 +1104,8 @@
    "basis": "Abstract",
    "pmid": "33581247",
    "apa": "Cho, J. H., Bhutani, S., Kim, C. H. &amp; Irwin, M. R. (2021). Anti-inflammatory effects of melatonin: A systematic review and meta-analysis of clinical trials. <em>Brain, Behavior, and Immunity, 93</em>, 245–253.",
-   "doi": "10.1016/j.bbi.2021.01.034"
+   "doi": "10.1016/j.bbi.2021.01.034",
+   "pmcid": "PMC7979486"
   },
   "mostafavi2017": {
    "short": "Mostafavi et al., 2017",

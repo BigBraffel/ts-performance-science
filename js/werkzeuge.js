@@ -141,6 +141,7 @@ async function renderArbeitsweise() {
     <div class="method">
       <div class="card"><h3>Rückzüge und Korrekturen</h3><p>Zurückgezogene Arbeiten verlieren ihre Belegfunktion und bleiben nur im Forschungsverlauf, gekennzeichnet. Korrigieren Autoren ihre Zahlen, werden die Werte auf der Seite angepasst.</p></div>
       <div class="card"><h3>Preprints</h3><p>Noch nicht begutachtete Arbeiten sind als Preprint markiert. Erscheinen sie in einer Fachzeitschrift, wird die begutachtete Fassung übernommen und verglichen.</p></div>
+      <div class="card"><h3>Volltexte</h3><p>Europe PMC meldet, welche zitierten Arbeiten frei als Volltext vorliegen. Diese werden nach und nach gelesen, um Zahlen aus dem Abstract zu präzisieren, und dann als „Volltext“ markiert.</p></div>
       <div class="card"><h3>Widerspruchs-Radar</h3><p>Neue Übersichtsarbeiten, die zitierte Übersichtsarbeiten zitieren, werden gesichtet – so fallen Befunde auf, die später bestätigt oder widerlegt wurden.</p></div>
     </div></section>
   <section id="aw-zitieren"><h2>Zitieren und Nachprüfen</h2>
@@ -148,7 +149,7 @@ async function renderArbeitsweise() {
   <section id="aw-grenzen"><h2>Grenzen</h2>
     <ul class="aw-list">
       <li>Recherche und Zusammenfassung erstellt eine KI. Fehler sind möglich – bitte über „⚑ Melden“ hinweisen.</li>
-      <li>Überwiegend wurden Abstracts ausgewertet; Details aus Volltexten fehlen dann.</li>
+      <li>Überwiegend wurden Abstracts ausgewertet; Details aus Volltexten fehlen dann. Ist ein Volltext frei verfügbar (Europe PMC), ist er im Literaturverzeichnis verlinkt und wird bei den Aktualisierungen schrittweise nachgeprüft.</li>
       <li>Im Fokus stehen gesunde Erwachsene und Sportler. Für Erkrankte, Schwangere, Kinder und Jugendliche gelten die Ableitungen nicht ohne Weiteres.</li>
       <li>Die Seite ersetzt keine ärztliche oder ernährungswissenschaftliche Beratung. <a href="#hinweis">Haftungsausschluss</a></li>
     </ul></section>`;
@@ -339,6 +340,15 @@ let KONSENS = null;
 const ABGLEICH = { passt: ["e1", "Stimmt überein"], teilweise: ["em", "Weitgehend gleich"], abweichend: ["e3", "Weicht ab"], keine: ["e0", "Nicht bewertet"] };
 async function loadKonsensData() { if (!KONSENS) KONSENS = await (await fetch("data/konsens.json")).json(); return KONSENS; }
 const ksSrc = (keys) => `<details class="ww-src"><summary>Quellen (${keys.length})</summary><ul>${keys.map(k => `<li>${KONSENS.sources[k].apa}${KONSENS.sources[k].doi ? ` <a href="https://doi.org/${KONSENS.sources[k].doi}">https://doi.org/${KONSENS.sources[k].doi}</a>` : ""} <small>${KONSENS.sources[k].type}</small></li>`).join("")}</ul></details>`;
+/* Zugelassene Gesundheitsangaben der EU (Verordnung 432/2012) */
+const EU_ART = { zugelassen: ["e1", "Angaben zugelassen"], einzeln: ["em", "Nur für Inhaltsstoffe"], keine: ["e0", "Keine zugelassene Angabe"], pflanzlich: ["em", "Bewertung ausgesetzt"] };
+function euHTML(e) {
+  const [c, lab] = EU_ART[e.art];
+  return `<div class="card konsens"><div class="myth-head"><h3>Zugelassene Gesundheitsangaben (EU)</h3><span class="verdict ${c}">${lab}</span></div>
+    <p class="cap">${KONSENS.eu_hinweis}</p>
+    ${e.angaben.length ? `<ul class="ks-list">${e.angaben.map(a => `<li>${a}</li>`).join("")}</ul>` : ""}
+    ${e.t ? `<p>${e.t}</p>` : ""}${ksSrc(e.art === "pflanzlich" ? ["eu432", "efsa_hc"] : ["eu432"])}</div>`;
+}
 function verunreinigungHTML() {
   const v = KONSENS.verunreinigung;
   return `<details class="card konsens"><summary><h3>${v.titel}</h3></summary>${v.t.map(x => `<p>${x}</p>`).join("")}<p class="ww-rat"><b>Praxis:</b> ${v.rat}</p>${ksSrc(v.s)}</details>`;
@@ -350,7 +360,7 @@ async function loadKonsens(id) {
   el.innerHTML = `<div class="card konsens"><div class="myth-head"><h3>Abgleich mit Expertenkonsens</h3><span class="verdict ${c}">${lab}</span></div>
     <p class="cap">${KONSENS.hinweis}</p>
     <ul class="ks-list"><li><b>IOC (2018):</b> ${k.ioc_text}</li><li><b>AIS:</b> ${k.ais_text}</li></ul>
-    <p>${k.t}</p>${ksSrc(["maughan2018", "ais"])}</div>${verunreinigungHTML()}`;
+    <p>${k.t}</p>${ksSrc(["maughan2018", "ais"])}</div>${k.eu ? euHTML(k.eu) : ""}${verunreinigungHTML()}`;
 }
 function loadScreening(id) {
   fetch(`data/screening/${id}.json`).then(r => r.json()).then(reg => {

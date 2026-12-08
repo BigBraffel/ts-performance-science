@@ -1269,7 +1269,8 @@
    "basis": "Abstract",
    "pmid": "20205813",
    "apa": "Goldstein, E. R., Ziegenfuss, T., Kalman, D., Kreider, R., Campbell, B., Wilborn, C., Taylor, L., Willoughby, D., Stout, J., Graves, B. S., Wildman, R., Ivy, J. L., Spano, M., Smith, A. E. &amp; Antonio, J. (2010). International Society of Sports Nutrition position stand: Caffeine and performance. <em>Journal of the International Society of Sports Nutrition, 7</em>(1), Artikel 5.",
-   "doi": "10.1186/1550-2783-7-5"
+   "doi": "10.1186/1550-2783-7-5",
+   "pmcid": "PMC2824625"
   },
   "guest2021": {
    "short": "Guest et al., 2021",
@@ -1278,7 +1279,8 @@
    "basis": "Abstract",
    "pmid": "33388079",
    "apa": "Guest, N. S., VanDusseldorp, T. A., Nelson, M. T., Grgic, J., Schoenfeld, B. J., Jenkins, N. D. M., Arent, S. M., Antonio, J., Stout, J. R., Trexler, E. T., Smith-Ryan, A. E., Goldstein, E. R., Kalman, D. S. &amp; Campbell, B. I. (2021). International Society of Sports Nutrition position stand: Caffeine and exercise performance. <em>Journal of the International Society of Sports Nutrition, 18</em>(1), Artikel 1.",
-   "doi": "10.1186/s12970-020-00383-4"
+   "doi": "10.1186/s12970-020-00383-4",
+   "pmcid": "PMC7777221"
   },
   "lowery2023": {
    "short": "Lowery et al., 2023",
@@ -1287,7 +1289,8 @@
    "basis": "Abstract",
    "pmid": "37498180",
    "apa": "Lowery, L. M., Anderson, D. E., Scanlon, K. F., Stack, A., Escalante, G., Campbell, S. C., Kerksick, C. M., Nelson, M. T., Ziegenfuss, T. N., VanDusseldorp, T. A., Kalman, D. S., Campbell, B. I., Kreider, R. B. &amp; Antonio, J. (2023). International Society of Sports Nutrition position stand: Coffee and sports performance. <em>Journal of the International Society of Sports Nutrition, 20</em>(1), Artikel 2237952.",
-   "doi": "10.1080/15502783.2023.2237952"
+   "doi": "10.1080/15502783.2023.2237952",
+   "pmcid": "PMC10375938"
   },
   "grgic2020": {
    "short": "Grgic et al., 2020",
@@ -1305,7 +1308,8 @@
    "basis": "Abstract",
    "pmid": "39170391",
    "apa": "Bilondi, H. T., Valipour, H., Khoshro, S., Jamilian, P., Ostadrahimi, A. &amp; Zarezadeh, M. (2024). The effect of caffeine supplementation on muscular strength and endurance: A meta-analysis of meta-analyses. <em>Heliyon, 10</em>(15), Artikel e35025.",
-   "doi": "10.1016/j.heliyon.2024.e35025"
+   "doi": "10.1016/j.heliyon.2024.e35025",
+   "pmcid": "PMC11336343"
   },
   "doherty2004": {
    "short": "Doherty & Smith, 2004",
@@ -1332,7 +1336,8 @@
    "basis": "Abstract",
    "pmid": "36615805",
    "apa": "Wang, Z., Qiu, B., Gao, J. &amp; Del Coso, J. (2022). Effects of caffeine intake on endurance running performance and time to exhaustion: A systematic review and meta-analysis. <em>Nutrients, 15</em>(1), Artikel 148.",
-   "doi": "10.3390/nu15010148"
+   "doi": "10.3390/nu15010148",
+   "pmcid": "PMC9824573"
   },
   "xue2025": {
    "short": "Xue et al., 2025",
@@ -1341,7 +1346,8 @@
    "basis": "Abstract",
    "pmid": "41374083",
    "apa": "Xue, R., Huang, J., Chen, B., Ding, L., Guo, L., Cao, Y. &amp; Girard, O. (2025). Effects of caffeine dose and administration method on time-trial performance: A systematic review and network meta-analysis. <em>Nutrients, 17</em>(23), Artikel 3792.",
-   "doi": "10.3390/nu17233792"
+   "doi": "10.3390/nu17233792",
+   "pmcid": "PMC12694421"
   },
   "martins2026": {
    "short": "Martins et al., 2026",
@@ -1350,7 +1356,8 @@
    "basis": "Abstract",
    "pmid": "42356375",
    "apa": "Martins, G. L., Aparecido, J. M., Marquezi, M. L., Frientes, C. S., Miedes, L. R., Fornel, M. S., Fernandes, T. &amp; Lancha, A. H. (2026). Dose-response effect of oral caffeine use on aerobic exercise performance: A systematic review and meta-analysis. <em>Nutrients, 18</em>(12), Artikel 1989.",
-   "doi": "10.3390/nu18121989"
+   "doi": "10.3390/nu18121989",
+   "pmcid": "PMC13305852"
   },
   "warren2010": {
    "short": "Warren et al., 2010",
@@ -1368,7 +1375,8 @@
    "basis": "Abstract",
    "pmid": "29527137",
    "apa": "Grgic, J., Trexler, E. T., Lazinica, B. &amp; Pedisic, Z. (2018). Effects of caffeine intake on muscle strength and power: A systematic review and meta-analysis. <em>Journal of the International Society of Sports Nutrition, 15</em>, Artikel 11.",
-   "doi": "10.1186/s12970-018-0216-0"
+   "doi": "10.1186/s12970-018-0216-0",
+   "pmcid": "PMC5839013"
   },
   "grgic2022": {
    "short": "Grgic, 2022",
@@ -1413,7 +1421,8 @@
    "basis": "Abstract",
    "pmid": "41228548",
    "apa": "Wang, Y., Su, W., Zhang, S., Zhao, L., Lv, Y., Gu, B. &amp; Yu, L. (2025). Effects of acute caffeine ingestion on repeated sprint ability: A systematic review and meta-analysis. <em>Nutrients, 17</em>(21), Artikel 3475.",
-   "doi": "10.3390/nu17213475"
+   "doi": "10.3390/nu17213475",
+   "pmcid": "PMC12608157"
   },
   "carvalho2022": {
    "short": "Carvalho et al., 2022",
@@ -1431,7 +1440,8 @@
    "basis": "Abstract",
    "pmid": "42897966",
    "apa": "Hurst, P., Hanssen, J., Marticorena, F., Schiphof-Godart, L., Souza, H. L. R., Marocolo, M. &amp; Saunders, B. (2026). Placebo effects of caffeine on sport performance: A systematic review and meta-analysis. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), Artikel 2747142.",
-   "doi": "10.1080/15502783.2026.2747142"
+   "doi": "10.1080/15502783.2026.2747142",
+   "pmcid": "PMC13686187"
   },
   "barreto2024": {
    "short": "Barreto et al., 2024",
@@ -1449,7 +1459,8 @@
    "basis": "Abstract",
    "pmid": "38158179",
    "apa": "Wang, J., Dewi, L., Peng, Y., Hou, C. W., Song, Y. &amp; Condello, G. (2024). Does ergogenic effect of caffeine supplementation depend on CYP1A2 genotypes? A systematic review with meta-analysis. <em>Journal of Sport and Health Science, 13</em>(4), 499–508.",
-   "doi": "10.1016/j.jshs.2023.12.005"
+   "doi": "10.1016/j.jshs.2023.12.005",
+   "pmcid": "PMC11184386"
   },
   "gardiner2023": {
    "short": "Gardiner et al., 2023",
@@ -1467,7 +1478,8 @@
    "basis": "Abstract",
    "pmid": "41003623",
    "apa": "Kocak, A., Georgousopoulou, E., Knight-Agarwal, C. R., Matthews, R. &amp; Minehan, M. (2025). The effect of consuming caffeine before late afternoon/evening training or competition on sleep: A systematic review with meta-analysis. <em>Sports, 13</em>(9), Artikel 317.",
-   "doi": "10.3390/sports13090317"
+   "doi": "10.3390/sports13090317",
+   "pmcid": "PMC12473705"
   },
   "desouza2022": {
    "short": "de Souza et al., 2022",
@@ -1512,7 +1524,8 @@
    "basis": "Abstract",
    "pmid": "29167102",
    "apa": "Poole, R., Kennedy, O. J., Roderick, P., Fallowfield, J. A., Hayes, P. C. &amp; Parkes, J. (2017). Coffee consumption and health: Umbrella review of meta-analyses of multiple health outcomes. <em>BMJ, 359</em>, Artikel j5024.",
-   "doi": "10.1136/bmj.j5024"
+   "doi": "10.1136/bmj.j5024",
+   "pmcid": "PMC5696634"
   },
   "klove2025": {
    "short": "Kløve & Petersen, 2025",

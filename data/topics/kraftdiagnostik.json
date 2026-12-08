@@ -912,7 +912,8 @@
    "basis": "Abstract",
    "pmid": "26941023",
    "apa": "Maffiuletti, N. A., Aagaard, P., Blazevich, A. J., Folland, J., Tillin, N. &amp; Duchateau, J. (2016). Rate of force development: Physiological and methodological considerations. <em>European Journal of Applied Physiology, 116</em>(6), 1091–1116.",
-   "doi": "10.1007/s00421-016-3346-6"
+   "doi": "10.1007/s00421-016-3346-6",
+   "pmcid": "PMC4875063"
   },
   "haugen2016": {
    "short": "Haugen & Buchheit, 2016",
@@ -930,7 +931,8 @@
    "basis": "Abstract",
    "pmid": "36873661",
    "apa": "Warneke, K., Wagner, C. M., Keiner, M., Hillebrecht, M., Schiemann, S., Behm, D. G., Wallot, S. &amp; Wirth, K. (2023). Maximal strength measurement: A critical evaluation of common methods – A narrative review. <em>Frontiers in Sports and Active Living, 5</em>, Artikel 1105201.",
-   "doi": "10.3389/fspor.2023.1105201"
+   "doi": "10.3389/fspor.2023.1105201",
+   "pmcid": "PMC9981657"
   },
   "grgic2020": {
    "short": "Grgic et al., 2020",
@@ -939,7 +941,8 @@
    "basis": "Abstract",
    "pmid": "32681399",
    "apa": "Grgic, J., Lazinica, B., Schoenfeld, B. J. &amp; Pedisic, Z. (2020). Test-retest reliability of the one-repetition maximum (1RM) strength assessment: A systematic review. <em>Sports Medicine – Open, 6</em>(1), 31.",
-   "doi": "10.1186/s40798-020-00260-z"
+   "doi": "10.1186/s40798-020-00260-z",
+   "pmcid": "PMC7367986"
   },
   "levinger2009": {
    "short": "Levinger et al., 2009",
@@ -983,7 +986,8 @@
    "basis": "Abstract",
    "pmid": "37493929",
    "apa": "Greig, L., Aspe, R. R., Hall, A., Comfort, P., Cooper, K. &amp; Swinton, P. A. (2023). The predictive validity of individualised load-velocity relationships for predicting 1RM: A systematic review and individual participant data meta-analysis. <em>Sports Medicine, 53</em>(9), 1693–1708.",
-   "doi": "10.1007/s40279-023-01854-9"
+   "doi": "10.1007/s40279-023-01854-9",
+   "pmcid": "PMC10432349"
   },
   "lemense2024": {
    "short": "LeMense et al., 2024",
@@ -1001,7 +1005,8 @@
    "basis": "Abstract",
    "pmid": "42690493",
    "apa": "Claassen, N., Siegel, S. D., Sproll, M., Lebelt, N., Bargende, A. V., Fasold, A. M. &amp; Warneke, K. (2026). Reliability, device agreement and validity of load-velocity profiles: A systematic review with meta-analysis. <em>Sports Medicine – Open, 12</em>(1), Artikel 131.",
-   "doi": "10.1186/s40798-026-01102-0"
+   "doi": "10.1186/s40798-026-01102-0",
+   "pmcid": "PMC13542044"
   },
   "silva2021": {
    "short": "Silva et al., 2021",
@@ -1010,7 +1015,8 @@
    "basis": "Abstract",
    "pmid": "33918020",
    "apa": "Silva, R., Rico-González, M., Lima, R., Akyildiz, Z., Pino-Ortega, J. &amp; Clemente, F. M. (2021). Validity and reliability of mobile applications for assessing strength, power, velocity, and change-of-direction: A systematic review. <em>Sensors, 21</em>(8), Artikel 2623.",
-   "doi": "10.3390/s21082623"
+   "doi": "10.3390/s21082623",
+   "pmcid": "PMC8070051"
   },
   "wannouch2025": {
    "short": "Wannouch et al., 2025",
@@ -1019,7 +1025,8 @@
    "basis": "Abstract",
    "pmid": "40920738",
    "apa": "Wannouch, Y. J., Leahey, S. R., Ramírez-Campillo, R., Banyard, H. G., Dorrell, H. S., Stern, S., Ross, G. J., Laffer, J. C., Chua, K. Y. H. &amp; Comfort, P. (2025). A systematic review using a multi-layered criteria framework for assessing the validity and reliability of velocity monitoring devices in resistance training. <em>PLOS ONE, 20</em>(9), Artikel e0324606.",
-   "doi": "10.1371/journal.pone.0324606"
+   "doi": "10.1371/journal.pone.0324606",
+   "pmcid": "PMC12416690"
   },
   "halperin2022": {
    "short": "Halperin et al., 2022",
@@ -1037,7 +1044,8 @@
    "basis": "Abstract",
    "pmid": "33424678",
    "apa": "Armes, C., Standish-Hunt, H., Androulakis-Korakakis, P., Michalopoulos, N., Georgieva, T., Hammond, A., Fisher, J. P., Gentil, P., Giessing, J. &amp; Steele, J. (2020). „Just one more rep!“ – Ability to predict proximity to task failure in resistance trained persons. <em>Frontiers in Psychology, 11</em>, Artikel 565416.",
-   "doi": "10.3389/fpsyg.2020.565416"
+   "doi": "10.3389/fpsyg.2020.565416",
+   "pmcid": "PMC7785525"
   },
   "mirasmoreno2025": {
    "short": "Miras-Moreno et al., 2025",
@@ -1055,7 +1063,8 @@
    "basis": "Abstract",
    "pmid": "28631257",
    "apa": "Drake, D., Kennedy, R. &amp; Wallace, E. (2017). The validity and responsiveness of isometric lower body multi-joint tests of muscular strength: A systematic review. <em>Sports Medicine – Open, 3</em>(1), 23.",
-   "doi": "10.1186/s40798-017-0091-2"
+   "doi": "10.1186/s40798-017-0091-2",
+   "pmcid": "PMC5476535"
   },
   "grgic2022": {
    "short": "Grgic et al., 2022",
@@ -1064,7 +1073,8 @@
    "basis": "Abstract",
    "pmid": "35309521",
    "apa": "Grgic, J., Scapec, B., Mikulic, P. &amp; Pedisic, Z. (2022). Test-retest reliability of isometric mid-thigh pull maximum strength assessment: A systematic review. <em>Biology of Sport, 39</em>(2), 407–414.",
-   "doi": "10.5114/biolsport.2022.106149"
+   "doi": "10.5114/biolsport.2022.106149",
+   "pmcid": "PMC8919882"
   },
   "lum2020": {
    "short": "Lum et al., 2020",
@@ -1073,7 +1083,8 @@
    "basis": "Abstract",
    "pmid": "32429176",
    "apa": "Lum, D., Haff, G. G. &amp; Barbosa, T. M. (2020). The relationship between isometric force-time characteristics and dynamic performance: A systematic review. <em>Sports, 8</em>(5), 63.",
-   "doi": "10.3390/sports8050063"
+   "doi": "10.3390/sports8050063",
+   "pmcid": "PMC7281606"
   },
   "james2024": {
    "short": "James et al., 2024",
@@ -1100,7 +1111,8 @@
    "basis": "Abstract",
    "pmid": "29071305",
    "apa": "Chamorro, C., Armijo-Olivo, S., De la Fuente, C., Fuentes, J. &amp; Javier Chirosa, L. (2017). Absolute reliability and concurrent validity of hand held dynamometry and isokinetic dynamometry in the hip, knee and ankle joint: Systematic review and meta-analysis. <em>Open Medicine, 12</em>, 359–375.",
-   "doi": "10.1515/med-2017-0052"
+   "doi": "10.1515/med-2017-0052",
+   "pmcid": "PMC5651404"
   },
   "green2018": {
    "short": "Green et al., 2018",
@@ -1127,7 +1139,8 @@
    "basis": "Abstract",
    "pmid": "37978338",
    "apa": "Gençoğlu, C., Ulupınar, S., Özbay, S., Turan, M., Savaş, B. Ç., Asan, S. &amp; İnce, İ. (2023). Validity and reliability of „My Jump app“ to assess vertical jump performance: A meta-analytic review. <em>Scientific Reports, 13</em>(1), Artikel 20137.",
-   "doi": "10.1038/s41598-023-46935-x"
+   "doi": "10.1038/s41598-023-46935-x",
+   "pmcid": "PMC10656545"
   },
   "xu2023": {
    "short": "Xu et al., 2023",
@@ -1136,7 +1149,8 @@
    "basis": "Abstract",
    "pmid": "36940054",
    "apa": "Xu, J., Turner, A., Comfort, P., Harry, J. R., McMahon, J. J., Chavda, S. &amp; Bishop, C. (2023). A systematic review of the different calculation methods for measuring jump height during the countermovement and drop jump tests. <em>Sports Medicine, 53</em>(5), 1055–1072.",
-   "doi": "10.1007/s40279-023-01828-x"
+   "doi": "10.1007/s40279-023-01828-x",
+   "pmcid": "PMC10115716"
   },
   "multhaupt2024": {
    "short": "Multhuaptff et al., 2024",
@@ -1146,7 +1160,8 @@
    "pmid": "38736609",
    "apa": "Multhuaptff, W., Fernández-Peña, E., Moreno-Villanueva, A., Soler-López, A., Rico-González, M., Manuel Clemente, F., Bravo-Cucci, S. &amp; Pino-Ortega, J. (2024). Concurrent-validity and reliability of photocells in sport: A systematic review. <em>Journal of Human Kinetics, 92</em>, 53–71.",
    "doi": "10.5114/jhk/174285",
-   "flag": "Erstautorname so in PubMed geschrieben („Multhuaptff“); möglicherweise Schreibfehler der Datenbank."
+   "flag": "Erstautorname so in PubMed geschrieben („Multhuaptff“); möglicherweise Schreibfehler der Datenbank.",
+   "pmcid": "PMC11079923"
   },
   "marinjimenez2024": {
    "short": "Marin-Jimenez et al., 2024",
@@ -1155,7 +1170,8 @@
    "basis": "Abstract",
    "pmid": "39167610",
    "apa": "Marin-Jimenez, N., Perez-Bey, A., Cruz-Leon, C., Conde-Caveda, J., Segura-Jimenez, V., Castro-Piñero, J. &amp; Cuenca-Garcia, M. (2024). Criterion-related validity and reliability of the standing long jump test in adults: The adult-fit project. <em>European Journal of Sport Science, 24</em>(9), 1379–1392.",
-   "doi": "10.1002/ejsc.12182"
+   "doi": "10.1002/ejsc.12182",
+   "pmcid": "PMC11369318"
   },
   "cuenca2022": {
    "short": "Cuenca-Garcia et al., 2022",
@@ -1173,7 +1189,8 @@
    "basis": "Abstract",
    "pmid": "30768197",
    "apa": "Yang, J., Christophi, C. A., Farioli, A., Baur, D. M., Moffatt, S., Zollinger, T. W. &amp; Kales, S. N. (2019). Association between push-up exercise capacity and future cardiovascular events among active adult men. <em>JAMA Network Open, 2</em>(2), Artikel e188341.",
-   "doi": "10.1001/jamanetworkopen.2018.8341"
+   "doi": "10.1001/jamanetworkopen.2018.8341",
+   "pmcid": "PMC6484614"
   },
   "cooper2010": {
    "short": "Cooper et al., 2010",
@@ -1182,7 +1199,8 @@
    "basis": "Abstract",
    "pmid": "20829298",
    "apa": "Cooper, R., Kuh, D., Hardy, R., Mortality Review Group &amp; FALCon and HALCyon Study Teams (2010). Objectively measured physical capability levels and mortality: Systematic review and meta-analysis. <em>BMJ, 341</em>, c4467.",
-   "doi": "10.1136/bmj.c4467"
+   "doi": "10.1136/bmj.c4467",
+   "pmcid": "PMC2938886"
   },
   "garciahermoso2018": {
    "short": "García-Hermoso et al., 2018",
@@ -1200,7 +1218,8 @@
    "basis": "Abstract",
    "pmid": "32565244",
    "apa": "Soysal, P., Hurst, C., Demurtas, J., Firth, J., Howden, R., Yang, L., Tully, M. A., Koyanagi, A., Ilie, P. C., López-Sánchez, G. F., Schwingshackl, L., Veronese, N. &amp; Smith, L. (2021). Handgrip strength and health outcomes: Umbrella review of systematic reviews with meta-analyses of observational studies. <em>Journal of Sport and Health Science, 10</em>(3), 290–295.",
-   "doi": "10.1016/j.jshs.2020.06.009"
+   "doi": "10.1016/j.jshs.2020.06.009",
+   "pmcid": "PMC8167328"
   },
   "marinjimenez2026": {
    "short": "Marín-Jiménez et al., 2026",
@@ -1209,7 +1228,8 @@
    "basis": "Abstract",
    "pmid": "41667153",
    "apa": "Marín-Jiménez, N., Bizzozero-Peroni, B., Molina-Garcia, P., Ortega, F. B., Chaput, J. P., Zhang, K., Lang, J. J., McGrath, R., Tomkinson, G. R., Martínez-Vizcaíno, V., Cuenca-García, M. &amp; Castro-Piñero, J. (2026). Clinical importance of simple muscular fitness tests to predict long-term health conditions: A systematic review and meta-analysis of 94 cohort studies. <em>British Journal of Sports Medicine, 60</em>(6), 465–483.",
-   "doi": "10.1136/bjsports-2024-109173"
+   "doi": "10.1136/bjsports-2024-109173",
+   "pmcid": "PMC13018823"
   },
   "bobos2020": {
    "short": "Bobos et al., 2020",
@@ -1227,7 +1247,8 @@
    "basis": "Abstract",
    "pmid": "40933322",
    "apa": "Abe, T., Song, J. S., Dankel, S. J., Viana, R. B., Abe, A. &amp; Loenneke, J. P. (2025). Impact of potential moderating factors on absolute test-retest reliability of grip strength measurements in healthy populations: A systematic review with meta-analysis. <em>Journal of Sports Science &amp; Medicine, 24</em>(3), 543–554.",
-   "doi": "10.52082/jssm.2025.543"
+   "doi": "10.52082/jssm.2025.543",
+   "pmcid": "PMC12418191"
   },
   "nunezcortes2022": {
    "short": "Núñez-Cortés et al., 2022",
@@ -1245,7 +1266,8 @@
    "basis": "Abstract",
    "pmid": "37792272",
    "apa": "Nuzzo, J. L., Pinto, M. D., Nosaka, K. &amp; Steele, J. (2024). Maximal number of repetitions at percentages of the one repetition maximum: A meta-regression and moderator analysis of sex, age, training status, and exercise. <em>Sports Medicine, 54</em>(2), 303–321.",
-   "doi": "10.1007/s40279-023-01937-7"
+   "doi": "10.1007/s40279-023-01937-7",
+   "pmcid": "PMC10933212"
   }
  }
 }

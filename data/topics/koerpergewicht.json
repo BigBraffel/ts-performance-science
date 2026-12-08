@@ -573,7 +573,8 @@
    "basis": "Abstract",
    "pmid": "41701248",
    "apa": "Lohmann, L. H., Afonso, J., Behm, D. G., Siegel, S. D., Keiner, M., Wirth, K., Blazevich, A. J., Helms, E. R., Spence, A. J. &amp; Warneke, K. (2026). What is resistance exercise? A review of current uses and potential ways forward. <em>European Journal of Applied Physiology, 126</em>(5), 2393–2403.",
-   "doi": "10.1007/s00421-026-06148-2"
+   "doi": "10.1007/s00421-026-06148-2",
+   "pmcid": "PMC13236796"
   },
   "wiedenmann2025": {
    "short": "Wiedenmann et al., 2025",
@@ -592,7 +593,8 @@
    "pmid": "35250604",
    "apa": "Liu, X., Gao, Y., Lu, J., Ma, Q., Shi, Y., Liu, J., Xin, S. &amp; Su, H. (2021). Effects of different resistance exercise forms on body composition and muscle strength in overweight and/or obese individuals: A systematic review and meta-analysis. <em>Frontiers in Physiology, 12</em>, Artikel 791999.",
    "doi": "10.3389/fphys.2021.791999",
-   "flag": "Population: Übergewicht und Adipositas; Übertragbarkeit auf Normalgewichtige eingeschränkt."
+   "flag": "Population: Übergewicht und Adipositas; Übertragbarkeit auf Normalgewichtige eingeschränkt.",
+   "pmcid": "PMC8895240"
   },
   "schoenfeld2017": {
    "short": "Schoenfeld et al., 2017",
@@ -610,7 +612,8 @@
    "basis": "Abstract",
    "pmid": "36334240",
    "apa": "Refalo, M. C., Helms, E. R., Trexler, E. T., Hamilton, D. L. &amp; Fyfe, J. J. (2023). Influence of resistance training proximity-to-failure on skeletal muscle hypertrophy: A systematic review with meta-analysis. <em>Sports Medicine, 53</em>(3), 649–665.",
-   "doi": "10.1007/s40279-022-01784-y"
+   "doi": "10.1007/s40279-022-01784-y",
+   "pmcid": "PMC9935748"
   },
   "lopes2019": {
    "short": "Lopes et al., 2019",
@@ -620,7 +623,8 @@
    "pmid": "30815258",
    "apa": "Lopes, J. S. S., Machado, A. F., Micheletti, J. K., de Almeida, A. C., Cavina, A. P. &amp; Pastre, C. M. (2019). Effects of training with elastic resistance versus conventional resistance on muscular strength: A systematic review and meta-analysis. <em>SAGE Open Medicine, 7</em>, Artikel 2050312119831116.",
    "doi": "10.1177/2050312119831116",
-   "flag": "Erratum 2020 zu den Effektstärken; im Abstract als korrigiert gekennzeichnet."
+   "flag": "Erratum 2020 zu den Effektstärken; im Abstract als korrigiert gekennzeichnet.",
+   "pmcid": "PMC6383082"
   },
   "oliveira2017": {
    "short": "de Oliveira et al., 2017",
@@ -647,7 +651,8 @@
    "basis": "Abstract",
    "pmid": "41133592",
    "apa": "Stanković, D., Lazić, A., Trajković, N., Okičić, M., Bubanj, A., Vencúrik, T., Gašić, T. &amp; Bubanj, S. (2025). Effects of elastic band training on physical performance in team sports: A systematic review and meta-analysis. <em>Journal of Functional Morphology and Kinesiology, 10</em>(4), Artikel 402.",
-   "doi": "10.3390/jfmk10040402"
+   "doi": "10.3390/jfmk10040402",
+   "pmcid": "PMC12551113"
   },
   "meng2025": {
    "short": "Meng et al., 2025",
@@ -656,7 +661,8 @@
    "basis": "Abstract",
    "pmid": "41278596",
    "apa": "Meng, Y., Hu, Y., Yang, W., Xue, Y. &amp; Yang, S. (2025). Effects of elastic band resistance training on lower limb strength and balance function in older adults: A systematic review and meta-analysis. <em>Frontiers in Sports and Active Living, 7</em>, Artikel 1649305.",
-   "doi": "10.3389/fspor.2025.1649305"
+   "doi": "10.3389/fspor.2025.1649305",
+   "pmcid": "PMC12630110"
   },
   "aguilera2020": {
    "short": "Aguilera-Castells et al., 2020",
@@ -674,7 +680,8 @@
    "basis": "Abstract",
    "pmid": "33498957",
    "apa": "Marquina, M., Lorenzo-Calvo, J., Rivilla-García, J., García-Aliaga, A. &amp; Refoyo Román, I. (2021). Effects on strength, power and speed execution using exercise balls, semi-sphere balance balls and suspension training devices: A systematic review. <em>International Journal of Environmental Research and Public Health, 18</em>(3), Artikel 1026.",
-   "doi": "10.3390/ijerph18031026"
+   "doi": "10.3390/ijerph18031026",
+   "pmcid": "PMC7908215"
   },
   "dhahbi2022": {
    "short": "Dhahbi et al., 2022",
@@ -701,7 +708,8 @@
    "basis": "Abstract",
    "pmid": "35228201",
    "apa": "Momma, H., Kawakami, R., Honda, T. &amp; Sawada, S. S. (2022). Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: A systematic review and meta-analysis of cohort studies. <em>British Journal of Sports Medicine, 56</em>(13), 755–763.",
-   "doi": "10.1136/bjsports-2021-105061"
+   "doi": "10.1136/bjsports-2021-105061",
+   "pmcid": "PMC9209691"
   },
   "manas2021": {
    "short": "Mañas et al., 2021",
@@ -719,7 +727,8 @@
    "basis": "Abstract",
    "pmid": "41302123",
    "apa": "Levín Catrilao, Á., Parada-Flores, B., Aravena-Sagardia, P., Vásquez-Carrasco, E., Hernandez-Martinez, J., Caamaño-Navarrete, F., Arriagada-Hernandez, C., Sandoval, C., Herrera-Valenzuela, T., Branco, B. H. M. &amp; Valdés-Badilla, P. (2025). Effects of body weight strength training on cognitive function and quality of life in healthy older people: A systematic review of randomized controlled trials. <em>Life, 15</em>(11), Artikel 1698.",
-   "doi": "10.3390/life15111698"
+   "doi": "10.3390/life15111698",
+   "pmcid": "PMC12653723"
   },
   "rodriguez2026": {
    "short": "Rodríguez et al., 2026",
@@ -747,7 +756,8 @@
    "pmid": "29541130",
    "apa": "Kikuchi, N. &amp; Nakazato, K. (2017). Low-load bench press and push-up induce similar muscle hypertrophy and strength gain. <em>Journal of Exercise Science and Fitness, 15</em>(1), 37–42.",
    "doi": "10.1016/j.jesf.2017.06.003",
-   "flag": "Im Abstract sind für den M. pectoralis major in beiden Gruppen identische Werte angegeben (17,0 auf 20,8 mm); vermutlich Übertragungsfehler."
+   "flag": "Im Abstract sind für den M. pectoralis major in beiden Gruppen identische Werte angegeben (17,0 auf 20,8 mm); vermutlich Übertragungsfehler.",
+   "pmcid": "PMC5812864"
   },
   "kotarsky2018": {
    "short": "Kotarsky et al., 2018",
@@ -765,7 +775,8 @@
    "basis": "Abstract",
    "pmid": "37598268",
    "apa": "Wei, W., Zhu, J., Ren, S., Jan, Y. K., Zhang, W., Su, R. &amp; He, L. (2023). Effects of progressive body-weight versus barbell back squat training on strength, hypertrophy and body fat among sedentary young women. <em>Scientific Reports, 13</em>(1), Artikel 13505.",
-   "doi": "10.1038/s41598-023-40319-x"
+   "doi": "10.1038/s41598-023-40319-x",
+   "pmcid": "PMC10439966"
   },
   "hertel2022": {
    "short": "Hertel et al., 2022",
@@ -774,7 +785,8 @@
    "basis": "Abstract",
    "pmid": "35883184",
    "apa": "Hertel, G., Hochrein, A., Suren, C., Minzlaff, P., Banke, I. J., Willers, J., von Eisenhart-Rothe, R. &amp; Prodinger, P. M. (2022). Injury incidence and specific injury patterns in app-based bodyweight training (Freeletics): Results of an international survey with 3668 participants. <em>BMC Sports Science, Medicine &amp; Rehabilitation, 14</em>(1), Artikel 145.",
-   "doi": "10.1186/s13102-022-00525-y"
+   "doi": "10.1186/s13102-022-00525-y",
+   "pmcid": "PMC9321304"
   }
  }
 }

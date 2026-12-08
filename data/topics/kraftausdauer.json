@@ -521,7 +521,8 @@
    "pmid": "37792272",
    "apa": "Nuzzo, J. L., Pinto, M. D., Nosaka, K. &amp; Steele, J. (2024). Maximal number of repetitions at percentages of the one repetition maximum: A meta-regression and moderator analysis of sex, age, training status, and exercise. <em>Sports Medicine, 54</em>(2), 303–321.",
    "doi": "10.1007/s40279-023-01937-7",
-   "journal": "Sports Medicine"
+   "journal": "Sports Medicine",
+   "pmcid": "PMC10933212"
   },
   "song2025": {
    "short": "Song et al., 2025",
@@ -539,7 +540,8 @@
    "basis": "Abstract",
    "pmid": "38758463",
    "apa": "Song, J. S., Yamada, Y., Kataoka, R., Hammert, W. B., Kang, A. &amp; Loenneke, J. P. (2024). Cross-Education of muscular endurance: A scoping review. <em>Sports Medicine, 54</em>(7), 1771–1783.",
-   "doi": "10.1007/s40279-024-02042-z"
+   "doi": "10.1007/s40279-024-02042-z",
+   "pmcid": "PMC11258191"
   },
   "chatlaong2026": {
    "short": "Chatlaong et al., 2026",
@@ -566,7 +568,8 @@
    "basis": "Abstract",
    "pmid": "33671664",
    "apa": "Schoenfeld, B. J., Grgic, J., Van Every, D. W. &amp; Plotkin, D. L. (2021). Loading recommendations for muscle strength, hypertrophy, and local endurance: A re-examination of the repetition continuum. <em>Sports, 9</em>(2), Artikel 32.",
-   "doi": "10.3390/sports9020032"
+   "doi": "10.3390/sports9020032",
+   "pmcid": "PMC7927075"
   },
   "campos2002": {
    "short": "Campos et al., 2002",
@@ -611,7 +614,8 @@
    "basis": "Abstract",
    "pmid": "38502540",
    "apa": "Ida, A. &amp; Sasaki, K. (2024). Distinct adaptations of muscle endurance but not strength or hypertrophy to low-load resistance training with and without blood flow restriction. <em>Experimental Physiology, 109</em>(6), 926–938.",
-   "doi": "10.1113/EP091310"
+   "doi": "10.1113/EP091310",
+   "pmcid": "PMC11140179"
   },
   "wu2026": {
    "short": "Wu et al., 2026",
@@ -620,7 +624,8 @@
    "basis": "Abstract",
    "pmid": "42410632",
    "apa": "Wu, S., Xie, L., Zhao, Z., Zheng, X., Yin, X., Hou, J., Zhou, K. &amp; Tang, P. (2026). Effects of resistance training performed to repetition non-failure on exercise performance in healthy adults: A systematic review and meta-analysis. <em>BMC Sports Science, Medicine and Rehabilitation, 18</em>(1), Artikel 333.",
-   "doi": "10.1186/s13102-026-01861-z"
+   "doi": "10.1186/s13102-026-01861-z",
+   "pmcid": "PMC13377779"
   },
   "jukic2021": {
    "short": "Jukic et al., 2021",
@@ -650,7 +655,8 @@
    "pmid": "36178597",
    "apa": "Jukic, I., Castilla, A. P., Ramos, A. G., Van Hooren, B., McGuigan, M. R. &amp; Helms, E. R. (2023). The acute and chronic effects of implementing velocity loss thresholds during resistance training: A systematic review, meta-analysis, and critical evaluation of the literature. <em>Sports Medicine, 53</em>(1), 177–214.",
    "doi": "10.1007/s40279-022-01754-4",
-   "journal": "Sports Medicine"
+   "journal": "Sports Medicine",
+   "pmcid": "PMC9807551"
   },
   "havers2026": {
    "short": "Havers et al., 2026",
@@ -659,7 +665,8 @@
    "basis": "Abstract",
    "pmid": "41920484",
    "apa": "Havers, T., Micke, F., Geisler, S. &amp; Held, S. (2026). Acute and chronic effects of drop-set training: A meta-analysis and systematic review. <em>Sports Medicine – Open, 12</em>(1), 38.",
-   "doi": "10.1186/s40798-026-01012-1"
+   "doi": "10.1186/s40798-026-01012-1",
+   "pmcid": "PMC13043944"
   },
   "zhang2025": {
    "short": "Zhang et al., 2025",
@@ -668,7 +675,8 @@
    "basis": "Abstract",
    "pmid": "39903375",
    "apa": "Zhang, X., Weakley, J., Li, H., Li, Z. &amp; García-Ramos, A. (2025). Superset versus traditional resistance training prescriptions: A systematic review and meta-analysis exploring acute and chronic effects on mechanical, metabolic, and perceptual variables. <em>Sports Medicine, 55</em>(4), 953–975.",
-   "doi": "10.1007/s40279-025-02176-8"
+   "doi": "10.1007/s40279-025-02176-8",
+   "pmcid": "PMC12011898"
   }
  }
 }

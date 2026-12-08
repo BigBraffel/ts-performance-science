@@ -882,7 +882,8 @@
    "type": "Metaanalyse (individuelle Daten)",
    "basis": "Abstract",
    "pmid": "9569395",
-   "apa": "Homocysteine Lowering Trialists’ Collaboration. (1998). Lowering blood homocysteine with folic acid based supplements: Meta-analysis of randomised trials. <em>BMJ, 316</em>(7135), 894–898."
+   "apa": "Homocysteine Lowering Trialists’ Collaboration. (1998). Lowering blood homocysteine with folic acid based supplements: Meta-analysis of randomised trials. <em>BMJ, 316</em>(7135), 894–898.",
+   "pmcid": "PMC28491"
   },
   "clarke2010": {
    "short": "Clarke et al., 2010",
@@ -927,7 +928,8 @@
    "basis": "Abstract",
    "pmid": "24965307",
    "apa": "Clarke, R., Bennett, D., Parish, S., Lewington, S., Skeaff, M., Eussen, S. J., Lewerin, C., Stott, D. J., Armitage, J., Hankey, G. J., Lonn, E., Spence, J. D., Galan, P., de Groot, L. C., Halsey, J., Dangour, A. D., Collins, R., Grodstein, F. &amp; B-Vitamin Treatment Trialists’ Collaboration (2014). Effects of homocysteine lowering with B vitamins on cognitive aging: Meta-analysis of 11 trials with cognitive data on 22,000 individuals. <em>The American Journal of Clinical Nutrition, 100</em>(2), 657–666.",
-   "doi": "10.3945/ajcn.113.076349"
+   "doi": "10.3945/ajcn.113.076349",
+   "pmcid": "PMC4095663"
   },
   "ruan2015": {
    "short": "Ruan et al., 2015",
@@ -936,7 +938,8 @@
    "basis": "Abstract",
    "pmid": "25805360",
    "apa": "Ruan, J., Gong, X., Kong, J., Wang, H., Zheng, X. &amp; Chen, T. (2015). Effect of B vitamin (folate, B6, and B12) supplementation on osteoporotic fracture and bone turnover markers: A meta-analysis. <em>Medical Science Monitor, 21</em>, 875–881.",
-   "doi": "10.12659/MSM.893310"
+   "doi": "10.12659/MSM.893310",
+   "pmcid": "PMC4384513"
   },
   "marticarvajal2017": {
    "short": "Martí-Carvajal et al., 2017",
@@ -945,7 +948,8 @@
    "basis": "Abstract",
    "pmid": "28816346",
    "apa": "Martí-Carvajal, A. J., Solà, I., Lathyris, D. &amp; Dayer, M. (2017). Homocysteine-lowering interventions for preventing cardiovascular events. <em>Cochrane Database of Systematic Reviews, 8</em>(8), CD006612.",
-   "doi": "10.1002/14651858.CD006612.pub5"
+   "doi": "10.1002/14651858.CD006612.pub5",
+   "pmcid": "PMC6483699"
   },
   "markun2021": {
    "short": "Markun et al., 2021",
@@ -954,7 +958,8 @@
    "basis": "Abstract",
    "pmid": "33809274",
    "apa": "Markun, S., Gravestock, I., Jäger, L., Rosemann, T., Pichierri, G. &amp; Burgstaller, J. M. (2021). Effects of vitamin B12 supplementation on cognitive function, depressive symptoms, and fatigue: A systematic review, meta-analysis, and meta-regression. <em>Nutrients, 13</em>(3), Artikel 923.",
-   "doi": "10.3390/nu13030923"
+   "doi": "10.3390/nu13030923",
+   "pmcid": "PMC8000524"
   },
   "wang2022": {
    "short": "Wang et al., 2022",
@@ -973,7 +978,8 @@
    "pmid": "36364737",
    "apa": "Obeid, R. (2022). High plasma vitamin B12 and cancer in human studies: A scoping review to judge causality and alternative explanations. <em>Nutrients, 14</em>(21), Artikel 4476.",
    "doi": "10.3390/nu14214476",
-   "flag": "Die Autorin gibt ein Honorar von Wörwag Pharma an."
+   "flag": "Die Autorin gibt ein Honorar von Wörwag Pharma an.",
+   "pmcid": "PMC9658086"
   },
   "muhamad2023": {
    "short": "Muhamad et al., 2023",
@@ -982,7 +988,8 @@
    "basis": "Abstract",
    "pmid": "37447150",
    "apa": "Muhamad, R., Akrivaki, A., Papagiannopoulou, G., Zavridis, P. &amp; Zis, P. (2023). The role of vitamin B6 in peripheral neuropathy: A systematic review. <em>Nutrients, 15</em>(13), Artikel 2823.",
-   "doi": "10.3390/nu15132823"
+   "doi": "10.3390/nu15132823",
+   "pmcid": "PMC10343656"
   },
   "sohouli2024": {
    "short": "Sohouli et al., 2024",
@@ -1047,7 +1054,8 @@
    "pmid": "39960689",
    "apa": "Liu, C., Yao, H. &amp; Wang, F. (2025). Effect of nutritional supplements for reducing homocysteine levels in healthy adults: A systematic review and network meta-analysis of randomized trials. <em>Nutrition Reviews, 83</em>(7), e1533–e1543.",
    "doi": "10.1093/nutrit/nuae191",
-   "flag": "Die Einheit der mittleren Differenzen beim Homocystein ist im Abstract nicht angegeben."
+   "flag": "Die Einheit der mittleren Differenzen beim Homocystein ist im Abstract nicht angegeben.",
+   "pmcid": "PMC12166197"
   },
   "ren2026": {
    "short": "Ren et al., 2026",
@@ -1056,7 +1064,8 @@
    "basis": "Abstract",
    "pmid": "41830012",
    "apa": "Ren, R., Yang, A., Chow, A., Wang, K., Wang, S., Leo, C., Lu, Y. &amp; Li, M. (2026). Complex effects of B-Vitamin combinations on cardiovascular diseases: A systematic review and meta-analysis of randomized controlled trials over three decades. <em>Nutrients, 18</em>(5), Artikel 842.",
-   "doi": "10.3390/nu18050842"
+   "doi": "10.3390/nu18050842",
+   "pmcid": "PMC12986992"
   },
   "vankeulen2026": {
    "short": "van Keulen et al., 2026",

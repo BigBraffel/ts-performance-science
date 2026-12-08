@@ -1031,7 +1031,8 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "30788274",
-   "apa": "Barkhidarian, B., Khorshidi, M., Shab-Bidar, S. &amp; Hashemi, B. (2019). Effects of L-citrulline supplementation on blood pressure: A systematic review and meta-analysis. <em>Avicenna Journal of Phytomedicine, 9</em>(1), 10–20."
+   "apa": "Barkhidarian, B., Khorshidi, M., Shab-Bidar, S. &amp; Hashemi, B. (2019). Effects of L-citrulline supplementation on blood pressure: A systematic review and meta-analysis. <em>Avicenna Journal of Phytomedicine, 9</em>(1), 10–20.",
+   "pmcid": "PMC6369322"
   },
   "yang2019": {
    "short": "Yang et al., 2019",
@@ -1040,7 +1041,8 @@
    "basis": "Abstract",
    "pmid": "31889969",
    "apa": "Yang, H. H., Li, X. L., Zhang, W. G., Figueroa, A., Chen, L. H. &amp; Qin, L. Q. (2019). Effect of oral L-citrulline on brachial and aortic blood pressure defined by resting status: Evidence from randomized controlled trials. <em>Nutrition &amp; Metabolism, 16</em>, Artikel 89.",
-   "doi": "10.1186/s12986-019-0415-y"
+   "doi": "10.1186/s12986-019-0415-y",
+   "pmcid": "PMC6933755"
   },
   "viribay2020": {
    "short": "Viribay et al., 2020",
@@ -1050,7 +1052,8 @@
    "pmid": "32370176",
    "apa": "Viribay, A., Burgos, J., Fernández-Landa, J., Seco-Calvo, J. &amp; Mielgo-Ayuso, J. (2020). Effects of arginine supplementation on athletic performance based on energy metabolism: A systematic review and meta-analysis. <em>Nutrients, 12</em>(5), Artikel 1300.",
    "doi": "10.3390/nu12051300",
-   "flag": "Methodische Fehler in einem späteren Kommentar beschrieben (Trexler, 2025); Effektgrößen vermutlich überschätzt."
+   "flag": "Methodische Fehler in einem späteren Kommentar beschrieben (Trexler, 2025); Effektgrößen vermutlich überschätzt.",
+   "pmcid": "PMC7282262"
   },
   "rhim2020": {
    "short": "Rhim et al., 2020",
@@ -1060,7 +1063,8 @@
    "pmid": "33308806",
    "apa": "Rhim, H. C., Kim, S. J., Park, J. &amp; Jang, K. M. (2020). Effect of citrulline on post-exercise rating of perceived exertion, muscle soreness, and blood lactate levels: A systematic review and meta-analysis. <em>Journal of Sport and Health Science, 9</em>(6), 553–561.",
    "doi": "10.1016/j.jshs.2020.02.003",
-   "flag": "Abstract nennt für Muskelkater nach 48 Stunden eine Senkung, aber p = 0,25."
+   "flag": "Abstract nennt für Muskelkater nach 48 Stunden eine Senkung, aber p = 0,25.",
+   "pmcid": "PMC7749242"
   },
   "gough2021": {
    "short": "Gough et al., 2021",
@@ -1069,7 +1073,8 @@
    "basis": "Abstract",
    "pmid": "34417881",
    "apa": "Gough, L. A., Sparks, S. A., McNaughton, L. R., Higgins, M. F., Newbury, J. W., Trexler, E., Faghy, M. A. &amp; Bridge, C. A. (2021). A critical review of citrulline malate supplementation and exercise performance. <em>European Journal of Applied Physiology, 121</em>(12), 3283–3295.",
-   "doi": "10.1007/s00421-021-04774-6"
+   "doi": "10.1007/s00421-021-04774-6",
+   "pmcid": "PMC8571142"
   },
   "dunienville2021": {
    "short": "d'Unienville et al., 2021",
@@ -1078,7 +1083,8 @@
    "basis": "Abstract",
    "pmid": "34965876",
    "apa": "d'Unienville, N. M. A., Blake, H. T., Coates, A. M., Hill, A. M., Nelson, M. J. &amp; Buckley, J. D. (2021). Effect of food sources of nitrate, polyphenols, L-arginine and L-citrulline on endurance exercise performance: A systematic review and meta-analysis of randomised controlled trials. <em>Journal of the International Society of Sports Nutrition, 18</em>(1), Artikel 76.",
-   "doi": "10.1186/s12970-021-00472-y"
+   "doi": "10.1186/s12970-021-00472-y",
+   "pmcid": "PMC8715640"
   },
   "varvik2021": {
    "short": "Vårvik et al., 2021",
@@ -1105,7 +1111,8 @@
    "basis": "Abstract",
    "pmid": "34863321",
    "apa": "Smeets, E. T. H. C., Mensink, R. P. &amp; Joris, P. J. (2022). Effects of l-citrulline supplementation and watermelon consumption on longer-term and postprandial vascular function and cardiometabolic risk markers: A meta-analysis of randomised controlled trials in adults. <em>The British Journal of Nutrition, 128</em>(9), 1758–1770.",
-   "doi": "10.1017/S0007114521004803"
+   "doi": "10.1017/S0007114521004803",
+   "pmcid": "PMC9592950"
   },
   "shiraseb2022": {
    "short": "Shiraseb et al., 2022",
@@ -1114,7 +1121,8 @@
    "basis": "Abstract",
    "pmid": "34967840",
    "apa": "Shiraseb, F., Asbaghi, O., Bagheri, R., Wong, A., Figueroa, A. &amp; Mirzaei, K. (2022). Effect of l-arginine supplementation on blood pressure in adults: A systematic review and dose-response meta-analysis of randomized clinical trials. <em>Advances in Nutrition, 13</em>(4), 1226–1242.",
-   "doi": "10.1093/advances/nmab155"
+   "doi": "10.1093/advances/nmab155",
+   "pmcid": "PMC9340976"
   },
   "viribay2022": {
    "short": "Viribay et al., 2022",
@@ -1123,7 +1131,8 @@
    "basis": "Abstract",
    "pmid": "36079738",
    "apa": "Viribay, A., Fernández-Landa, J., Castañeda-Babarro, A., Collado, P. S., Fernández-Lázaro, D. &amp; Mielgo-Ayuso, J. (2022). Effects of citrulline supplementation on different aerobic exercise performance outcomes: A systematic review and meta-analysis. <em>Nutrients, 14</em>(17), Artikel 3479.",
-   "doi": "10.3390/nu14173479"
+   "doi": "10.3390/nu14173479",
+   "pmcid": "PMC9460004"
   },
   "harnden2023": {
    "short": "Harnden et al., 2023",
@@ -1132,7 +1141,8 @@
    "basis": "Abstract",
    "pmid": "37155582",
    "apa": "Harnden, C. S., Agu, J. &amp; Gascoyne, T. (2023). Effects of citrulline on endurance performance in young healthy adults: A systematic review and meta-analysis. <em>Journal of the International Society of Sports Nutrition, 20</em>(1), Artikel 2209056.",
-   "doi": "10.1080/15502783.2023.2209056"
+   "doi": "10.1080/15502783.2023.2209056",
+   "pmcid": "PMC10167868"
   },
   "porto2023": {
    "short": "Porto et al., 2023",
@@ -1141,7 +1151,8 @@
    "basis": "Abstract",
    "pmid": "37111214",
    "apa": "Porto, A. A., Gonzaga, L. A., Benjamim, C. J. R. &amp; Valenti, V. E. (2023). Absence of effects of L-arginine and L-citrulline on inflammatory biomarkers and oxidative stress in response to physical exercise: A systematic review with meta-analysis. <em>Nutrients, 15</em>(8), Artikel 1995.",
-   "doi": "10.3390/nu15081995"
+   "doi": "10.3390/nu15081995",
+   "pmcid": "PMC10228635"
   },
   "trexler2025": {
    "short": "Trexler, 2025",
@@ -1150,7 +1161,8 @@
    "basis": "Abstract",
    "pmid": "40733000",
    "apa": "Trexler, E. T. (2025). Common errors in sports nutrition meta-analyses lead to distortion of pooled effect estimates. Comment on Viribay et al. Effects of arginine supplementation on athletic performance based on energy metabolism: A systematic review and meta-analysis. Nutrients 2020, 12, 1300. <em>Nutrients, 17</em>(14), Artikel 2375.",
-   "doi": "10.3390/nu17142375"
+   "doi": "10.3390/nu17142375",
+   "pmcid": "PMC12298940"
   },
   "luo2025b": {
    "short": "Luo et al., 2025",
@@ -1168,7 +1180,8 @@
    "basis": "Abstract",
    "pmid": "41323997",
    "apa": "Luo, P., Li, Z., Liu, K. &amp; Gao, W. (2025). Effects of L-citrulline supplementation and watermelon intake on arterial stiffness and endothelial function in middle-aged and older adults: A systematic review and meta-analysis of randomized controlled trials. <em>Frontiers in Nutrition, 12</em>, Artikel 1632952.",
-   "doi": "10.3389/fnut.2025.1632952"
+   "doi": "10.3389/fnut.2025.1632952",
+   "pmcid": "PMC12658987"
   },
   "ashtarylarky2025": {
    "short": "Ashtary-Larky et al., 2025",
@@ -1177,7 +1190,8 @@
    "basis": "Abstract",
    "pmid": "41097202",
    "apa": "Ashtary-Larky, D., Mohammadi, S., Mousavi, S. A. H., Hajizadeh, L., Candow, D. G., Forbes, S. C., Afrisham, R., Farrokhi, V., Antonio, J. &amp; Suzuki, K. (2025). Effects of citrulline or watermelon supplementation on body composition: A systematic review and dose-response meta-analysis. <em>Nutrients, 17</em>(19), Artikel 3126.",
-   "doi": "10.3390/nu17193126"
+   "doi": "10.3390/nu17193126",
+   "pmcid": "PMC12526429"
   },
   "wang2026": {
    "short": "Wang et al., 2026",
@@ -1186,7 +1200,8 @@
    "basis": "Abstract",
    "pmid": "42356270",
    "apa": "Wang, X., Fan, X., Chang, J., Li, H., Zhang, X., Zhang, Y., Song, T., Liu, P., Huang, Q., Naharudin, M. N. B. &amp; Deng, H. (2026). Effects of citrulline malate supplementation on exercise performance: A systematic review and three-level meta-analysis. <em>Nutrients, 18</em>(12), Artikel 1881.",
-   "doi": "10.3390/nu18121881"
+   "doi": "10.3390/nu18121881",
+   "pmcid": "PMC13304508"
   },
   "wang2026k": {
    "short": "Wang et al., 2026",
@@ -1204,7 +1219,8 @@
    "basis": "Abstract",
    "pmid": "42959749",
    "apa": "Xu, K. X., Guo, S., Xie, Z. F. &amp; Xiao, Y. W. (2026). Nitric oxide precursor interventions for post-exercise delayed onset muscle soreness: A systematic review and network meta-analysis of randomized placebo-controlled trials. <em>Frontiers in Nutrition, 13</em>, Artikel 1868555.",
-   "doi": "10.3389/fnut.2026.1868555"
+   "doi": "10.3389/fnut.2026.1868555",
+   "pmcid": "PMC13718329"
   },
   "lei2026": {
    "short": "Lei et al., 2026",
@@ -1222,7 +1238,8 @@
    "basis": "Abstract",
    "pmid": "41588439",
    "apa": "Bahari, H., Ramezani, E. &amp; Malekahmadi, M. (2026). Citrulline supplementation in postmenopausal women: A systematic review of vascular, muscular, and metabolic effects. <em>BMC Women's Health, 26</em>(1), Artikel 116.",
-   "doi": "10.1186/s12905-026-04277-6"
+   "doi": "10.1186/s12905-026-04277-6",
+   "pmcid": "PMC12918617"
   },
   "xiao2026": {
    "short": "Xiao et al., 2026",

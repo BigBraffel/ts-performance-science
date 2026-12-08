@@ -1122,7 +1122,8 @@
    "basis": "Abstract",
    "pmid": "23374455",
    "apa": "Wilson, J. M., Fitschen, P. J., Campbell, B., Wilson, G. J., Zanchi, N., Taylor, L., Wilborn, C., Kalman, D. S., Stout, J. R., Hoffman, J. R., Ziegenfuss, T. N., Lopez, H. L., Kreider, R. B., Smith-Ryan, A. E. &amp; Antonio, J. (2013). International society of sports nutrition position stand: Beta-hydroxy-beta-methylbutyrate (HMB). <em>Journal of the International Society of Sports Nutrition, 10</em>(1), 6.",
-   "doi": "10.1186/1550-2783-10-6"
+   "doi": "10.1186/1550-2783-10-6",
+   "pmcid": "PMC3568064"
   },
   "wu2015": {
    "short": "Wu et al., 2015",
@@ -1177,7 +1178,8 @@
    "basis": "Abstract",
    "pmid": "31484462",
    "apa": "Courel-Ibáñez, J., Vetrovsky, T., Dadova, K., Pallarés, J. G. &amp; Steffl, M. (2019). Health benefits of β-hydroxy-β-methylbutyrate (HMB) supplementation in addition to physical exercise in older adults: A systematic review with meta-analysis. <em>Nutrients, 11</em>(9), Artikel 2082.",
-   "doi": "10.3390/nu11092082"
+   "doi": "10.3390/nu11092082",
+   "pmcid": "PMC6769498"
   },
   "jakubowski2020": {
    "short": "Jakubowski et al., 2020",
@@ -1186,7 +1188,8 @@
    "basis": "Abstract",
    "pmid": "32456217",
    "apa": "Jakubowski, J. S., Nunes, E. A., Teixeira, F. J., Vescio, V., Morton, R. W., Banfield, L. &amp; Phillips, S. M. (2020). Supplementation with the leucine metabolite β-hydroxy-β-methylbutyrate (HMB) does not improve resistance exercise-induced changes in body composition or strength in young subjects: A systematic review and meta-analysis. <em>Nutrients, 12</em>(5), Artikel 1523.",
-   "doi": "10.3390/nu12051523"
+   "doi": "10.3390/nu12051523",
+   "pmcid": "PMC7285233"
   },
   "lin2021": {
    "short": "Lin et al., 2021",
@@ -1204,7 +1207,8 @@
    "basis": "Abstract",
    "pmid": "35911112",
    "apa": "Lin, Z., Zhao, A. &amp; He, J. (2022). Effect of β-hydroxy-β-methylbutyrate (HMB) on the muscle strength in the elderly population: A meta-analysis. <em>Frontiers in Nutrition, 9</em>, Artikel 914866.",
-   "doi": "10.3389/fnut.2022.914866"
+   "doi": "10.3389/fnut.2022.914866",
+   "pmcid": "PMC9326439"
   },
   "holland2022": {
    "short": "Holland et al., 2022",
@@ -1222,7 +1226,8 @@
    "basis": "Abstract",
    "pmid": "35818771",
    "apa": "Phillips, S. M., Lau, K. J., D'Souza, A. C. &amp; Nunes, E. A. (2022). An umbrella review of systematic reviews of β-hydroxy-β-methyl butyrate supplementation in ageing and clinical practice. <em>Journal of Cachexia, Sarcopenia and Muscle, 13</em>(5), 2265–2275.",
-   "doi": "10.1002/jcsm.13030"
+   "doi": "10.1002/jcsm.13030",
+   "pmcid": "PMC9530546"
   },
   "talebi2024": {
    "short": "Talebi et al., 2024",
@@ -1249,7 +1254,8 @@
    "basis": "Abstract",
    "pmid": "39385778",
    "apa": "Sadeghi, B., Bahari, H., Jozi, H., Hasanzadeh, M. A., Hashemi, D. &amp; Bideshki, M. V. (2024). Effects of β-hydroxy-β-methylbutyrate (HMB) supplementation on lipid profile in adults: A GRADE-assessed systematic review and meta-analysis of randomized controlled trials. <em>Frontiers in Nutrition, 11</em>, Artikel 1451282.",
-   "doi": "10.3389/fnut.2024.1451282"
+   "doi": "10.3389/fnut.2024.1451282",
+   "pmcid": "PMC11462179"
   },
   "rathmacher2025": {
    "short": "Rathmacher et al., 2025",
@@ -1259,7 +1265,8 @@
    "pmid": "39699070",
    "apa": "Rathmacher, J. A., Pitchford, L. M., Stout, J. R., Townsend, J. R., Jäger, R., Kreider, R. B., Campbell, B. I., Kerksick, C. M., Harty, P. S., Candow, D. G., Roberts, B. M., Arent, S. M., Kalman, D. S. &amp; Antonio, J. (2025). International society of sports nutrition position stand: β-hydroxy-β-methylbutyrate (HMB). <em>Journal of the International Society of Sports Nutrition, 22</em>(1), Artikel 2434734.",
    "doi": "10.1080/15502783.2024.2434734",
-   "flag": "Laut Interessenkonflikt-Erklärung im PubMed-Eintrag sind mehrere Autoren Erfinder von HMB-Patenten oder (ehemalige) Mitarbeitende bzw. Berater eines Unternehmens, das HMB vermarktet hat."
+   "flag": "Laut Interessenkonflikt-Erklärung im PubMed-Eintrag sind mehrere Autoren Erfinder von HMB-Patenten oder (ehemalige) Mitarbeitende bzw. Berater eines Unternehmens, das HMB vermarktet hat.",
+   "pmcid": "PMC11740297"
   },
   "bideshki2025a": {
    "short": "Bideshki et al., 2025a",
@@ -1268,7 +1275,8 @@
    "basis": "Abstract",
    "pmid": "39797501",
    "apa": "Bideshki, M. V., Behzadi, M., Jamali, M., Jamilian, P., Zarezadeh, M. &amp; Gargari, B. P. (2025a). Ergogenic benefits of β-hydroxy-β-methyl butyrate (HMB) supplementation on body composition and muscle strength: An umbrella review of meta-analyses. <em>Journal of Cachexia, Sarcopenia and Muscle, 16</em>(1), Artikel e13671.",
-   "doi": "10.1002/jcsm.13671"
+   "doi": "10.1002/jcsm.13671",
+   "pmcid": "PMC11724150"
   },
   "bideshki2025b": {
    "short": "Bideshki et al., 2025b",
@@ -1277,7 +1285,8 @@
    "basis": "Abstract",
    "pmid": "40612317",
    "apa": "Bideshki, M. V., Sadeghi, B., Behzadi, M., Jozi, H., Eskandari Damaneh, H. &amp; Rashidinejad, A. (2025b). β-Hydroxy-β-methyl butyrate (HMB) supplementation elevates testosterone levels without significant changes to cortisol, IGF-1, or growth hormone in adults: A GRADE-assessed systematic review and meta-analysis of controlled trials. <em>Frontiers in Nutrition, 12</em>, Artikel 1582135.",
-   "doi": "10.3389/fnut.2025.1582135"
+   "doi": "10.3389/fnut.2025.1582135",
+   "pmcid": "PMC12224445"
   },
   "li2025": {
    "short": "Li et al., 2025",
@@ -1286,7 +1295,8 @@
    "basis": "Abstract",
    "pmid": "40248035",
    "apa": "Li, N., Chen, S., He, Y., Chen, Y., Duan, X., He, W., Wang, Q., Liu, S., Liu, T. &amp; Fang, H. (2025). Effects of oral supplementation of β-hydroxy-β-methylbutyrate on muscle mass and strength in individuals over the age of 50: A meta-analysis. <em>Frontiers in Nutrition, 12</em>, Artikel 1522287.",
-   "doi": "10.3389/fnut.2025.1522287"
+   "doi": "10.3389/fnut.2025.1522287",
+   "pmcid": "PMC12003145"
   },
   "garciaalonso2025": {
    "short": "García-Alonso et al., 2025",
@@ -1295,7 +1305,8 @@
    "basis": "Abstract",
    "pmid": "41305674",
    "apa": "García-Alonso, A., Sánchez-González, J. L., Navarro-López, V., Méndez-Sánchez, R. &amp; Polo-Ferrero, L. (2025). The role of HMB supplementation in enhancing the effects of resistance training in older adults: A systematic review and meta-analysis on muscle quality, body composition, and physical function. <em>Nutrients, 17</em>(22), Artikel 3624.",
-   "doi": "10.3390/nu17223624"
+   "doi": "10.3390/nu17223624",
+   "pmcid": "PMC12655442"
   },
   "wang2026": {
    "short": "Wang et al., 2026",
@@ -1313,7 +1324,8 @@
    "basis": "Abstract",
    "pmid": "42821324",
    "apa": "Sun, R., Su, M., Xu, X., Wang, N., Li, Z., Sun, X., Lin, W. &amp; Wang, H. (2026). Effects of dietary supplements on lower-limb power and jump performance in physically active individuals and athletes: A systematic review and Bayesian network meta-analysis. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), Artikel 2740221.",
-   "doi": "10.1080/15502783.2026.2740221"
+   "doi": "10.1080/15502783.2026.2740221",
+   "pmcid": "PMC13637782"
   }
  }
 }

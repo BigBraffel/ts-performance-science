@@ -731,7 +731,8 @@
    "basis": "Abstract",
    "pmid": "35708888",
    "apa": "Craven, J., McCartney, D., Desbrow, B., Sabapathy, S., Bellinger, P., Roberts, L. &amp; Irwin, C. (2022). Effects of acute sleep loss on physical performance: A systematic and meta-analytical review. <em>Sports Medicine, 52</em>(11), 2669–2690.",
-   "doi": "10.1007/s40279-022-01706-y"
+   "doi": "10.1007/s40279-022-01706-y",
+   "pmcid": "PMC9584849"
   },
   "gong2024": {
    "short": "Gong et al., 2024",
@@ -740,7 +741,8 @@
    "basis": "Abstract",
    "pmid": "39006249",
    "apa": "Gong, M., Sun, M., Sun, Y., Jin, L. &amp; Li, S. (2024). Effects of acute sleep deprivation on sporting performance in athletes: A comprehensive systematic review and meta-analysis. <em>Nature and Science of Sleep, 16</em>, 935–948.",
-   "doi": "10.2147/NSS.S467531"
+   "doi": "10.2147/NSS.S467531",
+   "pmcid": "PMC11246080"
   },
   "kong2025": {
    "short": "Kong et al., 2025",
@@ -750,7 +752,8 @@
    "pmid": "40236824",
    "apa": "Kong, Y., Yu, B., Guan, G., Wang, Y. &amp; He, H. (2025). Effects of sleep deprivation on sports performance and perceived exertion in athletes and non-athletes: A systematic review and meta-analysis. <em>Frontiers in Physiology, 16</em>, Artikel 1544286.",
    "doi": "10.3389/fphys.2025.1544286",
-   "flag": "Ein Mitautor ist bei DeRucci Healthy Sleep Co., Ltd. angestellt. Die Abkürzungen PSDE/PSDB werden im Abstract mit „early“/„late“ beschrieben; PSDE bezeichnet vermutlich den Teilschlafentzug am Nachtende."
+   "flag": "Ein Mitautor ist bei DeRucci Healthy Sleep Co., Ltd. angestellt. Die Abkürzungen PSDE/PSDB werden im Abstract mit „early“/„late“ beschrieben; PSDE bezeichnet vermutlich den Teilschlafentzug am Nachtende.",
+   "pmcid": "PMC11996801"
   },
   "lopes2023": {
    "short": "Lopes et al., 2023",
@@ -768,7 +771,8 @@
    "basis": "Abstract",
    "pmid": "40663194",
    "apa": "Easow, J., Bommasamudram, T., Munnilari, M., Adhikari, R., Edwards, B. J., Nayak, K. R., Vaishali, K., Ravindrakumar, A., Gallagher, C. &amp; Pullinger, S. A. (2025). Implications of sleep loss or sleep deprivation on muscle strength: A systematic review. <em>Sleep &amp; Breathing, 29</em>(4), Artikel 242.",
-   "doi": "10.1007/s11325-025-03413-0"
+   "doi": "10.1007/s11325-025-03413-0",
+   "pmcid": "PMC12263768"
   },
   "smithies2021": {
    "short": "Smithies et al., 2021",
@@ -777,7 +781,8 @@
    "basis": "Abstract",
    "pmid": "33438751",
    "apa": "Smithies, T. D., Toth, A. J., Dunican, I. C., Caldwell, J. A., Kowal, M. &amp; Campbell, M. J. (2021). The effect of sleep restriction on cognitive performance in elite cognitive performers: A systematic review. <em>Sleep, 44</em>(7), zsab008.",
-   "doi": "10.1093/sleep/zsab008"
+   "doi": "10.1093/sleep/zsab008",
+   "pmcid": "PMC8271199"
   },
   "choong2025": {
    "short": "Choong et al., 2025",
@@ -804,7 +809,8 @@
    "basis": "Abstract",
    "pmid": "37700141",
    "apa": "Boukhris, O., Trabelsi, K., Suppiah, H., Ammar, A., Clark, C. C. T., Jahrami, H., Chtourou, H. &amp; Driller, M. (2024). The impact of daytime napping following normal night-time sleep on physical performance: A systematic review, meta-analysis and meta-regression. <em>Sports Medicine, 54</em>(2), 323–345.",
-   "doi": "10.1007/s40279-023-01920-2"
+   "doi": "10.1007/s40279-023-01920-2",
+   "pmcid": "PMC10933197"
   },
   "boukhris2026": {
    "short": "Boukhris et al., 2026",
@@ -813,7 +819,8 @@
    "basis": "Abstract",
    "pmid": "41668951",
    "apa": "Boukhris, O., Trabelsi, K., Suppiah, H., Jahrami, H. &amp; Driller, M. (2026). The effects of daytime napping on psychophysiological measures in physically active individuals and athletes: A systematic review, meta-analysis, and meta-regression, with assessment of the certainty of evidence. <em>Biology of Sport, 43</em>, 149–163.",
-   "doi": "10.5114/biolsport.2026.153310"
+   "doi": "10.5114/biolsport.2026.153310",
+   "pmcid": "PMC12884900"
   },
   "zheng2026": {
    "short": "Zheng et al., 2026",
@@ -822,7 +829,8 @@
    "basis": "Abstract",
    "pmid": "42558951",
    "apa": "Zheng, J., Ye, Y., Li, X. &amp; Peng, J. (2026). The effect of daytime napping on the athletic performance of team ball sports athletes: Systematic review and meta-analysis. <em>Frontiers in Physiology, 17</em>, Artikel 1878224.",
-   "doi": "10.3389/fphys.2026.1878224"
+   "doi": "10.3389/fphys.2026.1878224",
+   "pmcid": "PMC13439405"
   },
   "souabni2021": {
    "short": "Souabni et al., 2021",
@@ -867,7 +875,8 @@
    "basis": "Abstract",
    "pmid": "37462808",
    "apa": "Cunha, L. A., Costa, J. A., Marques, E. A., Brito, J., Lastella, M. &amp; Figueiredo, P. (2023). The impact of sleep interventions on athletic performance: A systematic review. <em>Sports Medicine – Open, 9</em>(1), 58.",
-   "doi": "10.1186/s40798-023-00599-z"
+   "doi": "10.1186/s40798-023-00599-z",
+   "pmcid": "PMC10354314"
   },
   "george2026": {
    "short": "George et al., 2026",
@@ -885,7 +894,8 @@
    "basis": "Abstract",
    "pmid": "41591657",
    "apa": "Walsh, E., Leota, J., Huynh, M., Liddle, S. K., Drummond, S. P. A. &amp; Facer-Childs, E. R. (2026). Sleep and circadian interventions to improve athletes' mental health, mood and well-being: A systematic review and meta-analysis. <em>Sports Medicine, 56</em>(4), 997–1011.",
-   "doi": "10.1007/s40279-025-02387-z"
+   "doi": "10.1007/s40279-025-02387-z",
+   "pmcid": "PMC13124852"
   },
   "roberts2019": {
    "short": "Roberts et al., 2019",
@@ -903,7 +913,8 @@
    "basis": "Abstract",
    "pmid": "32325024",
    "apa": "Vlahoyiannis, A., Aphamis, G., Bogdanis, G. C., Sakkas, G. K., Andreou, E. &amp; Giannaki, C. D. (2021). Deconstructing athletes' sleep: A systematic review of the influence of age, sex, athletic expertise, sport type, and season on sleep characteristics. <em>Journal of Sport and Health Science, 10</em>(4), 387–402.",
-   "doi": "10.1016/j.jshs.2020.03.006"
+   "doi": "10.1016/j.jshs.2020.03.006",
+   "pmcid": "PMC8343120"
   },
   "gupta2017": {
    "short": "Gupta et al., 2017",
@@ -912,7 +923,8 @@
    "basis": "Abstract",
    "pmid": "27900583",
    "apa": "Gupta, L., Morgan, K. &amp; Gilchrist, S. (2017). Does elite sport degrade sleep quality? A systematic review. <em>Sports Medicine, 47</em>(7), 1317–1333.",
-   "doi": "10.1007/s40279-016-0650-6"
+   "doi": "10.1007/s40279-016-0650-6",
+   "pmcid": "PMC5488138"
   },
   "murphy2024": {
    "short": "Murphy et al., 2024",
@@ -921,7 +933,8 @@
    "basis": "Abstract",
    "pmid": "38809828",
    "apa": "Murphy, C., Svansdottir, S. A., Dupuy, O. &amp; Louis, J. (2024). Does overreaching from endurance-based training impair sleep: A systematic review and meta-analysis. <em>PLOS ONE, 19</em>(5), Artikel e0303748.",
-   "doi": "10.1371/journal.pone.0303748"
+   "doi": "10.1371/journal.pone.0303748",
+   "pmcid": "PMC11135706"
   },
   "gao2019": {
    "short": "Gao et al., 2019",

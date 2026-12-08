@@ -9,7 +9,8 @@
    "basis": "Abstract",
    "pmid": "29540367",
    "apa": "Maughan, R. J., Burke, L. M., Dvorak, J., Larson-Meyer, D. E., Peeling, P., Phillips, S. M., Rawson, E. S., Walsh, N. P., Garthe, I., Geyer, H., Meeusen, R., van Loon, L. J. C., Shirreffs, S. M., Spriet, L. L., Stuart, M., Vernec, A., Currell, K., Ali, V. M., Budgett, R. G., … Engebretsen, L. (2018). IOC consensus statement: Dietary supplements and the high-performance athlete. <em>British Journal of Sports Medicine, 52</em>(7), 439–455.",
-   "doi": "10.1136/bjsports-2018-099027"
+   "doi": "10.1136/bjsports-2018-099027",
+   "pmcid": "PMC5867441"
   },
   "ais": {
    "short": "Australian Institute of Sport, o. D.",
@@ -34,7 +35,8 @@
    "basis": "Abstract",
    "pmid": "34211326",
    "apa": "Duiven, E., van Loon, L. J. C., Spruijt, L., Koert, W. &amp; de Hon, O. M. (2021). Undeclared doping substances are highly prevalent in commercial sports nutrition supplements. <em>International Journal of Sport Nutrition and Exercise Metabolism, 20</em>(2), 328–338.",
-   "doi": "10.52082/jssm.2021.328"
+   "doi": "10.52082/jssm.2021.328",
+   "pmcid": "PMC8219275"
   },
   "jagim2023": {
    "short": "Jagim et al., 2023",
@@ -43,7 +45,8 @@
    "basis": "Abstract",
    "pmid": "37841887",
    "apa": "Jagim, A. R., Harty, P. S., Erickson, J. L., Tinsley, G. M., Garner, D. &amp; Galpin, A. J. (2023). Prevalence of adulteration in dietary supplements and recommendations for safe supplement practices in sport. <em>Journal of the International Society of Sports Nutrition, 5</em>, Artikel 1239121.",
-   "doi": "10.3389/fspor.2023.1239121"
+   "doi": "10.3389/fspor.2023.1239121",
+   "pmcid": "PMC10570429"
   },
   "alsaad2026": {
    "short": "Al-Saad et al., 2026",
@@ -52,7 +55,22 @@
    "basis": "Abstract",
    "pmid": "41908212",
    "apa": "Al-Saad, N., Aljaal, S., Alessa, J. &amp; Santhosh, M. E. (2026). Systematic review of undeclared prohibited substances and pharmacological adulterants in dietary supplements: Prevalence, detection, and risks in sport. <em>Frontiers in Sports and Active Living, 8</em>, Artikel 1740663.",
-   "doi": "10.3389/fspor.2026.1740663"
+   "doi": "10.3389/fspor.2026.1740663",
+   "pmcid": "PMC13021601"
+  },
+  "eu432": {
+   "short": "Europäische Kommission, 2012",
+   "year": 2012,
+   "type": "EU-Verordnung (Liste zugelassener Gesundheitsangaben)",
+   "basis": "Volltext",
+   "apa": "Europäische Kommission. (2012). Verordnung (EU) Nr. 432/2012 der Kommission vom 16. Mai 2012 zur Festlegung einer Liste zulässiger anderer gesundheitsbezogener Angaben über Lebensmittel als Angaben über die Reduzierung eines Krankheitsrisikos sowie die Entwicklung und die Gesundheit von Kindern (konsolidierte Fassung vom 17. Mai 2021). <em>Amtsblatt der Europäischen Union, L 136</em>, 1. https://eur-lex.europa.eu/eli/reg/2012/432"
+  },
+  "efsa_hc": {
+   "short": "EFSA, o. D.",
+   "year": null,
+   "type": "Behördeninformation",
+   "basis": "Volltext",
+   "apa": "Europäische Behörde für Lebensmittelsicherheit. (o. D.). <em>Health claims (art. 13)</em>. Abgerufen am 8. Dezember 2026, von https://www.efsa.europa.eu/en/topics/health-claims-art-13"
   }
  },
  "items": {
@@ -62,7 +80,15 @@
    "abgleich": "passt",
    "t": "Deckt sich: Auch hier ist Kreatin eines der am besten belegten Supplemente, vor allem für Kraft.",
    "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
-   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "zugelassen",
+    "angaben": [
+     "„Kreatin erhöht die körperliche Leistung bei Schnellkrafttraining im Rahmen kurzzeitiger intensiver körperlicher Betätigung“ (Bedingung: 3 g täglich, Erwachsene mit intensiver körperlicher Betätigung).",
+     "Eine zweite Angabe gilt für Erwachsene ab 55 Jahren: 3 g Kreatin täglich zusammen mit Krafttraining für die Muskelkraft (Kurzfassung)."
+    ],
+    "t": "Deckt sich mit der Seite: Der Kraftvorteil zusammen mit Training ist der am besten belegte Effekt."
+   }
   },
   "koffein": {
    "ais": "A",
@@ -70,7 +96,12 @@
    "abgleich": "passt",
    "t": "Deckt sich: Leistungssteigerung mit guter Evidenz, vor allem in Ausdauer und Kraftausdauer.",
    "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
-   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "beta-alanin": {
    "ais": "A",
@@ -78,7 +109,12 @@
    "abgleich": "passt",
    "t": "Deckt sich: belegter Nutzen bei Belastungen von etwa 30 Sekunden bis 10 Minuten (im IOC-Konsensus als Puffersubstanz genannt).",
    "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
-   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "natriumbicarbonat": {
    "ais": "A",
@@ -86,7 +122,12 @@
    "abgleich": "passt",
    "t": "Deckt sich: belegter Nutzen bei hochintensiven Belastungen (im IOC-Konsensus als Puffersubstanz genannt). Hier zusätzlich: häufige Magen-Darm-Beschwerden.",
    "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
-   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "nitrat": {
    "ais": "A",
@@ -94,7 +135,12 @@
    "abgleich": "teilweise",
    "t": "Weitgehend deckungsgleich. Hier etwas vorsichtiger: Die Zeit bis zur Erschöpfung verlängert sich, die Zeitfahrleistung aber nicht nachweisbar, und bei gut trainierten Athleten zeigt sich kein signifikanter Effekt.",
    "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
-   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus unter den wenigen Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "protein": {
    "ais": "A",
@@ -102,7 +148,16 @@
    "abgleich": "passt",
    "t": "Proteinpräparate führt das AIS als Sportnahrung in Gruppe A, also als bequeme Proteinquelle. Das deckt sich mit dem kleinen bis mittleren Nutzen für den Muskelaufbau hier.",
    "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "zugelassen",
+    "angaben": [
+     "„Proteine tragen zu einer Zunahme an Muskelmasse bei“",
+     "„Proteine tragen zur Erhaltung von Muskelmasse bei“",
+     "„Proteine tragen zur Erhaltung normaler Knochen bei“"
+    ],
+    "t": "Passt zur Seite; über die nötige Menge sagen die Angaben nichts."
+   }
   },
   "vitamin-d-k2": {
    "ais": "A",
@@ -110,7 +165,15 @@
    "abgleich": "passt",
    "t": "Das AIS führt Vitamin D als medizinisches Supplement zur Behandlung oder Vorbeugung eines Mangels. Das deckt sich: Bei Sportlern allgemein zeigt sich hier kein Leistungsnutzen; sinnvoll ist Vitamin D vor allem zum Ausgleich eines Mangels.",
    "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "zugelassen",
+    "angaben": [
+     "Vitamin D: „trägt zu einer normalen Aufnahme/Verwertung von Calcium und Phosphor bei“, „… zu einem normalen Calciumspiegel im Blut bei“, „… zur Erhaltung normaler Knochen bei“, „… zur Erhaltung einer normalen Muskelfunktion bei“, „… zur Erhaltung normaler Zähne bei“, „… zu einer normalen Funktion des Immunsystems bei“; „Vitamin D hat eine Funktion bei der Zellteilung“",
+     "Vitamin K: „trägt zu einer normalen Blutgerinnung bei“, „… zur Erhaltung normaler Knochen bei“"
+    ],
+    "t": "Kein Widerspruch zur Seite: „Erhaltung einer normalen Muskelfunktion“ betrifft ausreichende Versorgung; einen Leistungsgewinn über das Normale hinaus belegen die Studien nicht."
+   }
   },
   "eisen": {
    "ais": "A",
@@ -118,7 +181,14 @@
    "abgleich": "passt",
    "t": "Das AIS führt Eisen als medizinisches Supplement bei festgestelltem Mangel. Das deckt sich: Hier nützt Eisen der Ausdauer nur bei niedrigem Eisenstatus.",
    "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "zugelassen",
+    "angaben": [
+     "Angaben zu: kognitiver Funktion, Energiestoffwechsel, Bildung roter Blutkörperchen und Hämoglobin, Sauerstofftransport, Immunsystem, Verringerung von Müdigkeit und Zellteilung (Kurzfassung)."
+    ],
+    "t": "Passt zur Seite: Bei Mangel verringert Eisen die Müdigkeit."
+   }
   },
   "calcium": {
    "ais": "A",
@@ -126,7 +196,14 @@
    "abgleich": "passt",
    "t": "Das AIS führt Calcium als medizinisches Supplement, wenn die Zufuhr über die Ernährung nicht reicht. Hier: kleiner Nutzen für die Knochendichte, keine Leistungswirkung untersucht.",
    "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "zugelassen",
+    "angaben": [
+     "Angaben zu: Blutgerinnung, Energiestoffwechsel, Muskelfunktion, Signalübertragung zwischen Nervenzellen, Verdauungsenzymen, Zellteilung, Knochen und Zähnen (Kurzfassung)."
+    ],
+    "t": ""
+   }
   },
   "zink": {
    "ais": "A",
@@ -134,7 +211,14 @@
    "abgleich": "passt",
    "t": "Das AIS führt Zink als medizinisches Supplement (Mangel, Erkältung). Das deckt sich mit der verkürzten Erkältungsdauer hier; eine Leistungswirkung ist nicht belegt.",
    "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "zugelassen",
+    "angaben": [
+     "Angaben u. a. „Zink trägt zur Erhaltung eines normalen Testosteronspiegels im Blut bei“, „… zu einer normalen Funktion des Immunsystems bei“, „… zu einer normalen Eiweißsynthese bei“, „… zur Erhaltung normaler Knochen, Haare, Nägel und Haut bei“, „… zu einer normalen kognitiven Funktion bei“."
+    ],
+    "t": "Kein Widerspruch: „normaler Testosteronspiegel“ heißt Vermeiden eines Mangels; einen Anstieg über das Normale belegen die Studien nicht."
+   }
   },
   "b-vitamine": {
    "ais": "A",
@@ -142,7 +226,14 @@
    "abgleich": "teilweise",
    "t": "Das AIS führt nur Folat als medizinisches Supplement bei Mangel. Hier geht es vor allem um Vitamin B12 bei veganer Ernährung; eine Leistungswirkung ist in beiden Fällen nicht belegt.",
    "ais_text": "Gruppe A: gute Evidenz für den Einsatz in bestimmten Situationen",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "zugelassen",
+    "angaben": [
+     "B12, B6, Folat, Riboflavin und weitere B-Vitamine: Angaben u. a. zu Energiestoffwechsel, Nervensystem, Homocystein-Stoffwechsel, psychischer Funktion, roten Blutkörperchen, Immunsystem und Verringerung von Müdigkeit (Kurzfassung)."
+    ],
+    "t": "Passt zur Seite: Homocystein sinkt zuverlässig; ein Schutz vor Herzinfarkt folgt daraus nicht."
+   }
   },
   "vitamin-c": {
    "ais": "B",
@@ -150,7 +241,15 @@
    "abgleich": "passt",
    "t": "Gruppe B beim AIS deckt sich mit der Einordnung hier: einzelne Gesundheitseffekte, kein Leistungsnutzen.",
    "ais_text": "Gruppe B: erste Hinweise, weitere Forschung nötig",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "zugelassen",
+    "angaben": [
+     "„Vitamin C trägt zu einer normalen Funktion des Immunsystems während und nach intensiver körperlicher Betätigung bei“ (200 mg täglich zusätzlich zur normalen Zufuhr)",
+     "Weitere Angaben u. a. zu Immunsystem, Kollagenbildung (Blutgefäße, Knochen, Knorpel, Haut, Zahnfleisch, Zähne), Energiestoffwechsel, Nervensystem, psychischer Funktion, oxidativem Stress, Müdigkeit und Eisenaufnahme."
+    ],
+    "t": "Passt zur Seite: Bei sehr hoher körperlicher Belastung senkte Vitamin C das Erkältungsrisiko, in der Allgemeinbevölkerung nicht."
+   }
   },
   "omega-3": {
    "ais": "B",
@@ -158,7 +257,17 @@
    "abgleich": "passt",
    "t": "Gruppe B beim AIS deckt sich: Hinweise auf weniger Muskelkater und bessere Erholung, kein gesicherter Leistungsnutzen.",
    "ais_text": "Gruppe B: erste Hinweise, weitere Forschung nötig",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "zugelassen",
+    "angaben": [
+     "„EPA und DHA tragen zu einer normalen Herzfunktion bei“ (250 mg täglich)",
+     "„DHA und EPA tragen zur Aufrechterhaltung eines normalen Blutdrucks bei“ (3 g täglich)",
+     "„DHA und EPA tragen zur Aufrechterhaltung eines normalen Triglyceridspiegels im Blut bei“ (2 g täglich)",
+     "„DHA trägt zur Erhaltung einer normalen Gehirnfunktion bei“ und „… normaler Sehkraft bei“ (250 mg DHA täglich)"
+    ],
+    "t": "Keine Angabe zu Muskelmasse oder Kraft – passend dazu findet die Seite dort kaum einen Effekt."
+   }
   },
   "kollagen": {
    "ais": "B",
@@ -166,7 +275,12 @@
    "abgleich": "teilweise",
    "t": "Das AIS ist zurückhaltender (Gruppe B). Hier zeigen Metaanalysen weniger Gelenkschmerz und etwas mehr fettfreie Masse; für die Muskelproteinsynthese ist Kollagen hochwertigem Protein aber nicht überlegen.",
    "ais_text": "Gruppe B: erste Hinweise, weitere Forschung nötig",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "magnesium": {
    "ais": "C",
@@ -174,7 +288,14 @@
    "abgleich": "passt",
    "t": "Gruppe C beim AIS deckt sich: kein Leistungsnutzen ohne Mangel. Die Gesundheitseffekte hier (Blutdruck, Schlaf) bewertet das AIS nicht.",
    "ais_text": "Gruppe C: kein Nutzen belegt oder nicht ausreichend untersucht",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "zugelassen",
+    "angaben": [
+     "Angaben zu: Verringerung von Müdigkeit, Elektrolytgleichgewicht, Energiestoffwechsel, Nervensystem, Muskelfunktion, Eiweißsynthese, psychischer Funktion, Knochen, Zähnen und Zellteilung (Kurzfassung)."
+    ],
+    "t": "Keine Angabe zu Muskelkrämpfen – passend dazu ist ein Schutz vor Krämpfen nicht belegt."
+   }
   },
   "hmb": {
    "ais": "C",
@@ -182,7 +303,12 @@
    "abgleich": "passt",
    "t": "Gruppe C beim AIS deckt sich: Bei Trainierten und Sportlern zeigt sich auch hier kein Nutzen; kleine Effekte gibt es nur bei Untrainierten.",
    "ais_text": "Gruppe C: kein Nutzen belegt oder nicht ausreichend untersucht",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "aminosaeuren": {
    "ais": "C",
@@ -190,7 +316,12 @@
    "abgleich": "passt",
    "t": "Gruppe C (BCAA und Leucin) beim AIS deckt sich: kein Leistungsnutzen; hier nur weniger Muskelkater.",
    "ais_text": "Gruppe C: kein Nutzen belegt oder nicht ausreichend untersucht",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "citrullin": {
    "ais": null,
@@ -198,7 +329,12 @@
    "abgleich": "abweichend",
    "t": "Weder AIS noch IOC führen Citrullin als belegtes Leistungs-Supplement. Die Metaanalysen hier zeigen einen kleinen Nutzen bei hochintensiver Kraftleistung, aber keinen bei Ausdauer und Maximalkraft. Die Einstufung daher vorsichtig lesen.",
    "ais_text": "Nicht eingestuft",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "ashwagandha": {
    "ais": null,
@@ -206,7 +342,12 @@
    "abgleich": "abweichend",
    "t": "Weder AIS noch IOC führen Ashwagandha als belegtes Leistungs-Supplement. Die Krafteffekte hier stammen aus Metaanalysen weniger, kleiner Studien und halten einer strengeren Korrektur nicht stand; die Einstufung daher vorsichtig lesen. Pflanzliche Präparate sind zudem häufiger verunreinigt (siehe unten).",
    "ais_text": "Nicht eingestuft",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
   },
   "melatonin": {
    "ais": null,
@@ -214,7 +355,15 @@
    "abgleich": "keine",
    "t": "Melatonin wird von AIS und IOC nicht als Supplement bewertet. Hier geht es um Schlaf und Jetlag, nicht um Leistung.",
    "ais_text": "Nicht eingestuft",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "zugelassen",
+    "angaben": [
+     "„Melatonin trägt zur Linderung der subjektiven Jetlag-Empfindung bei“ (mindestens 0,5 mg kurz vor dem Schlafengehen am Zielort)",
+     "„Melatonin trägt dazu bei, die Einschlafzeit zu verkürzen“ (1 mg kurz vor dem Schlafengehen)"
+    ],
+    "t": "Deckt sich mit der Seite: etwas schnelleres Einschlafen und Wirkung gegen Jetlag."
+   }
   },
   "multivitamin": {
    "ais": null,
@@ -222,7 +371,14 @@
    "abgleich": "keine",
    "t": "In der aktuellen AIS-Fassung nicht eindeutig zugeordnet. Hier: kein Leistungsnutzen.",
    "ais_text": "Nicht eingestuft",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "einzeln",
+    "angaben": [
+     "Für das Präparat als Ganzes keine; es gelten die Angaben der enthaltenen Vitamine und Mineralstoffe."
+    ],
+    "t": ""
+   }
   },
   "probiotika": {
    "ais": null,
@@ -230,7 +386,12 @@
    "abgleich": "keine",
    "t": "In der aktuellen AIS-Fassung nicht eindeutig zugeordnet, im IOC-Konsensus nicht als Leistungs-Supplement genannt. Die kleinen Ausdauereffekte hier daher vorsichtig lesen.",
    "ais_text": "Nicht eingestuft",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "curcumin": {
    "ais": null,
@@ -238,7 +399,12 @@
    "abgleich": "keine",
    "t": "In der aktuellen AIS-Fassung nicht eindeutig zugeordnet. Hier: entzündungshemmende Effekte, aber kein belegter Leistungsnutzen.",
    "ais_text": "Nicht eingestuft",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
   },
   "baldrian": {
    "ais": null,
@@ -246,7 +412,12 @@
    "abgleich": "keine",
    "t": "Weder AIS noch IOC bewerten Baldrian. Hier: kein messbarer Schlafnutzen, nur subjektive Verbesserungen.",
    "ais_text": "Nicht eingestuft",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
   },
   "theanin": {
    "ais": null,
@@ -254,7 +425,12 @@
    "abgleich": "keine",
    "t": "Weder AIS noch IOC bewerten L-Theanin. Hier: kleine subjektive Schlafverbesserung, bessere Aufmerksamkeit kurz nach Einnahme.",
    "ais_text": "Nicht eingestuft",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "glycin": {
    "ais": null,
@@ -262,7 +438,12 @@
    "abgleich": "keine",
    "t": "Weder AIS noch IOC bewerten Glycin. Hier: nur drei kleine Schlafstudien, daher sehr unsicher.",
    "ais_text": "Nicht eingestuft",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "tryptophan": {
    "ais": null,
@@ -270,7 +451,12 @@
    "abgleich": "keine",
    "t": "Weder AIS noch IOC bewerten Tryptophan. Hier: schwache Hinweise auf kürzere nächtliche Wachphasen.",
    "ais_text": "Nicht eingestuft",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "lavendel": {
    "ais": null,
@@ -278,7 +464,12 @@
    "abgleich": "keine",
    "t": "Weder AIS noch IOC bewerten Lavendel. Silexan ist ein Arzneimittel gegen Unruhe; die Schlafwirkung läuft über die Angstlinderung.",
    "ais_text": "Nicht eingestuft",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
   },
   "gaba": {
    "ais": null,
@@ -286,7 +477,12 @@
    "abgleich": "keine",
    "t": "Weder AIS noch IOC bewerten GABA. Hier: kaum belastbare Hinweise auf einen Schlafnutzen.",
    "ais_text": "Nicht eingestuft",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "cbd": {
    "ais": null,
@@ -294,7 +490,12 @@
    "abgleich": "keine",
    "t": "Weder AIS noch IOC führen CBD als belegtes Supplement. Hier: CBD allein verbesserte den Schlaf in RCTs nicht. Achtung Doping: Produkte können THC enthalten.",
    "ais_text": "Nicht eingestuft",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   },
   "sauerkirsche": {
    "ais": "B",
@@ -302,7 +503,12 @@
    "abgleich": "passt",
    "t": "Das AIS führt Polyphenole aus Früchten (u. a. Kirschen) in Gruppe B. Das deckt sich: Hinweise auf schnellere Erholung, zum Schlaf nur wenige kleine Studien.",
    "ais_text": "Gruppe B: erste Hinweise, weitere Forschung nötig (als „Fruit Derived Polyphenols“, u. a. Kirschen)",
-   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt."
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   }
  },
  "verunreinigung": {
@@ -320,5 +526,6 @@
    "maughan2018",
    "jagim2023"
   ]
- }
+ },
+ "eu_hinweis": "Gesundheitsangaben dürfen in der EU nur verwendet werden, wenn die EFSA einen Zusammenhang geprüft und die Kommission ihn zugelassen hat (Verordnung 432/2012). Die meisten Angaben beschreiben normale Körperfunktionen bei ausreichender Zufuhr – sie sagen nichts darüber, ob mehr als genug zusätzlich hilft."
 }

@@ -47,6 +47,7 @@ def main():
               ensure_ascii=False, indent=1)
     print(json.dumps(uebersicht, ensure_ascii=False, indent=1))
     subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'quellencheck.py')], check=True)
+    subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'volltext.py')], check=True)
 
 if __name__ == '__main__':
     main()

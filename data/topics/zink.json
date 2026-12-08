@@ -359,7 +359,8 @@
    "basis": "Abstract",
    "pmid": "34728441",
    "apa": "Hunter, J., Arentz, S., Goldenberg, J., Yang, G., Beardsley, J., Myers, S. P., Mertz, D. &amp; Leeder, S. (2021). Zinc for the prevention or treatment of acute viral respiratory tract infections in adults: A rapid systematic review and meta-analysis of randomised controlled trials. <em>BMJ Open, 11</em>(11), Artikel e047474.",
-   "doi": "10.1136/bmjopen-2020-047474"
+   "doi": "10.1136/bmjopen-2020-047474",
+   "pmcid": "PMC8578211"
   },
   "wang2020": {
    "short": "Wang et al., 2020",
@@ -368,7 +369,8 @@
    "basis": "Abstract",
    "pmid": "32342851",
    "apa": "Wang, M. X., Win, S. S. &amp; Pang, J. (2020). Zinc supplementation reduces common cold duration among healthy adults: A systematic review of randomized controlled trials with micronutrients supplementation. <em>The American Journal of Tropical Medicine and Hygiene, 103</em>(1), 86–99.",
-   "doi": "10.4269/ajtmh.19-0718"
+   "doi": "10.4269/ajtmh.19-0718",
+   "pmcid": "PMC7356429"
   },
   "vlieg2022": {
    "short": "Vlieg-Boerstra et al., 2022",
@@ -404,7 +406,8 @@
    "basis": "Abstract",
    "pmid": "38849958",
    "apa": "Daneshvar, M., Ghaheri, M., Safarzadeh, D., Karimi, F., Adib-Hajbagheri, P., Ahmadzade, M. &amp; Haedi, A. (2024). Effect of zinc supplementation on glycemic biomarkers: An umbrella of interventional meta-analyses. <em>Diabetology &amp; Metabolic Syndrome, 16</em>(1), Artikel 124.",
-   "doi": "10.1186/s13098-024-01366-0"
+   "doi": "10.1186/s13098-024-01366-0",
+   "pmcid": "PMC11162043"
   },
   "ceylan2021": {
    "short": "Ceylan et al., 2021",
@@ -422,7 +425,8 @@
    "basis": "Abstract",
    "pmid": "33472840",
    "apa": "Abioye, A. I., Bromage, S. &amp; Fawzi, W. (2021). Effect of micronutrient supplements on influenza and other respiratory tract infections among adults: A systematic review and meta-analysis. <em>BMJ Global Health, 6</em>(1), Artikel e003176.",
-   "doi": "10.1136/bmjgh-2020-003176"
+   "doi": "10.1136/bmjgh-2020-003176",
+   "pmcid": "PMC7818810"
   },
   "mousavi2020a": {
    "short": "Mousavi et al., 2020a",

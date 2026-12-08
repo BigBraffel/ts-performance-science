@@ -1,0 +1,8393 @@
+{
+ "datum": "2026-12-08",
+ "quelle": "PubMed (Europe PMC nicht erreichbar)",
+ "bearbeitet": false,
+ "mit_volltext": 590,
+ "geprueft": 1280,
+ "nur_abstract_mit_volltext": [
+  {
+   "pmid": "33472840",
+   "pmcid": "PMC7818810",
+   "offene_lizenz": null,
+   "kurz": "Abioye et al., 2021",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-c",
+     "abioye2021"
+    ],
+    [
+     "zink",
+     "abioye2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36622555",
+   "pmcid": "PMC9935664",
+   "offene_lizenz": null,
+   "kurz": "Alizadeh et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "alizadeh2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39408294",
+   "pmcid": "PMC11479040",
+   "offene_lizenz": null,
+   "kurz": "Anyiam et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "anyiam2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40402402",
+   "pmcid": "PMC12098250",
+   "offene_lizenz": null,
+   "kurz": "Aparicio-Pascual et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "probiotika",
+     "aparicio2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41000008",
+   "pmcid": "PMC12529988",
+   "offene_lizenz": null,
+   "kurz": "Argeros et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "magnesium",
+     "argeros2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35813845",
+   "pmcid": "PMC9261744",
+   "offene_lizenz": null,
+   "kurz": "Ashtary-Larky et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "beta-alanin",
+     "ashtarylarky2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41433021",
+   "pmcid": "PMC12777911",
+   "offene_lizenz": null,
+   "kurz": "Ashtary-Larky et al., 2025",
+   "typ": "Metaanalyse (Dosis-Wirkung)",
+   "zitiert": [
+    [
+     "kreatin",
+     "ashtary2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41879966",
+   "pmcid": "PMC13332899",
+   "offene_lizenz": null,
+   "kurz": "Aune et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vegan",
+     "aune2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35544136",
+   "pmcid": "PMC9096601",
+   "offene_lizenz": null,
+   "kurz": "Balachandran et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alter",
+     "balachandran2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41275510",
+   "pmcid": "PMC13659002",
+   "offene_lizenz": null,
+   "kurz": "Ballarin et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vegan",
+     "ballarin2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "30788274",
+   "pmcid": "PMC6369322",
+   "offene_lizenz": null,
+   "kurz": "Barkhidarian et al., 2019",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "citrullin",
+     "barkhidarian2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37836507",
+   "pmcid": "PMC10574336",
+   "offene_lizenz": null,
+   "kurz": "Behers et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "magnesium",
+     "behers2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39519450",
+   "pmcid": "PMC11547496",
+   "offene_lizenz": null,
+   "kurz": "Behers et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "magnesium",
+     "behers2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34836268",
+   "pmcid": "PMC8619231",
+   "offene_lizenz": null,
+   "kurz": "Bello et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-d-k2",
+     "bello2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "17145239",
+   "pmcid": "PMC4394901",
+   "offene_lizenz": null,
+   "kurz": "Bent et al., 2006",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "baldrian",
+     "bent2006"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39170391",
+   "pmcid": "PMC11336343",
+   "offene_lizenz": null,
+   "kurz": "Bilondi et al., 2024",
+   "typ": "Umbrella Review (Metaanalyse von Metaanalysen)",
+   "zitiert": [
+    [
+     "koffein",
+     "bilondi2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39060741",
+   "pmcid": "PMC11561013",
+   "offene_lizenz": null,
+   "kurz": "Bischof et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kollagen",
+     "bischof2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "20671013",
+   "pmcid": "PMC2912459",
+   "offene_lizenz": null,
+   "kurz": "Bolland et al., 2010",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "calcium",
+     "bolland2010"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "21505219",
+   "pmcid": "PMC3079822",
+   "offene_lizenz": null,
+   "kurz": "Bolland et al., 2011",
+   "typ": "Reanalyse und Metaanalyse",
+   "zitiert": [
+    [
+     "calcium",
+     "bolland2011"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "26420387",
+   "pmcid": "PMC4784799",
+   "offene_lizenz": null,
+   "kurz": "Bolland et al., 2015",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "calcium",
+     "bolland2015"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "26420238",
+   "pmcid": "PMC4656698",
+   "offene_lizenz": null,
+   "kurz": "Borde et al., 2015",
+   "typ": "Metaanalyse mit Metaregression",
+   "zitiert": [
+    [
+     "alter",
+     "borde2015"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37700141",
+   "pmcid": "PMC10933197",
+   "offene_lizenz": null,
+   "kurz": "Boukhris et al., 2024",
+   "typ": "Metaanalyse mit Metaregression",
+   "zitiert": [
+    [
+     "schlaf",
+     "boukhris2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41668951",
+   "pmcid": "PMC12884900",
+   "offene_lizenz": null,
+   "kurz": "Boukhris et al., 2026",
+   "typ": "Metaanalyse mit Metaregression",
+   "zitiert": [
+    [
+     "schlaf",
+     "boukhris2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34959776",
+   "pmcid": "PMC8704222",
+   "offene_lizenz": null,
+   "kurz": "Bourdas et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kohlenhydrate",
+     "bourdas2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37160563",
+   "pmcid": "PMC10356650",
+   "offene_lizenz": null,
+   "kurz": "Boyd et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "regeneration",
+     "boyd2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37432300",
+   "pmcid": "PMC10180745",
+   "offene_lizenz": null,
+   "kurz": "Burke et al., 2023",
+   "typ": "Metaanalyse (bayesianisch)",
+   "zitiert": [
+    [
+     "kreatin",
+     "burke2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "16423108",
+   "pmcid": "PMC1490287",
+   "offene_lizenz": null,
+   "kurz": "Buscemi et al., 2005",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "melatonin",
+     "buscemi2005"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "16473858",
+   "pmcid": "PMC1370968",
+   "offene_lizenz": null,
+   "kurz": "Buscemi et al., 2006",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "melatonin",
+     "buscemi2006"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37108748",
+   "pmcid": "PMC10147028",
+   "offene_lizenz": null,
+   "kurz": "Bârsan et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-d-k2",
+     "barsan2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42954267",
+   "pmcid": "PMC13721805",
+   "offene_lizenz": null,
+   "kurz": "Callegari et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "protein",
+     "callegari2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40647175",
+   "pmcid": "PMC12250900",
+   "offene_lizenz": null,
+   "kurz": "Casuso & Goossens, 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "protein",
+     "casuso2025"
+    ],
+    [
+     "timing",
+     "casuso2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34559859",
+   "pmcid": "PMC8462692",
+   "offene_lizenz": null,
+   "kurz": "Cheah et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "cheah2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42884622",
+   "pmcid": "PMC13666935",
+   "offene_lizenz": null,
+   "kurz": "Chen et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "natriumbicarbonat",
+     "chen2026"
+    ],
+    [
+     "wechselwirkungen",
+     "chen2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41773190",
+   "pmcid": "PMC12950187",
+   "offene_lizenz": null,
+   "kurz": "Chen et al., 2026",
+   "typ": "Umbrella Review mit Re-Analyse",
+   "zitiert": [
+    [
+     "probiotika",
+     "chen2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32268347",
+   "pmcid": "PMC7608221",
+   "offene_lizenz": null,
+   "kurz": "Chesney et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "cbd",
+     "chesney2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "24965307",
+   "pmcid": "PMC4095663",
+   "offene_lizenz": null,
+   "kurz": "Clarke et al., 2014",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "b-vitamine",
+     "clarke2014"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34625064",
+   "pmcid": "PMC8501726",
+   "offene_lizenz": null,
+   "kurz": "Coggan et al., 2021",
+   "typ": "Metaanalyse individueller Teilnehmerdaten",
+   "zitiert": [
+    [
+     "nitrat",
+     "coggan2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35948276",
+   "pmcid": "PMC9776651",
+   "offene_lizenz": null,
+   "kurz": "Coleman et al., 2022",
+   "typ": "Metaanalyse mit Metaregression",
+   "zitiert": [
+    [
+     "probiotika",
+     "coleman2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37033884",
+   "pmcid": "PMC10076834",
+   "offene_lizenz": null,
+   "kurz": "Colenso-Semple et al., 2023",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "zyklus",
+     "colenso2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35684018",
+   "pmcid": "PMC9182791",
+   "offene_lizenz": null,
+   "kurz": "Cornish et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "omega-3",
+     "cornish2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41951916",
+   "pmcid": "PMC13457283",
+   "offene_lizenz": null,
+   "kurz": "Cowley et al., 2026",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "cowley2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35708888",
+   "pmcid": "PMC9584849",
+   "offene_lizenz": null,
+   "kurz": "Craven et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "regeneration",
+     "craven2022"
+    ],
+    [
+     "schlaf",
+     "craven2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38952910",
+   "pmcid": "PMC11167468",
+   "offene_lizenz": null,
+   "kurz": "Curran-Bowen et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "beta-alanin",
+     "curranbowen2024"
+    ],
+    [
+     "natriumbicarbonat",
+     "curranbowen2024"
+    ],
+    [
+     "wechselwirkungen",
+     "curranbowen2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37414459",
+   "pmcid": "PMC10579494",
+   "offene_lizenz": null,
+   "kurz": "Currier et al., 2023",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "currier2023"
+    ],
+    [
+     "maximalkraft",
+     "currier2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41843416",
+   "pmcid": "PMC12965823",
+   "offene_lizenz": null,
+   "kurz": "Currier et al., 2026 (ACSM)",
+   "typ": "Positionspapier (Umbrella Review)",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "acsm2026"
+    ],
+    [
+     "maximalkraft",
+     "acsm2026"
+    ],
+    [
+     "periodisierung",
+     "acsm2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41945263",
+   "pmcid": "PMC13057130",
+   "offene_lizenz": null,
+   "kurz": "Daab et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "sauerkirsche",
+     "daab2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "27533649",
+   "pmcid": "PMC5003001",
+   "offene_lizenz": null,
+   "kurz": "Daily et al., 2016",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "curcumin",
+     "daily2016"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38849958",
+   "pmcid": "PMC11162043",
+   "offene_lizenz": null,
+   "kurz": "Daneshvar et al., 2024",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "zink",
+     "daneshvar2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "29462923",
+   "pmcid": "PMC5852797",
+   "offene_lizenz": null,
+   "kurz": "Davies et al., 2018",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "regeneration",
+     "davies2018"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42144246",
+   "pmcid": "PMC13341414",
+   "offene_lizenz": null,
+   "kurz": "Deller et al., 2026",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "deller2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41199504",
+   "pmcid": "PMC12599167",
+   "offene_lizenz": null,
+   "kurz": "Deng et al., 2025",
+   "typ": "Dreistufige Metaanalyse",
+   "zitiert": [
+    [
+     "kohlenhydrate",
+     "deng2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "30383278",
+   "pmcid": "PMC6236074",
+   "offene_lizenz": null,
+   "kurz": "Devries et al., 2018",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "protein",
+     "devries2018"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42662491",
+   "pmcid": "PMC13520966",
+   "offene_lizenz": null,
+   "kurz": "Ding et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "verletzungspraevention",
+     "ding2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39080098",
+   "pmcid": "PMC11560992",
+   "offene_lizenz": null,
+   "kurz": "Doherty et al., 2024",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "doherty2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "30980076",
+   "pmcid": "PMC6520041",
+   "offene_lizenz": null,
+   "kurz": "Dolan et al., 2019",
+   "typ": "Systematische Risikobewertung mit Metaanalyse",
+   "zitiert": [
+    [
+     "beta-alanin",
+     "dolan2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36717399",
+   "pmcid": "PMC10465640",
+   "offene_lizenz": null,
+   "kurz": "Dold et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "lavendel",
+     "dold2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40548904",
+   "pmcid": "PMC12184621",
+   "offene_lizenz": null,
+   "kurz": "Dorelli et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauer",
+     "dorelli2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "29755363",
+   "pmcid": "PMC5932411",
+   "offene_lizenz": null,
+   "kurz": "Dupuy et al., 2018",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "regeneration",
+     "dupuy2018"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "31970196",
+   "pmcid": "PMC6973181",
+   "offene_lizenz": null,
+   "kurz": "Dutra et al., 2020",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-c",
+     "dutra2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36030329",
+   "pmcid": "PMC9899747",
+   "offene_lizenz": null,
+   "kurz": "Dybvik et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vegan",
+     "dybvik2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "28917030",
+   "pmcid": "PMC5752732",
+   "offene_lizenz": null,
+   "kurz": "Eddens et al., 2018",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "interferenz",
+     "eddens2018"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "15805125",
+   "pmcid": "PMC556155",
+   "offene_lizenz": null,
+   "kurz": "El-Kadiki & Sutton, 2005",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "multivitamin",
+     "elkadiki2005"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32666247",
+   "pmcid": "PMC7497464",
+   "offene_lizenz": null,
+   "kurz": "Elliott-Sale et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "zyklus",
+     "elliottsale2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42588136",
+   "pmcid": "PMC13467929",
+   "offene_lizenz": null,
+   "kurz": "Eroglu et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nitrat",
+     "eroglu2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39787531",
+   "pmcid": "PMC11841725",
+   "offene_lizenz": null,
+   "kurz": "Favro et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "favro2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "23691095",
+   "pmcid": "PMC3656905",
+   "offene_lizenz": null,
+   "kurz": "Ferracioli-Oda et al., 2013",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "melatonin",
+     "ferraciolioda2013"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36776981",
+   "pmcid": "PMC9908959",
+   "offene_lizenz": null,
+   "kurz": "Gao & Yu, 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "interferenz",
+     "gao2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34243756",
+   "pmcid": "PMC8268374",
+   "offene_lizenz": null,
+   "kurz": "Gao et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nitrat",
+     "gao2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41829910",
+   "pmcid": "PMC12986964",
+   "offene_lizenz": null,
+   "kurz": "Gawelczyk et al., 2026a",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "fette",
+     "gawelczyk2026a"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34001184",
+   "pmcid": "PMC8127206",
+   "offene_lizenz": null,
+   "kurz": "Gejl & Nybo, 2021",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "kohlenhydrate",
+     "gejl2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37978338",
+   "pmcid": "PMC10656545",
+   "offene_lizenz": null,
+   "kurz": "Gençoğlu et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "gencoglu2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39006249",
+   "pmcid": "PMC11246080",
+   "offene_lizenz": null,
+   "kurz": "Gong et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "schlaf",
+     "gong2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34385227",
+   "pmcid": "PMC8362734",
+   "offene_lizenz": null,
+   "kurz": "Goodman et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "probiotika",
+     "goodman2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37493929",
+   "pmcid": "PMC10432349",
+   "offene_lizenz": null,
+   "kurz": "Greig et al., 2023",
+   "typ": "Metaanalyse (Individualdaten)",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "greig2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "28848690",
+   "pmcid": "PMC5571788",
+   "offene_lizenz": null,
+   "kurz": "Grgic et al., 2017",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "periodisierung",
+     "grgic2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "29527137",
+   "pmcid": "PMC5839013",
+   "offene_lizenz": null,
+   "kurz": "Grgic et al., 2018",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koffein",
+     "grgic2018"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34794476",
+   "pmcid": "PMC8600864",
+   "offene_lizenz": null,
+   "kurz": "Grgic et al., 2021",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "natriumbicarbonat",
+     "grgic2021u"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33497853",
+   "pmcid": "PMC9068575",
+   "offene_lizenz": null,
+   "kurz": "Grgic et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "grgic2022"
+    ],
+    [
+     "maximalkraft",
+     "grgic2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42993750",
+   "pmcid": "PMC13742961",
+   "offene_lizenz": null,
+   "kurz": "Gu et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-d-k2",
+     "gu2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35845777",
+   "pmcid": "PMC9284268",
+   "offene_lizenz": null,
+   "kurz": "Guo et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "aminosaeuren",
+     "guo2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41769636",
+   "pmcid": "PMC12946080",
+   "offene_lizenz": null,
+   "kurz": "Guo et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "melatonin",
+     "guo2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42765482",
+   "pmcid": "PMC13600305",
+   "offene_lizenz": null,
+   "kurz": "H. Wang et al., 2026",
+   "typ": "Metaanalyse (dreistufig)",
+   "zitiert": [
+    [
+     "kreatin",
+     "wang2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41381816",
+   "pmcid": "PMC13018011",
+   "offene_lizenz": null,
+   "kurz": "Hammert et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "hammert2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37155582",
+   "pmcid": "PMC10167868",
+   "offene_lizenz": null,
+   "kurz": "Harnden et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "citrullin",
+     "harnden2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41920484",
+   "pmcid": "PMC13043944",
+   "offene_lizenz": null,
+   "kurz": "Havers et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kraftausdauer",
+     "havers2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41712097",
+   "pmcid": "PMC13018098",
+   "offene_lizenz": null,
+   "kurz": "Henselmans et al., 2026",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "kohlenhydrate",
+     "henselmans2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35038063",
+   "pmcid": "PMC8762534",
+   "offene_lizenz": null,
+   "kurz": "Hickmott et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "periodisierung",
+     "hickmott2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "22270875",
+   "pmcid": "PMC3374095",
+   "offene_lizenz": null,
+   "kurz": "Hobson et al., 2012",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "beta-alanin",
+     "hobson2012"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "9569395",
+   "pmcid": "PMC28491",
+   "offene_lizenz": null,
+   "kurz": "Homocysteine Lowering Trialists’ Collaboration, 1998",
+   "typ": "Metaanalyse (individuelle Daten)",
+   "zitiert": [
+    [
+     "b-vitamine",
+     "hltc1998"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "29626044",
+   "pmcid": "PMC5892776",
+   "offene_lizenz": null,
+   "kurz": "Houston et al., 2018",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "eisen",
+     "houston2018"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "31567003",
+   "pmcid": "PMC6806028",
+   "offene_lizenz": null,
+   "kurz": "Hu et al., 2019",
+   "typ": "Metaanalyse mit Metaregression",
+   "zitiert": [
+    [
+     "omega-3",
+     "hu2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40805998",
+   "pmcid": "PMC12348531",
+   "offene_lizenz": null,
+   "kurz": "Huang & Hsieh, 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "aminosaeuren",
+     "huang2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33291698",
+   "pmcid": "PMC7761957",
+   "offene_lizenz": null,
+   "kurz": "Huang et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "omega-3",
+     "huang2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40791980",
+   "pmcid": "PMC12336695",
+   "offene_lizenz": null,
+   "kurz": "Huang et al., 2025",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "periodisierung",
+     "huang2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "31794597",
+   "pmcid": "PMC7231581",
+   "offene_lizenz": null,
+   "kurz": "Hudson et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "hudson2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37847373",
+   "pmcid": "PMC10933151",
+   "offene_lizenz": null,
+   "kurz": "Huiberts et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "interferenz",
+     "huiberts2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34728441",
+   "pmcid": "PMC8578211",
+   "offene_lizenz": null,
+   "kurz": "Hunter et al., 2021",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "zink",
+     "hunter2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37181938",
+   "pmcid": "PMC10111600",
+   "offene_lizenz": null,
+   "kurz": "Huo et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "calcium",
+     "huo2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32456217",
+   "pmcid": "PMC7285233",
+   "offene_lizenz": null,
+   "kurz": "Jakubowski et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hmb",
+     "jakubowski2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39724371",
+   "pmcid": "PMC11672165",
+   "offene_lizenz": null,
+   "kurz": "Jayedi et al., 2024",
+   "typ": "Metaanalyse (Dosis-Wirkung)",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "jayedi2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40871607",
+   "pmcid": "PMC12389377",
+   "offene_lizenz": null,
+   "kurz": "Ji et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "protein",
+     "ji2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39993397",
+   "pmcid": "PMC12056739",
+   "offene_lizenz": null,
+   "kurz": "Jolliffe et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-d-k2",
+     "jolliffe2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36178597",
+   "pmcid": "PMC9807551",
+   "offene_lizenz": null,
+   "kurz": "Jukic et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kraftausdauer",
+     "jukic2023"
+    ],
+    [
+     "maximalkraft",
+     "jukic2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37905315",
+   "pmcid": "PMC10867516",
+   "offene_lizenz": null,
+   "kurz": "Jun et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alkohol",
+     "jun2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "22492364",
+   "pmcid": "PMC3325833",
+   "offene_lizenz": null,
+   "kurz": "Juraschek et al., 2012",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-c",
+     "juraschek2012"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40944139",
+   "pmcid": "PMC12430374",
+   "offene_lizenz": null,
+   "kurz": "Kazeminasab et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kreatin",
+     "kazeminasab2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36966875",
+   "pmcid": "PMC10334160",
+   "offene_lizenz": null,
+   "kurz": "Ke et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alkohol",
+     "ke2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34505026",
+   "pmcid": "PMC8413259",
+   "offene_lizenz": null,
+   "kurz": "Khan et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "omega-3",
+     "khan2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34072718",
+   "pmcid": "PMC8230327",
+   "offene_lizenz": null,
+   "kurz": "Khemtong et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "regeneration",
+     "khemtong2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37226630",
+   "pmcid": "PMC10361023",
+   "offene_lizenz": null,
+   "kurz": "Koch et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vegan",
+     "koch2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40236824",
+   "pmcid": "PMC11996801",
+   "offene_lizenz": null,
+   "kurz": "Kong et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "schlaf",
+     "kong2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37301370",
+   "pmcid": "PMC10980866",
+   "offene_lizenz": null,
+   "kurz": "Konrad et al., 2024a",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "konrad2024a"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42738987",
+   "pmcid": "PMC13567585",
+   "offene_lizenz": null,
+   "kurz": "Lee & Heo, 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "lee2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "30081527",
+   "pmcid": "PMC6116168",
+   "offene_lizenz": null,
+   "kurz": "Li et al., 2018",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "multivitamin",
+     "li2018"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37252246",
+   "pmcid": "PMC10218696",
+   "offene_lizenz": null,
+   "kurz": "Li et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-d-k2",
+     "li2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40248035",
+   "pmcid": "PMC12003145",
+   "offene_lizenz": null,
+   "kurz": "Li et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hmb",
+     "li2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42356302",
+   "pmcid": "PMC13304793",
+   "offene_lizenz": null,
+   "kurz": "Li et al., 2026a",
+   "typ": "Dreiebenen-Metaanalyse",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "lix2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41971372",
+   "pmcid": "PMC13061858",
+   "offene_lizenz": null,
+   "kurz": "Liang et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "beta-alanin",
+     "liang2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33234881",
+   "pmcid": "PMC8183490",
+   "offene_lizenz": null,
+   "kurz": "Liao et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "probiotika",
+     "liao2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37717022",
+   "pmcid": "PMC10505327",
+   "offene_lizenz": null,
+   "kurz": "Lin et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kollagen",
+     "lin2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36164828",
+   "pmcid": "PMC9514846",
+   "offene_lizenz": null,
+   "kurz": "Liu et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "calcium",
+     "liu2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39008500",
+   "pmcid": "PMC11249235",
+   "offene_lizenz": null,
+   "kurz": "Liu et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "curcumin",
+     "liu2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39960689",
+   "pmcid": "PMC12166197",
+   "offene_lizenz": null,
+   "kurz": "Liu et al., 2025",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "b-vitamine",
+     "liu2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42783782",
+   "pmcid": "PMC13609103",
+   "offene_lizenz": null,
+   "kurz": "Liu et al., 2026",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "natriumbicarbonat",
+     "liu2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37676620",
+   "pmcid": "PMC10799129",
+   "offene_lizenz": null,
+   "kurz": "Lock et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauer",
+     "lock2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "30815258",
+   "pmcid": "PMC6383082",
+   "offene_lizenz": null,
+   "kurz": "Lopes et al., 2019",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koerpergewicht",
+     "lopes2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33433148",
+   "pmcid": "PMC8126497",
+   "offene_lizenz": null,
+   "kurz": "Lopez et al., 2021",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "lopez2021"
+    ],
+    [
+     "maximalkraft",
+     "lopez2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41323997",
+   "pmcid": "PMC12658987",
+   "offene_lizenz": null,
+   "kurz": "Luo et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "citrullin",
+     "luo2025g"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32382573",
+   "pmcid": "PMC7195643",
+   "offene_lizenz": null,
+   "kurz": "Lv et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "regeneration",
+     "lv2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41995957",
+   "pmcid": "PMC13457492",
+   "offene_lizenz": null,
+   "kurz": "Lyristakis et al., 2026",
+   "typ": "Metaregression",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "lyristakis2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36033779",
+   "pmcid": "PMC9403798",
+   "offene_lizenz": null,
+   "kurz": "Ma et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-d-k2",
+     "ma2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33865376",
+   "pmcid": "PMC8053283",
+   "offene_lizenz": null,
+   "kurz": "Mah & Pitre, 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "magnesium",
+     "mah2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36986102",
+   "pmcid": "PMC10058321",
+   "offene_lizenz": null,
+   "kurz": "Mantzouranis et al., 2023",
+   "typ": "Metaanalyse (Kohortenstudien)",
+   "zitiert": [
+    [
+     "protein",
+     "mantzouranis2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33809274",
+   "pmcid": "PMC8000524",
+   "offene_lizenz": null,
+   "kurz": "Markun et al., 2021",
+   "typ": "Metaanalyse und Metaregression",
+   "zitiert": [
+    [
+     "b-vitamine",
+     "markun2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42356375",
+   "pmcid": "PMC13305852",
+   "offene_lizenz": null,
+   "kurz": "Martins et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koffein",
+     "martins2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41667153",
+   "pmcid": "PMC13018823",
+   "offene_lizenz": null,
+   "kurz": "Marín-Jiménez et al., 2026",
+   "typ": "Metaanalyse (Kohortenstudien)",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "marinjimenez2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42161415",
+   "pmcid": "PMC13188451",
+   "offene_lizenz": null,
+   "kurz": "Massé et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "calcium",
+     "masse2026"
+    ],
+    [
+     "wechselwirkungen",
+     "masse2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "26336340",
+   "pmcid": "PMC4541117",
+   "offene_lizenz": null,
+   "kurz": "Mayorga-Vega et al., 2015",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "mayorga2015"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "26987118",
+   "pmcid": "PMC4795745",
+   "offene_lizenz": null,
+   "kurz": "Mayorga-Vega et al., 2016",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "mayorga2016"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42271116",
+   "pmcid": "PMC13614990",
+   "offene_lizenz": null,
+   "kurz": "McCarthy et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "eisen",
+     "mccarthy2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32661839",
+   "pmcid": "PMC7497427",
+   "offene_lizenz": null,
+   "kurz": "McNulty et al., 2020",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "zyklus",
+     "mcnulty2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41470897",
+   "pmcid": "PMC12736316",
+   "offene_lizenz": null,
+   "kurz": "Mei et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "tryptophan",
+     "mei2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40124604",
+   "pmcid": "PMC11927562",
+   "offene_lizenz": null,
+   "kurz": "Micheli et al., 2025",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "micheli2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41416636",
+   "pmcid": "PMC12302384",
+   "offene_lizenz": null,
+   "kurz": "Miller et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "natriumbicarbonat",
+     "miller2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41470822",
+   "pmcid": "PMC12736298",
+   "offene_lizenz": null,
+   "kurz": "Mohammadi et al., 2025",
+   "typ": "Metaanalyse mit Dosis-Wirkungs-Analyse",
+   "zitiert": [
+    [
+     "protein",
+     "mohammadi2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42588058",
+   "pmcid": "PMC13468553",
+   "offene_lizenz": null,
+   "kurz": "Mohammadi et al., 2026",
+   "typ": "Metaanalyse (Dosis-Wirkung)",
+   "zitiert": [
+    [
+     "magnesium",
+     "mohammadi2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35072942",
+   "pmcid": "PMC9213394",
+   "offene_lizenz": null,
+   "kurz": "Molina-Garcia et al., 2022",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "molina2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35228201",
+   "pmcid": "PMC9209691",
+   "offene_lizenz": null,
+   "kurz": "Momma et al., 2022",
+   "typ": "Metaanalyse (Kohortenstudien)",
+   "zitiert": [
+    [
+     "koerpergewicht",
+     "momma2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35157264",
+   "pmcid": "PMC9213381",
+   "offene_lizenz": null,
+   "kurz": "Moore et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "regeneration",
+     "moore2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "28698222",
+   "pmcid": "PMC5867436",
+   "offene_lizenz": null,
+   "kurz": "Morton et al., 2018",
+   "typ": "Metaanalyse und Metaregression",
+   "zitiert": [
+    [
+     "protein",
+     "morton2018"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "20351774",
+   "pmcid": "PMC2843598",
+   "offene_lizenz": null,
+   "kurz": "Mozaffarian et al., 2010",
+   "typ": "Systematischer Review mit Metaanalyse (RCTs)",
+   "zitiert": [
+    [
+     "fette",
+     "mozaffarian2010"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33530332",
+   "pmcid": "PMC7910980",
+   "offene_lizenz": null,
+   "kurz": "Myung et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "calcium",
+     "myung2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39390310",
+   "pmcid": "PMC11787188",
+   "offene_lizenz": null,
+   "kurz": "Mølmen et al., 2025",
+   "typ": "Metaregression",
+   "zitiert": [
+    [
+     "ausdauer",
+     "molmen2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36700039",
+   "pmcid": "PMC9870680",
+   "offene_lizenz": null,
+   "kurz": "Naghsh et al., 2023",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "curcumin",
+     "naghsh2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37755666",
+   "pmcid": "PMC10798924",
+   "offene_lizenz": null,
+   "kurz": "Nolan et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "zyklus",
+     "nolan2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35187864",
+   "pmcid": "PMC8978023",
+   "offene_lizenz": null,
+   "kurz": "Nunes et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "protein",
+     "nunes2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41543030",
+   "pmcid": "PMC12810095",
+   "offene_lizenz": null,
+   "kurz": "Nuuttila et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauer",
+     "nuuttila2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37792272",
+   "pmcid": "PMC10933212",
+   "offene_lizenz": null,
+   "kurz": "Nuzzo et al., 2024",
+   "typ": "Metaregression",
+   "zitiert": [
+    [
+     "kraftausdauer",
+     "nuzzo2024"
+    ],
+    [
+     "kraftdiagnostik",
+     "nuzzo2024r"
+    ],
+    [
+     "maximalkraft",
+     "nuzzo2024r"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35727272",
+   "pmcid": "PMC13207626",
+   "offene_lizenz": null,
+   "kurz": "O'Connor et al., 2022",
+   "typ": "Systematischer Review mit Metaanalyse (USPSTF)",
+   "zitiert": [
+    [
+     "multivitamin",
+     "oconnor2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37408367",
+   "pmcid": "PMC10924700",
+   "offene_lizenz": null,
+   "kurz": "Oxley & Peart, 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "curcumin",
+     "oxley2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39042054",
+   "pmcid": "PMC11268231",
+   "offene_lizenz": null,
+   "kurz": "Pashayee-Khamene et al., 2024",
+   "typ": "Metaanalyse mit Dosis-Wirkungs-Analyse (GRADE)",
+   "zitiert": [
+    [
+     "kreatin",
+     "pashayee2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34919135",
+   "pmcid": "PMC8683964",
+   "offene_lizenz": null,
+   "kurz": "Patikorn et al., 2021",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "patikorn2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36513777",
+   "pmcid": "PMC10393778",
+   "offene_lizenz": null,
+   "kurz": "Pearson et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "protein",
+     "pearson2023"
+    ],
+    [
+     "regeneration",
+     "pearson2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42928904",
+   "pmcid": "PMC13695963",
+   "offene_lizenz": null,
+   "kurz": "Peric et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauer",
+     "peric2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "20385254",
+   "pmcid": "PMC2892859",
+   "offene_lizenz": null,
+   "kurz": "Peterson et al., 2010",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alter",
+     "peterson2010"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33751469",
+   "pmcid": "PMC8053170",
+   "offene_lizenz": null,
+   "kurz": "Petré et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "interferenz",
+     "petre2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35818771",
+   "pmcid": "PMC9530546",
+   "offene_lizenz": null,
+   "kurz": "Phillips et al., 2022",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "hmb",
+     "phillips2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39003682",
+   "pmcid": "PMC11560999",
+   "offene_lizenz": null,
+   "kurz": "Poon et al., 2024",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "hiit",
+     "poon2024b"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40085422",
+   "pmcid": "PMC12106159",
+   "offene_lizenz": null,
+   "kurz": "Poon et al., 2025",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "nitrat",
+     "poon2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37111214",
+   "pmcid": "PMC10228635",
+   "offene_lizenz": null,
+   "kurz": "Porto et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "citrullin",
+     "porto2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35984306",
+   "pmcid": "PMC9999677",
+   "offene_lizenz": null,
+   "kurz": "Prokopidis et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kreatin",
+     "prokopidis2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37432180",
+   "pmcid": "PMC10180699",
+   "offene_lizenz": null,
+   "kurz": "Pu et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kollagen",
+     "pu2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32316411",
+   "pmcid": "PMC7230697",
+   "offene_lizenz": null,
+   "kurz": "Pérez-Gómez et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "perezgomez2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42523624",
+   "pmcid": "PMC13407101",
+   "offene_lizenz": null,
+   "kurz": "Qin & Kim, 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nitrat",
+     "qin2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "28755103",
+   "pmcid": "PMC5684266",
+   "offene_lizenz": null,
+   "kurz": "Ralston et al., 2017",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "ralston2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36334240",
+   "pmcid": "PMC9935748",
+   "offene_lizenz": null,
+   "kurz": "Refalo et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "refalo2023"
+    ],
+    [
+     "koerpergewicht",
+     "refalo2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39813010",
+   "pmcid": "PMC12166177",
+   "offene_lizenz": null,
+   "kurz": "Reid-McCann et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "protein",
+     "reidmccann2025"
+    ],
+    [
+     "vegan",
+     "reidmccann2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41830012",
+   "pmcid": "PMC12986992",
+   "offene_lizenz": null,
+   "kurz": "Ren et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "b-vitamine",
+     "ren2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32922303",
+   "pmcid": "PMC7456894",
+   "offene_lizenz": null,
+   "kurz": "Rezende et al., 2020",
+   "typ": "Metaanalyse (Dosis-Wirkung, individuelle Daten)",
+   "zitiert": [
+    [
+     "beta-alanin",
+     "rezende2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33308806",
+   "pmcid": "PMC7749242",
+   "offene_lizenz": null,
+   "kurz": "Rhim et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "citrullin",
+     "rhim2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "21343207",
+   "pmcid": "PMC3043109",
+   "offene_lizenz": null,
+   "kurz": "Ronksley et al., 2011",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alkohol",
+     "ronksley2011"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34716905",
+   "pmcid": "PMC8803723",
+   "offene_lizenz": null,
+   "kurz": "Rowlands et al., 2022",
+   "typ": "Metaanalyse (bayesianisch)",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "rowlands2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40314751",
+   "pmcid": "PMC12296774",
+   "offene_lizenz": null,
+   "kurz": "Saeterbakken et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "saeterbakken2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38625669",
+   "pmcid": "PMC11021390",
+   "offene_lizenz": null,
+   "kurz": "Salem et al., 2024b",
+   "typ": "Metaanalyse mit Metaregression",
+   "zitiert": [
+    [
+     "aminosaeuren",
+     "salem2024b"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35276980",
+   "pmcid": "PMC8840281",
+   "offene_lizenz": null,
+   "kurz": "Santibañez-Gutierrez et al., 2022",
+   "typ": "Metaanalyse mit Metaregression",
+   "zitiert": [
+    [
+     "probiotika",
+     "santibanez2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36811583",
+   "pmcid": "PMC10103001",
+   "offene_lizenz": null,
+   "kurz": "Santo André et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "omega-3",
+     "santoandre2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37990239",
+   "pmcid": "PMC10664287",
+   "offene_lizenz": null,
+   "kurz": "Santos et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hiit",
+     "santos2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "24299050",
+   "pmcid": "PMC3879660",
+   "offene_lizenz": null,
+   "kurz": "Schoenfeld et al., 2013",
+   "typ": "Metaanalyse (Metaregression)",
+   "zitiert": [
+    [
+     "timing",
+     "schoenfeld2013"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37827491",
+   "pmcid": "PMC10831889",
+   "offene_lizenz": null,
+   "kurz": "Schroor et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "schroor2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34757594",
+   "pmcid": "PMC8891239",
+   "offene_lizenz": null,
+   "kurz": "Schumann et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "interferenz",
+     "schumann2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32936597",
+   "pmcid": "PMC7494956",
+   "offene_lizenz": null,
+   "kurz": "Senefeld et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nitrat",
+     "senefeld2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42254374",
+   "pmcid": "PMC13233388",
+   "offene_lizenz": null,
+   "kurz": "Shi et al., 2026",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "curcumin",
+     "shi2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33086877",
+   "pmcid": "PMC7585905",
+   "offene_lizenz": null,
+   "kurz": "Shinjyo et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "baldrian",
+     "shinjyo2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38717713",
+   "pmcid": "PMC11329428",
+   "offene_lizenz": null,
+   "kurz": "Silva Oliveira et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauer",
+     "oliveira2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34863321",
+   "pmcid": "PMC9592950",
+   "offene_lizenz": null,
+   "kurz": "Smeets et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "citrullin",
+     "smeets2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32565244",
+   "pmcid": "PMC8167328",
+   "offene_lizenz": null,
+   "kurz": "Soysal et al., 2021",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "soysal2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "26997174",
+   "pmcid": "PMC4803651",
+   "offene_lizenz": null,
+   "kurz": "Stockwell et al., 2016",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alkohol",
+     "stockwell2016"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41049371",
+   "pmcid": "PMC12488437",
+   "offene_lizenz": null,
+   "kurz": "Sun et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kollagen",
+     "sun2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33300582",
+   "pmcid": "PMC7727026",
+   "offene_lizenz": null,
+   "kurz": "Tagawa et al., 2020",
+   "typ": "Metaanalyse (Dosis-Wirkung)",
+   "zitiert": [
+    [
+     "protein",
+     "tagawa2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "26420598",
+   "pmcid": "PMC4784773",
+   "offene_lizenz": null,
+   "kurz": "Tai et al., 2015",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "calcium",
+     "tai2015"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42289790",
+   "pmcid": "PMC13449083",
+   "offene_lizenz": null,
+   "kurz": "Teixeira Silva et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "protein",
+     "teixeira2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38777807",
+   "pmcid": "PMC11723138",
+   "offene_lizenz": null,
+   "kurz": "Therdyothin et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "omega-3",
+     "therdyothin2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37630768",
+   "pmcid": "PMC10458650",
+   "offene_lizenz": null,
+   "kurz": "Timraz et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "omega-3",
+     "timraz2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "25700159",
+   "pmcid": "PMC4336293",
+   "offene_lizenz": null,
+   "kurz": "Tolkien et al., 2015",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "eisen",
+     "tolkien2015"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40764021",
+   "pmcid": "PMC12911647",
+   "offene_lizenz": null,
+   "kurz": "Viiala et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "verletzungspraevention",
+     "viiala2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36079738",
+   "pmcid": "PMC9460004",
+   "offene_lizenz": null,
+   "kurz": "Viribay et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "citrullin",
+     "viribay2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38244989",
+   "pmcid": "PMC11103094",
+   "offene_lizenz": null,
+   "kurz": "Vyas et al., 2024",
+   "typ": "RCT mit Metaanalyse der COSMOS-Teilstudien",
+   "zitiert": [
+    [
+     "multivitamin",
+     "vyas2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32342851",
+   "pmcid": "PMC7356429",
+   "offene_lizenz": null,
+   "kurz": "Wang et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "zink",
+     "wang2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37163550",
+   "pmcid": "PMC10171681",
+   "offene_lizenz": null,
+   "kurz": "Wang et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "tapering",
+     "wang2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38158179",
+   "pmcid": "PMC11184386",
+   "offene_lizenz": null,
+   "kurz": "Wang et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koffein",
+     "wang2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39519498",
+   "pmcid": "PMC11547435",
+   "offene_lizenz": null,
+   "kurz": "Wang et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kreatin",
+     "wang2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41035089",
+   "pmcid": "PMC12487320",
+   "offene_lizenz": null,
+   "kurz": "Wang et al., 2025",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "fette",
+     "wang2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42356270",
+   "pmcid": "PMC13304508",
+   "offene_lizenz": null,
+   "kurz": "Wang et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "citrullin",
+     "wang2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42884651",
+   "pmcid": "PMC13666840",
+   "offene_lizenz": null,
+   "kurz": "Wang et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "wang2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38735533",
+   "pmcid": "PMC11336295",
+   "offene_lizenz": null,
+   "kurz": "Warneke & Lohmann, 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "aufwaermen",
+     "warneke2024a"
+    ],
+    [
+     "dehnen",
+     "warneke2024a"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36361141",
+   "pmcid": "PMC9658399",
+   "offene_lizenz": null,
+   "kurz": "Westmacott et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauer",
+     "westmacott2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39864808",
+   "pmcid": "PMC12357318",
+   "offene_lizenz": null,
+   "kurz": "Wilson et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "aufwaermen",
+     "wilson2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35892115",
+   "pmcid": "PMC9287610",
+   "offene_lizenz": null,
+   "kurz": "Wong et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nitrat",
+     "wong2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42410632",
+   "pmcid": "PMC13377779",
+   "offene_lizenz": null,
+   "kurz": "Wu et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kraftausdauer",
+     "wu2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42931603",
+   "pmcid": "PMC13709359",
+   "offene_lizenz": null,
+   "kurz": "Xie et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nitrat",
+     "xie2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42959749",
+   "pmcid": "PMC13718329",
+   "offene_lizenz": null,
+   "kurz": "Xu et al., 2026",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "citrullin",
+     "xu2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41374083",
+   "pmcid": "PMC12694421",
+   "offene_lizenz": null,
+   "kurz": "Xue et al., 2025",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "koffein",
+     "xue2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "31889969",
+   "pmcid": "PMC6933755",
+   "offene_lizenz": null,
+   "kurz": "Yang et al., 2019",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "citrullin",
+     "yang2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "31860103",
+   "pmcid": "PMC6991219",
+   "offene_lizenz": null,
+   "kurz": "Yao et al., 2019",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "calcium",
+     "yao2019"
+    ],
+    [
+     "wechselwirkungen",
+     "yao2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42273628",
+   "pmcid": "PMC13246426",
+   "offene_lizenz": null,
+   "kurz": "Yao et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "verletzungspraevention",
+     "yao2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "31792285",
+   "pmcid": "PMC6889391",
+   "offene_lizenz": null,
+   "kurz": "Yap et al., 2019",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "lavendel",
+     "yap2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41901084",
+   "pmcid": "PMC13029179",
+   "offene_lizenz": null,
+   "kurz": "Z. Wang et al., 2026",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "kreatin",
+     "wangz2026"
+    ],
+    [
+     "omega-3",
+     "wang2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42797082",
+   "pmcid": "PMC13610015",
+   "offene_lizenz": null,
+   "kurz": "Zalagkitis et al., 2026",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "kohlenhydrate",
+     "zalagkitis2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34017975",
+   "pmcid": "PMC8202067",
+   "offene_lizenz": null,
+   "kurz": "Zeng et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "curcumin",
+     "zeng2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "31039170",
+   "pmcid": "PMC6490896",
+   "offene_lizenz": null,
+   "kurz": "Zhang et al., 2019",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-d-k2",
+     "zhang2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33776802",
+   "pmcid": "PMC7994759",
+   "offene_lizenz": null,
+   "kurz": "Zhang et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "periodisierung",
+     "zhang2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39903375",
+   "pmcid": "PMC12011898",
+   "offene_lizenz": null,
+   "kurz": "Zhang et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kraftausdauer",
+     "zhang2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41268154",
+   "pmcid": "PMC12626859",
+   "offene_lizenz": null,
+   "kurz": "Zhang et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-d-k2",
+     "zhang2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41869632",
+   "pmcid": "PMC12999919",
+   "offene_lizenz": null,
+   "kurz": "Zhang et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "periodisierung",
+     "zhang2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41693944",
+   "pmcid": "PMC12903275",
+   "offene_lizenz": null,
+   "kurz": "Zhang et al., 2026",
+   "typ": "Bayes-Metaanalyse",
+   "zitiert": [
+    [
+     "probiotika",
+     "zhang2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "29279934",
+   "pmcid": "PMC5820727",
+   "offene_lizenz": null,
+   "kurz": "Zhao et al., 2017",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "calcium",
+     "zhao2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37000449",
+   "pmcid": "PMC10066463",
+   "offene_lizenz": null,
+   "kurz": "Zhao et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alkohol",
+     "zhao2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39203884",
+   "pmcid": "PMC11357476",
+   "offene_lizenz": null,
+   "kurz": "Zhao et al., 2024",
+   "typ": "Metaanalyse (bayesianisch)",
+   "zitiert": [
+    [
+     "protein",
+     "zhao2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38282652",
+   "pmcid": "PMC10808880",
+   "offene_lizenz": null,
+   "kurz": "Zhao et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-d-k2",
+     "zhao2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36017396",
+   "pmcid": "PMC9398774",
+   "offene_lizenz": null,
+   "kurz": "Zheng et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "tapering",
+     "zheng2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42558951",
+   "pmcid": "PMC13439405",
+   "offene_lizenz": null,
+   "kurz": "Zheng et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "schlaf",
+     "zheng2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41798953",
+   "pmcid": "PMC12961398",
+   "offene_lizenz": null,
+   "kurz": "de Camargo et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kreatin",
+     "decamargo2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32549301",
+   "pmcid": "PMC7353222",
+   "offene_lizenz": null,
+   "kurz": "de Guingand et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kreatin",
+     "deguingand2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "30592475",
+   "pmcid": "PMC6439708",
+   "offene_lizenz": null,
+   "kurz": "de Souto Barreto et al., 2019",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alter",
+     "desouto2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42507286",
+   "pmcid": "PMC13768353",
+   "offene_lizenz": null,
+   "kurz": "de Souza Almeida et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kreatin",
+     "kidney2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "26268692",
+   "pmcid": "PMC4532752",
+   "offene_lizenz": null,
+   "kurz": "de Souza et al., 2015",
+   "typ": "Systematischer Review mit Metaanalyse (Beobachtungsstudien)",
+   "zitiert": [
+    [
+     "fette",
+     "desouza2015"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33481001",
+   "pmcid": "PMC8582629",
+   "offene_lizenz": null,
+   "kurz": "Łagowska & Bajerska, 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "probiotika",
+     "lagowska2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38407751",
+   "pmcid": "PMC11127818",
+   "offene_lizenz": null,
+   "kurz": "Šmid et al., 2024",
+   "typ": "Metaanalyse mit Metaregression",
+   "zitiert": [
+    [
+     "eisen",
+     "smid2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "31440169",
+   "pmcid": "PMC6692867",
+   "offene_lizenz": null,
+   "kurz": "Afonso et al., 2019",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "periodisierung",
+     "afonso2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42364655",
+   "pmcid": "PMC13312837",
+   "offene_lizenz": null,
+   "kurz": "Akhtar et al., 2026",
+   "typ": "Sicherheitsbewertung (USP-Expertenkomitee)",
+   "zitiert": [
+    [
+     "curcumin",
+     "akhtar2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "28301692",
+   "pmcid": "PMC6464316",
+   "offene_lizenz": null,
+   "kurz": "Al-Khudairy et al., 2017",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "vitamin-c",
+     "alkhudairy2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37892543",
+   "pmcid": "PMC10610359",
+   "offene_lizenz": null,
+   "kurz": "Almendros-Ruiz et al., 2023",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "melatonin",
+     "almendrosruiz2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "23360586",
+   "pmcid": "PMC3577439",
+   "offene_lizenz": null,
+   "kurz": "Aragon & Schoenfeld, 2013",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "timing",
+     "aragon2013"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42867412",
+   "pmcid": "PMC13665703",
+   "offene_lizenz": null,
+   "kurz": "Aragon et al., 2026",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "aragon2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "22529837",
+   "pmcid": "PMC3328957",
+   "offene_lizenz": null,
+   "kurz": "Bannai et al., 2012",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "glycin",
+     "bannai2012a"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40964149",
+   "pmcid": "PMC12438961",
+   "offene_lizenz": null,
+   "kurz": "Barforoush et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "sauerkirsche",
+     "barforoush2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36014779",
+   "pmcid": "PMC9414564",
+   "offene_lizenz": null,
+   "kurz": "Barnard et al., 2022",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "sauerkirsche",
+     "barnard2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39275158",
+   "pmcid": "PMC11397692",
+   "offene_lizenz": null,
+   "kurz": "Bezuglov et al., 2024",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "cbd",
+     "bezuglov2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "22419320",
+   "pmcid": "PMC8407395",
+   "offene_lizenz": null,
+   "kurz": "Bjelakovic et al., 2012",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "vitamin-c",
+     "bjelakovic2012"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38116803",
+   "pmcid": "PMC11789749",
+   "offene_lizenz": null,
+   "kurz": "Borra et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "borra2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41900537",
+   "pmcid": "PMC13028264",
+   "offene_lizenz": null,
+   "kurz": "Buchalski et al., 2026",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kollagen",
+     "buchalski2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42198398",
+   "pmcid": "PMC13209861",
+   "offene_lizenz": null,
+   "kurz": "Coope et al., 2026",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "coope2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35014026",
+   "pmcid": "PMC8748265",
+   "offene_lizenz": null,
+   "kurz": "Cormick et al., 2022",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "calcium",
+     "cormick2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37462808",
+   "pmcid": "PMC10354314",
+   "offene_lizenz": null,
+   "kurz": "Cunha et al., 2023",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "schlaf",
+     "cunha2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42160459",
+   "pmcid": "PMC13561106",
+   "offene_lizenz": null,
+   "kurz": "D’Souza et al., 2026",
+   "typ": "RCT (Bein-gegen-Bein)",
+   "zitiert": [
+    [
+     "zyklus",
+     "dsouza2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40931979",
+   "pmcid": "PMC12424122",
+   "offene_lizenz": null,
+   "kurz": "Esmaeilinezhad et al., 2025",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "probiotika",
+     "esmaeilinezhad2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36872593",
+   "pmcid": "PMC10732111",
+   "offene_lizenz": null,
+   "kurz": "Faria et al., 2024",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "melatonin",
+     "faria2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37800468",
+   "pmcid": "PMC10561576",
+   "offene_lizenz": null,
+   "kurz": "Ferrando et al., 2023",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "aminosaeuren",
+     "ferrando2023"
+    ],
+    [
+     "protein",
+     "ferrando2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32956536",
+   "pmcid": "PMC8094171",
+   "offene_lizenz": null,
+   "kurz": "Garrison et al., 2020",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "magnesium",
+     "garrison2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37368559",
+   "pmcid": "PMC10302780",
+   "offene_lizenz": null,
+   "kurz": "Ghazzawi et al., 2023",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "multivitamin",
+     "ghazzawi2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36154748",
+   "pmcid": "PMC10170231",
+   "offene_lizenz": null,
+   "kurz": "Glenner-Frandsen et al., 2023",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "zyklus",
+     "glenner2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32681399",
+   "pmcid": "PMC7367986",
+   "offene_lizenz": null,
+   "kurz": "Grgic et al., 2020",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "grgic2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32422345",
+   "pmcid": "PMC8343059",
+   "offene_lizenz": null,
+   "kurz": "Grgic et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "grgic2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34503527",
+   "pmcid": "PMC8427947",
+   "offene_lizenz": null,
+   "kurz": "Grgic et al., 2021",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "natriumbicarbonat",
+     "grgic2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35309521",
+   "pmcid": "PMC8919882",
+   "offene_lizenz": null,
+   "kurz": "Grgic et al., 2022",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "grgic2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33388079",
+   "pmcid": "PMC7777221",
+   "offene_lizenz": null,
+   "kurz": "Guest et al., 2021",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "koffein",
+     "guest2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36252717",
+   "pmcid": "PMC9892270",
+   "offene_lizenz": null,
+   "kurz": "Halegoua-DeMarzio et al., 2023",
+   "typ": "Fallserie (DILIN-Register)",
+   "zitiert": [
+    [
+     "curcumin",
+     "halegouademarzio2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "23440782",
+   "pmcid": "PMC8078152",
+   "offene_lizenz": null,
+   "kurz": "Hemilä & Chalker, 2013",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "vitamin-c",
+     "hemila2013"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35215506",
+   "pmcid": "PMC8878406",
+   "offene_lizenz": null,
+   "kurz": "Henselmans et al., 2022",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kohlenhydrate",
+     "henselmans2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33041752",
+   "pmcid": "PMC7527439",
+   "offene_lizenz": null,
+   "kurz": "Hepsomali et al., 2020",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "gaba",
+     "hepsomali2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37960356",
+   "pmcid": "PMC10647346",
+   "offene_lizenz": null,
+   "kurz": "Hernández-Lougedo et al., 2023",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "vegan",
+     "hernandez2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32428300",
+   "pmcid": "PMC7388853",
+   "offene_lizenz": null,
+   "kurz": "Hooper et al., 2020a",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "fette",
+     "hooper2020a"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "32476140",
+   "pmcid": "PMC7262429",
+   "offene_lizenz": null,
+   "kurz": "Hooper et al., 2020b",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "fette",
+     "hooper2020b"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41346907",
+   "pmcid": "PMC12674588",
+   "offene_lizenz": null,
+   "kurz": "Julea & Saleh, 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "aminosaeuren",
+     "julea2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39810703",
+   "pmcid": "PMC11737053",
+   "offene_lizenz": null,
+   "kurz": "Jäger et al., 2025",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "fette",
+     "jager2025"
+    ],
+    [
+     "omega-3",
+     "jager2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "18834505",
+   "pmcid": "PMC2575187",
+   "offene_lizenz": null,
+   "kurz": "Kerksick et al., 2008",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "timing",
+     "kerksick2008"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "28919842",
+   "pmcid": "PMC5596471",
+   "offene_lizenz": null,
+   "kurz": "Kerksick et al., 2017",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "kohlenhydrate",
+     "kerksick2017"
+    ],
+    [
+     "timing",
+     "kerksick2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "29541130",
+   "pmcid": "PMC5812864",
+   "offene_lizenz": null,
+   "kurz": "Kikuchi & Nakazato, 2017",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "koerpergewicht",
+     "kikuchi2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "28615996",
+   "pmcid": "PMC5469049",
+   "offene_lizenz": null,
+   "kurz": "Kreider et al., 2017",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "kreatin",
+     "kreider2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33467356",
+   "pmcid": "PMC7739274",
+   "offene_lizenz": null,
+   "kurz": "Lakićević, 2019",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "alkohol",
+     "lakicevic2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38934469",
+   "pmcid": "PMC11212571",
+   "offene_lizenz": null,
+   "kurz": "Leaf et al., 2024",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "fette",
+     "leaf2024"
+    ],
+    [
+     "kohlenhydrate",
+     "leaf2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36671386",
+   "pmcid": "PMC9855961",
+   "offene_lizenz": null,
+   "kurz": "Levitt et al., 2022",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "alkohol",
+     "levitt2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "19588334",
+   "pmcid": "PMC4324332",
+   "offene_lizenz": null,
+   "kurz": "Liu & Latham, 2009",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "alter",
+     "liu2009"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42356379",
+   "pmcid": "PMC13304679",
+   "offene_lizenz": null,
+   "kurz": "Lloret-Gil et al., 2026",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "curcumin",
+     "lloretgil2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38922615",
+   "pmcid": "PMC11208972",
+   "offene_lizenz": null,
+   "kurz": "Loftfield et al., 2024",
+   "typ": "Gepoolte Kohortenanalyse",
+   "zitiert": [
+    [
+     "multivitamin",
+     "loftfield2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "27087396",
+   "pmcid": "PMC10182438",
+   "offene_lizenz": null,
+   "kurz": "Low et al., 2016",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "eisen",
+     "low2016"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36235655",
+   "pmcid": "PMC9571679",
+   "offene_lizenz": null,
+   "kurz": "Martinho et al., 2022",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "aminosaeuren",
+     "martinho2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "28816346",
+   "pmcid": "PMC6483699",
+   "offene_lizenz": null,
+   "kurz": "Martí-Carvajal et al., 2017",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "b-vitamine",
+     "marticarvajal2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "28985128",
+   "pmcid": "PMC5634236",
+   "offene_lizenz": null,
+   "kurz": "McDermott et al., 2017",
+   "typ": "Positionspapier (NATA)",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "mcdermott2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42367407",
+   "pmcid": "PMC13309169",
+   "offene_lizenz": null,
+   "kurz": "McIntyre et al., 2026",
+   "typ": "Scoping Review",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "mcintyre2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37447150",
+   "pmcid": "PMC10343656",
+   "offene_lizenz": null,
+   "kurz": "Muhamad et al., 2023",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "b-vitamine",
+     "muhamad2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38736609",
+   "pmcid": "PMC11079923",
+   "offene_lizenz": null,
+   "kurz": "Multhuaptff et al., 2024",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "multhaupt2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35010904",
+   "pmcid": "PMC8746448",
+   "offene_lizenz": null,
+   "kurz": "Neufingerl & Eilander, 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "vegan",
+     "neufingerl2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34444905",
+   "pmcid": "PMC8399837",
+   "offene_lizenz": null,
+   "kurz": "Oketch-Rabah et al., 2021",
+   "typ": "Sicherheitsbewertung (USP)",
+   "zitiert": [
+    [
+     "gaba",
+     "oketch2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "24533082",
+   "pmcid": "PMC3922864",
+   "offene_lizenz": null,
+   "kurz": "Parr et al., 2014",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "alkohol",
+     "parr2014"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37756041",
+   "pmcid": "PMC10531359",
+   "offene_lizenz": null,
+   "kurz": "Philips et al., 2023",
+   "typ": "Fallserie mit Literaturübersicht",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "philips2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "30556597",
+   "pmcid": "PMC6353240",
+   "offene_lizenz": null,
+   "kurz": "Rutjes et al., 2018",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "multivitamin",
+     "rutjes2018"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "30703272",
+   "pmcid": "PMC6360922",
+   "offene_lizenz": null,
+   "kurz": "Sherrington et al., 2019",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "alter",
+     "sherrington2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33150931",
+   "pmcid": "PMC8166567",
+   "offene_lizenz": null,
+   "kurz": "Smith et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "smith2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "25485203",
+   "pmcid": "PMC4236309",
+   "offene_lizenz": null,
+   "kurz": "Sung et al., 2014",
+   "typ": "RCT (Bein-gegen-Bein)",
+   "zitiert": [
+    [
+     "zyklus",
+     "sung2014"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "26175657",
+   "pmcid": "PMC4501114",
+   "offene_lizenz": null,
+   "kurz": "Trexler et al., 2015",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "beta-alanin",
+     "trexler2015"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39373459",
+   "pmcid": "PMC11459837",
+   "offene_lizenz": null,
+   "kurz": "Trexler, 2024",
+   "typ": "Methodische Reanalyse",
+   "zitiert": [
+    [
+     "vitamin-d-k2",
+     "trexler2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "27916799",
+   "pmcid": "PMC5188418",
+   "offene_lizenz": null,
+   "kurz": "Trommelen & van Loon, 2016",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "timing",
+     "trommelen2016"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36873661",
+   "pmcid": "PMC9981657",
+   "offene_lizenz": null,
+   "kurz": "Warneke et al., 2023",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "warneke2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40513717",
+   "pmcid": "PMC12305623",
+   "offene_lizenz": null,
+   "kurz": "Warneke et al., 2025",
+   "typ": "Konsenspapier (Delphi)",
+   "zitiert": [
+    [
+     "dehnen",
+     "warneke2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "30376749",
+   "pmcid": "PMC6404189",
+   "offene_lizenz": null,
+   "kurz": "Wewege et al., 2018",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "hiit",
+     "wewege2018"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42499192",
+   "pmcid": "PMC13400971",
+   "offene_lizenz": null,
+   "kurz": "Winter et al., 2026",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "natriumbicarbonat",
+     "winter2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42611173",
+   "pmcid": "PMC13759568",
+   "offene_lizenz": null,
+   "kurz": "Winwood et al., 2026",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "tapering",
+     "winwood2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "30263304",
+   "pmcid": "PMC6049207",
+   "offene_lizenz": null,
+   "kurz": "Yamatsu et al., 2016",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "gaba",
+     "yamatsu2016"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36001877",
+   "pmcid": "PMC9400717",
+   "offene_lizenz": null,
+   "kurz": "Zhao et al., 2022",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "probiotika",
+     "zhao2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41477023",
+   "pmcid": "PMC12748164",
+   "offene_lizenz": null,
+   "kurz": "Železnik Mežan, 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "zeleznik2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40933322",
+   "pmcid": "PMC12418191",
+   "offene_lizenz": null,
+   "kurz": "Abe et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "abe2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39940302",
+   "pmcid": "PMC11820470",
+   "offene_lizenz": null,
+   "kurz": "Aitkenhead et al., 2025",
+   "typ": "Metaanalyse mit Metaregression",
+   "zitiert": [
+    [
+     "probiotika",
+     "aitkenhead2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "43092893",
+   "pmcid": "PMC13806941",
+   "offene_lizenz": null,
+   "kurz": "Almeida et al., 2026",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "kreatin",
+     "almeida2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35244802",
+   "pmcid": "PMC8897534",
+   "offene_lizenz": null,
+   "kurz": "Alonso-Calvete et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "regeneration",
+     "alonso2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37371924",
+   "pmcid": "PMC10294948",
+   "offene_lizenz": null,
+   "kurz": "Alsharif et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nitrat",
+     "alsharif2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42946992",
+   "pmcid": "PMC13712010",
+   "offene_lizenz": null,
+   "kurz": "Amiri et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "magnesium",
+     "amiri2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "36719536",
+   "pmcid": "PMC9935669",
+   "offene_lizenz": null,
+   "kurz": "Arntz et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "arntz2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39340744",
+   "pmcid": "PMC11438763",
+   "offene_lizenz": null,
+   "kurz": "Arntz et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "arntz2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41097202",
+   "pmcid": "PMC12526429",
+   "offene_lizenz": null,
+   "kurz": "Ashtary-Larky et al., 2025",
+   "typ": "Metaanalyse (Dosis-Wirkung)",
+   "zitiert": [
+    [
+     "citrullin",
+     "ashtarylarky2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "24066036",
+   "pmcid": "PMC3774727",
+   "offene_lizenz": null,
+   "kurz": "Bacon et al., 2013",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hiit",
+     "bacon2013"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38890670",
+   "pmcid": "PMC11186166",
+   "offene_lizenz": null,
+   "kurz": "Bafkar et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "omega-3",
+     "bafkar2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41470812",
+   "pmcid": "PMC12735737",
+   "offene_lizenz": null,
+   "kurz": "Bai et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "calcium",
+     "bai2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41501907",
+   "pmcid": "PMC12874913",
+   "offene_lizenz": null,
+   "kurz": "Ben Fredj et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "probiotika",
+     "benfredj2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "32079265",
+   "pmcid": "PMC7068252",
+   "offene_lizenz": null,
+   "kurz": "Benito et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "benito2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39797501",
+   "pmcid": "PMC11724150",
+   "offene_lizenz": null,
+   "kurz": "Bideshki et al., 2025a",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "hmb",
+     "bideshki2025a"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40612317",
+   "pmcid": "PMC12224445",
+   "offene_lizenz": null,
+   "kurz": "Bideshki et al., 2025b",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hmb",
+     "bideshki2025b"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33722760",
+   "pmcid": "PMC9532877",
+   "offene_lizenz": null,
+   "kurz": "Bonafiglia et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hiit",
+     "bonafiglia2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42455790",
+   "pmcid": "PMC13427974",
+   "offene_lizenz": null,
+   "kurz": "Britton & Duncan, 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "zyklus",
+     "britton2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41373770",
+   "pmcid": "PMC12692069",
+   "offene_lizenz": null,
+   "kurz": "Candeloro et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "cbd",
+     "candeloro2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "29071305",
+   "pmcid": "PMC5651404",
+   "offene_lizenz": null,
+   "kurz": "Chamorro et al., 2017",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "chamorro2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38187085",
+   "pmcid": "PMC10767279",
+   "offene_lizenz": null,
+   "kurz": "Chen et al., 2024",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "interferenz",
+     "chen2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39009081",
+   "pmcid": "PMC11362647",
+   "offene_lizenz": null,
+   "kurz": "Chen et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "magnesium",
+     "chen2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39294614",
+   "pmcid": "PMC11409518",
+   "offene_lizenz": null,
+   "kurz": "Chen et al., 2024",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "regeneration",
+     "chen2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33581247",
+   "pmcid": "PMC7979486",
+   "offene_lizenz": null,
+   "kurz": "Cho et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "melatonin",
+     "cho2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42517285",
+   "pmcid": "PMC13819820",
+   "offene_lizenz": null,
+   "kurz": "Choi &amp; Je, 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alkohol",
+     "choi2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "28536531",
+   "pmcid": "PMC5422435",
+   "offene_lizenz": null,
+   "kurz": "Christensen et al., 2017",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "natriumbicarbonat",
+     "christensen2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42690493",
+   "pmcid": "PMC13542044",
+   "offene_lizenz": null,
+   "kurz": "Claassen et al., 2026",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "claassen2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "20829298",
+   "pmcid": "PMC2938886",
+   "offene_lizenz": null,
+   "kurz": "Cooper et al., 2010",
+   "typ": "Metaanalyse (Kohortenstudien)",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "cooper2010"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33596256",
+   "pmcid": "PMC7888616",
+   "offene_lizenz": null,
+   "kurz": "Costa et al., 2021",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "costa2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42693659",
+   "pmcid": "PMC13644889",
+   "offene_lizenz": null,
+   "kurz": "Costa et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "costa2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "31484462",
+   "pmcid": "PMC6769498",
+   "offene_lizenz": null,
+   "kurz": "Courel-Ibáñez et al., 2019",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hmb",
+     "courelibanez2019"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33886099",
+   "pmcid": "PMC8363540",
+   "offene_lizenz": null,
+   "kurz": "Cuthbert et al., 2021",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "cuthbert2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "12052801",
+   "pmcid": "PMC115209",
+   "offene_lizenz": null,
+   "kurz": "D'Souza et al., 2002",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "probiotika",
+     "dsouza2002"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40765927",
+   "pmcid": "PMC12320449",
+   "offene_lizenz": null,
+   "kurz": "Deng et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "wechselwirkungen",
+     "deng2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35601980",
+   "pmcid": "PMC9093000",
+   "offene_lizenz": null,
+   "kurz": "Deshayes et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "deshayes2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40321909",
+   "pmcid": "PMC12045866",
+   "offene_lizenz": null,
+   "kurz": "Dezfuli et al., 2025",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "kohlenhydrate",
+     "dezfuli2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40841680",
+   "pmcid": "PMC12372323",
+   "offene_lizenz": null,
+   "kurz": "Dhanvijay et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "eisen",
+     "dhanvijay2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34836013",
+   "pmcid": "PMC8619193",
+   "offene_lizenz": null,
+   "kurz": "Dos Santos et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kreatin",
+     "dossantos2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "36321348",
+   "pmcid": "PMC9745472",
+   "offene_lizenz": null,
+   "kurz": "Dugan et al., 2022",
+   "typ": "Metaanalyse (gekürzter Cochrane-Review)",
+   "zitiert": [
+    [
+     "eisen",
+     "dugan2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "43092995",
+   "pmcid": "PMC13806486",
+   "offene_lizenz": null,
+   "kurz": "Eun &amp; Yoo, 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "eun2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "20100340",
+   "pmcid": "PMC2831810",
+   "offene_lizenz": null,
+   "kurz": "Falkingham et al., 2010",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "eisen",
+     "falkingham2010"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40312262",
+   "pmcid": "PMC12045700",
+   "offene_lizenz": null,
+   "kurz": "Fentaw et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauer",
+     "fentaw2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34826109",
+   "pmcid": "PMC8938350",
+   "offene_lizenz": null,
+   "kurz": "Finlay et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "aufwaermen",
+     "finlay2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34199420",
+   "pmcid": "PMC8229907",
+   "offene_lizenz": null,
+   "kurz": "Forbes et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kreatin",
+     "forbes2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34732837",
+   "pmcid": "PMC8794783",
+   "offene_lizenz": null,
+   "kurz": "Frampton et al., 2022",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "timing",
+     "frampton2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39708071",
+   "pmcid": "PMC11663168",
+   "offene_lizenz": null,
+   "kurz": "Gallo Ruelas et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "eisen",
+     "gallo2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41305674",
+   "pmcid": "PMC12655442",
+   "offene_lizenz": null,
+   "kurz": "García-Alonso et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hmb",
+     "garciaalonso2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42197050",
+   "pmcid": "PMC13209462",
+   "offene_lizenz": null,
+   "kurz": "Gawelczyk et al., 2026b",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "fette",
+     "gawelczyk2026b"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42781544",
+   "pmcid": "PMC13599727",
+   "offene_lizenz": null,
+   "kurz": "Ge et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "natriumbicarbonat",
+     "ge2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33143175",
+   "pmcid": "PMC7663087",
+   "offene_lizenz": null,
+   "kurz": "Granero-Gallegos et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauer",
+     "granero2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "36360927",
+   "pmcid": "PMC9657634",
+   "offene_lizenz": null,
+   "kurz": "Grgic, 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alter",
+     "grgic2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42370349",
+   "pmcid": "PMC13294097",
+   "offene_lizenz": null,
+   "kurz": "Gu et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "beta-alanin",
+     "gu2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42812234",
+   "pmcid": "PMC13619405",
+   "offene_lizenz": null,
+   "kurz": "Gu et al., 2026b",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "verletzungspraevention",
+     "gu2026b"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "28526025",
+   "pmcid": "PMC5437600",
+   "offene_lizenz": null,
+   "kurz": "Hamley, 2017",
+   "typ": "Metaanalyse (RCTs)",
+   "zitiert": [
+    [
+     "fette",
+     "hamley2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "31771586",
+   "pmcid": "PMC6878631",
+   "offene_lizenz": null,
+   "kurz": "Han et al., 2019",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-d-k2",
+     "han2019"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40885400",
+   "pmcid": "PMC12483678",
+   "offene_lizenz": null,
+   "kurz": "Hart et al., 2025",
+   "typ": "Systematischer Review mit Metaanalyse (RCTs)",
+   "zitiert": [
+    [
+     "fette",
+     "hart2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42157573",
+   "pmcid": "PMC13580768",
+   "offene_lizenz": null,
+   "kurz": "He et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "aufwaermen",
+     "he2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "12202327",
+   "pmcid": "PMC119442",
+   "offene_lizenz": null,
+   "kurz": "Herbert & Gabriel, 2002",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "herbert2002"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37697072",
+   "pmcid": "PMC10495291",
+   "offene_lizenz": null,
+   "kurz": "Hogwood et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nitrat",
+     "hogwood2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39327619",
+   "pmcid": "PMC11425986",
+   "offene_lizenz": null,
+   "kurz": "Huang et al., 2024",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "huang2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "32824885",
+   "pmcid": "PMC7551186",
+   "offene_lizenz": null,
+   "kurz": "Huerta Ojeda et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "beta-alanin",
+     "huertaojeda2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42897966",
+   "pmcid": "PMC13686187",
+   "offene_lizenz": null,
+   "kurz": "Hurst et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koffein",
+     "hurst2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42477971",
+   "pmcid": "PMC13385658",
+   "offene_lizenz": null,
+   "kurz": "Hutchinson et al., 2026",
+   "typ": "Metaanalyse (bayesianisch)",
+   "zitiert": [
+    [
+     "ausdauer",
+     "hutchinson2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40180774",
+   "pmcid": "PMC12152101",
+   "offene_lizenz": null,
+   "kurz": "Ingram et al., 2025b",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "ingram2025b"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39458560",
+   "pmcid": "PMC11510182",
+   "offene_lizenz": null,
+   "kurz": "Jain et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "probiotika",
+     "jain2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42828472",
+   "pmcid": "PMC13633599",
+   "offene_lizenz": null,
+   "kurz": "Jones et al., 2026",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "kohlenhydrate",
+     "jones2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "36429528",
+   "pmcid": "PMC9690105",
+   "offene_lizenz": null,
+   "kurz": "Kang et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "interferenz",
+     "kang2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40573103",
+   "pmcid": "PMC12195750",
+   "offene_lizenz": null,
+   "kurz": "Kazeminasab et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "kazeminasab2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "31284304",
+   "pmcid": "PMC7261374",
+   "offene_lizenz": null,
+   "kurz": "Khan et al., 2019",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "calcium",
+     "khan2019"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41003623",
+   "pmcid": "PMC12473705",
+   "offene_lizenz": null,
+   "kurz": "Kocak et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koffein",
+     "kocak2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "25809808",
+   "pmcid": "PMC12877541",
+   "offene_lizenz": null,
+   "kurz": "Komar et al., 2015",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "aminosaeuren",
+     "komar2015"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38760635",
+   "pmcid": "PMC11393112",
+   "offene_lizenz": null,
+   "kurz": "Konrad et al., 2024b",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "konrad2024b"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37854210",
+   "pmcid": "PMC10579002",
+   "offene_lizenz": null,
+   "kurz": "Kumar et al., 2023",
+   "typ": "Review mit begrenzter Metaanalyse",
+   "zitiert": [
+    [
+     "kollagen",
+     "kumar2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40405489",
+   "pmcid": "PMC12107660",
+   "offene_lizenz": null,
+   "kurz": "Lafontant et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "interferenz",
+     "lafontant2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35334829",
+   "pmcid": "PMC8955918",
+   "offene_lizenz": null,
+   "kurz": "Lee et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "multivitamin",
+     "lee2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "32020162",
+   "pmcid": "PMC7326588",
+   "offene_lizenz": null,
+   "kurz": "Li et al., 2020",
+   "typ": "Systematischer Review mit Metaanalyse (Kohortenstudien)",
+   "zitiert": [
+    [
+     "fette",
+     "li2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34793506",
+   "pmcid": "PMC8601436",
+   "offene_lizenz": null,
+   "kurz": "Liao et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "liao2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35911112",
+   "pmcid": "PMC9326439",
+   "offene_lizenz": null,
+   "kurz": "Lin et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hmb",
+     "lin2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35886409",
+   "pmcid": "PMC9317775",
+   "offene_lizenz": null,
+   "kurz": "Lin et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "lin2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35250604",
+   "pmcid": "PMC8895240",
+   "offene_lizenz": null,
+   "kurz": "Liu et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koerpergewicht",
+     "liu2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40632222",
+   "pmcid": "PMC12881108",
+   "offene_lizenz": null,
+   "kurz": "Llanos-Lagos et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "interferenz",
+     "llanos2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38528133",
+   "pmcid": "PMC11251190",
+   "offene_lizenz": null,
+   "kurz": "Lo et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "cbd",
+     "lo2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35476184",
+   "pmcid": "PMC9474354",
+   "offene_lizenz": null,
+   "kurz": "Lundberg et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "interferenz",
+     "lundberg2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39747536",
+   "pmcid": "PMC11696872",
+   "offene_lizenz": null,
+   "kurz": "Luo et al., 2025",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "natriumbicarbonat",
+     "luo2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "32826640",
+   "pmcid": "PMC7803445",
+   "offene_lizenz": null,
+   "kurz": "Margolis et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kohlenhydrate",
+     "margolis2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34878640",
+   "pmcid": "PMC9124655",
+   "offene_lizenz": null,
+   "kurz": "Markov et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "interferenz",
+     "markov2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "36222981",
+   "pmcid": "PMC9876872",
+   "offene_lizenz": null,
+   "kurz": "Markov et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alter",
+     "markov2023"
+    ],
+    [
+     "interferenz",
+     "markov2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40469856",
+   "pmcid": "PMC12131144",
+   "offene_lizenz": null,
+   "kurz": "Matsuo et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "matsuo2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "28054937",
+   "pmcid": "PMC5295064",
+   "offene_lizenz": null,
+   "kurz": "Mazidi et al., 2017",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "probiotika",
+     "mazidi2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "28316054",
+   "pmcid": "PMC5357466",
+   "offene_lizenz": null,
+   "kurz": "McCartney et al., 2017",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "mccartney2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41278596",
+   "pmcid": "PMC12630110",
+   "offene_lizenz": null,
+   "kurz": "Meng et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koerpergewicht",
+     "meng2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41010367",
+   "pmcid": "PMC12471447",
+   "offene_lizenz": null,
+   "kurz": "Meng et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nitrat",
+     "meng2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "30935142",
+   "pmcid": "PMC6520963",
+   "offene_lizenz": null,
+   "kurz": "Mielgo-Ayuso et al., 2019",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kreatin",
+     "mielgoayuso2019"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40835807",
+   "pmcid": "PMC12559103",
+   "offene_lizenz": null,
+   "kurz": "Mougin et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "mougin2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38809828",
+   "pmcid": "PMC11135706",
+   "offene_lizenz": null,
+   "kurz": "Murphy et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "schlaf",
+     "murphy2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "31802956",
+   "pmcid": "PMC6802561",
+   "offene_lizenz": null,
+   "kurz": "Mølmen et al., 2019",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "periodisierung",
+     "molmen2019"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42141930",
+   "pmcid": "PMC13182165",
+   "offene_lizenz": null,
+   "kurz": "Naddafha et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kreatin",
+     "naddafha2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38251305",
+   "pmcid": "PMC10818650",
+   "offene_lizenz": null,
+   "kurz": "Niering et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "zyklus",
+     "niering2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40128734",
+   "pmcid": "PMC11931885",
+   "offene_lizenz": null,
+   "kurz": "Norouzzadeh et al., 2025",
+   "typ": "Metaanalyse (Dosis-Wirkung)",
+   "zitiert": [
+    [
+     "nitrat",
+     "norouzzadeh2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42451097",
+   "pmcid": "PMC13363579",
+   "offene_lizenz": null,
+   "kurz": "Paez-Allendes et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-d-k2",
+     "paez2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37318696",
+   "pmcid": "PMC10271914",
+   "offene_lizenz": null,
+   "kurz": "Panidi et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "panidi2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40314930",
+   "pmcid": "PMC12422004",
+   "offene_lizenz": null,
+   "kurz": "Payne et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "theanin",
+     "payne2025"
+    ],
+    [
+     "wechselwirkungen",
+     "payne2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "20543750",
+   "pmcid": "PMC2995836",
+   "offene_lizenz": null,
+   "kurz": "Peterson et al., 2011",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alter",
+     "peterson2011"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "29167102",
+   "pmcid": "PMC5696634",
+   "offene_lizenz": null,
+   "kurz": "Poole et al., 2017",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "koffein",
+     "poole2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38659609",
+   "pmcid": "PMC11042688",
+   "offene_lizenz": null,
+   "kurz": "Prado et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "zyklus",
+     "prado2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "27408608",
+   "pmcid": "PMC4940907",
+   "offene_lizenz": null,
+   "kurz": "Pöchmüller et al., 2016",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "kohlenhydrate",
+     "pochmuller2016"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42479066",
+   "pmcid": "PMC13541879",
+   "offene_lizenz": null,
+   "kurz": "Quittmann & Piehl, 2026",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "quittmann2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "30069463",
+   "pmcid": "PMC6057395",
+   "offene_lizenz": null,
+   "kurz": "Ran et al., 2018",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vitamin-c",
+     "ran2018"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41809116",
+   "pmcid": "PMC12968778",
+   "offene_lizenz": null,
+   "kurz": "Ravindran et al., 2026",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "kollagen",
+     "ravindran2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40028215",
+   "pmcid": "PMC11869894",
+   "offene_lizenz": null,
+   "kurz": "Refalo et al., 2025",
+   "typ": "Metaanalyse (bayesianisch)",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "refalo2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40456806",
+   "pmcid": "PMC12130258",
+   "offene_lizenz": null,
+   "kurz": "Rong et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "rong2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "25805360",
+   "pmcid": "PMC4384513",
+   "offene_lizenz": null,
+   "kurz": "Ruan et al., 2015",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "b-vitamine",
+     "ruan2015"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39385778",
+   "pmcid": "PMC11462179",
+   "offene_lizenz": null,
+   "kurz": "Sadeghi et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hmb",
+     "sadeghi2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "30122560",
+   "pmcid": "PMC6339822",
+   "offene_lizenz": null,
+   "kurz": "Seidelmann et al., 2018",
+   "typ": "Kohortenstudie mit Metaanalyse",
+   "zitiert": [
+    [
+     "kohlenhydrate",
+     "seidelmann2018"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40836005",
+   "pmcid": "PMC12368174",
+   "offene_lizenz": null,
+   "kurz": "Shahinfar et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "omega-3",
+     "shahinfar2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40600743",
+   "pmcid": "PMC12904233",
+   "offene_lizenz": null,
+   "kurz": "Shen et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "lavendel",
+     "shen2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34967840",
+   "pmcid": "PMC9340976",
+   "offene_lizenz": null,
+   "kurz": "Shiraseb et al., 2022",
+   "typ": "Metaanalyse (Dosis-Wirkung)",
+   "zitiert": [
+    [
+     "citrullin",
+     "shiraseb2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40268884",
+   "pmcid": "PMC12018167",
+   "offene_lizenz": null,
+   "kurz": "Shirkoohi et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "probiotika",
+     "shirkoohi2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35580578",
+   "pmcid": "PMC9526841",
+   "offene_lizenz": null,
+   "kurz": "Silva et al., 2022",
+   "typ": "Metaanalyse mit Metaregression",
+   "zitiert": [
+    [
+     "nitrat",
+     "silva2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39205815",
+   "pmcid": "PMC11349676",
+   "offene_lizenz": null,
+   "kurz": "Singer et al., 2024",
+   "typ": "Metaanalyse (bayesianisch)",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "singer2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "20071648",
+   "pmcid": "PMC2824152",
+   "offene_lizenz": null,
+   "kurz": "Siri-Tarino et al., 2010",
+   "typ": "Metaanalyse (Kohortenstudien)",
+   "zitiert": [
+    [
+     "fette",
+     "siritarino2010"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35737600",
+   "pmcid": "PMC9220026",
+   "offene_lizenz": null,
+   "kurz": "Smart et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alter",
+     "smart2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41133592",
+   "pmcid": "PMC12551113",
+   "offene_lizenz": null,
+   "kurz": "Stanković et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koerpergewicht",
+     "stankovic2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37764843",
+   "pmcid": "PMC10537483",
+   "offene_lizenz": null,
+   "kurz": "Stoodley et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "protein",
+     "stoodley2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42821324",
+   "pmcid": "PMC13637782",
+   "offene_lizenz": null,
+   "kurz": "Sun et al., 2026",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "hmb",
+     "sun2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38652410",
+   "pmcid": "PMC11239729",
+   "offene_lizenz": null,
+   "kurz": "Swinton et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "swinton2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "43059093",
+   "pmcid": "PMC13794745",
+   "offene_lizenz": null,
+   "kurz": "Szymocha et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nitrat",
+     "szymocha2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37299456",
+   "pmcid": "PMC10255616",
+   "offene_lizenz": null,
+   "kurz": "Tan et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nitrat",
+     "tan2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38698349",
+   "pmcid": "PMC11064304",
+   "offene_lizenz": null,
+   "kurz": "Tan et al., 2024",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "calcium",
+     "tan2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40573069",
+   "pmcid": "PMC12195723",
+   "offene_lizenz": null,
+   "kurz": "Tian et al., 2025",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "nitrat",
+     "tian2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41481647",
+   "pmcid": "PMC12758752",
+   "offene_lizenz": null,
+   "kurz": "Vabishchevich et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauer",
+     "vabishchevich2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "32370176",
+   "pmcid": "PMC7282262",
+   "offene_lizenz": null,
+   "kurz": "Viribay et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "citrullin",
+     "viribay2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41591657",
+   "pmcid": "PMC13124852",
+   "offene_lizenz": null,
+   "kurz": "Walsh et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "schlaf",
+     "walsh2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "36615805",
+   "pmcid": "PMC9824573",
+   "offene_lizenz": null,
+   "kurz": "Wang et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koffein",
+     "wang2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41228548",
+   "pmcid": "PMC12608157",
+   "offene_lizenz": null,
+   "kurz": "Wang et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koffein",
+     "wang2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40124607",
+   "pmcid": "PMC11927561",
+   "offene_lizenz": null,
+   "kurz": "Wang et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "wang2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38244921",
+   "pmcid": "PMC11184403",
+   "offene_lizenz": null,
+   "kurz": "Warneke et al., 2024a",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "warneke2024b"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38637473",
+   "pmcid": "PMC11026323",
+   "offene_lizenz": null,
+   "kurz": "Warneke et al., 2024b",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "warneke2024c"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "26510847",
+   "pmcid": "PMC4715837",
+   "offene_lizenz": null,
+   "kurz": "Weaver et al., 2016",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "calcium",
+     "weaver2016"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "24743927",
+   "pmcid": "PMC4072920",
+   "offene_lizenz": null,
+   "kurz": "Weston et al., 2014",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hiit",
+     "weston2014"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35254136",
+   "pmcid": "PMC9716400",
+   "offene_lizenz": null,
+   "kurz": "Whittaker & Harris, 2022",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "fette",
+     "whittaker2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "29676281",
+   "pmcid": "PMC5899998",
+   "offene_lizenz": null,
+   "kurz": "Wood et al., 2018",
+   "typ": "Metaanalyse individueller Teilnehmerdaten (83 Kohorten)",
+   "zitiert": [
+    [
+     "alkohol",
+     "wood2018"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38261240",
+   "pmcid": "PMC11127851",
+   "offene_lizenz": null,
+   "kurz": "Wu et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "verletzungspraevention",
+     "wu2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40416032",
+   "pmcid": "PMC12095860",
+   "offene_lizenz": null,
+   "kurz": "Yamada et al., 2025",
+   "typ": "Systematischer Review mit Metaanalyse (RCTs)",
+   "zitiert": [
+    [
+     "fette",
+     "yamada2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "36281110",
+   "pmcid": "PMC9592333",
+   "offene_lizenz": null,
+   "kurz": "Yin et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "regeneration",
+     "yin2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40579315",
+   "pmcid": "PMC12413726",
+   "offene_lizenz": null,
+   "kurz": "Yu et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "curcumin",
+     "yu2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "25154702",
+   "pmcid": "PMC4725310",
+   "offene_lizenz": null,
+   "kurz": "Zhang et al., 2015",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "zhang2015"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41328071",
+   "pmcid": "PMC12665265",
+   "offene_lizenz": null,
+   "kurz": "Zhang et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kreatin",
+     "zhang2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42758700",
+   "pmcid": "PMC13588333",
+   "offene_lizenz": null,
+   "kurz": "Zhang et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "aufwaermen",
+     "zhang2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41433039",
+   "pmcid": "PMC12777903",
+   "offene_lizenz": null,
+   "kurz": "Zhao et al., 2026",
+   "typ": "Metaanalyse (bayesianisch)",
+   "zitiert": [
+    [
+     "protein",
+     "zhao2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37126148",
+   "pmcid": "PMC10382330",
+   "offene_lizenz": null,
+   "kurz": "Zittermann et al., 2023",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "protein",
+     "zittermann2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34965876",
+   "pmcid": "PMC8715640",
+   "offene_lizenz": null,
+   "kurz": "d'Unienville et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "citrullin",
+     "dunienville2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38457105",
+   "pmcid": "PMC11239752",
+   "offene_lizenz": null,
+   "kurz": "Afonso et al., 2024",
+   "typ": "Scoping Review",
+   "zitiert": [
+    [
+     "dehnen",
+     "afonso2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41908212",
+   "pmcid": "PMC13021601",
+   "offene_lizenz": null,
+   "kurz": "Al-Saad et al., 2026",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "konsens",
+     "alsaad2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33424678",
+   "pmcid": "PMC7785525",
+   "offene_lizenz": null,
+   "kurz": "Armes et al., 2020",
+   "typ": "Experimentelle Studie",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "armes2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40647180",
+   "pmcid": "PMC12251028",
+   "offene_lizenz": null,
+   "kurz": "Ashtary-Larky et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "wechselwirkungen",
+     "ashtary2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40220211",
+   "pmcid": "PMC12106594",
+   "offene_lizenz": null,
+   "kurz": "Asimakidis et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "asimakidis2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34281138",
+   "pmcid": "PMC8294064",
+   "offene_lizenz": null,
+   "kurz": "Atakan et al., 2021",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "hiit",
+     "atakan2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41588439",
+   "pmcid": "PMC12918617",
+   "offene_lizenz": null,
+   "kurz": "Bahari et al., 2026",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "citrullin",
+     "bahari2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37924459",
+   "pmcid": "PMC10933173",
+   "offene_lizenz": null,
+   "kurz": "Behm et al., 2024",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "behm2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41420287",
+   "pmcid": "PMC13436186",
+   "offene_lizenz": null,
+   "kurz": "Brendler et al., 2026",
+   "typ": "Regulatorischer Review",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "brendler2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39980497",
+   "pmcid": "PMC11842160",
+   "offene_lizenz": null,
+   "kurz": "Brueckheimer et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kollagen",
+     "brueckheimer2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33239350",
+   "pmcid": "PMC7719906",
+   "offene_lizenz": null,
+   "kurz": "Bull et al., 2020",
+   "typ": "Leitlinie (WHO)",
+   "zitiert": [
+    [
+     "alter",
+     "bull2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42070893",
+   "pmcid": "PMC13197922",
+   "offene_lizenz": null,
+   "kurz": "Burke & Noakes, 2026",
+   "typ": "Debatte mit Konsens",
+   "zitiert": [
+    [
+     "fette",
+     "burke2026"
+    ],
+    [
+     "kohlenhydrate",
+     "burke2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38399379",
+   "pmcid": "PMC10891944",
+   "offene_lizenz": null,
+   "kurz": "Bučević Popović et al., 2024",
+   "typ": "Methodenstudie zu systematischen Reviews",
+   "zitiert": [
+    [
+     "curcumin",
+     "bucevicpopovic2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "12351327",
+   "pmcid": "PMC1724552",
+   "offene_lizenz": null,
+   "kurz": "Carpinelli, 2002",
+   "typ": "Kritischer Review",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "carpinelli2002"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38613044",
+   "pmcid": "PMC11013451",
+   "offene_lizenz": null,
+   "kurz": "Celorrio San Miguel et al., 2024",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "melatonin",
+     "celorriosanmiguel2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "36096496",
+   "pmcid": "PMC9579472",
+   "offene_lizenz": null,
+   "kurz": "Chapman-Lopez & Koh, 2022",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "fette",
+     "chapmanlopez2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "43056250",
+   "pmcid": "PMC13786342",
+   "offene_lizenz": null,
+   "kurz": "Conti et al., 2026",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "kreatin",
+     "conti2026"
+    ],
+    [
+     "magnesium",
+     "conti2026"
+    ],
+    [
+     "omega-3",
+     "conti2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40195264",
+   "pmcid": "PMC12106582",
+   "offene_lizenz": null,
+   "kurz": "Costa et al., 2025",
+   "typ": "Positionspapier (Sports Dietitians Australia)",
+   "zitiert": [
+    [
+     "probiotika",
+     "costa2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "30541089",
+   "pmcid": "PMC6693398",
+   "offene_lizenz": null,
+   "kurz": "Dai et al., 2018",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "wechselwirkungen",
+     "dai2018"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39623590",
+   "pmcid": "PMC11616758",
+   "offene_lizenz": null,
+   "kurz": "Daniel Vasile et al., 2024",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "curcumin",
+     "danielvasile2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38116818",
+   "pmcid": "PMC11789751",
+   "offene_lizenz": null,
+   "kurz": "De Brier et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "debrier2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41087038",
+   "pmcid": "PMC13100911",
+   "offene_lizenz": null,
+   "kurz": "DeJong Lempke et al., 2026",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "dejong2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34070862",
+   "pmcid": "PMC8229753",
+   "offene_lizenz": null,
+   "kurz": "Dela Cruz & Kahan, 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "timing",
+     "delacruz2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38140274",
+   "pmcid": "PMC10745833",
+   "offene_lizenz": null,
+   "kurz": "Della Porta et al., 2023",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "dellaporta2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "28631257",
+   "pmcid": "PMC5476535",
+   "offene_lizenz": null,
+   "kurz": "Drake et al., 2017",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "drake2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "24073413",
+   "pmcid": "PMC3773392",
+   "offene_lizenz": null,
+   "kurz": "Driss & Vandewalle, 2013",
+   "typ": "Kritischer Review",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "driss2013"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34211326",
+   "pmcid": "PMC8219275",
+   "offene_lizenz": null,
+   "kurz": "Duiven et al., 2021",
+   "typ": "Laboranalyse",
+   "zitiert": [
+    [
+     "konsens",
+     "duiven2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40663194",
+   "pmcid": "PMC12263768",
+   "offene_lizenz": null,
+   "kurz": "Easow et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "schlaf",
+     "easow2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "28934166",
+   "pmcid": "PMC5691664",
+   "offene_lizenz": null,
+   "kurz": "Fouré & Bendahan, 2017",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "aminosaeuren",
+     "foure2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "30146330",
+   "pmcid": "PMC6148333",
+   "offene_lizenz": null,
+   "kurz": "GBD 2016 Alcohol Collaborators, 2018",
+   "typ": "Systematische Analyse (Global Burden of Disease)",
+   "zitiert": [
+    [
+     "alkohol",
+     "gbd2018"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35843246",
+   "pmcid": "PMC9289789",
+   "offene_lizenz": null,
+   "kurz": "GBD 2020 Alcohol Collaborators, 2022",
+   "typ": "Systematische Analyse (Global Burden of Disease)",
+   "zitiert": [
+    [
+     "alkohol",
+     "gbd2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "26758673",
+   "pmcid": "PMC4789704",
+   "offene_lizenz": null,
+   "kurz": "Gabbett, 2016",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "verletzungspraevention",
+     "gabbett2016"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "29257353",
+   "pmcid": "PMC6486212",
+   "offene_lizenz": null,
+   "kurz": "Goldenberg et al., 2017",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "probiotika",
+     "goldenberg2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "20205813",
+   "pmcid": "PMC2824625",
+   "offene_lizenz": null,
+   "kurz": "Goldstein et al., 2010",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "koffein",
+     "goldstein2010"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35445953",
+   "pmcid": "PMC9023617",
+   "offene_lizenz": null,
+   "kurz": "González-Ravé et al., 2022",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "periodisierung",
+     "gonzalez2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34417881",
+   "pmcid": "PMC8571142",
+   "offene_lizenz": null,
+   "kurz": "Gough et al., 2021",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "citrullin",
+     "gough2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40806155",
+   "pmcid": "PMC12348865",
+   "offene_lizenz": null,
+   "kurz": "Govindasamy et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "vegan",
+     "govindasamy2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "27900583",
+   "pmcid": "PMC5488138",
+   "offene_lizenz": null,
+   "kurz": "Gupta et al., 2017",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "schlaf",
+     "gupta2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37428341",
+   "pmcid": "PMC10444651",
+   "offene_lizenz": null,
+   "kurz": "Gómez Afonso et al., 2023",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "gomezafonso2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "31191097",
+   "pmcid": "PMC6544001",
+   "offene_lizenz": null,
+   "kurz": "Hadzic et al., 2019",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "natriumbicarbonat",
+     "hadzic2019"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "24967257",
+   "pmcid": "PMC4045310",
+   "offene_lizenz": null,
+   "kurz": "Handzlik & Gleeson, 2013",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "wechselwirkungen",
+     "handzlik2013"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "30930796",
+   "pmcid": "PMC6423469",
+   "offene_lizenz": null,
+   "kurz": "Haun et al., 2019",
+   "typ": "Kritischer Review",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "haun2019"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35883184",
+   "pmcid": "PMC9321304",
+   "offene_lizenz": null,
+   "kurz": "Hertel et al., 2022",
+   "typ": "Querschnittsbefragung",
+   "zitiert": [
+    [
+     "koerpergewicht",
+     "hertel2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39794845",
+   "pmcid": "PMC11720559",
+   "offene_lizenz": null,
+   "kurz": "Hsieh et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "timing",
+     "hsieh2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "32429355",
+   "pmcid": "PMC7285146",
+   "offene_lizenz": null,
+   "kurz": "Hudson et al., 2020",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "timing",
+     "hudson2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "14616429",
+   "pmcid": "PMC1884289",
+   "offene_lizenz": null,
+   "kurz": "Härtter et al., 2003",
+   "typ": "Klinische Studie",
+   "zitiert": [
+    [
+     "wechselwirkungen",
+     "hartter2003"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38502540",
+   "pmcid": "PMC11140179",
+   "offene_lizenz": null,
+   "kurz": "Ida & Sasaki, 2024",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "kraftausdauer",
+     "ida2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34409961",
+   "pmcid": "PMC12369211",
+   "offene_lizenz": null,
+   "kurz": "Izquierdo et al., 2021",
+   "typ": "Positionspapier (ICFSR-Expertenkonsens)",
+   "zitiert": [
+    [
+     "alter",
+     "izquierdo2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39743381",
+   "pmcid": "PMC11812118",
+   "offene_lizenz": null,
+   "kurz": "Izquierdo et al., 2025",
+   "typ": "Positionspapier (ICFSR-Konsens)",
+   "zitiert": [
+    [
+     "alter",
+     "izquierdo2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37841887",
+   "pmcid": "PMC10570429",
+   "offene_lizenz": null,
+   "kurz": "Jagim et al., 2023",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "konsens",
+     "jagim2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "28642676",
+   "pmcid": "PMC5477153",
+   "offene_lizenz": null,
+   "kurz": "Jäger et al., 2017",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "aminosaeuren",
+     "jaeger2017"
+    ],
+    [
+     "protein",
+     "jager2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "31864419",
+   "pmcid": "PMC6925426",
+   "offene_lizenz": null,
+   "kurz": "Jäger et al., 2019",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "probiotika",
+     "jaeger2019"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "29677308",
+   "pmcid": "PMC13818684",
+   "offene_lizenz": null,
+   "kurz": "Kahwati et al., 2018",
+   "typ": "Systematischer Review (USPSTF)",
+   "zitiert": [
+    [
+     "calcium",
+     "kahwati2018"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "32349356",
+   "pmcid": "PMC7246861",
+   "offene_lizenz": null,
+   "kurz": "Kaviani et al., 2020",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "vegan",
+     "kaviani2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34491424",
+   "pmcid": "PMC8521576",
+   "offene_lizenz": null,
+   "kurz": "Khatri et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kollagen",
+     "khatri2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "31817252",
+   "pmcid": "PMC6950543",
+   "offene_lizenz": null,
+   "kurz": "Krzysztofik et al., 2019",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "krzysztofik2019"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41502355",
+   "pmcid": "PMC13436050",
+   "offene_lizenz": null,
+   "kurz": "Kumar et al., 2026",
+   "typ": "Kritischer Review",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "kumar2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "21410984",
+   "pmcid": "PMC3070624",
+   "offene_lizenz": null,
+   "kurz": "La Bounty et al., 2011",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "timing",
+     "labounty2011"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34769755",
+   "pmcid": "PMC8582674",
+   "offene_lizenz": null,
+   "kurz": "Lacio et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "lacio2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33520457",
+   "pmcid": "PMC7810043",
+   "offene_lizenz": null,
+   "kurz": "Larsen et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "periodisierung",
+     "larsen2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33513924",
+   "pmcid": "PMC7911648",
+   "offene_lizenz": null,
+   "kurz": "Larsuphrom & Latunde-Dada, 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "eisen",
+     "larsuphrom2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35629986",
+   "pmcid": "PMC9146822",
+   "offene_lizenz": null,
+   "kurz": "Lecina et al., 2022",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "lecina2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41302123",
+   "pmcid": "PMC12653723",
+   "offene_lizenz": null,
+   "kurz": "Levín Catrilao et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "koerpergewicht",
+     "levin2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33136134",
+   "pmcid": "PMC7607440",
+   "offene_lizenz": null,
+   "kurz": "Li et al., 2020",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "wechselwirkungen",
+     "li2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41454545",
+   "pmcid": "PMC13436226",
+   "offene_lizenz": null,
+   "kurz": "Li et al., 2026b",
+   "typ": "Review",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "lil2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "25113164",
+   "pmcid": "PMC10025070",
+   "offene_lizenz": null,
+   "kurz": "Liira et al., 2014",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "melatonin",
+     "liira2014"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40134905",
+   "pmcid": "PMC11933073",
+   "offene_lizenz": null,
+   "kurz": "Lipková et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "lipkova2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41701248",
+   "pmcid": "PMC13236796",
+   "offene_lizenz": null,
+   "kurz": "Lohmann et al., 2026",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "koerpergewicht",
+     "lohmann2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37498180",
+   "pmcid": "PMC10375938",
+   "offene_lizenz": null,
+   "kurz": "Lowery et al., 2023",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "koffein",
+     "lowery2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "32429176",
+   "pmcid": "PMC7281606",
+   "offene_lizenz": null,
+   "kurz": "Lum et al., 2020",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "lum2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "26941023",
+   "pmcid": "PMC4875063",
+   "offene_lizenz": null,
+   "kurz": "Maffiuletti et al., 2016",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "maffiuletti2016"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42872971",
+   "pmcid": "PMC13662803",
+   "offene_lizenz": null,
+   "kurz": "Maffulli et al., 2026",
+   "typ": "Narrativer Review (evidenzbasiert)",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "maffulli2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42124027",
+   "pmcid": "PMC13165432",
+   "offene_lizenz": null,
+   "kurz": "Mahdi et al., 2026",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "wechselwirkungen",
+     "mahdi2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "32460801",
+   "pmcid": "PMC7254750",
+   "offene_lizenz": null,
+   "kurz": "Mangine et al., 2020",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "wechselwirkungen",
+     "mangine2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39167610",
+   "pmcid": "PMC11369318",
+   "offene_lizenz": null,
+   "kurz": "Marin-Jimenez et al., 2024",
+   "typ": "Validierungsstudie",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "marinjimenez2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33498957",
+   "pmcid": "PMC7908215",
+   "offene_lizenz": null,
+   "kurz": "Marquina et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "koerpergewicht",
+     "marquina2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "36982067",
+   "pmcid": "PMC10048848",
+   "offene_lizenz": null,
+   "kurz": "Martínez-Aranda et al., 2023",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "martinezaranda2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "29540367",
+   "pmcid": "PMC5867441",
+   "offene_lizenz": null,
+   "kurz": "Maughan et al., 2018",
+   "typ": "Konsenspapier (IOC)",
+   "zitiert": [
+    [
+     "konsens",
+     "maughan2018"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34093223",
+   "pmcid": "PMC8170151",
+   "offene_lizenz": null,
+   "kurz": "Meignié et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "zyklus",
+     "meignie2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37948036",
+   "pmcid": "PMC10978686",
+   "offene_lizenz": null,
+   "kurz": "Mikkonen et al., 2024",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "interferenz",
+     "mikkonen2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "24154977",
+   "pmcid": "PMC6513466",
+   "offene_lizenz": null,
+   "kurz": "Milan et al., 2013",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "vitamin-c",
+     "milan2013"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "31860749",
+   "pmcid": "PMC6924972",
+   "offene_lizenz": null,
+   "kurz": "Miles et al., 2019",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "eisen",
+     "miles2019"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38646853",
+   "pmcid": "PMC12810453",
+   "offene_lizenz": null,
+   "kurz": "Moesgaard et al., 2024",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "wechselwirkungen",
+     "moesgaard2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40369047",
+   "pmcid": "PMC12078514",
+   "offene_lizenz": null,
+   "kurz": "Montalvo-Alonso et al., 2025",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "wechselwirkungen",
+     "montalvo2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "36705288",
+   "pmcid": "PMC9881395",
+   "offene_lizenz": null,
+   "kurz": "Méndez-Sánchez et al., 2023",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "calcium",
+     "mendez2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "28508338",
+   "pmcid": "PMC5603646",
+   "offene_lizenz": null,
+   "kurz": "Nuccio et al., 2017",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "nuccio2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38509414",
+   "pmcid": "PMC11127831",
+   "offene_lizenz": null,
+   "kurz": "Nuzzo et al., 2024",
+   "typ": "Übersichtsarbeit",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "nuzzo2024m"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "36364737",
+   "pmcid": "PMC9658086",
+   "offene_lizenz": null,
+   "kurz": "Obeid, 2022",
+   "typ": "Scoping Review",
+   "zitiert": [
+    [
+     "b-vitamine",
+     "obeid2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40995761",
+   "pmcid": "PMC12466178",
+   "offene_lizenz": null,
+   "kurz": "Ong et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "beta-alanin",
+     "ong2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "27657502",
+   "pmcid": "PMC5033582",
+   "offene_lizenz": null,
+   "kurz": "Pallarés et al., 2016",
+   "typ": "Validierungsstudie",
+   "zitiert": [
+    [
+     "ausdauerdiagnostik",
+     "pallares2016"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39536912",
+   "pmcid": "PMC11863318",
+   "offene_lizenz": null,
+   "kurz": "Pengelly et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "eisen",
+     "pengelly2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "25405876",
+   "pmcid": "PMC4270108",
+   "offene_lizenz": null,
+   "kurz": "Pratte et al., 2014",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "ashwagandha",
+     "pratte2014"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34887267",
+   "pmcid": "PMC8663108",
+   "offene_lizenz": null,
+   "kurz": "Rangan et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "rangan2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "39699070",
+   "pmcid": "PMC11740297",
+   "offene_lizenz": null,
+   "kurz": "Rathmacher et al., 2025",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "hmb",
+     "rathmacher2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "26773013",
+   "pmcid": "PMC4717874",
+   "offene_lizenz": null,
+   "kurz": "Rosanoff et al., 2016",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "wechselwirkungen",
+     "rosanoff2016"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35146569",
+   "pmcid": "PMC9012799",
+   "offene_lizenz": null,
+   "kurz": "Roth et al., 2022",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "roth2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "29497353",
+   "pmcid": "PMC5828430",
+   "offene_lizenz": null,
+   "kurz": "Schoenfeld & Aragon, 2018",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "timing",
+     "schoenfeld2018"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33671664",
+   "pmcid": "PMC7927075",
+   "offene_lizenz": null,
+   "kurz": "Schoenfeld et al., 2021",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "kraftausdauer",
+     "schoenfeld2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33918020",
+   "pmcid": "PMC8070051",
+   "offene_lizenz": null,
+   "kurz": "Silva et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "silva2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33438751",
+   "pmcid": "PMC8271199",
+   "offene_lizenz": null,
+   "kurz": "Smithies et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "schlaf",
+     "smithies2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38758463",
+   "pmcid": "PMC11258191",
+   "offene_lizenz": null,
+   "kurz": "Song et al., 2024",
+   "typ": "Scoping Review",
+   "zitiert": [
+    [
+     "kraftausdauer",
+     "song2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "26844095",
+   "pmcid": "PMC4721364",
+   "offene_lizenz": null,
+   "kurz": "Strohacker et al., 2015",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "periodisierung",
+     "strohacker2015"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "31828736",
+   "pmcid": "PMC7142036",
+   "offene_lizenz": null,
+   "kurz": "Thompson et al., 2020",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "thompson2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "32917000",
+   "pmcid": "PMC7552788",
+   "offene_lizenz": null,
+   "kurz": "Travis et al., 2020",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "tapering",
+     "travis2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34777004",
+   "pmcid": "PMC8582352",
+   "offene_lizenz": null,
+   "kurz": "Travis et al., 2021",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "tapering",
+     "travis2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40733000",
+   "pmcid": "PMC12298940",
+   "offene_lizenz": null,
+   "kurz": "Trexler, 2025",
+   "typ": "Kommentar",
+   "zitiert": [
+    [
+     "citrullin",
+     "trexler2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "32325024",
+   "pmcid": "PMC8343120",
+   "offene_lizenz": null,
+   "kurz": "Vlahoyiannis et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "schlaf",
+     "vlahoyiannis2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40920738",
+   "pmcid": "PMC12416690",
+   "offene_lizenz": null,
+   "kurz": "Wannouch et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "wannouch2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37598268",
+   "pmcid": "PMC10439966",
+   "offene_lizenz": null,
+   "kurz": "Wei et al., 2023",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "koerpergewicht",
+     "wei2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42280321",
+   "pmcid": "PMC13258674",
+   "offene_lizenz": null,
+   "kurz": "Wesołowski et al., 2026",
+   "typ": "Scoping-Review",
+   "zitiert": [
+    [
+     "kreatin",
+     "wesolowski2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37537134",
+   "pmcid": "PMC10400406",
+   "offene_lizenz": null,
+   "kurz": "Wilkinson et al., 2023",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "aminosaeuren",
+     "wilkinson2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "23374455",
+   "pmcid": "PMC3568064",
+   "offene_lizenz": null,
+   "kurz": "Wilson et al., 2013",
+   "typ": "Positionspapier (ISSN)",
+   "zitiert": [
+    [
+     "hmb",
+     "wilson2013"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "36940054",
+   "pmcid": "PMC10115716",
+   "offene_lizenz": null,
+   "kurz": "Xu et al., 2023",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "xu2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "30768197",
+   "pmcid": "PMC6484614",
+   "offene_lizenz": null,
+   "kurz": "Yang et al., 2019",
+   "typ": "Kohortenstudie",
+   "zitiert": [
+    [
+     "kraftdiagnostik",
+     "yang2019"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34307436",
+   "pmcid": "PMC8295465",
+   "offene_lizenz": null,
+   "kurz": "Zaromskyte et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "aminosaeuren",
+     "zaromskyte2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "34420153",
+   "pmcid": "PMC9329419",
+   "offene_lizenz": null,
+   "kurz": "van de Luitgaarden et al., 2022",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "alkohol",
+     "vandeluitgaarden2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35807826",
+   "pmcid": "PMC9268154",
+   "offene_lizenz": null,
+   "kurz": "Łagowska et al., 2022",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "probiotika",
+     "lagowska2022"
+    ]
+   ],
+   "kernaussage": false
+  }
+ ]
+}

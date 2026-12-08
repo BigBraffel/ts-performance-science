@@ -889,7 +889,8 @@
    "pmid": "27533649",
    "apa": "Daily, J. W., Yang, M. &amp; Park, S. (2016). Efficacy of turmeric extracts and curcumin for alleviating the symptoms of joint arthritis: A systematic review and meta-analysis of randomized clinical trials. <em>Journal of Medicinal Food, 19</em>(8), 717–729.",
    "doi": "10.1089/jmf.2016.3705",
-   "flag": "Die Erstautorin ist laut Affiliation in der Forschungsabteilung eines Unternehmens (Daily Manufacturing, Inc.) tätig."
+   "flag": "Die Erstautorin ist laut Affiliation in der Forschungsabteilung eines Unternehmens (Daily Manufacturing, Inc.) tätig.",
+   "pmcid": "PMC5003001"
   },
   "sahebkar2016": {
    "short": "Sahebkar & Henrotin, 2016",
@@ -934,7 +935,8 @@
    "basis": "Abstract",
    "pmid": "34017975",
    "apa": "Zeng, L., Yu, G., Hao, W., Yang, K. &amp; Chen, H. (2021). The efficacy and safety of curcuma longa extract and curcumin supplements on osteoarthritis: A systematic review and meta-analysis. <em>Bioscience Reports, 41</em>(6), BSR20210817.",
-   "doi": "10.1042/BSR20210817"
+   "doi": "10.1042/BSR20210817",
+   "pmcid": "PMC8202067"
   },
   "lombardi2021": {
    "short": "Lombardi et al., 2021",
@@ -970,7 +972,8 @@
    "basis": "Abstract",
    "pmid": "36252717",
    "apa": "Halegoua-DeMarzio, D., Navarro, V., Ahmad, J., Avula, B., Barnhart, H., Barritt, A. S., Bonkovsky, H. L., Fontana, R. J., Ghabril, M. S., Hoofnagle, J. H., Khan, I. A., Kleiner, D. E., Phillips, E., Stolz, A. &amp; Vuppalanchi, R. (2023). Liver injury associated with turmeric-a growing problem: Ten cases from the Drug-Induced Liver Injury Network [DILIN]. <em>The American Journal of Medicine, 136</em>(2), 200–206.",
-   "doi": "10.1016/j.amjmed.2022.09.026"
+   "doi": "10.1016/j.amjmed.2022.09.026",
+   "pmcid": "PMC9892270"
   },
   "naghsh2023": {
    "short": "Naghsh et al., 2023",
@@ -979,7 +982,8 @@
    "basis": "Abstract",
    "pmid": "36700039",
    "apa": "Naghsh, N., Musazadeh, V., Nikpayam, O., Kavyani, Z., Moridpour, A. H., Golandam, F., Faghfouri, A. H. &amp; Ostadrahimi, A. (2023). Profiling inflammatory biomarkers following curcumin supplementation: An umbrella meta-analysis of randomized clinical trials. <em>Evidence-Based Complementary and Alternative Medicine, 2023</em>, Artikel 4875636.",
-   "doi": "10.1155/2023/4875636"
+   "doi": "10.1155/2023/4875636",
+   "pmcid": "PMC9870680"
   },
   "dehzad2023a": {
    "short": "Dehzad et al., 2023a",
@@ -1006,7 +1010,8 @@
    "basis": "Abstract",
    "pmid": "37408367",
    "apa": "Oxley, R. A. &amp; Peart, D. J. (2024). The effect of curcumin supplementation on functional strength outcomes and markers of exercise-induced muscle damage: A systematic review and meta-analysis. <em>Nutrition and Health, 30</em>(1), 77–92.",
-   "doi": "10.1177/02601060231186439"
+   "doi": "10.1177/02601060231186439",
+   "pmcid": "PMC10924700"
   },
   "liu2024": {
    "short": "Liu et al., 2024",
@@ -1015,7 +1020,8 @@
    "basis": "Abstract",
    "pmid": "39008500",
    "apa": "Liu, X., Lin, L. &amp; Hu, G. (2024). Meta-analysis of the effect of curcumin supplementation on skeletal muscle damage status. <em>PLOS ONE, 19</em>(7), Artikel e0299135.",
-   "doi": "10.1371/journal.pone.0299135"
+   "doi": "10.1371/journal.pone.0299135",
+   "pmcid": "PMC11249235"
   },
   "danielvasile2024": {
    "short": "Daniel Vasile et al., 2024",
@@ -1024,7 +1030,8 @@
    "basis": "Abstract",
    "pmid": "39623590",
    "apa": "Daniel Vasile, P. R., Patricia, M. L., Marta, M. S. &amp; Laura, E. (2024). Evaluation of curcumin intake in reducing exercise-induced muscle damage in athletes: A systematic review. <em>Journal of the International Society of Sports Nutrition, 21</em>(1), Artikel 2434217.",
-   "doi": "10.1080/15502783.2024.2434217"
+   "doi": "10.1080/15502783.2024.2434217",
+   "pmcid": "PMC11616758"
   },
   "talebi2024": {
    "short": "Talebi et al., 2024",
@@ -1042,7 +1049,8 @@
    "basis": "Abstract",
    "pmid": "38399379",
    "apa": "Bučević Popović, V., Karahmet Farhat, E., Banjari, I., Jeličić Kadić, A. &amp; Puljak, L. (2024). Bioavailability of oral curcumin in systematic reviews: A methodological study. <em>Pharmaceuticals, 17</em>(2), Artikel 164.",
-   "doi": "10.3390/ph17020164"
+   "doi": "10.3390/ph17020164",
+   "pmcid": "PMC10891944"
   },
   "lloretgil2026": {
    "short": "Lloret-Gil et al., 2026",
@@ -1051,7 +1059,8 @@
    "basis": "Abstract",
    "pmid": "42356379",
    "apa": "Lloret-Gil, J., Victoria-Montesinos, D. &amp; Martínez-Noguera, F. J. (2026). Effects of curcumin supplementation on exercise recovery, oxidative stress, inflammation, muscle damage, and performance in exercise and sport contexts: A systematic review. <em>Nutrients, 18</em>(12), Artikel 1992.",
-   "doi": "10.3390/nu18121992"
+   "doi": "10.3390/nu18121992",
+   "pmcid": "PMC13304679"
   },
   "shi2026": {
    "short": "Shi et al., 2026",
@@ -1060,7 +1069,8 @@
    "basis": "Abstract",
    "pmid": "42254374",
    "apa": "Shi, C., Zhang, T., Xie, Y., Li, J., Chen, C. &amp; Liu, J. (2026). Efficacy and safety of different curcumin formulations in osteoarthritis: An umbrella review of systematic reviews. <em>Frontiers in Medicine, 13</em>, Artikel 1801273.",
-   "doi": "10.3389/fmed.2026.1801273"
+   "doi": "10.3389/fmed.2026.1801273",
+   "pmcid": "PMC13233388"
   },
   "akhtar2026": {
    "short": "Akhtar et al., 2026",
@@ -1069,7 +1079,8 @@
    "basis": "Abstract",
    "pmid": "42364655",
    "apa": "Akhtar, N., Barnes, J., Gardiner, P., Gurley, B. J., Ko, R., Koturbash, I., Patel, D., van Breemen, R. B. &amp; Roe, A. L. (2026). Rarely reported cases of hepatotoxicity associated with turmeric- and curcuminoid-containing dietary supplements: A comprehensive review by USP. <em>Pharmaceutical Biology, 64</em>(1), 866–901.",
-   "doi": "10.1080/13880209.2026.2693375"
+   "doi": "10.1080/13880209.2026.2693375",
+   "pmcid": "PMC13312837"
   },
   "fathi2024": {
    "short": "Fathi et al., 2024",
@@ -1096,7 +1107,8 @@
    "basis": "Abstract",
    "pmid": "40579315",
    "apa": "Yu, L., Li, N., Li, B., Ye, K. X., Guo, J., Shan, J., Cao, L., Song, M., Wang, Y., Lee, T. S., Maier, A. B. &amp; Feng, L. (2025). Targeting cognitive aging with curcumin supplementation: A systematic review and meta-analysis. <em>The Journal of Prevention of Alzheimer's Disease, 12</em>(8), Artikel 100248.",
-   "doi": "10.1016/j.tjpad.2025.100248"
+   "doi": "10.1016/j.tjpad.2025.100248",
+   "pmcid": "PMC12413726"
   },
   "unhapipatpong2023": {
    "short": "Unhapipatpong et al., 2023",

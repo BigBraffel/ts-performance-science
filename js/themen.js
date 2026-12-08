@@ -174,8 +174,8 @@ function renderTopic(t) {
   </section>
   <section id="quellen">
     <h2>Quellen</h2>
-    <p class="lead">Zitiert nach APA 7 (deutsche Fassung). Die Markierung zeigt Studientyp und ob Volltext oder nur Abstract ausgewertet wurde.</p>
-    <ol class="refs">${Object.entries(t.sources).sort((a, b) => a[1].apa.localeCompare(b[1].apa, "de")).map(([k, s]) => `<li id="ref-${k}">${s.apa}${s.doi ? ` <a href="https://doi.org/${s.doi}">https://doi.org/${s.doi}</a>` : ""}<span class="meta"><span class="pill neutral">${s.type}</span><span class="pill neutral">${s.basis}</span>${s.flag ? `<span class="pill flag">${s.flag}</span>` : ""}</span></li>`).join("")}</ol>
+    <p class="lead">Zitiert nach APA 7 (deutsche Fassung). Die Markierung zeigt Studientyp und ob Volltext oder nur Abstract ausgewertet wurde; „Volltext frei“ führt zum kostenlosen Volltext bei Europe PMC.</p>
+    <ol class="refs">${Object.entries(t.sources).sort((a, b) => a[1].apa.localeCompare(b[1].apa, "de")).map(([k, s]) => `<li id="ref-${k}">${s.apa}${s.doi ? ` <a href="https://doi.org/${s.doi}">https://doi.org/${s.doi}</a>` : ""}<span class="meta"><span class="pill neutral">${s.type}</span><span class="pill neutral">${s.basis}</span>${s.pmcid ? `<a class="pill oa" href="https://europepmc.org/article/PMC/${s.pmcid.replace(/^PMC/, "")}" target="_blank" rel="noopener" title="Frei verfügbarer Volltext bei Europe PMC">Volltext frei ↗</a>` : ""}${s.flag ? `<span class="pill flag">${s.flag}</span>` : ""}</span></li>`).join("")}</ol>
   </section>
   <section id="methodik">
     <h2>Methodik</h2>

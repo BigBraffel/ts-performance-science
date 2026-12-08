@@ -994,7 +994,8 @@
    "basis": "Abstract",
    "pmid": "22492364",
    "apa": "Juraschek, S. P., Guallar, E., Appel, L. J. &amp; Miller, E. R. (2012). Effects of vitamin C supplementation on blood pressure: A meta-analysis of randomized controlled trials. <em>The American Journal of Clinical Nutrition, 95</em>(5), 1079–1088.",
-   "doi": "10.3945/ajcn.111.027995"
+   "doi": "10.3945/ajcn.111.027995",
+   "pmcid": "PMC3325833"
   },
   "bjelakovic2012": {
    "short": "Bjelakovic et al., 2012",
@@ -1003,7 +1004,8 @@
    "basis": "Abstract",
    "pmid": "22419320",
    "apa": "Bjelakovic, G., Nikolova, D., Gluud, L. L., Simonetti, R. G. &amp; Gluud, C. (2012). Antioxidant supplements for prevention of mortality in healthy participants and patients with various diseases. <em>Cochrane Database of Systematic Reviews, 2012</em>(3), CD007176.",
-   "doi": "10.1002/14651858.CD007176.pub2"
+   "doi": "10.1002/14651858.CD007176.pub2",
+   "pmcid": "PMC8407395"
   },
   "braakhuis2012": {
    "short": "Braakhuis, 2012",
@@ -1021,7 +1023,8 @@
    "basis": "Abstract",
    "pmid": "23440782",
    "apa": "Hemilä, H. &amp; Chalker, E. (2013). Vitamin C for preventing and treating the common cold. <em>Cochrane Database of Systematic Reviews, 2013</em>(1), CD000980.",
-   "doi": "10.1002/14651858.CD000980.pub4"
+   "doi": "10.1002/14651858.CD000980.pub4",
+   "pmcid": "PMC8078152"
   },
   "milan2013": {
    "short": "Milan et al., 2013",
@@ -1030,7 +1033,8 @@
    "basis": "Abstract",
    "pmid": "24154977",
    "apa": "Milan, S. J., Hart, A. &amp; Wilkinson, M. (2013). Vitamin C for asthma and exercise-induced bronchoconstriction. <em>Cochrane Database of Systematic Reviews, 2013</em>(10), CD010391.",
-   "doi": "10.1002/14651858.CD010391.pub2"
+   "doi": "10.1002/14651858.CD010391.pub2",
+   "pmcid": "PMC6513466"
   },
   "ashor2014": {
    "short": "Ashor et al., 2014",
@@ -1048,7 +1052,8 @@
    "basis": "Abstract",
    "pmid": "28301692",
    "apa": "Al-Khudairy, L., Flowers, N., Wheelhouse, R., Ghannam, O., Hartley, L., Stranges, S. &amp; Rees, K. (2017). Vitamin C supplementation for the primary prevention of cardiovascular disease. <em>Cochrane Database of Systematic Reviews, 3</em>(3), CD011114.",
-   "doi": "10.1002/14651858.CD011114.pub2"
+   "doi": "10.1002/14651858.CD011114.pub2",
+   "pmcid": "PMC6464316"
   },
   "ran2018": {
    "short": "Ran et al., 2018",
@@ -1058,7 +1063,8 @@
    "pmid": "30069463",
    "apa": "Ran, L., Zhao, W., Wang, J., Wang, H., Zhao, Y., Tseng, Y. &amp; Bu, H. (2018). Extra dose of vitamin C based on a daily supplementation shortens the common cold: A meta-analysis of 9 randomized controlled trials. <em>BioMed Research International, 2018</em>, Artikel 1837634. (Rückzug veröffentlicht 2023, <em>BioMed Research International, 2023</em>, Artikel 9848057)",
    "doi": "10.1155/2018/1837634",
-   "flag": "Zurückgezogen laut PubMed (Retracted Publication, geprüft 21.11.2026); wird nicht mehr als Beleg verwendet."
+   "flag": "Zurückgezogen laut PubMed (Retracted Publication, geprüft 21.11.2026); wird nicht mehr als Beleg verwendet.",
+   "pmcid": "PMC6057395"
   },
   "jiang2019": {
    "short": "Jiang et al., 2019",
@@ -1104,7 +1110,8 @@
    "basis": "Abstract",
    "pmid": "31970196",
    "apa": "Dutra, M. T., Martins, W. R., Ribeiro, A. L. A. &amp; Bottaro, M. (2020). The effects of strength training combined with vitamin C and E supplementation on skeletal muscle mass and strength: A systematic review and meta-analysis. <em>Journal of Sports Medicine, 2020</em>, Artikel 3505209.",
-   "doi": "10.1155/2020/3505209"
+   "doi": "10.1155/2020/3505209",
+   "pmcid": "PMC6973181"
   },
   "abioye2021": {
    "short": "Abioye et al., 2021",
@@ -1113,7 +1120,8 @@
    "basis": "Abstract",
    "pmid": "33472840",
    "apa": "Abioye, A. I., Bromage, S. &amp; Fawzi, W. (2021). Effect of micronutrient supplements on influenza and other respiratory tract infections among adults: A systematic review and meta-analysis. <em>BMJ Global Health, 6</em>(1), Artikel e003176.",
-   "doi": "10.1136/bmjgh-2020-003176"
+   "doi": "10.1136/bmjgh-2020-003176",
+   "pmcid": "PMC7818810"
   },
   "keya2022": {
    "short": "Keya et al., 2022",

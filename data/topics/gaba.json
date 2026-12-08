@@ -211,7 +211,8 @@
    "basis": "Abstract",
    "pmid": "33041752",
    "apa": "Hepsomali, P., Groeger, J. A., Nishihira, J. &amp; Scholey, A. (2020). Effects of oral gamma-aminobutyric acid (GABA) administration on stress and sleep in humans: A systematic review. <em>Frontiers in Neuroscience, 14</em>, Artikel 923.",
-   "doi": "10.3389/fnins.2020.00923"
+   "doi": "10.3389/fnins.2020.00923",
+   "pmcid": "PMC7527439"
   },
   "yamatsu2016": {
    "short": "Yamatsu et al., 2016",
@@ -220,7 +221,8 @@
    "basis": "Abstract",
    "pmid": "30263304",
    "apa": "Yamatsu, A., Yamashita, Y., Pandharipande, T., Maru, I. &amp; Kim, M. (2016). Effect of oral γ-aminobutyric acid (GABA) administration on sleep and its absorption in humans. <em>Food Science and Biotechnology, 25</em>(2), 547–551.",
-   "doi": "10.1007/s10068-016-0076-9"
+   "doi": "10.1007/s10068-016-0076-9",
+   "pmcid": "PMC6049207"
   },
   "guimaraes2024": {
    "short": "Guimarães et al., 2024",
@@ -238,7 +240,8 @@
    "basis": "Abstract",
    "pmid": "34444905",
    "apa": "Oketch-Rabah, H. A., Madden, E. F., Roe, A. L. &amp; Betz, J. M. (2021). United states pharmacopeia (USP) safety review of gamma-aminobutyric acid (GABA). <em>Nutrients, 13</em>(8), Artikel 2742.",
-   "doi": "10.3390/nu13082742"
+   "doi": "10.3390/nu13082742",
+   "pmcid": "PMC8399837"
   }
  }
 }

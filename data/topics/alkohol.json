@@ -928,7 +928,8 @@
    "basis": "Abstract",
    "pmid": "24533082",
    "apa": "Parr, E. B., Camera, D. M., Areta, J. L., Burke, L. M., Phillips, S. M., Hawley, J. A. &amp; Coffey, V. G. (2014). Alcohol ingestion impairs maximal post-exercise rates of myofibrillar protein synthesis following a single bout of concurrent training. <em>PLOS ONE, 9</em>(2), Artikel e88384.",
-   "doi": "10.1371/journal.pone.0088384"
+   "doi": "10.1371/journal.pone.0088384",
+   "pmcid": "PMC3922864"
   },
   "lakicevic2019": {
    "short": "Lakićević, 2019",
@@ -937,7 +938,8 @@
    "basis": "Abstract",
    "pmid": "33467356",
    "apa": "Lakićević, N. (2019). The effects of alcohol consumption on recovery following resistance exercise: A systematic review. <em>Journal of Functional Morphology and Kinesiology, 4</em>(3), Artikel 41.",
-   "doi": "10.3390/jfmk4030041"
+   "doi": "10.3390/jfmk4030041",
+   "pmcid": "PMC7739274"
   },
   "barnes2014": {
    "short": "Barnes, 2014",
@@ -955,7 +957,8 @@
    "basis": "Abstract",
    "pmid": "36671386",
    "apa": "Levitt, D. E., Luk, H. Y. &amp; Vingren, J. L. (2022). Alcohol, resistance exercise, and mTOR pathway signaling: An evidence-based narrative review. <em>Biomolecules, 13</em>(1), Artikel 2.",
-   "doi": "10.3390/biom13010002"
+   "doi": "10.3390/biom13010002",
+   "pmcid": "PMC9855961"
   },
   "wynne2021": {
    "short": "Wynne & Wilson, 2021",
@@ -1009,7 +1012,8 @@
    "basis": "Abstract",
    "pmid": "21343207",
    "apa": "Ronksley, P. E., Brien, S. E., Turner, B. J., Mukamal, K. J. &amp; Ghali, W. A. (2011). Association of alcohol consumption with selected cardiovascular disease outcomes: A systematic review and meta-analysis. <em>BMJ, 342</em>, Artikel d671.",
-   "doi": "10.1136/bmj.d671"
+   "doi": "10.1136/bmj.d671",
+   "pmcid": "PMC3043109"
   },
   "stockwell2016": {
    "short": "Stockwell et al., 2016",
@@ -1018,7 +1022,8 @@
    "basis": "Abstract",
    "pmid": "26997174",
    "apa": "Stockwell, T., Zhao, J., Panwar, S., Roemer, A., Naimi, T. &amp; Chikritzhs, T. (2016). Do \"moderate\" drinkers have reduced mortality risk? A systematic review and meta-analysis of alcohol consumption and all-cause mortality. <em>Journal of Studies on Alcohol and Drugs, 77</em>(2), 185–198.",
-   "doi": "10.15288/jsad.2016.77.185"
+   "doi": "10.15288/jsad.2016.77.185",
+   "pmcid": "PMC4803651"
   },
   "wood2018": {
    "short": "Wood et al., 2018",
@@ -1027,7 +1032,8 @@
    "basis": "Abstract",
    "pmid": "29676281",
    "apa": "Wood, A. M., Kaptoge, S., Butterworth, A. S., Willeit, P., Warnakula, S., Bolton, T., Paige, E., Paul, D. S., Sweeting, M., Burgess, S., Bell, S., Astle, W., Stevens, D., Koulman, A., Selmer, R. M., Verschuren, W. M. M., Sato, S., Njølstad, I., Woodward, M., … Emerging Risk Factors Collaboration/EPIC-CVD/UK Biobank Alcohol Study Group (2018). Risk thresholds for alcohol consumption: Combined analysis of individual-participant data for 599 912 current drinkers in 83 prospective studies. <em>The Lancet, 391</em>(10129), 1513–1523.",
-   "doi": "10.1016/S0140-6736(18)30134-X"
+   "doi": "10.1016/S0140-6736(18)30134-X",
+   "pmcid": "PMC5899998"
   },
   "gbd2018": {
    "short": "GBD 2016 Alcohol Collaborators, 2018",
@@ -1036,7 +1042,8 @@
    "basis": "Abstract",
    "pmid": "30146330",
    "apa": "GBD 2016 Alcohol Collaborators (2018). Alcohol use and burden for 195 countries and territories, 1990–2016: A systematic analysis for the Global Burden of Disease Study 2016. <em>The Lancet, 392</em>(10152), 1015–1035.",
-   "doi": "10.1016/S0140-6736(18)31310-2"
+   "doi": "10.1016/S0140-6736(18)31310-2",
+   "pmcid": "PMC6148333"
   },
   "gbd2022": {
    "short": "GBD 2020 Alcohol Collaborators, 2022",
@@ -1045,7 +1052,8 @@
    "basis": "Abstract",
    "pmid": "35843246",
    "apa": "GBD 2020 Alcohol Collaborators (2022). Population-level risks of alcohol consumption by amount, geography, age, sex, and year: A systematic analysis for the Global Burden of Disease Study 2020. <em>The Lancet, 400</em>(10347), 185–235.",
-   "doi": "10.1016/S0140-6736(22)00847-9"
+   "doi": "10.1016/S0140-6736(22)00847-9",
+   "pmcid": "PMC9289789"
   },
   "zhao2023": {
    "short": "Zhao et al., 2023",
@@ -1055,7 +1063,8 @@
    "pmid": "37000449",
    "apa": "Zhao, J., Stockwell, T., Naimi, T., Churchill, S., Clay, J. &amp; Sherk, A. (2023). Association between daily alcohol intake and risk of all-cause mortality: A systematic review and meta-analyses. <em>JAMA Network Open, 6</em>(3), Artikel e236185.",
    "doi": "10.1001/jamanetworkopen.2023.6185",
-   "flag": "Ein Autor berichtet Honorare des finnischen Alkoholmonopols Alko und einer Gewerkschaft für Gutachtertätigkeit."
+   "flag": "Ein Autor berichtet Honorare des finnischen Alkoholmonopols Alko und einer Gewerkschaft für Gutachtertätigkeit.",
+   "pmcid": "PMC10066463"
   },
   "stockwell2024": {
    "short": "Stockwell et al., 2024",
@@ -1091,7 +1100,8 @@
    "basis": "Abstract",
    "pmid": "34420153",
    "apa": "van de Luitgaarden, I. A. T., van Oort, S., Bouman, E. J., Schoonmade, L. J., Schrieks, I. C., Grobbee, D. E., van der Schouw, Y. T., Larsson, S. C., Burgess, S., van Ballegooijen, A. J., Onland-Moret, N. C. &amp; Beulens, J. W. J. (2022). Alcohol consumption in relation to cardiovascular diseases and mortality: A systematic review of Mendelian randomization studies. <em>European Journal of Epidemiology, 37</em>(7), 655–669.",
-   "doi": "10.1007/s10654-021-00799-5"
+   "doi": "10.1007/s10654-021-00799-5",
+   "pmcid": "PMC9329419"
   },
   "dionisi2026": {
    "short": "Dionisi et al., 2026",
@@ -1109,7 +1119,8 @@
    "basis": "Abstract",
    "pmid": "37905315",
    "apa": "Jun, S., Park, H., Kim, U. J., Choi, E. J., Lee, H. A., Park, B., Lee, S. Y., Jee, S. H. &amp; Park, H. (2023). Cancer risk based on alcohol consumption levels: A comprehensive systematic review and meta-analysis. <em>Epidemiology and Health, 45</em>, Artikel e2023092.",
-   "doi": "10.4178/epih.e2023092"
+   "doi": "10.4178/epih.e2023092",
+   "pmcid": "PMC10867516"
   },
   "ke2023": {
    "short": "Ke et al., 2023",
@@ -1118,7 +1129,8 @@
    "basis": "Abstract",
    "pmid": "36966875",
    "apa": "Ke, Y., Hu, H., Zhang, J., Yuan, L., Li, T., Feng, Y., Wu, Y., Fu, X., Wang, M., Gao, Y., Huo, W., Chen, Y., Zhang, W., Wang, L., Li, X., Pang, J., Zheng, Z., Hu, F., Zhang, M., … Hu, D. (2023). Alcohol consumption and risk of fractures: A systematic review and dose-response meta-analysis of prospective cohort studies. <em>Advances in Nutrition, 14</em>(4), 599–611.",
-   "doi": "10.1016/j.advnut.2023.03.008"
+   "doi": "10.1016/j.advnut.2023.03.008",
+   "pmcid": "PMC10334160"
   },
   "gallagher2017": {
    "short": "Gallagher et al., 2017",
@@ -1145,7 +1157,8 @@
    "basis": "Abstract",
    "pmid": "42517285",
    "apa": "Choi, S. &amp; Je, Y. (2026). Alcohol consumption and cognitive function: A systematic review and dose-response meta-analysis of 20 cohort studies. <em>Addiction, 121</em>(12), 3177–3193.",
-   "doi": "10.1111/add.70558"
+   "doi": "10.1111/add.70558",
+   "pmcid": "PMC13819820"
   }
  }
 }

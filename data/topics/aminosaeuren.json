@@ -839,7 +839,8 @@
    "basis": "Abstract",
    "pmid": "25809808",
    "apa": "Komar, B., Schwingshackl, L. &amp; Hoffmann, G. (2015). Effects of leucine-rich protein supplements on anthropometric parameter and muscle strength in the elderly: A systematic review and meta-analysis. <em>The Journal of Nutrition, Health &amp; Aging, 19</em>(4), 437–446.",
-   "doi": "10.1007/s12603-014-0559-4"
+   "doi": "10.1007/s12603-014-0559-4",
+   "pmcid": "PMC12877541"
   },
   "jaeger2017": {
    "short": "Jäger et al., 2017",
@@ -848,7 +849,8 @@
    "basis": "Abstract",
    "pmid": "28642676",
    "apa": "Jäger, R., Kerksick, C. M., Campbell, B. I., Cribb, P. J., Wells, S. D., Skwiat, T. M., Purpura, M., Ziegenfuss, T. N., Ferrando, A. A., Arent, S. M., Smith-Ryan, A. E., Stout, J. R., Arciero, P. J., Ormsbee, M. J., Taylor, L. W., Wilborn, C. D., Kalman, D. S., Kreider, R. B., Willoughby, D. S., … Antonio, J. (2017). International Society of Sports Nutrition position stand: Protein and exercise. <em>Journal of the International Society of Sports Nutrition, 14</em>, 20.",
-   "doi": "10.1186/s12970-017-0177-8"
+   "doi": "10.1186/s12970-017-0177-8",
+   "pmcid": "PMC5477153"
   },
   "rahimi2017": {
    "short": "Rahimi et al., 2017",
@@ -867,7 +869,8 @@
    "basis": "Abstract",
    "pmid": "28934166",
    "apa": "Fouré, A. &amp; Bendahan, D. (2017). Is branched-chain amino acids supplementation an efficient nutritional strategy to alleviate skeletal muscle damage? A systematic review. <em>Nutrients, 9</em>(10), Artikel 1047.",
-   "doi": "10.3390/nu9101047"
+   "doi": "10.3390/nu9101047",
+   "pmcid": "PMC5691664"
   },
   "fedewa2019": {
    "short": "Fedewa et al., 2019",
@@ -903,7 +906,8 @@
    "basis": "Abstract",
    "pmid": "34307436",
    "apa": "Zaromskyte, G., Prokopidis, K., Ioannidis, T., Tipton, K. D. &amp; Witard, O. C. (2021). Evaluating the leucine trigger hypothesis to explain the post-prandial regulation of muscle protein synthesis in young and older adults: A systematic review. <em>Frontiers in Nutrition, 8</em>, Artikel 685165.",
-   "doi": "10.3389/fnut.2021.685165"
+   "doi": "10.3389/fnut.2021.685165",
+   "pmcid": "PMC8295465"
   },
   "martinho2022": {
    "short": "Martinho et al., 2022",
@@ -912,7 +916,8 @@
    "basis": "Abstract",
    "pmid": "36235655",
    "apa": "Martinho, D. V., Nobari, H., Faria, A., Field, A., Duarte, D. &amp; Sarmento, H. (2022). Oral branched-chain amino acids supplementation in athletes: A systematic review. <em>Nutrients, 14</em>(19), Artikel 4002.",
-   "doi": "10.3390/nu14194002"
+   "doi": "10.3390/nu14194002",
+   "pmcid": "PMC9571679"
   },
   "bai2022": {
    "short": "Bai et al., 2022",
@@ -930,7 +935,8 @@
    "basis": "Abstract",
    "pmid": "35845777",
    "apa": "Guo, Y., Fu, X., Hu, Q., Chen, L. &amp; Zuo, H. (2022). The effect of leucine supplementation on sarcopenia-related measures in older adults: A systematic review and meta-analysis of 17 randomized controlled trials. <em>Frontiers in Nutrition, 9</em>, Artikel 929891.",
-   "doi": "10.3389/fnut.2022.929891"
+   "doi": "10.3389/fnut.2022.929891",
+   "pmcid": "PMC9284268"
   },
   "ferrando2023": {
    "short": "Ferrando et al., 2023",
@@ -940,7 +946,8 @@
    "pmid": "37800468",
    "apa": "Ferrando, A. A., Wolfe, R. R., Hirsch, K. R., Church, D. D., Kviatkovsky, S. A., Roberts, M. D., Stout, J. R., Gonzalez, D. E., Sowinski, R. J., Kreider, R. B., Kerksick, C. M., Burd, N. A., Pasiakos, S. M., Ormsbee, M. J., Arent, S. M., Arciero, P. J., Campbell, B. I., VanDusseldorp, T. A., Jager, R., … Antonio, J. (2023). International Society of Sports Nutrition position stand: Effects of essential amino acid supplementation on exercise and performance. <em>Journal of the International Society of Sports Nutrition, 20</em>(1), Artikel 2263409.",
    "doi": "10.1080/15502783.2023.2263409",
-   "flag": "Mehrere Autoren geben Patente auf EAA-Zusammensetzungen, Firmenbeteiligungen oder Beratung für Supplementhersteller an; die ISSN erhält gelegentlich Förderung von Herstellern aminosäurehaltiger Supplemente."
+   "flag": "Mehrere Autoren geben Patente auf EAA-Zusammensetzungen, Firmenbeteiligungen oder Beratung für Supplementhersteller an; die ISSN erhält gelegentlich Förderung von Herstellern aminosäurehaltiger Supplemente.",
+   "pmcid": "PMC10561576"
   },
   "wilkinson2023": {
    "short": "Wilkinson et al., 2023",
@@ -949,7 +956,8 @@
    "basis": "Abstract",
    "pmid": "37537134",
    "apa": "Wilkinson, K., Koscien, C. P., Monteyne, A. J., Wall, B. T. &amp; Stephens, F. B. (2023). Association of postprandial postexercise muscle protein synthesis rates with dietary leucine: A systematic review. <em>Physiological Reports, 11</em>(15), Artikel e15775.",
-   "doi": "10.14814/phy2.15775"
+   "doi": "10.14814/phy2.15775",
+   "pmcid": "PMC10400406"
   },
   "kaspy2024": {
    "short": "Kaspy et al., 2024",
@@ -976,7 +984,8 @@
    "basis": "Abstract",
    "pmid": "38625669",
    "apa": "Salem, A., Ben Maaoui, K., Jahrami, H., AlMarzooqi, M. A., Boukhris, O., Messai, B., Clark, C. C. T., Glenn, J. M., Ghazzaoui, H. A., Bragazzi, N. L., Ammar, A., Trabelsi, K. &amp; Chtourou, H. (2024). Attenuating muscle damage biomarkers and muscle soreness after an exercise-induced muscle damage with branched-chain amino acid (BCAA) supplementation: A systematic review and meta-analysis with meta-regression. <em>Sports Medicine – Open, 10</em>(1), 42.",
-   "doi": "10.1186/s40798-024-00686-9"
+   "doi": "10.1186/s40798-024-00686-9",
+   "pmcid": "PMC11021390"
   },
   "talebi2024": {
    "short": "Talebi et al., 2024",
@@ -1003,7 +1012,8 @@
    "basis": "Abstract",
    "pmid": "40805998",
    "apa": "Huang, C. &amp; Hsieh, M. H. (2025). Effects of leucine supplementation in older adults with sarcopenia: A meta-analysis. <em>Nutrients, 17</em>(15), Artikel 2413.",
-   "doi": "10.3390/nu17152413"
+   "doi": "10.3390/nu17152413",
+   "pmcid": "PMC12348531"
   },
   "julea2025": {
    "short": "Julea & Saleh, 2025",
@@ -1012,7 +1022,8 @@
    "basis": "Abstract",
    "pmid": "41346907",
    "apa": "Julea, M. &amp; Saleh, S. N. (2025). The effect of oral pure branched-chain amino acid supplementation on exercise performance and body composition: A systematic review. <em>Cureus, 17</em>(11), Artikel e96017.",
-   "doi": "10.7759/cureus.96017"
+   "doi": "10.7759/cureus.96017",
+   "pmcid": "PMC12674588"
   },
   "delguerra2026": {
    "short": "Del Guerra et al., 2026",

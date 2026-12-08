@@ -620,7 +620,8 @@
    "basis": "Abstract",
    "pmid": "32917000",
    "apa": "Travis, S. K., Mujika, I., Gentles, J. A., Stone, M. H. &amp; Bazyler, C. D. (2020). Tapering and peaking maximal strength for powerlifting performance: A review. <em>Sports, 8</em>(9), Artikel 125.",
-   "doi": "10.3390/sports8090125"
+   "doi": "10.3390/sports8090125",
+   "pmcid": "PMC7552788"
   },
   "vachon2021": {
    "short": "Vachon et al., 2021",
@@ -657,7 +658,8 @@
    "basis": "Abstract",
    "pmid": "34777004",
    "apa": "Travis, S. K., Zwetsloot, K. A., Mujika, I., Stone, M. H. &amp; Bazyler, C. D. (2021). Skeletal muscle adaptations and performance outcomes following a step and exponential taper in strength athletes. <em>Frontiers in Physiology, 12</em>, Artikel 735932.",
-   "doi": "10.3389/fphys.2021.735932"
+   "doi": "10.3389/fphys.2021.735932",
+   "pmcid": "PMC8582352"
   },
   "seppanen2022": {
    "short": "Seppänen & Häkkinen, 2022",
@@ -685,7 +687,8 @@
    "basis": "Abstract",
    "pmid": "36017396",
    "apa": "Zheng, J., Pan, T., Jiang, Y. &amp; Shen, Y. (2022). Effects of short- and long-term detraining on maximal oxygen uptake in athletes: A systematic review and meta-analysis. <em>BioMed Research International, 2022</em>, Artikel 2130993.",
-   "doi": "10.1155/2022/2130993"
+   "doi": "10.1155/2022/2130993",
+   "pmcid": "PMC9398774"
   },
   "wang2023": {
    "short": "Wang et al., 2023",
@@ -694,7 +697,8 @@
    "basis": "Abstract",
    "pmid": "37163550",
    "apa": "Wang, Z., Wang, Y. T., Gao, W. &amp; Zhong, Y. (2023). Effects of tapering on performance in endurance athletes: A systematic review and meta-analysis. <em>PLOS ONE, 18</em>(5), Artikel e0282838.",
-   "doi": "10.1371/journal.pone.0282838"
+   "doi": "10.1371/journal.pone.0282838",
+   "pmcid": "PMC10171681"
   },
   "winwood2026": {
    "short": "Winwood et al., 2026",
@@ -703,7 +707,8 @@
    "basis": "Abstract",
    "pmid": "42611173",
    "apa": "Winwood, P. W., Travis, S. K., Barnes, M. J., Keogh, J. W. L. &amp; Pritchard, H. J. (2026). Tapering and peaking in the weight lifting sports: A systematic review of athletes' self-reported strategies. <em>Sports Medicine, 56</em>(12), 3099–3123.",
-   "doi": "10.1007/s40279-026-02500-w"
+   "doi": "10.1007/s40279-026-02500-w",
+   "pmcid": "PMC13759568"
   }
  }
 }

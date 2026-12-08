@@ -19,6 +19,7 @@ Eine sich selbst aktualisierende Website, die den Forschungsstand zu Trainings- 
 | `tools/pubmed_update.py` | PubMed-Abgleich (`scan`, `set`, `init`). |
 | `tools/scan_all.py` | Fragt alle Themen ab und legt die Kandidaten ab; startet danach `quellencheck.py`. |
 | `tools/quellencheck.py` | Quellen-Check aller zitierten Arbeiten: Rückzüge und Korrekturen (PubMed), inzwischen erschienene Preprints und neue Übersichtsarbeiten, die zitierte Übersichtsarbeiten zitieren (OpenAlex). Ergebnis: `data/kandidaten/_quellencheck.json`; Gesichtetes in `data/quellencheck_stand.json`. |
+| `tools/volltext.py` | Fragt Europe PMC nach freien Volltexten aller zitierten Arbeiten, trägt die PMCID ein (Link „Volltext frei“) und listet Quellen, die bisher nur nach Abstract ausgewertet wurden (`data/kandidaten/_volltext.json`). |
 | `tools/pruefen.py` | Formale Prüfung der Daten (JSON, Quellenschlüssel, Abbildungen, Wirkungsübersicht) und Suche nach ungenutztem Code. |
 | `manifest.webmanifest`, `sw.js`, `icon-*.png` | Installierbar als App und offline lesbar (nur GitHub Pages). |
 | `docs/AUSWERTUNG.md` | Verbindliche Regeln für die inhaltliche Auswertung. |

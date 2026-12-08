@@ -983,7 +983,8 @@
    "basis": "Abstract",
    "pmid": "15805125",
    "apa": "El-Kadiki, A. &amp; Sutton, A. J. (2005). Role of multivitamins and mineral supplements in preventing infections in elderly people: Systematic review and meta-analysis of randomised controlled trials. <em>BMJ, 330</em>(7496), Artikel 871.",
-   "doi": "10.1136/bmj.38399.495648.8F"
+   "doi": "10.1136/bmj.38399.495648.8F",
+   "pmcid": "PMC556155"
   },
   "stephen2006": {
    "short": "Stephen & Avenell, 2006",
@@ -1091,7 +1092,8 @@
    "basis": "Abstract",
    "pmid": "30081527",
    "apa": "Li, K., Liu, C., Kuang, X., Deng, Q., Zhao, F. &amp; Li, D. (2018). Effects of multivitamin and multimineral supplementation on blood pressure: A meta-analysis of 12 randomized controlled trials. <em>Nutrients, 10</em>(8), Artikel 1018.",
-   "doi": "10.3390/nu10081018"
+   "doi": "10.3390/nu10081018",
+   "pmcid": "PMC6116168"
   },
   "rutjes2018": {
    "short": "Rutjes et al., 2018",
@@ -1100,7 +1102,8 @@
    "basis": "Abstract",
    "pmid": "30556597",
    "apa": "Rutjes, A. W., Denton, D. A., Di Nisio, M., Chong, L. Y., Abraham, R. P., Al-Assaf, A. S., Anderson, J. L., Malik, M. A., Vernooij, R. W., Martínez, G., Tabet, N. &amp; McCleery, J. (2018). Vitamin and mineral supplementation for maintaining cognitive function in cognitively healthy people in mid and late life. <em>Cochrane Database of Systematic Reviews, 12</em>(12), CD011906.",
-   "doi": "10.1002/14651858.CD011906.pub2"
+   "doi": "10.1002/14651858.CD011906.pub2",
+   "pmcid": "PMC6353240"
   },
   "beeram2021": {
    "short": "Beeram et al., 2021",
@@ -1127,7 +1130,8 @@
    "basis": "Abstract",
    "pmid": "35727272",
    "apa": "O'Connor, E. A., Evans, C. V., Ivlev, I., Rushkin, M. C., Thomas, R. G., Martin, A. &amp; Lin, J. S. (2022). Vitamin and mineral supplements for the primary prevention of cardiovascular disease and cancer: Updated evidence report and systematic review for the US Preventive Services Task Force. <em>JAMA, 327</em>(23), 2334–2347.",
-   "doi": "10.1001/jama.2021.15650"
+   "doi": "10.1001/jama.2021.15650",
+   "pmcid": "PMC13207626"
   },
   "ghazzawi2023": {
    "short": "Ghazzawi et al., 2023",
@@ -1136,7 +1140,8 @@
    "basis": "Abstract",
    "pmid": "37368559",
    "apa": "Ghazzawi, H. A., Hussain, M. A., Raziq, K. M., Alsendi, K. K., Alaamer, R. O., Jaradat, M., Alobaidi, S., Al Aqili, R., Trabelsi, K. &amp; Jahrami, H. (2023). Exploring the relationship between micronutrients and athletic performance: A comprehensive scientific systematic review of the literature in sports medicine. <em>Sports, 11</em>(6), Artikel 109.",
-   "doi": "10.3390/sports11060109"
+   "doi": "10.3390/sports11060109",
+   "pmcid": "PMC10302780"
   },
   "vyas2024": {
    "short": "Vyas et al., 2024",
@@ -1145,7 +1150,8 @@
    "basis": "Abstract",
    "pmid": "38244989",
    "apa": "Vyas, C. M., Manson, J. E., Sesso, H. D., Cook, N. R., Rist, P. M., Weinberg, A., Moorthy, M. V., Baker, L. D., Espeland, M. A., Yeung, L. K., Brickman, A. M. &amp; Okereke, O. I. (2024). Effect of multivitamin-mineral supplementation versus placebo on cognitive function: Results from the clinic subcohort of the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial and meta-analysis of 3 cognitive studies within COSMOS. <em>The American Journal of Clinical Nutrition, 119</em>(3), 692–701.",
-   "doi": "10.1016/j.ajcnut.2023.12.011"
+   "doi": "10.1016/j.ajcnut.2023.12.011",
+   "pmcid": "PMC11103094"
   },
   "loftfield2024": {
    "short": "Loftfield et al., 2024",
@@ -1154,7 +1160,8 @@
    "basis": "Abstract",
    "pmid": "38922615",
    "apa": "Loftfield, E., O'Connell, C. P., Abnet, C. C., Graubard, B. I., Liao, L. M., Beane Freeman, L. E., Hofmann, J. N., Freedman, N. D. &amp; Sinha, R. (2024). Multivitamin use and mortality risk in 3 prospective US cohorts. <em>JAMA Network Open, 7</em>(6), Artikel e2418729.",
-   "doi": "10.1001/jamanetworkopen.2024.18729"
+   "doi": "10.1001/jamanetworkopen.2024.18729",
+   "pmcid": "PMC11208972"
   },
   "wang2026": {
    "short": "Wang et al., 2026",
@@ -1172,7 +1179,8 @@
    "basis": "Abstract",
    "pmid": "35334829",
    "apa": "Lee, S., Huh, I., Kang, S., Nam, Y. E., Cho, Y., Kamruzzaman, M., Hong, J., Kwon, O. &amp; Park, T. (2022). Meta-Analysis of randomized clinical trials evaluating effectiveness of a multivitamin supplementation against oxidative stress in healthy subjects. <em>Nutrients, 14</em>(6), Artikel 1170.",
-   "doi": "10.3390/nu14061170"
+   "doi": "10.3390/nu14061170",
+   "pmcid": "PMC8955918"
   }
  }
 }

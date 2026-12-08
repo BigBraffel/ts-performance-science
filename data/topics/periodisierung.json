@@ -614,7 +614,8 @@
    "basis": "Abstract",
    "pmid": "26844095",
    "apa": "Strohacker, K., Fazzino, D., Breslin, W. L. &amp; Xu, X. (2015). The use of periodization in exercise prescriptions for inactive adults: A systematic review. <em>Preventive Medicine Reports, 2</em>, 385–396.",
-   "doi": "10.1016/j.pmedr.2015.04.023"
+   "doi": "10.1016/j.pmedr.2015.04.023",
+   "pmcid": "PMC4721364"
   },
   "williams2017": {
    "short": "Williams et al., 2017",
@@ -632,7 +633,8 @@
    "basis": "Abstract",
    "pmid": "28848690",
    "apa": "Grgic, J., Mikulic, P., Podnar, H. &amp; Pedisic, Z. (2017). Effects of linear and daily undulating periodized resistance training programs on measures of muscle hypertrophy: A systematic review and meta-analysis. <em>PeerJ, 5</em>, Artikel e3695.",
-   "doi": "10.7717/peerj.3695"
+   "doi": "10.7717/peerj.3695",
+   "pmcid": "PMC5571788"
   },
   "afonso2019": {
    "short": "Afonso et al., 2019",
@@ -641,7 +643,8 @@
    "basis": "Abstract",
    "pmid": "31440169",
    "apa": "Afonso, J., Rocha, T., Nikolaidis, P. T., Clemente, F. M., Rosemann, T. &amp; Knechtle, B. (2019). A systematic review of meta-analyses comparing periodized and non-periodized exercise programs: Why we should go back to original research. <em>Frontiers in Physiology, 10</em>, Artikel 1023.",
-   "doi": "10.3389/fphys.2019.01023"
+   "doi": "10.3389/fphys.2019.01023",
+   "pmcid": "PMC6692867"
   },
   "molmen2019": {
    "short": "Mølmen et al., 2019",
@@ -650,7 +653,8 @@
    "basis": "Abstract",
    "pmid": "31802956",
    "apa": "Mølmen, K. S., Øfsteng, S. J. &amp; Rønnestad, B. R. (2019). Block periodization of endurance training – a systematic review and meta-analysis. <em>Open Access Journal of Sports Medicine, 10</em>, 145–160.",
-   "doi": "10.2147/OAJSM.S180408"
+   "doi": "10.2147/OAJSM.S180408",
+   "pmcid": "PMC6802561"
   },
   "kataoka2021": {
    "short": "Kataoka et al., 2021",
@@ -668,7 +672,8 @@
    "basis": "Abstract",
    "pmid": "33520457",
    "apa": "Larsen, S., Kristiansen, E. &amp; van den Tillaar, R. (2021). Effects of subjective and objective autoregulation methods for intensity and volume on enhancing maximal strength during resistance-training interventions: A systematic review. <em>PeerJ, 9</em>, Artikel e10663.",
-   "doi": "10.7717/peerj.10663"
+   "doi": "10.7717/peerj.10663",
+   "pmcid": "PMC7810043"
   },
   "zhang2021": {
    "short": "Zhang et al., 2021",
@@ -677,7 +682,8 @@
    "basis": "Abstract",
    "pmid": "33776802",
    "apa": "Zhang, X., Li, H., Bi, S., Luo, Y., Cao, Y. &amp; Zhang, G. (2021). Auto-regulation method vs. fixed-loading method in maximum strength training for athletes: A systematic review and meta-analysis. <em>Frontiers in Physiology, 12</em>, Artikel 651112.",
-   "doi": "10.3389/fphys.2021.651112"
+   "doi": "10.3389/fphys.2021.651112",
+   "pmcid": "PMC7994759"
   },
   "moesgaard2022": {
    "short": "Moesgaard et al., 2022",
@@ -695,7 +701,8 @@
    "basis": "Abstract",
    "pmid": "35038063",
    "apa": "Hickmott, L. M., Chilibeck, P. D., Shaw, K. A. &amp; Butcher, S. J. (2022). The effect of load and volume autoregulation on muscular strength and hypertrophy: A systematic review and meta-analysis. <em>Sports Medicine – Open, 8</em>(1), 9.",
-   "doi": "10.1186/s40798-021-00404-9"
+   "doi": "10.1186/s40798-021-00404-9",
+   "pmcid": "PMC8762534"
   },
   "gonzalez2022": {
    "short": "González-Ravé et al., 2022",
@@ -704,7 +711,8 @@
    "basis": "Abstract",
    "pmid": "35445953",
    "apa": "González-Ravé, J. M., González-Mohino, F., Rodrigo-Carranza, V. &amp; Pyne, D. B. (2022). Reverse periodization for improving sports performance: A systematic review. <em>Sports Medicine – Open, 8</em>(1), 56.",
-   "doi": "10.1186/s40798-022-00445-8"
+   "doi": "10.1186/s40798-022-00445-8",
+   "pmcid": "PMC9023617"
   },
   "huang2025": {
    "short": "Huang et al., 2025",
@@ -714,7 +722,8 @@
    "pmid": "40791980",
    "apa": "Huang, Z., Sun, J., Li, D., Chen, C. &amp; Wang, D. (2025). Autoregulated resistance training for maximal strength enhancement: A systematic review and network meta-analysis. <em>Journal of Exercise Science and Fitness, 23</em>(4), 360–369.",
    "doi": "10.1016/j.jesf.2025.07.006",
-   "flag": "Vorzeichen im Abstract als „PBRT vs. APRE“ angegeben; Richtung zugunsten APRE aus der Schlussfolgerung erschlossen. Studienzahl im Abstract nicht genannt."
+   "flag": "Vorzeichen im Abstract als „PBRT vs. APRE“ angegeben; Richtung zugunsten APRE aus der Schlussfolgerung erschlossen. Studienzahl im Abstract nicht genannt.",
+   "pmcid": "PMC12336695"
   },
   "acsm2026": {
    "short": "Currier et al., 2026 (ACSM)",
@@ -723,7 +732,8 @@
    "basis": "Abstract",
    "pmid": "41843416",
    "apa": "Currier, B. S., D’Souza, A. C., Singh, M. A. F., Lowisz, C. V., Rawson, E. S., Schoenfeld, B. J., Smith-Ryan, A. E., Steen, J. P., Thomas, G. A., Triplett, N. T., Washington, T. A., Werner, T. J. &amp; Phillips, S. M. (2026). American College of Sports Medicine position stand. Resistance training prescription for muscle function, hypertrophy, and physical performance in healthy adults: An overview of reviews. <em>Medicine &amp; Science in Sports &amp; Exercise, 58</em>(4), 851–872.",
-   "doi": "10.1249/MSS.0000000000003897"
+   "doi": "10.1249/MSS.0000000000003897",
+   "pmcid": "PMC12965823"
   },
   "zhang2026": {
    "short": "Zhang et al., 2026",
@@ -732,7 +742,8 @@
    "basis": "Abstract",
    "pmid": "41869632",
    "apa": "Zhang, Z., Ya, X., Zhao, X., Liu, Z., Luo, J., Liu, Y. &amp; Bu, Y. (2026). Comparison of linear and undulating periodization resistance training on athletic capacities and health promotion: A systematic review and meta-analysis. <em>Frontiers in Public Health, 14</em>, Artikel 1707627.",
-   "doi": "10.3389/fpubh.2026.1707627"
+   "doi": "10.3389/fpubh.2026.1707627",
+   "pmcid": "PMC12999919"
   }
  },
  "trend": [
