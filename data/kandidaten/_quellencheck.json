@@ -1,0 +1,3255 @@
+{
+ "datum": "2026-12-08",
+ "bearbeitet": false,
+ "geprueft": {
+  "pmids": 1280,
+  "preprints_und_quellen": 1284,
+  "radar_uebersichtsarbeiten": 1196,
+  "radar_seit": "2026-06-01"
+ },
+ "korrekturen": [
+  {
+   "pmid": "26510847",
+   "titel": "Calcium plus vitamin D supplementation and risk of fractures: an updated meta-analysis from the National Osteoporosis Foundation.",
+   "publikationstyp": [],
+   "hinweise": [
+    {
+     "art": "ErratumIn",
+     "pmid": "27401092",
+     "quelle": "Osteoporos Int. 2016 Aug;27(8):2643-2646. doi: 10.1007/s00198-016-3699-z."
+    }
+   ],
+   "zitiert": [
+    [
+     "calcium",
+     "weaver2016"
+    ]
+   ]
+  },
+  {
+   "pmid": "26666744",
+   "titel": "Effect of Training Leading to Repetition Failure on Muscular Strength: A Systematic Review and Meta-Analysis.",
+   "publikationstyp": [],
+   "hinweise": [
+    {
+     "art": "ErratumIn",
+     "pmid": "26893097",
+     "quelle": "Sports Med. 2016 Apr;46(4):605-10. doi: 10.1007/s40279-016-0509-x."
+    }
+   ],
+   "zitiert": [
+    [
+     "maximalkraft",
+     "davies2016"
+    ]
+   ]
+  },
+  {
+   "pmid": "28698222",
+   "titel": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults.",
+   "publikationstyp": [],
+   "hinweise": [
+    {
+     "art": "ErratumIn",
+     "pmid": "32943392",
+     "quelle": "Br J Sports Med. 2020 Oct;54(19):e7. doi: 10.1136/bjsports-2017-097608corr1."
+    }
+   ],
+   "zitiert": [
+    [
+     "protein",
+     "morton2018"
+    ]
+   ]
+  },
+  {
+   "pmid": "33433148",
+   "titel": "Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: Systematic Review and Network Meta-analysis.",
+   "publikationstyp": [],
+   "hinweise": [
+    {
+     "art": "ErratumIn",
+     "pmid": "35029596",
+     "quelle": "Med Sci Sports Exerc. 2022 Feb 1;54(2):370. doi: 10.1249/MSS.0000000000002838."
+    }
+   ],
+   "zitiert": [
+    [
+     "hypertrophie",
+     "lopez2021"
+    ],
+    [
+     "maximalkraft",
+     "lopez2021"
+    ]
+   ]
+  }
+ ],
+ "preprints": [],
+ "radar": {
+  "W7223854537": {
+   "titel": "ALCOHOL CONSUMPTION AND ADVERSE MENTAL AND PHYSICAL HEALTH OUTCOMES: A SYSTEMATIC REVIEW WITH COMPLEMENTARY PHYSICAL HEALTH FINDINGS AND BIOLOGICAL MECHANISTIC CONTEXT",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.62441/actainnovations.vi.2481",
+   "themen": [
+    "alkohol"
+   ],
+   "zitiert_unsere": [
+    "Dionisi et al., 2026",
+    "Zhao et al., 2023"
+   ]
+  },
+  "W7240926295": {
+   "titel": "The Impact of Multi-Pillar Lifestyle Medicine Interventions on Health Outcomes: A Systematic Review",
+   "jahr": 2026,
+   "pmid": "43115166",
+   "doi": "10.1177/15598276261512736",
+   "themen": [
+    "alkohol"
+   ],
+   "zitiert_unsere": [
+    "GBD 2016 Alcohol Collaborators, 2018",
+    "GBD 2020 Alcohol Collaborators, 2022"
+   ]
+  },
+  "W7160936737": {
+   "titel": "The impact of alcohol‐specific conditions on multimorbidity prevalence: A systematic review and meta‐analysis",
+   "jahr": 2026,
+   "pmid": "43000658",
+   "doi": "10.1111/add.70695",
+   "themen": [
+    "alkohol"
+   ],
+   "zitiert_unsere": [
+    "GBD 2016 Alcohol Collaborators, 2018",
+    "Zhao et al., 2023"
+   ]
+  },
+  "W7223901276": {
+   "titel": "Association Between the “Weekend Warrior” Physical Activity Pattern and Musculoskeletal Health Outcomes: A Systematic Review",
+   "jahr": 2026,
+   "pmid": "43028663",
+   "doi": "10.3390/healthcare14213642",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Bull et al., 2020",
+    "Radaelli et al., 2025"
+   ]
+  },
+  "W7234897504": {
+   "titel": "Comparative Effects of Power Training versus Traditional Resistance Training on Lower-Limb Muscle Power, Muscle Strength, and Physical Function in Older Adults: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.15857/ksep.2026.00381",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Balachandran et al., 2022",
+    "Fragala et al., 2019",
+    "Morrison et al., 2023"
+   ]
+  },
+  "W7204582235": {
+   "titel": "Does chronic polyphenol supplementation modify resistance training-induced strength and muscle morphology adaptations in adults? A systematic review and multilevel meta-analysis of randomized controlled trials",
+   "jahr": 2026,
+   "pmid": "42729406",
+   "doi": "10.3389/fnut.2026.1906384",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Borde et al., 2015",
+    "Peterson et al., 2010"
+   ]
+  },
+  "W7164144694": {
+   "titel": "Does resistance training make a difference to the quality of life or heart health for older adults compared to aerobic exercise? A systematic review protocol from The People’s Review",
+   "jahr": 2026,
+   "pmid": "42268793",
+   "doi": "10.1371/journal.pone.0337017",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "American College of Sports Medicine et al., 2009",
+    "Izquierdo et al., 2021",
+    "Izquierdo et al., 2025",
+    "Smart et al., 2022"
+   ]
+  },
+  "W7170151041": {
+   "titel": "Dose-response relationships of sensorimotor-based interventions on balance performance in older adults: A systematic review and meta-regression analysis",
+   "jahr": 2026,
+   "pmid": "42490619",
+   "doi": "10.1371/journal.pone.0354522",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Borde et al., 2015",
+    "Izquierdo et al., 2021",
+    "Sherrington et al., 2019"
+   ]
+  },
+  "W7171773339": {
+   "titel": "Effect of Baduanjin on improving physical function, mental health and wellbeing in community-dwelling adults aged 40 years or older, including the influence of age, health status and dosage: A systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1016/j.eujim.2026.102739",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Bull et al., 2020",
+    "Sherrington et al., 2019"
+   ]
+  },
+  "W7212131195": {
+   "titel": "Effect of exercise on bone health in middle aged and older adults: hierarchical network meta-analysis of randomised trials",
+   "jahr": 2026,
+   "pmid": "42716561",
+   "doi": "10.1136/bmj-2026-100561",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Bull et al., 2020",
+    "Steib et al., 2010"
+   ]
+  },
+  "W7225098860": {
+   "titel": "Effectiveness of Traditional Chinese Medicine Exercise Therapy for Frailty in Older Adults and Descriptive Summary of Exercise Prescription Characteristics: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": "42971076",
+   "doi": "10.1016/j.jamda.2026.106521",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Izquierdo et al., 2021",
+    "Izquierdo et al., 2025",
+    "Liu & Latham, 2009",
+    "Peterson et al., 2010"
+   ]
+  },
+  "W7223707694": {
+   "titel": "Effects of Dual-Task Strength Training on Physical and Cognitive Outcomes in Older Adults: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": "43082577",
+   "doi": "10.3390/diseases14110395",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Fragala et al., 2019",
+    "Grgic et al., 2020"
+   ]
+  },
+  "W7204894239": {
+   "titel": "Effects of High-Intensity Interval Training in Older Adults: A Systematic Review of Randomized and Non-Randomized Intervention Studies",
+   "jahr": 2026,
+   "pmid": "42739706",
+   "doi": "10.3390/jcm15176701",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "American College of Sports Medicine et al., 2009",
+    "Bull et al., 2020"
+   ]
+  },
+  "W7235442114": {
+   "titel": "Effects of Regular Physical Activity and Sports Participation on Physical Fitness: A Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.53905/activein.2613222",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Borde et al., 2015",
+    "Bull et al., 2020"
+   ]
+  },
+  "W7203732839": {
+   "titel": "Effects of Resistance Training on Executive Functions in Community-Dwelling Older Adults: A Meta-Analysis",
+   "jahr": 2026,
+   "pmid": "42623933",
+   "doi": "10.1016/j.jamda.2026.106427",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Borde et al., 2015",
+    "Bull et al., 2020"
+   ]
+  },
+  "W7203758129": {
+   "titel": "Effects of Tai Chi-based combined interventions on muscle function, muscle mass, and physical performance in older adults with sarcopenia, frailty, or risk of functional decline: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42694225",
+   "doi": "10.3389/fpubh.2026.1891703",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Bull et al., 2020",
+    "Izquierdo et al., 2021"
+   ]
+  },
+  "W7167028735": {
+   "titel": "Effects of Whole-Body Vibration Training on Fall-Related Physical Capacities in Older Adults: A Systematic Review",
+   "jahr": 2026,
+   "pmid": "42391776",
+   "doi": "10.1016/j.jamda.2026.106315",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Borde et al., 2015",
+    "Liu & Latham, 2009",
+    "Sherrington et al., 2019"
+   ]
+  },
+  "W7247742854": {
+   "titel": "Effects of creatine supplementation combined with resistance training on physical function in middle-aged and older adults: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3389/fnut.2026.1936501",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Fragala et al., 2019",
+    "Liu & Latham, 2009"
+   ]
+  },
+  "W7172453790": {
+   "titel": "Effects of digital health–based exercise interventions on older adults with sarcopenia: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "jahr": 2026,
+   "pmid": "42551769",
+   "doi": "10.1016/j.exger.2026.113264",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Izquierdo et al., 2021",
+    "Labata-Lezaun et al., 2023"
+   ]
+  },
+  "W7165780035": {
+   "titel": "Effects of digital multimodal interventions on objectively measured physical activity in older adults: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42428916",
+   "doi": "10.3389/fpubh.2026.1867281",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Bull et al., 2020",
+    "Fragala et al., 2019"
+   ]
+  },
+  "W7204227152": {
+   "titel": "Effects of exercise interventions on fall-related injuries in community-dwelling older adults: an updated systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42718525",
+   "doi": "10.3389/fpubh.2026.1916495",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Sherrington et al., 2017",
+    "Sherrington et al., 2019",
+    "de Souto Barreto et al., 2019"
+   ]
+  },
+  "W7242221574": {
+   "titel": "Effects of exercise on anxiety in older adults: a systematic review of meta-analyses and the underlying mechanisms",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3389/fpsyt.2026.1998251",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Liu & Latham, 2009",
+    "Sherrington et al., 2019"
+   ]
+  },
+  "W7163140309": {
+   "titel": "Effects of exercise on metabolic risk, cardiovascular fitness, and body composition in elderly women of the past decade: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42228407",
+   "doi": "10.1080/15502783.2026.2675444",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "American College of Sports Medicine et al., 2009",
+    "Bull et al., 2020",
+    "Fragala et al., 2019",
+    "Peterson et al., 2010"
+   ]
+  },
+  "W7223034474": {
+   "titel": "Effects of exercise therapy on balance, functional performance, and fall-related outcomes in community-dwelling older adults with chronic conditions: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42978903",
+   "doi": "10.3389/fimmu.2026.1918701",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Izquierdo et al., 2021",
+    "Sherrington et al., 2019"
+   ]
+  },
+  "W7168707766": {
+   "titel": "Exercise modalities in mild cognitive impairment: a systematic review and network meta-analysis of comparative effectiveness",
+   "jahr": 2026,
+   "pmid": "42535038",
+   "doi": "10.3389/fnagi.2026.1888709",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "American College of Sports Medicine et al., 2009",
+    "Bull et al., 2020"
+   ]
+  },
+  "W7203713858": {
+   "titel": "Exercise to prevent falls in older adults with physical frailty: A systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42611710",
+   "doi": "10.1016/j.tjfa.2026.100187",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Fragala et al., 2019",
+    "Izquierdo et al., 2025",
+    "Sherrington et al., 2019"
+   ]
+  },
+  "W7167944266": {
+   "titel": "Frailty assessment and effect of physical activity interventions in older adults: a scoping review, meta-analysis, and meta-regression",
+   "jahr": 2026,
+   "pmid": "42432479",
+   "doi": "10.1186/s12877-026-07969-8",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Izquierdo et al., 2021",
+    "Sherrington et al., 2017"
+   ]
+  },
+  "W7166136388": {
+   "titel": "Habitual physical activity and sarcopenia: a systematic review and meta-analysis of prospective cohort studies",
+   "jahr": 2026,
+   "pmid": "42359826",
+   "doi": "10.7189/jogh.16.04095",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "American College of Sports Medicine et al., 2009",
+    "Bull et al., 2020",
+    "Izquierdo et al., 2021"
+   ]
+  },
+  "W7125399385": {
+   "titel": "JUMP TRAINING FOR ACTIVE AGING: A SYSTEMATIC REVIEW OF THE IMPACTS ON FUNCTIONALITY, MUSCLE POWER, AND MUSCLE STRENGTH IN OLDER ADULTS",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.23900/artefactum.v25i13.148",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Balachandran et al., 2022",
+    "Izquierdo et al., 2021"
+   ]
+  },
+  "W7214008283": {
+   "titel": "Multicomponent Exercise for Preventing Falls and Fall-Related Injuries in Community-Dwelling Older Adults: A Systematic Review and Multilevel Meta-Analysis",
+   "jahr": 2026,
+   "pmid": "42987449",
+   "doi": "10.1016/j.jamda.2026.106517",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Sherrington et al., 2017",
+    "Sherrington et al., 2019"
+   ]
+  },
+  "W7164042230": {
+   "titel": "Myokine Signaling in Sarcopenia-Associated Chronic Musculoskeletal Pain: A Systematic Review of Inflammatory Mechanisms",
+   "jahr": 2026,
+   "pmid": "42352929",
+   "doi": "10.3390/ijms27125204",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Izquierdo et al., 2021",
+    "Liu & Latham, 2009"
+   ]
+  },
+  "W7172536783": {
+   "titel": "Nutritional Support With Or Without Exercise for Older Adults With GLIM-Compatible Malnutrition: A Meta-Analysis of Randomized Controlled Trials",
+   "jahr": 2026,
+   "pmid": "42557124",
+   "doi": "10.1016/j.clinthera.2026.07.003",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Liu & Latham, 2009",
+    "Peterson et al., 2011",
+    "Radaelli et al., 2025"
+   ]
+  },
+  "W7240068746": {
+   "titel": "Optimal exercise types and doses for improving balance function among older adults living in residential care: a systematic review and dose–response network meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3389/fpubh.2026.1964199",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Bull et al., 2020",
+    "Labata-Lezaun et al., 2023"
+   ]
+  },
+  "W7167039908": {
+   "titel": "Perturbation-Based Balance Training Reduces Falls and Fall Injuries in Older People: Insights on Mechanisms and Training Parameters From a Systematic Review",
+   "jahr": 2026,
+   "pmid": "42391766",
+   "doi": "10.1016/j.jamda.2026.106316",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Sherrington et al., 2017",
+    "Sherrington et al., 2019"
+   ]
+  },
+  "W7214168782": {
+   "titel": "Prescripción de ejercicio físico en personas adultas mayores: una revisión sistemática",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.15359/mhs.23-2.21620",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Bull et al., 2020",
+    "Fragala et al., 2019",
+    "Izquierdo et al., 2021",
+    "Izquierdo et al., 2025"
+   ]
+  },
+  "W7242537729": {
+   "titel": "Relevance of body recomposition through resistance training-induced metabolic risk and inflammation improvements in older adults: systematic review and meta-analysis of randomized controlled trials",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1038/s41598-026-77218-w",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "American College of Sports Medicine et al., 2009",
+    "Bull et al., 2020"
+   ]
+  },
+  "W7214705276": {
+   "titel": "The Effect of Physical Activity on Blood Low-Density Lipoprotein Levels: A Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.22146/ahj.v8i2.115478",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Bull et al., 2020",
+    "Fragala et al., 2019"
+   ]
+  },
+  "W7203486378": {
+   "titel": "The Role of Aquatic Training in Improving Risk of Falls in Older Adults: A Systematic Review With Meta-Analysis and Meta-Regression",
+   "jahr": 2026,
+   "pmid": "42603704",
+   "doi": "10.1123/japa.2025-0083",
+   "themen": [
+    "alter"
+   ],
+   "zitiert_unsere": [
+    "Izquierdo et al., 2021",
+    "Sherrington et al., 2017",
+    "Sherrington et al., 2019"
+   ]
+  },
+  "W7204188821": {
+   "titel": "Effects of resistance training combined with creatine supplementation on muscle strength, physical function, and muscle mass in older adults: a systematic review and three-level meta-analysis",
+   "jahr": 2026,
+   "pmid": "42712402",
+   "doi": "10.3389/fnut.2026.1919884",
+   "themen": [
+    "alter",
+    "kreatin"
+   ],
+   "zitiert_unsere": [
+    "Burke et al., 2023",
+    "Fragala et al., 2019",
+    "Kreider et al., 2017",
+    "Liu & Latham, 2009",
+    "Radaelli et al., 2025",
+    "Wang et al., 2024"
+   ]
+  },
+  "W7240210319": {
+   "titel": "Creatine Kinase Response to Physical Exercise: A PRISMA-Based Systematic Review of Kinetics, Determinant Factors, Adaptation, and Interpretive Implications",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.58344/locus.v5i11.6589",
+   "themen": [
+    "aminosaeuren",
+    "regeneration"
+   ],
+   "zitiert_unsere": [
+    "Boyd et al., 2023",
+    "Fernandes et al., 2025",
+    "Pearson et al., 2023",
+    "Salem et al., 2024b",
+    "Talebi et al., 2024"
+   ]
+  },
+  "W7242459668": {
+   "titel": "A GRADE-Assessed Dose-Response Meta-Analysis on the Effects of Ashwagandha and Withanolides on Thyroid Hormones, Morning Serum Cortisol, and Morning Salivary Cortisol Levels",
+   "jahr": 2026,
+   "pmid": "43127897",
+   "doi": "10.1080/19390211.2026.2768187",
+   "themen": [
+    "ashwagandha"
+   ],
+   "zitiert_unsere": [
+    "Arumugam et al., 2024",
+    "Della Porta et al., 2023",
+    "Fornalik et al., 2026",
+    "Gómez Afonso et al., 2023"
+   ]
+  },
+  "W7235760415": {
+   "titel": "Acute Effects of Ischemic Preconditioning Combined with Exercise on Cardiometabolic Health: A Meta-Analysis of Randomized Crossover Trials",
+   "jahr": 2026,
+   "pmid": "43090434",
+   "doi": "10.3390/metabo16110897",
+   "themen": [
+    "aufwaermen"
+   ],
+   "zitiert_unsere": [
+    "Fradkin et al., 2010",
+    "McGowan et al., 2015",
+    "Silva et al., 2018"
+   ]
+  },
+  "W7171375483": {
+   "titel": "Acute effects of inspiratory muscle warm-up on exercise performance in competitive athletes: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42919301",
+   "doi": "10.1186/s13102-026-01902-7",
+   "themen": [
+    "aufwaermen"
+   ],
+   "zitiert_unsere": [
+    "Fradkin et al., 2010",
+    "McGowan et al., 2015",
+    "Silva et al., 2018"
+   ]
+  },
+  "W7163076110": {
+   "titel": "Effects of post-activation performance enhancement added to general warm-up on jump, sprint, and change-of-direction performance in competitive athletes: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42226251",
+   "doi": "10.1186/s13102-026-01758-x",
+   "themen": [
+    "aufwaermen"
+   ],
+   "zitiert_unsere": [
+    "Dobbs et al., 2019",
+    "Finlay et al., 2022",
+    "Fradkin et al., 2010",
+    "Loturco et al., 2024",
+    "McGowan et al., 2015",
+    "Seitz & Haff, 2016",
+    "Wilson et al., 2013",
+    "Xu et al., 2025"
+   ]
+  },
+  "W7215086374": {
+   "titel": "Effects of pre-competition conditioning strategies on acute sport performance in high-level athletes: a systematic review and network meta-analysis",
+   "jahr": 2026,
+   "pmid": "42889499",
+   "doi": "10.3389/fphys.2026.1930250",
+   "themen": [
+    "aufwaermen"
+   ],
+   "zitiert_unsere": [
+    "McGowan et al., 2015",
+    "Wilson et al., 2013"
+   ]
+  },
+  "W7164999246": {
+   "titel": "The Effect of Variable Resistance Training on Post-Activation Performance Enhancement: A Systematic Review and Three-Level Meta-analysis",
+   "jahr": 2026,
+   "pmid": "42307840",
+   "doi": "10.1186/s40798-026-01028-7",
+   "themen": [
+    "aufwaermen"
+   ],
+   "zitiert_unsere": [
+    "Finlay et al., 2022",
+    "McGowan et al., 2015",
+    "Seitz & Haff, 2016",
+    "Xu et al., 2025"
+   ]
+  },
+  "W7167664981": {
+   "titel": "The effects of lower limb blood flow restriction training on post-activation potentiation enhancement and fatigue: a meta-analysis",
+   "jahr": 2026,
+   "pmid": "42488606",
+   "doi": "10.3389/fphys.2026.1834109",
+   "themen": [
+    "aufwaermen"
+   ],
+   "zitiert_unsere": [
+    "McGowan et al., 2015",
+    "Seitz & Haff, 2016",
+    "Silva et al., 2018",
+    "Wilson et al., 2013"
+   ]
+  },
+  "W7242153784": {
+   "titel": "Effects of warm-up on golf performance: A systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "43122748",
+   "doi": "10.1080/02640414.2026.2771679",
+   "themen": [
+    "aufwaermen",
+    "dehnen"
+   ],
+   "zitiert_unsere": [
+    "Behm et al., 2016",
+    "Kay & Blazevich, 2012",
+    "McGowan et al., 2015",
+    "Warneke & Lohmann, 2024"
+   ]
+  },
+  "W7169544699": {
+   "titel": "How long should athletes with high range of motion demands stretch? Acute stretching durations for flexibility and performance: a systematic review",
+   "jahr": 2026,
+   "pmid": "42539555",
+   "doi": "10.3389/fphys.2026.1881773",
+   "themen": [
+    "aufwaermen",
+    "dehnen"
+   ],
+   "zitiert_unsere": [
+    "Afonso et al., 2024",
+    "Behm et al., 2016",
+    "Ingram et al., 2025a",
+    "Ingram et al., 2025b",
+    "Kay & Blazevich, 2012",
+    "Konrad et al., 2024a",
+    "Simic et al., 2013",
+    "Warneke & Lohmann, 2024"
+   ]
+  },
+  "W7167838871": {
+   "titel": "The Impact of a Single Bout of Antagonist Stretching on Agonist Muscle Performance and Range of Motion: A Systematic review and Meta-analysis",
+   "jahr": 2026,
+   "pmid": "42426324",
+   "doi": "10.1186/s40798-026-01065-2",
+   "themen": [
+    "aufwaermen",
+    "dehnen"
+   ],
+   "zitiert_unsere": [
+    "Behm et al., 2016",
+    "Kay & Blazevich, 2012",
+    "Konrad et al., 2024a",
+    "Simic et al., 2013",
+    "Warneke & Lohmann, 2024",
+    "Warneke et al., 2024a",
+    "Warneke et al., 2025"
+   ]
+  },
+  "W4412910468": {
+   "titel": "How Effective is Stretching for Injury Prevention? A Large-Scale Systematic Review with Meta-analysis",
+   "jahr": 2026,
+   "pmid": "43066902",
+   "doi": "10.1007/s40279-026-02559-5",
+   "themen": [
+    "aufwaermen",
+    "dehnen",
+    "verletzungspraevention"
+   ],
+   "zitiert_unsere": [
+    "Afonso et al., 2024",
+    "Behm et al., 2016",
+    "Herbert & Gabriel, 2002",
+    "Lauersen et al., 2014",
+    "Lauersen et al., 2018",
+    "Small et al., 2008",
+    "Thacker et al., 2004",
+    "Warneke & Lohmann, 2024",
+    "Warneke et al., 2025"
+   ]
+  },
+  "W7167728918": {
+   "titel": "Acute effects of re-warm-up on physical performance, muscle temperature, and perceived exertion in basketball players: a systematic review and meta-analysis with individual participant data",
+   "jahr": 2026,
+   "pmid": "42488617",
+   "doi": "10.3389/fphys.2026.1821278",
+   "themen": [
+    "aufwaermen",
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Jukic et al., 2023",
+    "Robinson et al., 2024",
+    "Silva et al., 2018",
+    "Xu et al., 2025"
+   ]
+  },
+  "W7204531244": {
+   "titel": "Comparative effects of aerobic training modalities with and without blood flow restriction on maximal and peak oxygen uptake in adults: A systematic review and network meta-analysis",
+   "jahr": 2026,
+   "pmid": "42733676",
+   "doi": "10.1016/j.jesf.2026.200519",
+   "themen": [
+    "ausdauer"
+   ],
+   "zitiert_unsere": [
+    "Mølmen et al., 2025",
+    "Poon et al., 2024"
+   ]
+  },
+  "W7224759095": {
+   "titel": "Manuscript Clarification for: “Li H, Yang Q, Wang B. Effects of different training-intensity distribution models on maximal oxygen uptake and time-trial performance in endurance athletes: a Bayesian network meta-analysis. J Strength Cond Res 40: e755–e764, 2026.”",
+   "jahr": 2026,
+   "pmid": "42961777",
+   "doi": "10.1519/jsc.0000000000005772",
+   "themen": [
+    "ausdauer"
+   ],
+   "zitiert_unsere": [
+    "Li et al., 2026",
+    "Rosenblat et al., 2025"
+   ]
+  },
+  "W7170081831": {
+   "titel": "Effects of High-Intensity Interval Training on Body Composition and Cardiometabolic Health in Physically Inactive Individuals: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "jahr": 2026,
+   "pmid": "42506465",
+   "doi": "10.3390/metabo16070514",
+   "themen": [
+    "ausdauer",
+    "hiit"
+   ],
+   "zitiert_unsere": [
+    "Atakan et al., 2021",
+    "Jelleyman et al., 2015",
+    "Mølmen et al., 2025",
+    "Poon et al., 2024",
+    "Reljic et al., 2019",
+    "Rosenblat et al., 2022",
+    "Santos et al., 2023"
+   ]
+  },
+  "W7168880069": {
+   "titel": "Effects of hypoxic high-intensity interval training on cardiorespiratory fitness, body composition, and cardiometabolic outcomes in non-clinical populations: a systematic review and meta-analysis with an age-related evidence distribution assessment",
+   "jahr": 2026,
+   "pmid": "42464295",
+   "doi": "10.1186/s13102-026-01844-0",
+   "themen": [
+    "ausdauer",
+    "hiit"
+   ],
+   "zitiert_unsere": [
+    "Dorelli et al., 2025",
+    "Gist et al., 2014",
+    "Westmacott et al., 2022",
+    "Yin et al., 2024"
+   ]
+  },
+  "W7163417130": {
+   "titel": "Time spent at or near V̇O₂max during high-intensity interval training - a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42237396",
+   "doi": "10.1186/s13102-026-01766-x",
+   "themen": [
+    "ausdauer",
+    "hiit"
+   ],
+   "zitiert_unsere": [
+    "Bi et al., 2026",
+    "Mølmen et al., 2025",
+    "Rosenblat et al., 2020",
+    "Rosenblat et al., 2022",
+    "Wen et al., 2019"
+   ]
+  },
+  "W7113439482": {
+   "titel": "Validity and Reliability of Portable VO2max Measurement Systems: A Systematic Review with GRADE",
+   "jahr": 2026,
+   "pmid": "43106376",
+   "doi": "10.1186/s40798-026-01157-z",
+   "themen": [
+    "ausdauerdiagnostik",
+    "kraftdiagnostik"
+   ],
+   "zitiert_unsere": [
+    "Atkinson & Nevill, 1998",
+    "Costa et al., 2021",
+    "Hopkins, 2000",
+    "Molina-Garcia et al., 2022"
+   ]
+  },
+  "W7163148909": {
+   "titel": "Efficacy and safety of folic acid on homocysteine and cardiovascular surrogate biomarkers in hyperhomocysteinemia: a systematic review and meta-analysis of RCTs",
+   "jahr": 2026,
+   "pmid": "42231372",
+   "doi": "10.1186/s40795-026-01343-y",
+   "themen": [
+    "b-vitamine"
+   ],
+   "zitiert_unsere": [
+    "Asbaghi et al., 2023",
+    "Martí-Carvajal et al., 2017",
+    "Zhang et al., 2024a"
+   ]
+  },
+  "W7241665736": {
+   "titel": "Fish intake in older adulthood on global cognition, cognitive decline, and cognitive subscores: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1016/j.cdnut.2026.109601",
+   "themen": [
+    "b-vitamine"
+   ],
+   "zitiert_unsere": [
+    "Berg et al., 2025",
+    "Wang et al., 2022"
+   ]
+  },
+  "W7203671703": {
+   "titel": "The Effect of Beta-Alanine Supplementation on Muscle Carnosine Levels and High-Intensity Exercise Performance: A Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.12775/qs.2026.70.74584",
+   "themen": [
+    "beta-alanin"
+   ],
+   "zitiert_unsere": [
+    "Hobson et al., 2012",
+    "Rezende et al., 2020",
+    "Saunders et al., 2017"
+   ]
+  },
+  "W7214907506": {
+   "titel": "Effect of vitamin D supplementation on bone health in Black, Asian and other non-White ethnic adults: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42815577",
+   "doi": "10.1016/j.ajcnut.2026.101548",
+   "themen": [
+    "calcium"
+   ],
+   "zitiert_unsere": [
+    "Weaver et al., 2016",
+    "Yao et al., 2019"
+   ]
+  },
+  "W7212292494": {
+   "titel": "Effects of calcium and calcium plus vitamin D supplementation on cardio-cerebrovascular outcomes and risk factors: an evidence map, umbrella review, and updated meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1017/s095442242610050x",
+   "themen": [
+    "calcium"
+   ],
+   "zitiert_unsere": [
+    "Bolland et al., 2010",
+    "Bolland et al., 2011",
+    "Booth et al., 2015",
+    "Chung et al., 2016",
+    "Huo et al., 2023",
+    "Li et al., 2016",
+    "Myung et al., 2021",
+    "Wu & Sun, 2017",
+    "van Mierlo et al., 2006"
+   ]
+  },
+  "W7234473026": {
+   "titel": "Effects of oral L-arginine combined with exercise versus exercise alone on blood pressure: a systematic review and meta-analysis of acute and long-term interventions",
+   "jahr": 2026,
+   "pmid": "43115272",
+   "doi": "10.3389/fcvm.2026.1997640",
+   "themen": [
+    "citrullin"
+   ],
+   "zitiert_unsere": [
+    "Dong et al., 2011",
+    "Shiraseb et al., 2022"
+   ]
+  },
+  "W7241602116": {
+   "titel": "Semangka Sebagai Terapi Non-Farmakologis untuk Hipertensi: Systematic Review dan Meta- Analisis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.32763/bdw38770",
+   "themen": [
+    "citrullin"
+   ],
+   "zitiert_unsere": [
+    "Lei et al., 2026",
+    "Mirenayat et al., 2018",
+    "Smeets et al., 2022"
+   ]
+  },
+  "W7220663957": {
+   "titel": "Curcumin Supplementation and Inflammatory Biomarkers A Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.37899/mjdh.v3i3.416",
+   "themen": [
+    "curcumin"
+   ],
+   "zitiert_unsere": [
+    "Dehzad et al., 2023a",
+    "Naghsh et al., 2023"
+   ]
+  },
+  "W7240545263": {
+   "titel": "Dose, timing, and population effects of curcumin and vitamin D3 supplementation on exercise-induced muscle damage: A systematic review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.51559/ptji.v7i2.451",
+   "themen": [
+    "curcumin"
+   ],
+   "zitiert_unsere": [
+    "Beba et al., 2022",
+    "Daniel Vasile et al., 2024",
+    "Liu et al., 2024",
+    "Oxley & Peart, 2024"
+   ]
+  },
+  "W7203459488": {
+   "titel": "Effectiveness of Curcumin in Sarcopenia: A Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.36413/pjahs.1001.002",
+   "themen": [
+    "curcumin"
+   ],
+   "zitiert_unsere": [
+    "Beba et al., 2022",
+    "Fang & Nasir, 2021",
+    "Liu et al., 2024"
+   ]
+  },
+  "W7214168330": {
+   "titel": "Effects of curcumin on depression, anxiety, and stress symptoms in adults: a GRADE-assessed systematic review and dose–response meta-analysis",
+   "jahr": 2026,
+   "pmid": "42859601",
+   "doi": "10.29219/fnr.v70.14735",
+   "themen": [
+    "curcumin"
+   ],
+   "zitiert_unsere": [
+    "Dehzad et al., 2023a",
+    "Dehzad et al., 2023b",
+    "Dehzad et al., 2024",
+    "Fathi et al., 2024"
+   ]
+  },
+  "W7208715748": {
+   "titel": "Effects of polyphenol-rich interventions on the time-course of muscle recovery and athletic performance following exercise-induced muscle damage: a three-level meta-analysis",
+   "jahr": 2026,
+   "pmid": "42761264",
+   "doi": "10.3389/fnut.2026.1941705",
+   "themen": [
+    "curcumin"
+   ],
+   "zitiert_unsere": [
+    "Lloret-Gil et al., 2026",
+    "Talebi et al., 2024"
+   ]
+  },
+  "W7225989124": {
+   "titel": "Acute and chronic remote flexibility effects following stretching, foam rolling and manual techniques on the posterior myofascial chain – a systematic review with meta-analysis",
+   "jahr": 2026,
+   "pmid": "43105410",
+   "doi": "10.3389/fphys.2026.1981478",
+   "themen": [
+    "dehnen"
+   ],
+   "zitiert_unsere": [
+    "Behm et al., 2016",
+    "Konrad et al., 2024a",
+    "Warneke et al., 2024a"
+   ]
+  },
+  "W7224120493": {
+   "titel": "Effects of flexibility interventions on Golf performance: A systematic review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1177/17479541261496486",
+   "themen": [
+    "dehnen"
+   ],
+   "zitiert_unsere": [
+    "Arntz et al., 2023",
+    "Ingram et al., 2025b",
+    "Konrad et al., 2024a",
+    "Warneke et al., 2025"
+   ]
+  },
+  "W7212067630": {
+   "titel": "Effects of static and dynamic stretching on sprint, jump, agility, power, and flexibility performance: a systematic review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.29210/993610",
+   "themen": [
+    "dehnen"
+   ],
+   "zitiert_unsere": [
+    "Afonso et al., 2024",
+    "Behm et al., 2016"
+   ]
+  },
+  "W7168033839": {
+   "titel": "Moderating Effects of Individual Characteristics and the Target Lower Limb Muscle Group on Flexibility Adaptations to Chronic Static Stretching in Healthy Individuals: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "jahr": 2026,
+   "pmid": "42435098",
+   "doi": "10.1186/s40798-026-01066-1",
+   "themen": [
+    "dehnen"
+   ],
+   "zitiert_unsere": [
+    "Arntz et al., 2023",
+    "Ingram et al., 2025a",
+    "Konrad et al., 2024a",
+    "Matsuo et al., 2025",
+    "Warneke et al., 2025"
+   ]
+  },
+  "W7171978124": {
+   "titel": "The Influence of Taekwondo on the Development of Youth Flexibility: A Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.32706/tusbid.1904554",
+   "themen": [
+    "dehnen"
+   ],
+   "zitiert_unsere": [
+    "Arntz et al., 2023",
+    "Behm et al., 2016",
+    "Ingram et al., 2025b",
+    "Konrad et al., 2024a",
+    "Matsuo et al., 2025"
+   ]
+  },
+  "W7170067522": {
+   "titel": "Daily Versus Intermittent Oral Iron Supplementation for the Treatment of Anaemia in Low- and Middle-Income Countries: A Systematic Review and Meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.64898/2026.07.21.26358553",
+   "themen": [
+    "eisen"
+   ],
+   "zitiert_unsere": [
+    "Dhanvijay et al., 2025",
+    "Kamath et al., 2024",
+    "Tolkien et al., 2015"
+   ]
+  },
+  "W7203763739": {
+   "titel": "A study for markers of low energy availability in athletes: a meta-analysis of cross-sectional studies",
+   "jahr": 2026,
+   "pmid": "42618779",
+   "doi": "10.1038/s41430-026-01811-5",
+   "themen": [
+    "energiebilanz"
+   ],
+   "zitiert_unsere": [
+    "Gallant et al., 2025",
+    "Mountjoy et al., 2023"
+   ]
+  },
+  "W7238782265": {
+   "titel": "Does Lighter Mean Faster? Dietary Restriction and Fasting in Athletics: A Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3390/nu18233904",
+   "themen": [
+    "energiebilanz"
+   ],
+   "zitiert_unsere": [
+    "Helms et al., 2014",
+    "Mountjoy et al., 2023"
+   ]
+  },
+  "W7241602373": {
+   "titel": "Effects of Energy and Carbohydrate Availability on Testosterone, Cortisol, and Testosterone-to-Cortisol Outcomes in Athletes: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3390/nu18234024",
+   "themen": [
+    "energiebilanz"
+   ],
+   "zitiert_unsere": [
+    "Kuikman et al., 2022",
+    "Mountjoy et al., 2023"
+   ]
+  },
+  "W7165534894": {
+   "titel": "The effects of exercise interventions on weight regain after weight loss: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42331977",
+   "doi": "10.1038/s41598-026-57804-8",
+   "themen": [
+    "energiebilanz"
+   ],
+   "zitiert_unsere": [
+    "Donnelly et al., 2009",
+    "Jayedi et al., 2024"
+   ]
+  },
+  "W7202243221": {
+   "titel": "Do elite soccer players meet nutritional requirements? A scoping review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42693486",
+   "doi": "10.1186/s40795-026-01439-5",
+   "themen": [
+    "energiebilanz",
+    "kohlenhydrate"
+   ],
+   "zitiert_unsere": [
+    "Burke et al., 2011",
+    "Gallant et al., 2025",
+    "Mountjoy et al., 2023",
+    "Thomas et al., 2016"
+   ]
+  },
+  "W7167090124": {
+   "titel": "Adults' health-related values and preferences related to reducing or modifying dietary fat intake: a mixed methods systematic review",
+   "jahr": 2026,
+   "pmid": "42388130",
+   "doi": "10.1017/s1368980026102882",
+   "themen": [
+    "fette"
+   ],
+   "zitiert_unsere": [
+    "Siri-Tarino et al., 2010",
+    "de Souza et al., 2015"
+   ]
+  },
+  "W7203561198": {
+   "titel": "Comparison of sunflower oil and canola oil consumption on serum lipid profile in adults: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "43015922",
+   "doi": "10.1186/s41043-026-01430-7",
+   "themen": [
+    "fette"
+   ],
+   "zitiert_unsere": [
+    "Mensink et al., 2003",
+    "Mozaffarian et al., 2010"
+   ]
+  },
+  "W7165062096": {
+   "titel": "Effects of Medium-Chain Triglyceride and Medium-Chain Fatty Acid Supplementation on Skeletal Muscle Morphology, Metabolism, and Function in Adult Humans and Animals: A Protocol for a Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.33607/rmske.v1i34.2278",
+   "themen": [
+    "fette"
+   ],
+   "zitiert_unsere": [
+    "Chapman-Lopez & Koh, 2022",
+    "Mumme & Stonehouse, 2015"
+   ]
+  },
+  "W7233740817": {
+   "titel": "Seed Oils, Dietary Linoleic Acid, and Omega-6 Biomarkers in Adult Health: An Umbrella Review of Systematic Reviews and Meta-Analyses",
+   "jahr": 2026,
+   "pmid": "43092919",
+   "doi": "10.3390/nu18223802",
+   "themen": [
+    "fette"
+   ],
+   "zitiert_unsere": [
+    "Chowdhury et al., 2014",
+    "Hamley, 2017",
+    "Li et al., 2020",
+    "Steen et al., 2026"
+   ]
+  },
+  "W7223878751": {
+   "titel": "Effects of during-exercise oral hydration strategies on endurance performance and thermophysiological strain: a systematic review with meta-analysis",
+   "jahr": 2026,
+   "pmid": "43010950",
+   "doi": "10.3389/fnut.2026.1968824",
+   "themen": [
+    "fluessigkeit"
+   ],
+   "zitiert_unsere": [
+    "American College of Sports Medicine et al., 2007",
+    "Goulet & Hoffman, 2019",
+    "Goulet, 2011",
+    "Holland et al., 2017",
+    "McDermott et al., 2017",
+    "Rowlands et al., 2022"
+   ]
+  },
+  "W7167666712": {
+   "titel": "Can blood flow restriction amplify the physiological and performance benefits of interval training in male intermittent-sport athletes? a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42488620",
+   "doi": "10.3389/fphys.2026.1864951",
+   "themen": [
+    "hiit"
+   ],
+   "zitiert_unsere": [
+    "Bacon et al., 2013",
+    "Poon et al., 2024",
+    "Yin et al., 2024"
+   ]
+  },
+  "W7171794334": {
+   "titel": "Comparative and dose-response effects of supplementary exercise training on VO2max in trained athletes: a Systematic Review and Bayesian network meta-analysis",
+   "jahr": 2026,
+   "pmid": "42597392",
+   "doi": "10.3389/fphys.2026.1906583",
+   "themen": [
+    "hiit"
+   ],
+   "zitiert_unsere": [
+    "Milanović et al., 2015",
+    "Wen et al., 2019"
+   ]
+  },
+  "W7172306993": {
+   "titel": "Effectiveness of home-based high-intensity interval training on psychophysiological outcomes in adults: A systematic review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1016/j.aehs.2026.07.002",
+   "themen": [
+    "hiit"
+   ],
+   "zitiert_unsere": [
+    "Batacan et al., 2017",
+    "Keating et al., 2017",
+    "Wewege et al., 2017"
+   ]
+  },
+  "W7170078642": {
+   "titel": "Effects of High-Intensity Interval Training on Cardiorespiratory Fitness and Cardiometabolic Health in Real-World Settings: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": "42506854",
+   "doi": "10.3390/sports14070311",
+   "themen": [
+    "hiit"
+   ],
+   "zitiert_unsere": [
+    "Batacan et al., 2017",
+    "Edwards et al., 2023a",
+    "Maillard et al., 2018",
+    "Reljic et al., 2019",
+    "Santos et al., 2023"
+   ]
+  },
+  "W7166527754": {
+   "titel": "Effects of high-intensity interval training on cardiovascular health: An umbrella review of systematic reviews and meta-analyses",
+   "jahr": 2026,
+   "pmid": "42434039",
+   "doi": "10.1016/j.jesf.2026.200495",
+   "themen": [
+    "hiit"
+   ],
+   "zitiert_unsere": [
+    "Batacan et al., 2017",
+    "Edwards et al., 2023a",
+    "Mattioni Maturana et al., 2021",
+    "Yin et al., 2024"
+   ]
+  },
+  "W7218277062": {
+   "titel": "High-Intensity Interval Training (HIIT) vs. Moderate-Intensity Continuous Training (MICT) for Improving Functional Capacity in Chronic Heart Failure: A Physiotherapy Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": null,
+   "themen": [
+    "hiit"
+   ],
+   "zitiert_unsere": [
+    "Mattioni Maturana et al., 2021",
+    "Wewege et al., 2018"
+   ]
+  },
+  "W7224650961": {
+   "titel": "Home-based exercise in postmenopausal and older women: effects on body composition, physical function, cardiometabolic health, and quality of life—a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "43021890",
+   "doi": "10.3389/fpubh.2026.1925532",
+   "themen": [
+    "hiit"
+   ],
+   "zitiert_unsere": [
+    "Batacan et al., 2017",
+    "Edwards et al., 2023b"
+   ]
+  },
+  "W7212401664": {
+   "titel": "Optimising Exercise Prescription: A Meta-Analysis Examining the Dose Response of Exercise Duration on Cardiorespiratory Fitness Following HIIT and MICT",
+   "jahr": 2026,
+   "pmid": "42730846",
+   "doi": "10.1007/s40279-026-02528-y",
+   "themen": [
+    "hiit"
+   ],
+   "zitiert_unsere": [
+    "Mattioni Maturana et al., 2021",
+    "Wen et al., 2019",
+    "Weston et al., 2014",
+    "Yin et al., 2024"
+   ]
+  },
+  "W7204021913": {
+   "titel": "Effect of β-Hydroxy-β-methyl butyrate (HMB) Supplementation on Muscle Changes and Clinical Outcomes with Sonography Assessment in ICU: A Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.66224/rjccn.2.03.52",
+   "themen": [
+    "hmb"
+   ],
+   "zitiert_unsere": [
+    "Lin et al., 2022",
+    "Phillips et al., 2022",
+    "Rowlands & Thomson, 2009"
+   ]
+  },
+  "W7163881333": {
+   "titel": "Effects of beta-hydroxy-beta-methyl butyrate (HMB) supplementation on biochemical muscle injury indices in adults: a systematic review and meta-analysis of randomized controlled trials",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1007/s11332-026-01738-1",
+   "themen": [
+    "hmb"
+   ],
+   "zitiert_unsere": [
+    "Bideshki et al., 2025a",
+    "Bideshki et al., 2025b",
+    "Courel-Ibáñez et al., 2019",
+    "Rahimi et al., 2018",
+    "Rowlands & Thomson, 2009",
+    "Sadeghi et al., 2024",
+    "Sanchez-Martinez et al., 2018",
+    "Silva et al., 2017"
+   ]
+  },
+  "W7211871296": {
+   "titel": "Effects of Unilateral Versus Bilateral Training on Physical Performance Outcomes in Team Sport Athletes: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3390/app16178875",
+   "themen": [
+    "hypertrophie"
+   ],
+   "zitiert_unsere": [
+    "Refalo et al., 2025",
+    "Schoenfeld et al., 2017"
+   ]
+  },
+  "W7167337789": {
+   "titel": "OS EFEITOS DO TREINAMENTO RESISTIDO NA QUALIDADE SUBJETIVA E OBJETIVA DO SONO EM INDIVÍDUOS SAUDÁVEIS:UMA REVISÃO SISTEMÁTICA",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.66104/fc21k131",
+   "themen": [
+    "hypertrophie"
+   ],
+   "zitiert_unsere": [
+    "Schoenfeld et al., 2017",
+    "Schoenfeld et al., 2019"
+   ]
+  },
+  "W7241969088": {
+   "titel": "PROXIMIDADE DA FALHA MUSCULAR NO TREINAMENTO RESISTIDO: EFEITOS SOBRE FORÇA, HIPERTROFIA, FADIGA E IMPLICAÇÕES PARA A PROGRESSÃO DE CARGA - REVISÃO SISTEMÁTICA",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.51891/rease.v12i12.32790",
+   "themen": [
+    "hypertrophie"
+   ],
+   "zitiert_unsere": [
+    "Refalo et al., 2023",
+    "Robinson et al., 2024"
+   ]
+  },
+  "W7161523155": {
+   "titel": "Heavy or light: is muscle fiber growth load-specific? A systematic review and meta‐regression",
+   "jahr": 2026,
+   "pmid": "42903128",
+   "doi": "10.3389/fphys.2026.1953601",
+   "themen": [
+    "hypertrophie",
+    "kraftausdauer",
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Carvalho et al., 2022",
+    "Haun et al., 2019",
+    "Lopez et al., 2021",
+    "Nuzzo et al., 2024",
+    "Pelland et al., 2026",
+    "Refalo et al., 2021",
+    "Robinson et al., 2024",
+    "Schoenfeld et al., 2017",
+    "Schoenfeld et al., 2021"
+   ]
+  },
+  "W7240267557": {
+   "titel": "Intervention Effects of Cluster Training on Sports Performance in Athletes: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.5114/jhk/225645",
+   "themen": [
+    "hypertrophie",
+    "kraftausdauer",
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Davies et al., 2021",
+    "Jukic et al., 2021"
+   ]
+  },
+  "W7225089282": {
+   "titel": "Acute Fatigue and Chronic Adaptations with Set-Termination and Intra-Set Rest Strategies in Resistance Training: An Umbrella Review",
+   "jahr": 2026,
+   "pmid": "43090668",
+   "doi": "10.3390/life16111847",
+   "themen": [
+    "hypertrophie",
+    "kraftausdauer",
+    "maximalkraft",
+    "periodisierung"
+   ],
+   "zitiert_unsere": [
+    "Cowley et al., 2026",
+    "Davies et al., 2016",
+    "Davies et al., 2021",
+    "Grgic et al., 2022",
+    "Hickmott et al., 2022",
+    "Jukic et al., 2021",
+    "Jukic et al., 2023",
+    "Larsen et al., 2021",
+    "Refalo et al., 2023",
+    "Robinson et al., 2024",
+    "Vieira et al., 2021",
+    "Wu et al., 2026"
+   ]
+  },
+  "W7168366653": {
+   "titel": "Comparative effects of unilateral versus bilateral training on performance adaptations: a systematic review and multilevel meta-analysis",
+   "jahr": 2026,
+   "pmid": "42458613",
+   "doi": "10.1186/s13102-026-01834-2",
+   "themen": [
+    "hypertrophie",
+    "kraftausdauer",
+    "maximalkraft",
+    "periodisierung"
+   ],
+   "zitiert_unsere": [
+    "American College of Sports Medicine, 2009",
+    "Currier et al., 2026 (ACSM)",
+    "Jukic et al., 2023",
+    "Kassiano et al., 2025",
+    "Lopez et al., 2021",
+    "Saeterbakken et al., 2025",
+    "Schoenfeld et al., 2017",
+    "Suchomel et al., 2016"
+   ]
+  },
+  "W7221181649": {
+   "titel": "Resistance Training Frequency and Muscle Hypertrophy: A Systematic Review and Meta-Analysis of Volume-Equated Trials",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.64898/2026.10.07.26365015",
+   "themen": [
+    "hypertrophie",
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Currier et al., 2026 (ACSM)",
+    "Cuthbert et al., 2021",
+    "Grgic et al., 2018a",
+    "Pelland et al., 2026",
+    "Ramos-Campo et al., 2024",
+    "Schoenfeld et al., 2017",
+    "Schoenfeld et al., 2019"
+   ]
+  },
+  "W7220706019": {
+   "titel": "The Effects of Different Strength Training Methods on Muscle Strength and Explosive Power Performance in Combat Sports Athletes: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.21203/rs.3.rs-7984173/v1",
+   "themen": [
+    "hypertrophie",
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Carvalho et al., 2022",
+    "Schoenfeld et al., 2017"
+   ]
+  },
+  "W7214590129": {
+   "titel": "The effect of exercise snacks on cardiorespiratory fitness, body composition, metabolic health, and muscle strength in sedentary individuals: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42865602",
+   "doi": "10.3389/fnut.2026.1883923",
+   "themen": [
+    "hypertrophie",
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Currier et al., 2023",
+    "Lopez et al., 2021"
+   ]
+  },
+  "W7235269380": {
+   "titel": "Protein intake and changes in whole-body lean/fat-free mass, measures of muscle size or mass, strength, and physical function in healthy adults: An updated systematic review and Bayesian model averaged dose-response meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.51224/sportrxiv.1166",
+   "themen": [
+    "hypertrophie",
+    "maximalkraft",
+    "protein"
+   ],
+   "zitiert_unsere": [
+    "Kanter et al., 2026",
+    "Mohammadi et al., 2025",
+    "Morton et al., 2018",
+    "Nunes et al., 2022",
+    "Pelland et al., 2026",
+    "Robinson et al., 2024",
+    "Tagawa et al., 2020",
+    "Varovic et al., 2025"
+   ]
+  },
+  "W7241663801": {
+   "titel": "Effects of Concurrent Strength and Endurance Training on Endurance Performance, Maximal Aerobic Capacity, Running Economy, and Maximal Lower-Body Strength in Women: A Systematic Review and Meta-Analysis of Randomised Controlled Trials",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3390/life16122054",
+   "themen": [
+    "interferenz"
+   ],
+   "zitiert_unsere": [
+    "Berryman et al., 2018",
+    "Denadai et al., 2017",
+    "Huiberts et al., 2024",
+    "Mikkonen et al., 2024",
+    "Petré et al., 2021",
+    "Schumann et al., 2022",
+    "Wilson et al., 2012"
+   ]
+  },
+  "W7215064907": {
+   "titel": "The effect of concurrent strength training on multi-discipline sports performance: A systematic review and meta-analysis.",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1177/17479541261488006",
+   "themen": [
+    "interferenz"
+   ],
+   "zitiert_unsere": [
+    "Berryman et al., 2018",
+    "Denadai et al., 2017",
+    "Llanos-Lagos et al., 2026",
+    "Petré et al., 2021",
+    "Schumann et al., 2022"
+   ]
+  },
+  "W7214212855": {
+   "titel": "The effects of long-term concurrent training versus endurance training on body composition in young people: A systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1016/j.scispo.2026.07.004",
+   "themen": [
+    "interferenz"
+   ],
+   "zitiert_unsere": [
+    "Huiberts et al., 2024",
+    "Pito et al., 2022",
+    "Wilson et al., 2012"
+   ]
+  },
+  "W7221766660": {
+   "titel": "Efectos de PAPE Mediante el Uso de Resistencia Elástica como Elemento Principal Sobre el Rendimiento Muscular. Una Revisión Sistemática",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.29105/rce-fod.v21i2.197",
+   "themen": [
+    "koerpergewicht"
+   ],
+   "zitiert_unsere": [
+    "Lopes et al., 2019",
+    "Stanković et al., 2025"
+   ]
+  },
+  "W7163741831": {
+   "titel": "ACUTE EFFECTS OF GUARANA ON PHYSIOLOGICAL RESPONSES, EXERTION, AND PERFORMANCE: A SYSTEMATIC REVIEW AND META-ANALYSIS",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.31512/vivencias.v22i46.1754",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Grgic et al., 2020",
+    "Guest et al., 2021",
+    "Southward et al., 2018"
+   ]
+  },
+  "W7243418845": {
+   "titel": "Acute caffeine ingestion and reaction time-related cognitive performance in athletes: a systematic review and multilevel meta-analysis",
+   "jahr": 2026,
+   "pmid": "43140073",
+   "doi": "10.1080/15502783.2026.2770929",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Guest et al., 2021",
+    "Kløve & Petersen, 2025",
+    "Negaresh et al., 2026",
+    "de Souza et al., 2022"
+   ]
+  },
+  "W7214241257": {
+   "titel": "Acute caffeine intervention and cognitive performance in populations aged 20 years and younger: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42851351",
+   "doi": "10.3389/fnut.2026.1888658",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Carvalho et al., 2022",
+    "Guest et al., 2021"
+   ]
+  },
+  "W7166517299": {
+   "titel": "Acute caffeine supplementation and cycling time-trial performance across different task durations: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42445506",
+   "doi": "10.3389/fphys.2026.1853564",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Lowery et al., 2023",
+    "Wang et al., 2022"
+   ]
+  },
+  "W7171614141": {
+   "titel": "Acute caffeine supplementation and resistance exercise performance in female participants: a systematic review and three-level meta-analysis",
+   "jahr": 2026,
+   "pmid": "42591203",
+   "doi": "10.3389/fphys.2026.1892370",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Goldstein et al., 2010",
+    "Grgic et al., 2018",
+    "Guest et al., 2021",
+    "Southward et al., 2018",
+    "Warren et al., 2010"
+   ]
+  },
+  "W7167228639": {
+   "titel": "Acute caffeine supplementation in rugby players: a systematic review and meta-analysis of physical performance, sport-specific performance, perceptual responses, and physiological markers",
+   "jahr": 2026,
+   "pmid": "42490897",
+   "doi": "10.3389/fnut.2026.1884686",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Bilondi et al., 2024",
+    "Guest et al., 2021",
+    "Wang et al., 2025"
+   ]
+  },
+  "W7222525722": {
+   "titel": "Caffeine Intake and Performance Outcomes in Taekwondo Athletes: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": "42941259",
+   "doi": "10.3390/metabo16100784",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Guest et al., 2021",
+    "de Souza et al., 2022"
+   ]
+  },
+  "W7154485207": {
+   "titel": "Effects of acute caffeine ingestion on sport-specific skills, physical performance, on-field competition performance, and perceived fatigue in team sport athletes: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "43101109",
+   "doi": "10.3389/fnut.2026.1943680",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Carvalho et al., 2022",
+    "Goldstein et al., 2010",
+    "Guest et al., 2021",
+    "Negaresh et al., 2026",
+    "Southward et al., 2018",
+    "Wang et al., 2025",
+    "Xue et al., 2025",
+    "de Souza et al., 2022"
+   ]
+  },
+  "W7167710277": {
+   "titel": "Effects of acute caffeine supplementation on physical, physiological, and sport-specific performance in female volleyball players: a systematic review and three-level meta-analysis",
+   "jahr": 2026,
+   "pmid": "42488219",
+   "doi": "10.3389/fnut.2026.1880118",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Doherty & Smith, 2004",
+    "Grgic et al., 2020",
+    "Grgic, 2022",
+    "Guest et al., 2021",
+    "Southward et al., 2018",
+    "Wang et al., 2024"
+   ]
+  },
+  "W7213441193": {
+   "titel": "Effects of caffeine supplementation on post-exercise recovery: a systematic review and three-level meta-analysis of perceptual, functional performance, physiological, and sleep outcomes",
+   "jahr": 2026,
+   "pmid": "42823978",
+   "doi": "10.3389/fphys.2026.1960237",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Chang et al., 2025",
+    "Gardiner et al., 2023",
+    "Grgic et al., 2018",
+    "Guest et al., 2021",
+    "Kocak et al., 2025"
+   ]
+  },
+  "W7212060571": {
+   "titel": "Fast-Acting Caffeine Strategy: A Systematic Review and Meta-Analysis of the Ergogenic Effects of Caffeine Chewing Gum on Physical Performance",
+   "jahr": 2026,
+   "pmid": "42714767",
+   "doi": "10.1186/s40798-026-01104-y",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Gardiner et al., 2023",
+    "Grgic et al., 2018",
+    "Grgic et al., 2020",
+    "Guest et al., 2021",
+    "Warren et al., 2010"
+   ]
+  },
+  "W7171460586": {
+   "titel": "The Influence of CYP1A2 Polymorphism on the Ergogenic Effects of Caffeine Across Different Athletic Modalities: A Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.12775/qs.2026.64.73735",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Grgic et al., 2020",
+    "Guest et al., 2021"
+   ]
+  },
+  "W7166663234": {
+   "titel": "Effects of single sodium bicarbonate supplementation versus co-ingestion with beta-alanine, creatine, or caffeine on anaerobic performance, buffering capacity, and perceived fatigue: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1007/s11332-026-01813-7",
+   "themen": [
+    "koffein",
+    "kreatin",
+    "natriumbicarbonat",
+    "wechselwirkungen"
+   ],
+   "zitiert_unsere": [
+    "Christensen et al., 2017",
+    "Elosegui et al., 2022",
+    "Grgic & Mikulic, 2022",
+    "Grgic et al., 2020",
+    "Grgic et al., 2021",
+    "Grgic, 2022",
+    "Marinho et al., 2023",
+    "Matson & Tran, 1993",
+    "Mielgo-Ayuso et al., 2019",
+    "Miranda et al., 2022",
+    "Pashayee-Khamene et al., 2024"
+   ]
+  },
+  "W7240267302": {
+   "titel": "Presleep Nutrition and Objective Sleep Outcomes in Athletic, Trained, and Physically Active Adults: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
+   "jahr": 2026,
+   "pmid": "43103397",
+   "doi": "10.1123/ijsnem.2026-0111",
+   "themen": [
+    "koffein",
+    "schlaf",
+    "tryptophan"
+   ],
+   "zitiert_unsere": [
+    "Barnard et al., 2024",
+    "Gupta et al., 2017",
+    "Kocak et al., 2025",
+    "Mei et al., 2025",
+    "Walsh et al., 2026",
+    "de Souza et al., 2022"
+   ]
+  },
+  "W7167888822": {
+   "titel": "Acute caffeine ingestion and exercise performance in women: a systematic review and meta-analysis of menstrual-cycle phase and hormonal contraceptive status",
+   "jahr": 2026,
+   "pmid": "42500255",
+   "doi": "10.3389/fnut.2026.1876198",
+   "themen": [
+    "koffein",
+    "zyklus"
+   ],
+   "zitiert_unsere": [
+    "Elliott-Sale et al., 2020",
+    "Grgic, 2018",
+    "Guest et al., 2021",
+    "Janse de Jonge et al., 2019",
+    "McNulty et al., 2020"
+   ]
+  },
+  "W7203987185": {
+   "titel": "The effects of non-nutritive sweeteners on blood pressure, heart rate and pulse rate in adults: a systematic review and meta-analysis of randomized controlled clinical trials",
+   "jahr": 2026,
+   "pmid": "42630025",
+   "doi": "10.1080/10408398.2026.2718042",
+   "themen": [
+    "kohlenhydrate"
+   ],
+   "zitiert_unsere": [
+    "Te Morenga et al., 2012",
+    "Te Morenga et al., 2014"
+   ]
+  },
+  "W7214969206": {
+   "titel": "The oral und systemic health risks of sugar consumption: an umbrella review",
+   "jahr": 2026,
+   "pmid": "42814269",
+   "doi": "10.1007/s00784-026-07191-1",
+   "themen": [
+    "kohlenhydrate"
+   ],
+   "zitiert_unsere": [
+    "Te Morenga et al., 2012",
+    "Te Morenga et al., 2014"
+   ]
+  },
+  "W7168410348": {
+   "titel": "Oral Collagen Peptides and Skin Rejuvenation: A Systematic Review and an Updated Meta‐Analysis of Randomized Controlled Trials",
+   "jahr": 2026,
+   "pmid": "43047141",
+   "doi": "10.1111/jocd.71041",
+   "themen": [
+    "kollagen"
+   ],
+   "zitiert_unsere": [
+    "Lin et al., 2023",
+    "Myung & Park, 2025"
+   ]
+  },
+  "W7203775188": {
+   "titel": "Oral Collagen Supplementation for Skin Hydration and Elasticity: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3390/jaestheticmed2030017",
+   "themen": [
+    "kollagen"
+   ],
+   "zitiert_unsere": [
+    "Myung & Park, 2025",
+    "Pu et al., 2023",
+    "de Miranda et al., 2021"
+   ]
+  },
+  "W7212300419": {
+   "titel": "Effects of Different Paired-Set Configurations and Rest Intervals on Acute Volume Load, Repetitions, and Training Efficiency: A Systematic Review",
+   "jahr": 2026,
+   "pmid": "42783664",
+   "doi": "10.3390/jfmk11030370",
+   "themen": [
+    "kraftausdauer"
+   ],
+   "zitiert_unsere": [
+    "American College of Sports Medicine, 2009",
+    "Zhang et al., 2025"
+   ]
+  },
+  "W7163415711": {
+   "titel": "Comparison of velocity-based versus percentage-based resistance training on maximum strength, power, jumping, linear sprinting, and change of direction speed in athletes and non-athletes: A systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1177/17479541261452541",
+   "themen": [
+    "kraftausdauer",
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Davies et al., 2021",
+    "Jukic et al., 2023",
+    "Liao et al., 2021",
+    "Orange et al., 2022",
+    "Rhea et al., 2003",
+    "Zhang et al., 2022"
+   ]
+  },
+  "W7170195566": {
+   "titel": "Can Resistance Priming Enhance Subsequent Athletic Performance at Delayed Time Points? Evidence from a Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1007/s42978-026-00394-8",
+   "themen": [
+    "kraftdiagnostik"
+   ],
+   "zitiert_unsere": [
+    "Maffiuletti et al., 2016",
+    "Nuzzo et al., 2024"
+   ]
+  },
+  "W7212080118": {
+   "titel": "Timing and Speed-Measurement Systems for Linear Sprint Testing in Sport: A Systematic Review of Construct Non-Equivalence, Measurement Properties, and Reporting Standards",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.21203/rs.3.rs-10621620/v1",
+   "themen": [
+    "kraftdiagnostik"
+   ],
+   "zitiert_unsere": [
+    "Atkinson & Nevill, 1998",
+    "Haugen & Buchheit, 2016",
+    "Hopkins, 2000",
+    "Multhuaptff et al., 2024"
+   ]
+  },
+  "W7239775110": {
+   "titel": "Validity and Reliability of 24 Mobile Applications for Assessing Power, Strength, Speed, and Change-of-Direction: An Updated Systematic Review of 70 Studies from 2015 to 2025",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3390/app162311716",
+   "themen": [
+    "kraftdiagnostik"
+   ],
+   "zitiert_unsere": [
+    "Gençoğlu et al., 2023",
+    "Silva et al., 2021"
+   ]
+  },
+  "W7212244902": {
+   "titel": "A Methodological Systematic Review on Velocity-Based Training in Youth Athletes",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.47206/ijsc.v6i1.536",
+   "themen": [
+    "kraftdiagnostik",
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Davies et al., 2017",
+    "Grgic et al., 2020",
+    "Jukic et al., 2023",
+    "Maffiuletti et al., 2016",
+    "Suchomel et al., 2016",
+    "Zhang et al., 2022"
+   ]
+  },
+  "W7208789475": {
+   "titel": "Effects of creatine supplementation on exercise performance, physiological outcomes, and body composition in females engaged in exercise or training: a systematic review and multilevel meta-analysis",
+   "jahr": 2026,
+   "pmid": "42761190",
+   "doi": "10.3389/fnut.2026.1921827",
+   "themen": [
+    "kreatin"
+   ],
+   "zitiert_unsere": [
+    "Glaister & Rhodes, 2022",
+    "Kreider et al., 2017",
+    "Wang et al., 2024"
+   ]
+  },
+  "W7163575525": {
+   "titel": "Dietary supplement and medication use in professional and pre-professional dancers: widespread use but limited evidence of benefit—a systematic review",
+   "jahr": 2026,
+   "pmid": "42325513",
+   "doi": "10.3389/fnut.2026.1850279",
+   "themen": [
+    "kreatin",
+    "vitamin-d-k2"
+   ],
+   "zitiert_unsere": [
+    "Beaudart et al., 2014",
+    "Desai et al., 2024",
+    "Kreider et al., 2017",
+    "Zhang et al., 2019"
+   ]
+  },
+  "W7240544465": {
+   "titel": "Accentuated Eccentric Loading Versus Constant-Load Jump Training: A Systematic Review and Meta-analysis",
+   "jahr": 2026,
+   "pmid": "43106278",
+   "doi": "10.1186/s40798-026-01168-w",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Davies et al., 2017",
+    "Grgic et al., 2018a"
+   ]
+  },
+  "W7165201394": {
+   "titel": "Acute Effects of Accentuated Eccentric Loading on Mean Concentric Velocity During Resistance Training: A Systematic Review and Meta-analysis",
+   "jahr": 2026,
+   "pmid": "42315811",
+   "doi": "10.1186/s40798-026-01031-y",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Currier et al., 2023",
+    "Hermes & Fry, 2023",
+    "Suchomel et al., 2016"
+   ]
+  },
+  "W7238851050": {
+   "titel": "Adjunctive effects of single-plant-derived supplementation on dynamic maximal strength in adult men undertaking resistance training: a systematic review and meta-analysis of randomized controlled trials",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3389/fnut.2026.1960589",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Currier et al., 2026 (ACSM)",
+    "Suchomel et al., 2016"
+   ]
+  },
+  "W7166849741": {
+   "titel": "Corticospinal effects and motor performance changes following resistance training in healthy adults: a systematic review and meta-analysis of transcranial magnetic stimulation",
+   "jahr": 2026,
+   "pmid": "42460308",
+   "doi": "10.3389/fphys.2026.1852484",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Rong et al., 2025",
+    "Siddique et al., 2020"
+   ]
+  },
+  "W7215053520": {
+   "titel": "Dose–response relationships between temporal variables of blood flow restriction exercise and physiological adaptations: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42889263",
+   "doi": "10.3389/fphys.2026.1947412",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Jukic et al., 2023",
+    "Lixandrão et al., 2018"
+   ]
+  },
+  "W7202131095": {
+   "titel": "Dry-land training in developmental competitive swimmers: a systematic review and meta-analysis of comparative effects across three modalities, dose-response patterns, and associations between physical fitness and swimming-specific performance",
+   "jahr": 2026,
+   "pmid": "43000402",
+   "doi": "10.1186/s13102-026-01971-8",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Pelland et al., 2026",
+    "Rhea et al., 2003",
+    "Suchomel et al., 2016",
+    "Swinton et al., 2024"
+   ]
+  },
+  "W7165779499": {
+   "titel": "Effect of force-velocity profile-based individualized vs. non-individualized strength training on force-velocity profiles and athletic performance: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42343406",
+   "doi": "10.1186/s13102-026-01567-2",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Pelland et al., 2026",
+    "Rhea et al., 2003",
+    "Williams et al., 2017"
+   ]
+  },
+  "W7239850898": {
+   "titel": "Effects of Ischemic Preconditioning on Post-exercise Injury Biomarkers, DOMS, and Endothelial Function: A Systematic Review and Meta-analysis",
+   "jahr": 2026,
+   "pmid": "43086582",
+   "doi": "10.1007/s40279-026-02554-w",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Jukic et al., 2023",
+    "Robinson et al., 2024"
+   ]
+  },
+  "W7225228142": {
+   "titel": "Effects of core training on physical performance of team sport athletes: A systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1177/17479541261503419",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Androulakis-Korakakis et al., 2020",
+    "Suchomel et al., 2016"
+   ]
+  },
+  "W7220702365": {
+   "titel": "Effects of different velocity loss thresholds during resistance training on jump and sprint performance in trained populations: a systematic review and three-level meta-analysis",
+   "jahr": 2026,
+   "pmid": "42903080",
+   "doi": "10.3389/fphys.2026.1893020",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Jukic et al., 2023",
+    "Liao et al., 2021",
+    "Orange et al., 2022",
+    "Suchomel et al., 2016"
+   ]
+  },
+  "W7203631619": {
+   "titel": "Effects of exercise snacking on neuromuscular performance in insufficiently active adults: A systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42607816",
+   "doi": "10.1016/j.ctim.2026.103423",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Currier et al., 2023",
+    "Swinton et al., 2024"
+   ]
+  },
+  "W7214798912": {
+   "titel": "Effects of functional training on linear sprint and change-of-direction performance in soccer players: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42870870",
+   "doi": "10.3389/fphys.2026.1951674",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Cuthbert et al., 2021",
+    "Grgic et al., 2018a"
+   ]
+  },
+  "W7204467727": {
+   "titel": "Effects of strength training on jump, sprint, and change-of-direction performance in male basketball players: A systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1177/17479541261475464",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Saeterbakken et al., 2025",
+    "Suchomel et al., 2016"
+   ]
+  },
+  "W7234422363": {
+   "titel": "Effects of training modalities on change-of-direction ability and badminton-specific performance: a systematic review and Bayesian network meta-analysis",
+   "jahr": 2026,
+   "pmid": "43115198",
+   "doi": "10.3389/fphys.2026.1988217",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Liao et al., 2021",
+    "Suchomel et al., 2016"
+   ]
+  },
+  "W7234149472": {
+   "titel": "Evidence and future directions of microdosing strategies in team sports: a systematic review",
+   "jahr": 2027,
+   "pmid": null,
+   "doi": "10.5114/biolsport.2026.161104",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Androulakis-Korakakis et al., 2020",
+    "Grgic et al., 2018a",
+    "Ralston et al., 2018"
+   ]
+  },
+  "W7241953467": {
+   "titel": "Longer versus shorter interset rest for strength adaptation during resistance training: a systematic review and meta-analysis of randomized trials",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3389/fphys.2026.2032957",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Grgic et al., 2018b",
+    "Lyristakis et al., 2026"
+   ]
+  },
+  "W7169788599": {
+   "titel": "Muscle hypertrophy and strength improvements following blood flow restriction combined with resistance training in team-athletes: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42549104",
+   "doi": "10.3389/fphys.2026.1812707",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Lixandrão et al., 2018",
+    "Orange et al., 2022",
+    "Wang et al., 2025"
+   ]
+  },
+  "W7225089157": {
+   "titel": "Optimal power load ranges for the power clean and hang power clean weight‐lifting derivatives: A systematic review and meta‐analysis",
+   "jahr": 2026,
+   "pmid": "42968433",
+   "doi": "10.14814/phy2.71154",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Andersen et al., 2022",
+    "Suchomel et al., 2016"
+   ]
+  },
+  "W7233696694": {
+   "titel": "Resistance Training and Drop Jump Derived Reactive Strength Index: A Systematic Review and Meta-Analysis of Training Modality Effects",
+   "jahr": 2026,
+   "pmid": "43083392",
+   "doi": "10.3390/sports14110524",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Rhea et al., 2003",
+    "Rong et al., 2025",
+    "Saeterbakken et al., 2025",
+    "Suchomel et al., 2016"
+   ]
+  },
+  "W7235866583": {
+   "titel": "The effect of resistance training, anthropometrics and body composition on gravity tolerance: a systematic review with meta-analysis",
+   "jahr": 2026,
+   "pmid": "43128551",
+   "doi": "10.3389/fphys.2026.1953787",
+   "themen": [
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Hermes & Fry, 2023",
+    "Saeterbakken et al., 2025"
+   ]
+  },
+  "W7239358375": {
+   "titel": "Effects of beetroot-derived nitrate on resistance exercise performance: a three-level meta-analysis and exploratory load-response analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3389/fnut.2026.2024798",
+   "themen": [
+    "maximalkraft",
+    "nitrat"
+   ],
+   "zitiert_unsere": [
+    "Alsharif et al., 2023",
+    "Alvares et al., 2022",
+    "Currier et al., 2026 (ACSM)",
+    "Nuzzo et al., 2024",
+    "Poon et al., 2025",
+    "Tan et al., 2023"
+   ]
+  },
+  "W7166662073": {
+   "titel": "Relative effectiveness of different resistance training modalities on lower-body strength and explosive power: a systematic review and network meta-analysis",
+   "jahr": 2026,
+   "pmid": "42454076",
+   "doi": "10.3389/fphys.2026.1823323",
+   "themen": [
+    "maximalkraft",
+    "periodisierung"
+   ],
+   "zitiert_unsere": [
+    "Andersen et al., 2022",
+    "Hickmott et al., 2022",
+    "Huang et al., 2025",
+    "Larsen et al., 2021",
+    "Liao et al., 2021",
+    "Lin et al., 2022",
+    "Robinson et al., 2024",
+    "Soria-Gila et al., 2015",
+    "Suchomel et al., 2016",
+    "Zhang et al., 2021"
+   ]
+  },
+  "W7165037785": {
+   "titel": "Effectiveness and safety of melatoninergic agonists in preventing delirium in the ICU: an updated dose‒response meta-analysis of randomized controlled trials",
+   "jahr": 2026,
+   "pmid": "42310686",
+   "doi": "10.1186/s13054-026-06047-0",
+   "themen": [
+    "melatonin"
+   ],
+   "zitiert_unsere": [
+    "Besag et al., 2019",
+    "Cho et al., 2021",
+    "Herxheimer & Petrie, 2002"
+   ]
+  },
+  "W7214972966": {
+   "titel": "Effects of Tart Cherry (Prunus cerasus) Supplementation on Overall Sleep Quality, Melatonin, and Inflammatory Biomarkers: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.21926/rpn.2603024",
+   "themen": [
+    "melatonin"
+   ],
+   "zitiert_unsere": [
+    "Fatemeh et al., 2022",
+    "Herxheimer & Petrie, 2002"
+   ]
+  },
+  "W7166713381": {
+   "titel": "Efficacy and effectiveness of melatonin for the management of musculoskeletal pain: a systematic review and meta-analysis of placebo and active controlled trials",
+   "jahr": 2026,
+   "pmid": "42378431",
+   "doi": "10.1097/j.pain.0000000000004045",
+   "themen": [
+    "melatonin"
+   ],
+   "zitiert_unsere": [
+    "Ferracioli-Oda et al., 2013",
+    "Menczel Schrire et al., 2022"
+   ]
+  },
+  "W7222978610": {
+   "titel": "MELATONERGIC AGENTS FOR THE PREVENTION AND TREATMENT OF JET LAG IN ADULT TRAVELERS: A SYSTEMATIC REVIEW AND META-ANALYSIS",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.34119/bjhrv9n5-103",
+   "themen": [
+    "melatonin"
+   ],
+   "zitiert_unsere": [
+    "Besag et al., 2019",
+    "Herxheimer & Petrie, 2002",
+    "Menczel Schrire et al., 2022"
+   ]
+  },
+  "W7225655333": {
+   "titel": "Orexin receptor antagonists for sleep disturbance in attention-deficit/hyperactivity disorder and autism spectrum disorder: a systematic review",
+   "jahr": 2026,
+   "pmid": "43075026",
+   "doi": "10.3389/fpsyt.2026.1969750",
+   "themen": [
+    "melatonin"
+   ],
+   "zitiert_unsere": [
+    "Besag et al., 2019",
+    "Foley & Steel, 2019"
+   ]
+  },
+  "W7221697706": {
+   "titel": "Sleep and Regenerative Medicine: A Bidirectional Umbrella Review of Systematic Reviews and Meta-Analyses, with a Proposed Chrono-Regenerative Readiness Framework",
+   "jahr": 2027,
+   "pmid": null,
+   "doi": "10.52793/jscr.2027.8(1)-107",
+   "themen": [
+    "melatonin",
+    "schlaf"
+   ],
+   "zitiert_unsere": [
+    "Brzezinski et al., 2005",
+    "Craven et al., 2022",
+    "Cruz-Sanabria et al., 2024",
+    "Cunha et al., 2023",
+    "Dobrosielski et al., 2021",
+    "Ferracioli-Oda et al., 2013",
+    "Kong et al., 2025",
+    "Mesas et al., 2023",
+    "Silva et al., 2021"
+   ]
+  },
+  "W7242265399": {
+   "titel": "Dietary nitrate supplementation and cognitive and perceptual–motor performance during exercise and hypoxia: a systematic review and multilevel meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3389/fnut.2026.1995576",
+   "themen": [
+    "nitrat"
+   ],
+   "zitiert_unsere": [
+    "Coggan et al., 2021",
+    "McMahon et al., 2017",
+    "Poon et al., 2025",
+    "Senefeld et al., 2020"
+   ]
+  },
+  "W7171757576": {
+   "titel": "Efectos de la suplementación con jugo de remolacha sobre la recuperación muscular, la capacidad cardiorrespiratoria y la eficiencia en hipoxia en mujeres jóvenes sanas: revisión sistemática",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.14306/renhyd.30.4.2865",
+   "themen": [
+    "nitrat"
+   ],
+   "zitiert_unsere": [
+    "Meng et al., 2025",
+    "Senefeld et al., 2020",
+    "Tian et al., 2025"
+   ]
+  },
+  "W7163865115": {
+   "titel": "Efeitos da suplementação de beterraba (Beta vulgaris) no desempenho em exercícios de alta intensidade: Uma revisão sistemática da literatura",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.33448/rsd-v15i6.51190",
+   "themen": [
+    "nitrat"
+   ],
+   "zitiert_unsere": [
+    "Evangelista et al., 2024",
+    "Gao et al., 2021"
+   ]
+  },
+  "W7214078188": {
+   "titel": "Effects of beetroot juice or dietary nitrate supplementation on swimming performance and physiological responses: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1038/s41598-026-65495-4",
+   "themen": [
+    "nitrat"
+   ],
+   "zitiert_unsere": [
+    "McMahon et al., 2017",
+    "Senefeld et al., 2020",
+    "Silva et al., 2022",
+    "Zamani et al., 2021"
+   ]
+  },
+  "W7239793910": {
+   "titel": "Impact of Dietary Nitrate from Beetroot Juice on Hemodynamics and Physical Performance: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.34297/ajbsr.2025.28.003743",
+   "themen": [
+    "nitrat"
+   ],
+   "zitiert_unsere": [
+    "Poon et al., 2025",
+    "Siervo et al., 2013",
+    "Silva et al., 2022"
+   ]
+  },
+  "W7167244085": {
+   "titel": "The Effect of Long-Chain Omega-3 Polyunsaturated Fatty Acid Supplementation on Neuromuscular Function in Humans: A Systematic Review with Narrative Synthesis",
+   "jahr": 2026,
+   "pmid": "42392582",
+   "doi": "10.1093/nutrit/nuag102",
+   "themen": [
+    "omega-3"
+   ],
+   "zitiert_unsere": [
+    "Cornish et al., 2022",
+    "Delpino & Figueiredo, 2021",
+    "Huang et al., 2020",
+    "Rondanelli et al., 2021",
+    "Santo André et al., 2023",
+    "Therdyothin et al., 2025"
+   ]
+  },
+  "W7225226511": {
+   "titel": "The Impact of n-3 Polyunsaturated Fatty Acids on Muscle Mass, Strength, and Physical Function in Older Adults: An Umbrella Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.31083/ijvnr49111",
+   "themen": [
+    "omega-3"
+   ],
+   "zitiert_unsere": [
+    "Cornish et al., 2022",
+    "Delpino & Figueiredo, 2021",
+    "Huang et al., 2020",
+    "Ma et al., 2021",
+    "Santo André et al., 2023",
+    "Timraz et al., 2023"
+   ]
+  },
+  "W7204213493": {
+   "titel": "Adjunctive Synbiotic Therapy for Helicobacter pylori Eradication: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "jahr": 2026,
+   "pmid": "42795277",
+   "doi": "10.3390/life16091409",
+   "themen": [
+    "probiotika"
+   ],
+   "zitiert_unsere": [
+    "Esmaeilinezhad et al., 2025",
+    "Goodman et al., 2021"
+   ]
+  },
+  "W7168411975": {
+   "titel": "Effects of Lactiplantibacillus plantarum supplementation on exercise performance and recovery: a systematic review and narrative synthesis",
+   "jahr": 2026,
+   "pmid": "42528893",
+   "doi": "10.3389/fnut.2026.1881322",
+   "themen": [
+    "probiotika"
+   ],
+   "zitiert_unsere": [
+    "Santibañez-Gutierrez et al., 2022",
+    "de Paiva et al., 2023"
+   ]
+  },
+  "W7214683064": {
+   "titel": "PROBIOTICS FOR ANTIBIOTIC-ASSOCIATED DIARRHEA IN HOSPITALIZED/INSTITUTIONALIZED ELDERLY: REVIEW AND META-ANALYSIS",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.34119/bjhrvxnx-064",
+   "themen": [
+    "probiotika"
+   ],
+   "zitiert_unsere": [
+    "Goodman et al., 2021",
+    "Hempel et al., 2012",
+    "Jafarnejad et al., 2016",
+    "Liao et al., 2021"
+   ]
+  },
+  "W7165157730": {
+   "titel": "Prebiotic Modulation of the Gut-Muscle Axis and Moderate Exercise Performance: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1249/tjx.0000000000000383",
+   "themen": [
+    "probiotika"
+   ],
+   "zitiert_unsere": [
+    "Jäger et al., 2019",
+    "Shirkoohi et al., 2025"
+   ]
+  },
+  "W7224024525": {
+   "titel": "Probiotics for the prevention of antibiotic-associated diarrhea: an umbrella review and second-order meta-analysis of 21 systematic reviews covering 170 unique randomized controlled trials",
+   "jahr": 2026,
+   "pmid": "43010964",
+   "doi": "10.3389/fnut.2026.1994645",
+   "themen": [
+    "probiotika"
+   ],
+   "zitiert_unsere": [
+    "D'Souza et al., 2002",
+    "Goodman et al., 2021",
+    "Hempel et al., 2012",
+    "Jafarnejad et al., 2016",
+    "Liao et al., 2021"
+   ]
+  },
+  "W7165018812": {
+   "titel": "Effects of combined protein and probiotic supplementation on physical performance and body composition: a Bayesian multilevel meta-analysis of randomized controlled trials",
+   "jahr": 2026,
+   "pmid": "42389694",
+   "doi": "10.3389/fnut.2026.1865035",
+   "themen": [
+    "probiotika",
+    "protein"
+   ],
+   "zitiert_unsere": [
+    "Jäger et al., 2017",
+    "Jäger et al., 2019",
+    "Morton et al., 2018",
+    "Nunes et al., 2022",
+    "Shirkoohi et al., 2025",
+    "Zhao et al., 2026",
+    "de Paiva et al., 2023"
+   ]
+  },
+  "W7196965202": {
+   "titel": "Dose–structure–population interactions of protein supplementation combined with resistance training on body composition: a Bayesian network meta-analysis with dose–response modeling",
+   "jahr": 2026,
+   "pmid": "42625626",
+   "doi": "10.3389/fnut.2026.1860234",
+   "themen": [
+    "protein"
+   ],
+   "zitiert_unsere": [
+    "Jäger et al., 2017",
+    "Morton et al., 2018"
+   ]
+  },
+  "W7169885907": {
+   "titel": "Effectiveness of Whole Food Interventions on Protein Intake in Community-Dwelling Older Adults: A Systematic Review and Meta-Analysis",
+   "jahr": 2026,
+   "pmid": "42479595",
+   "doi": "10.1093/nutrit/nuag059",
+   "themen": [
+    "protein"
+   ],
+   "zitiert_unsere": [
+    "Nunes et al., 2022",
+    "Tagawa et al., 2020"
+   ]
+  },
+  "W7214082280": {
+   "titel": "Effects of time-restricted eating on body composition and performance in athletes: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42847018",
+   "doi": "10.3389/fnut.2026.1956159",
+   "themen": [
+    "protein"
+   ],
+   "zitiert_unsere": [
+    "Jäger et al., 2017",
+    "Morton et al., 2018",
+    "Nunes et al., 2022"
+   ]
+  },
+  "W7220440751": {
+   "titel": "Plant versus animal protein intake and muscle mass, strength, and physical function in middle-aged and older adults: A systematic review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.31989/ffhd.v16i10.2135",
+   "themen": [
+    "protein",
+    "vegan"
+   ],
+   "zitiert_unsere": [
+    "Mendes et al., 2026",
+    "Reid-McCann et al., 2025"
+   ]
+  },
+  "W7223114555": {
+   "titel": "Plant-Based Diets in Professional Athletes: Impact on Inflammatory Biomarkers, Gut Microbiome Diversity, and Muscle Protein Synthesis - A Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.12775/qs.2026.78.76546",
+   "themen": [
+    "protein",
+    "vegan"
+   ],
+   "zitiert_unsere": [
+    "Govindasamy et al., 2025",
+    "Hernández-Lougedo et al., 2023",
+    "Reid-McCann et al., 2025",
+    "Zhao et al., 2024"
+   ]
+  },
+  "W7223357196": {
+   "titel": "Cold-Water Immersion for Post-exercise Recovery: An Overlap-Aware Umbrella Review",
+   "jahr": 2026,
+   "pmid": "42909756",
+   "doi": "10.1186/s40798-026-01132-8",
+   "themen": [
+    "regeneration"
+   ],
+   "zitiert_unsere": [
+    "Batista et al., 2023",
+    "Chen et al., 2024",
+    "Choo et al., 2022",
+    "Dupuy et al., 2018",
+    "Malta et al., 2021",
+    "Moore et al., 2022"
+   ]
+  },
+  "W7224085531": {
+   "titel": "Compression Garments During and After Exercise in Team-Sport Athletes: A Systematic Review and Multilevel Meta-Analysis of Performance and Recovery",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3390/app162110665",
+   "themen": [
+    "regeneration"
+   ],
+   "zitiert_unsere": [
+    "Brown et al., 2017",
+    "Kellmann et al., 2018"
+   ]
+  },
+  "W7223652294": {
+   "titel": "Effects of different recovery and regeneration modalities on delayed-onset muscle soreness and post-exercise muscle damage markers: a systematic review and network meta-analysis",
+   "jahr": 2026,
+   "pmid": "43005223",
+   "doi": "10.3389/fbioe.2026.1956053",
+   "themen": [
+    "regeneration"
+   ],
+   "zitiert_unsere": [
+    "Dupuy et al., 2018",
+    "Moore et al., 2022"
+   ]
+  },
+  "W7204630748": {
+   "titel": "Effects of passive and active myofascial techniques on pain, range of motion, and fatigue perception in athlete recovery: A systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1016/j.jbmt.2026.08.034",
+   "themen": [
+    "regeneration"
+   ],
+   "zitiert_unsere": [
+    "Dupuy et al., 2018",
+    "Kellmann et al., 2018"
+   ]
+  },
+  "W7167240116": {
+   "titel": "Effects of post-exercise hot and cold-water immersion on performance recovery and physiological markers in athletes: a systematic review",
+   "jahr": 2026,
+   "pmid": "42491492",
+   "doi": "10.3389/fspor.2026.1794029",
+   "themen": [
+    "regeneration"
+   ],
+   "zitiert_unsere": [
+    "Chen et al., 2024",
+    "Kellmann et al., 2018",
+    "Moore et al., 2022"
+   ]
+  },
+  "W7221777904": {
+   "titel": "Efficacy of a Meta-Analysis–Recommended Immersion Protocol vs. Field-Practical Cold-Water Immersion Protocol for Performance Recovery: A Randomized Crossover Trial",
+   "jahr": 2026,
+   "pmid": "42873185",
+   "doi": "10.1519/jsc.0000000000005706",
+   "themen": [
+    "regeneration"
+   ],
+   "zitiert_unsere": [
+    "Batista et al., 2023",
+    "Moore et al., 2022"
+   ]
+  },
+  "W7172591657": {
+   "titel": "Feeling the heat: a systematic review with meta-analysis on the effects of post-resistance training heat therapy on muscular adaptations",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1007/s11332-026-01903-6",
+   "themen": [
+    "regeneration"
+   ],
+   "zitiert_unsere": [
+    "Dupuy et al., 2018",
+    "Grgic, 2023",
+    "Moore et al., 2022"
+   ]
+  },
+  "W7214956339": {
+   "titel": "Strategic Application of Post-exercise Cold-Water Immersion to Enhance Performance Recovery and Adaptation: An Umbrella Review of 15 Published Systematic Reviews with Meta-analysis",
+   "jahr": 2026,
+   "pmid": "42816732",
+   "doi": "10.1186/s40798-026-01116-8",
+   "themen": [
+    "regeneration"
+   ],
+   "zitiert_unsere": [
+    "Batista et al., 2023",
+    "Chen et al., 2024",
+    "Choo et al., 2022",
+    "Grgic, 2023",
+    "Malta et al., 2021",
+    "Moore et al., 2022"
+   ]
+  },
+  "W7169161103": {
+   "titel": "Temporal dynamics of muscle strength recovery following acute cold-water immersion: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42473449",
+   "doi": "10.7717/peerj.21537",
+   "themen": [
+    "regeneration"
+   ],
+   "zitiert_unsere": [
+    "Kellmann et al., 2018",
+    "Malta et al., 2021",
+    "Moore et al., 2022"
+   ]
+  },
+  "W7225187804": {
+   "titel": "Bidirectional Associations Between Habitual Nighttime Sleep and Physical, Physiological, Cognitive, Psycho-perceptual and Injury Outcomes in Athletes and Physically Active Individuals: A Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.51224/sportrxiv.1145",
+   "themen": [
+    "schlaf"
+   ],
+   "zitiert_unsere": [
+    "Craven et al., 2022",
+    "Gong et al., 2024",
+    "Kong et al., 2025",
+    "Roberts et al., 2019"
+   ]
+  },
+  "W7163735247": {
+   "titel": "How much sleep do you need: A 10-year systematic review of National Sleep Foundation’s sleep duration recommendations and examination of sex differences",
+   "jahr": 2026,
+   "pmid": "42248743",
+   "doi": "10.1016/j.sleh.2026.05.011",
+   "themen": [
+    "schlaf"
+   ],
+   "zitiert_unsere": [
+    "Choong et al., 2025",
+    "Lopes et al., 2023"
+   ]
+  },
+  "W7238776661": {
+   "titel": "Psychological responses to acute physical exercise in sleep-deprived healthy individuals: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1007/s11332-026-02019-7",
+   "themen": [
+    "schlaf"
+   ],
+   "zitiert_unsere": [
+    "Craven et al., 2022",
+    "Lopes et al., 2023"
+   ]
+  },
+  "W7224295155": {
+   "titel": "Sleep Strategies and Performance Outcomes in Ultramarathon Runners: A Systematic Review",
+   "jahr": 2026,
+   "pmid": "42952135",
+   "doi": "10.1177/19417381261494498",
+   "themen": [
+    "schlaf"
+   ],
+   "zitiert_unsere": [
+    "Bonnar et al., 2018",
+    "Craven et al., 2022",
+    "Lopes et al., 2023"
+   ]
+  },
+  "W7214322135": {
+   "titel": "Time-of-day effects of acute and regular exercise on sleep quality and mood: a three-level meta-analysis",
+   "jahr": 2026,
+   "pmid": "42857179",
+   "doi": "10.3389/fpsyg.2026.1933599",
+   "themen": [
+    "schlaf"
+   ],
+   "zitiert_unsere": [
+    "Stutz et al., 2019",
+    "Youngstedt et al., 1997"
+   ]
+  },
+  "W7203926956": {
+   "titel": "Impact of Weekly Workload Distribution on Performance in Male Soccer Players Across Competitive Levels—Scientific Hypothesis or Empirical Evidence: A Systematic Review",
+   "jahr": 2026,
+   "pmid": "42627171",
+   "doi": "10.1519/jsc.0000000000005627",
+   "themen": [
+    "tapering"
+   ],
+   "zitiert_unsere": [
+    "Mujika & Padilla, 2003",
+    "Mujika, 2010"
+   ]
+  },
+  "W7225187351": {
+   "titel": "The Effects of Unprogrammed Training in Athletes Prior to Competition on Musculoskeletal and Metabolic Function: A Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.51601/ijhp.v6i4.737",
+   "themen": [
+    "tapering"
+   ],
+   "zitiert_unsere": [
+    "Vachon et al., 2021",
+    "Wang et al., 2023"
+   ]
+  },
+  "W7170067288": {
+   "titel": "The effects of detraining on body composition and cardiometabolic health: a systematic review and meta-analysis of randomized controlled trials",
+   "jahr": 2026,
+   "pmid": "42558561",
+   "doi": "10.3389/fphys.2026.1891899",
+   "themen": [
+    "tapering"
+   ],
+   "zitiert_unsere": [
+    "Bosquet et al., 2013",
+    "Mujika & Padilla, 2000a",
+    "Mujika & Padilla, 2000b",
+    "Zheng et al., 2022"
+   ]
+  },
+  "W7214728162": {
+   "titel": "Antioxidant Provision of Vegan and Vegetarian Versus Omnivorous Diets in Apparently Healthy Humans: A Systematic Review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3390/dietetics5040059",
+   "themen": [
+    "vegan"
+   ],
+   "zitiert_unsere": [
+    "Bakaloudi et al., 2021",
+    "Dinu et al., 2017",
+    "Neufingerl & Eilander, 2021"
+   ]
+  },
+  "W7204669297": {
+   "titel": "NUTRITIONAL STATUS AND HEALTH OUTCOME IN VEGETARIAN, VEGAN AND NON-VEGETARIAN DIETS: A SYSTEMATIC REVIEW AND META-ANALYSIS",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.70034/ijmedph.2026.3.155",
+   "themen": [
+    "vegan"
+   ],
+   "zitiert_unsere": [
+    "Dybvik et al., 2023",
+    "Neufingerl & Eilander, 2021",
+    "Selinger et al., 2023"
+   ]
+  },
+  "W7225375487": {
+   "titel": "Eccentric vs. plyometric training for hamstring health in soccer: a systematic review and meta-analysis of injury prevention and athletic performance",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1038/s41598-026-79351-y",
+   "themen": [
+    "verletzungspraevention"
+   ],
+   "zitiert_unsere": [
+    "Rudisill et al., 2023",
+    "van Dyk et al., 2019"
+   ]
+  },
+  "W7196956071": {
+   "titel": "Effectiveness of eccentric hamstring training in preventing sports-related injuries: a systematic review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.5114/pq/217801",
+   "themen": [
+    "verletzungspraevention"
+   ],
+   "zitiert_unsere": [
+    "Rudisill et al., 2023",
+    "Vatovec et al., 2020",
+    "van Dyk et al., 2019"
+   ]
+  },
+  "W7214910847": {
+   "titel": "Effects of acute Capsaicin analogue intake on athletic performance: a three-level meta-analysis",
+   "jahr": 2026,
+   "pmid": "42816054",
+   "doi": "10.1080/15502783.2026.2733576",
+   "themen": [
+    "verletzungspraevention"
+   ],
+   "zitiert_unsere": [
+    "Lauersen et al., 2014",
+    "Lauersen et al., 2018"
+   ]
+  },
+  "W7166539676": {
+   "titel": "Movement Retraining and Peak Landing Force, a Modifiable Anterior Cruciate Ligament Injury Risk Marker, in Athletes: A Systematic Review and Meta-Analysis for Primary Prevention",
+   "jahr": 2026,
+   "pmid": "42496398",
+   "doi": "10.3390/jfmk11030259",
+   "themen": [
+    "verletzungspraevention"
+   ],
+   "zitiert_unsere": [
+    "Huang et al., 2020",
+    "Webster & Hewett, 2018"
+   ]
+  },
+  "W7155571287": {
+   "titel": "Technology-assisted training load monitoring and injury risk in elite and professional team sports: a systematic review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.47197/retos.v80.118930",
+   "themen": [
+    "verletzungspraevention"
+   ],
+   "zitiert_unsere": [
+    "Gabbett, 2016",
+    "Impellizzeri et al., 2020"
+   ]
+  },
+  "W7213547269": {
+   "titel": "‘Pushing’ Versus ‘Holding’ Isometric Muscle Actions: A Scoping And Systematic Review With Meta-analyses",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1249/01.mss.0001264084.99230.dc",
+   "themen": [
+    "verletzungspraevention"
+   ],
+   "zitiert_unsere": [
+    "Impellizzeri et al., 2021",
+    "van Dyk et al., 2019"
+   ]
+  },
+  "W7239756012": {
+   "titel": "Comparative efficacy of dose-stratified vitamin D interventions with or without calcium on muscle mass, muscle strength, and physical performance: a systematic review and Bayesian network meta-analysis of randomized controlled trials",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3389/fnut.2026.1986255",
+   "themen": [
+    "vitamin-d-k2"
+   ],
+   "zitiert_unsere": [
+    "Beaudart et al., 2014",
+    "Tomlinson et al., 2015"
+   ]
+  },
+  "W7203547423": {
+   "titel": "Efecto de la suplementación con vitamina K2 sobre el riesgo de fractura vertebral en mujeres posmenopáusicas con osteoporosis: revisión sistemática y metaanálisis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.65640/7sy8ms56",
+   "themen": [
+    "vitamin-d-k2"
+   ],
+   "zitiert_unsere": [
+    "Ma et al., 2022",
+    "Zhang et al., 2025"
+   ]
+  },
+  "W7170093219": {
+   "titel": "Effect of oral contraceptive use on cardiorespiratory and immune function in premenopausal women involved in exercise: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "42558369",
+   "doi": "10.3389/fphys.2026.1728032",
+   "themen": [
+    "zyklus"
+   ],
+   "zitiert_unsere": [
+    "Elliott-Sale et al., 2020",
+    "Thompson et al., 2020"
+   ]
+  },
+  "W7212311460": {
+   "titel": "Effects of menstrual cycle phases on muscle strength and hypertrophy in eumenorrheic women practicing resistance training: a systematic review",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.47197/retos.v83.119754",
+   "themen": [
+    "zyklus"
+   ],
+   "zitiert_unsere": [
+    "Blagrove et al., 2020",
+    "Kissow et al., 2022",
+    "McNulty et al., 2020",
+    "Meignié et al., 2021",
+    "Thompson et al., 2020"
+   ]
+  },
+  "W7163438776": {
+   "titel": "Menstrual cycle and athletic performance: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.5114/hm/216984",
+   "themen": [
+    "zyklus"
+   ],
+   "zitiert_unsere": [
+    "Blagrove et al., 2020",
+    "McNulty et al., 2020",
+    "Thompson et al., 2020"
+   ]
+  },
+  "W7213104362": {
+   "titel": "THE EFFICACY OF TRAINING PERIODIZATION STRATEGIES ADAPTED TO MENSTRUAL CYCLE PHASES: A SYSTEMATIC REVIEW OF EVIDENCE",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.31435/ijitss.3(51).2026.6410",
+   "themen": [
+    "zyklus"
+   ],
+   "zitiert_unsere": [
+    "Colenso-Semple et al., 2023",
+    "Kissow et al., 2022",
+    "Romero-Parra et al., 2021",
+    "Thompson et al., 2020"
+   ]
+  },
+  "W7167945507": {
+   "titel": "The Influence of the Phases of the Menstrual Cycle on Intrinsic Injury Risk Factors in Eumenorrheic Female Athletes or Physically Active Women—A Systematic Review",
+   "jahr": 2026,
+   "pmid": "42506840",
+   "doi": "10.3390/sports14070297",
+   "themen": [
+    "zyklus"
+   ],
+   "zitiert_unsere": [
+    "Janse de Jonge et al., 2019",
+    "McNulty et al., 2020",
+    "Niering et al., 2024"
+   ]
+  },
+  "W7212449758": {
+   "titel": "The internal and external characteristics of female netball match-play: A systematic review",
+   "jahr": 2026,
+   "pmid": "42732566",
+   "doi": "10.1080/02640414.2026.2728786",
+   "themen": [
+    "zyklus"
+   ],
+   "zitiert_unsere": [
+    "Blagrove et al., 2020",
+    "McNulty et al., 2020"
+   ]
+  }
+ }
+}
