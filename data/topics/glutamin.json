@@ -1,0 +1,202 @@
+{
+ "id": "glutamin",
+ "title": "Glutamin",
+ "stand": "2026-12-08",
+ "lead": "Glutamin wird als Immun-, Darm- und Regenerations-Supplement für Sportler beworben. Was zeigen Metaanalysen?",
+ "kurz": "Glutamin verbesserte bei Sportlern weder Immunsystem noch Leistung oder Körperbau; Hinweise gibt es nur für Darmmarker bei Ausdauerbelastung.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für Sportler. Bei normaler Ernährung mit ausreichend Protein ist Glutamin reichlich vorhanden.",
+ "rx": [
+  {
+   "label": "Immunsystem und Muskel",
+   "value": "kein Nutzen",
+   "text": "Metaanalyse mit 25 Studien ohne Effekt.",
+   "cite": "Ramezani Ahmadi et al. 2019"
+  },
+  {
+   "label": "Darm",
+   "value": "möglicher Nutzen bei Hitze und langen Belastungen",
+   "text": "Darmmarker sinken in den meisten Studien.",
+   "cite": "Chantler et al. 2022"
+  },
+  {
+   "label": "Bessere Hebel",
+   "value": "Protein, Kohlenhydrate",
+   "text": "Ausreichend Protein liefert Glutamin; Kohlenhydrate und Flüssigkeit schützen den Darm ebenfalls.",
+   "cite": "Chantler et al. 2022"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Ein Supplement, das sich seit Jahrzehnten hält, obwohl die Metaanalyse die Kernversprechen nicht stützt.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kein Effekt auf Immunsystem und Leistung",
+   "ev": "moderat",
+   "p": "25 Studien in der Metaanalyse ohne Nutzen für Immunsystem, Ausdauer oder Körperbau.",
+   "s": [
+    "ramezaniahmadi2019"
+   ]
+  },
+  {
+   "t": "Darmmarker sinken",
+   "ev": "niedrig",
+   "p": "Weniger Darmzellschaden bei Ausdauerbelastung in den meisten Studien.",
+   "s": [
+    "chantler2022"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "sport",
+   "name": "Leistung, Körperbau und Immunsystem",
+   "q": "Bringt Glutamin Sportlern etwas?",
+   "ev": "moderat",
+   "key": [
+    "47 Studien, davon 25 in der Metaanalyse: kein Effekt auf Immunsystem, aerobe Leistung oder Körperzusammensetzung; Gewicht −1,36 kg [−2,55; −0,16]; Neutrophile bei mehr als 200 mg/kg gesenkt; Blutzucker nach Belastung mit Glutamin-Dipeptid etwas höher (Ramezani Ahmadi et al., 2019)."
+   ],
+   "critic": "Die einzige umfassende Metaanalyse findet keinen Nutzen für die Kernversprechen (Immunsystem, Muskel, Leistung). Der kleine Gewichtseffekt ist schwer zu erklären und vermutlich nicht relevant.",
+   "s": [
+    "ramezaniahmadi2019"
+   ]
+  },
+  {
+   "id": "darm",
+   "name": "Darm bei Belastung",
+   "q": "Schützt Glutamin den Darm bei Ausdauerbelastung?",
+   "ev": "niedrig",
+   "key": [
+    "Review zu belastungsbedingten Darmschäden: Die meisten Studien mit Glutamin und Kolostrum fanden weniger Darmzellschaden und geringere Durchlässigkeit als mit Placebo; ob das Beschwerden oder Leistung verbessert, ist offen (Chantler et al., 2022)."
+   ],
+   "critic": "Marker-Studien ohne Metaanalyse und ohne klinische Endpunkte.",
+   "s": [
+    "chantler2022"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2019,
+   "t": "Kein Nutzen für Sportler",
+   "p": "Metaanalyse 25 Studien.",
+   "tag": "neu",
+   "s": "ramezaniahmadi2019"
+  },
+  {
+   "y": 2022,
+   "t": "Darm: Hinweise",
+   "p": "Systematischer Review.",
+   "tag": "neu",
+   "s": "chantler2022"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 2105 Einträgen, 266 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Immunsystem",
+   "kat": "infekte",
+   "items": [
+    {
+     "n": "Immunfunktion bei Sportlern",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 25,
+     "p": null,
+     "s": [
+      "ramezaniahmadi2019"
+     ],
+     "t": "Kein Effekt.",
+     "v": "sport",
+     "pop": "trainiert"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Leistung und Körperbau",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Aerobe Leistung",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 25,
+     "p": null,
+     "s": [
+      "ramezaniahmadi2019"
+     ],
+     "t": "Kein Effekt.",
+     "v": "sport",
+     "pop": "trainiert"
+    },
+    {
+     "n": "Körperzusammensetzung",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 25,
+     "p": null,
+     "s": [
+      "ramezaniahmadi2019"
+     ],
+     "t": "Kein Effekt; Gewicht −1,36 kg [−2,55; −0,16].",
+     "v": "sport",
+     "pop": "trainiert"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Darm",
+   "kat": "darm",
+   "items": [
+    {
+     "n": "Darmschaden bei Ausdauerbelastung",
+     "g": "C",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "chantler2022"
+     ],
+     "t": "Weniger Darmzellschaden und Durchlässigkeit in den meisten Studien.",
+     "v": "darm",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "ramezaniahmadi2019": {
+   "short": "Ramezani Ahmadi et al., 2019",
+   "year": 2019,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "29784526",
+   "apa": "Ramezani Ahmadi, A., Rayyani, E., Bahreini, M. &amp; Mansoori, A. (2019). The effect of glutamine supplementation on athletic performance, body composition, and immune function: A systematic review and a meta-analysis of clinical trials. <em>Clinical Nutrition, 38</em>(3), 1076–1091.",
+   "doi": "10.1016/j.clnu.2018.05.001"
+  },
+  "chantler2022": {
+   "short": "Chantler et al., 2022",
+   "year": 2022,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "35417467",
+   "apa": "Chantler, S., Griffiths, A., Matu, J., Davison, G., Holliday, A. &amp; Jones, B. (2022). A systematic review: Role of dietary supplements on markers of exercise-associated gut damage and permeability. <em>PLOS ONE, 17</em>(4), e0266379.",
+   "doi": "10.1371/journal.pone.0266379"
+  }
+ }
+}

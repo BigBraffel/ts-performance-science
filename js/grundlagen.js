@@ -55,7 +55,30 @@ const NAV = [
       { id: "koffein", title: "Koffein" },
       { id: "kreatin", title: "Kreatin" },
       { id: "natriumbicarbonat", title: "Natriumbicarbonat" },
-      { id: "nitrat", title: "Nitrat (Rote-Bete-Saft)" } ] },
+      { id: "nitrat", title: "Nitrat (Rote-Bete-Saft)" },
+      { id: "carnitin", title: "L-Carnitin" },
+      { id: "cordyceps", title: "Cordyceps" },
+      { id: "glutamin", title: "Glutamin" },
+      { id: "kolostrum", title: "Kolostrum" },
+      { id: "rhodiola", title: "Rhodiola (Rosenwurz)" },
+      { id: "taurin", title: "Taurin" } ] },
+    { title: "Hormone und Libido", sort: true, children: [
+      { id: "bockshornklee", title: "Bockshornklee" },
+      { id: "daspartat", title: "D-Asparaginsäure" },
+      { id: "ecdysteron", title: "Ecdysteron und Turkesteron" },
+      { id: "maca", title: "Maca" },
+      { id: "shilajit", title: "Shilajit" },
+      { id: "tongkatali", title: "Tongkat Ali" },
+      { id: "tribulus", title: "Tribulus" } ] },
+    { title: "Gehirn und Longevity", sort: true, children: [
+      { id: "coq10", title: "Coenzym Q10" },
+      { id: "loewenmaehne", title: "Löwenmähne (Lion's Mane)" },
+      { id: "nad", title: "NMN und NR (NAD+)" } ] },
+    { title: "Abnehmen und Stoffwechsel", sort: true, children: [
+      { id: "apfelessig", title: "Apfelessig" },
+      { id: "berberin", title: "Berberin" },
+      { id: "gruentee", title: "Grüntee-Extrakt" },
+      { id: "spirulina", title: "Spirulina" } ] },
     { title: "Vitamine und Mineralstoffe", sort: true, children: [
       { id: "b-vitamine", title: "B-Vitamine (inkl. Vitamin B12)" },
       { id: "calcium", title: "Calcium" },
@@ -85,10 +108,10 @@ const NAV = [
 /* Werkzeuge: als kompakte Leiste unter der Suche */
 const TOOLS = [{ id: "start", title: "Start" }, { id: "ziel", title: "Mein Ziel" }, { id: "mythen", title: "Mythen-Check" }, { id: "neu", title: "Neu" }, { id: "glossar", title: "Glossar" }, { id: "arbeitsweise", title: "So arbeiten wir" }];
 NAV.forEach(g => g.items.forEach(it => { if (it.sort) it.children.sort((x, y) => x.title.localeCompare(y.title, "de")); }));
-const AVAILABLE = ["maximalkraft", "hypertrophie", "ausdauer", "regeneration", "protein", "kreatin", "omega-3", "zink", "magnesium", "vitamin-d-k2", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "kollagen", "multivitamin", "vitamin-c", "eisen", "calcium", "ashwagandha", "b-vitamine", "probiotika", "kohlenhydrate", "fette", "dehnen", "aufwaermen", "verletzungspraevention", "koerpergewicht", "tapering", "zyklus", "schlaf", "energiebilanz", "fluessigkeit", "timing", "natriumbicarbonat", "citrullin", "hmb", "melatonin", "curcumin", "interferenz", "periodisierung", "hiit", "alter", "vegan", "alkohol", "kraftdiagnostik", "ausdauerdiagnostik", "kraftausdauer", "baldrian", "theanin", "glycin", "sauerkirsche", "tryptophan", "lavendel", "gaba", "cbd"];
+const AVAILABLE = ["maximalkraft", "hypertrophie", "ausdauer", "regeneration", "protein", "kreatin", "omega-3", "zink", "magnesium", "vitamin-d-k2", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "kollagen", "multivitamin", "vitamin-c", "eisen", "calcium", "ashwagandha", "b-vitamine", "probiotika", "kohlenhydrate", "fette", "dehnen", "aufwaermen", "verletzungspraevention", "koerpergewicht", "tapering", "zyklus", "schlaf", "energiebilanz", "fluessigkeit", "timing", "natriumbicarbonat", "citrullin", "hmb", "melatonin", "curcumin", "interferenz", "periodisierung", "hiit", "alter", "vegan", "alkohol", "kraftdiagnostik", "ausdauerdiagnostik", "kraftausdauer", "baldrian", "theanin", "glycin", "sauerkirsche", "tryptophan", "lavendel", "gaba", "cbd", "tongkatali", "shilajit", "tribulus", "daspartat", "ecdysteron", "maca", "bockshornklee", "loewenmaehne", "cordyceps", "rhodiola", "nad", "kolostrum", "taurin", "carnitin", "glutamin", "apfelessig", "spirulina", "gruentee", "coq10", "berberin"];
 
 const PAGES = ["start", "ziel", "mythen", "vergleich", "sicherheit", "wechselwirkungen", "stack", "supplemente", "suche", "neu", "glossar", "hinweis", "arbeitsweise"]; /* Seiten ohne eigene Themendatei */
-const SUPPS = ["protein", "kreatin", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "natriumbicarbonat", "citrullin", "hmb", "vitamin-d-k2", "vitamin-c", "b-vitamine", "multivitamin", "magnesium", "zink", "eisen", "calcium", "omega-3", "kollagen", "probiotika", "ashwagandha", "melatonin", "curcumin", "baldrian", "theanin", "glycin", "sauerkirsche", "tryptophan", "lavendel", "gaba", "cbd"]; /* Supplemente mit Wirkungsübersicht */
+const SUPPS = ["protein", "kreatin", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "natriumbicarbonat", "citrullin", "hmb", "vitamin-d-k2", "vitamin-c", "b-vitamine", "multivitamin", "magnesium", "zink", "eisen", "calcium", "omega-3", "kollagen", "probiotika", "ashwagandha", "melatonin", "curcumin", "baldrian", "theanin", "glycin", "sauerkirsche", "tryptophan", "lavendel", "gaba", "cbd", "tongkatali", "shilajit", "tribulus", "daspartat", "ecdysteron", "maca", "bockshornklee", "loewenmaehne", "cordyceps", "rhodiola", "nad", "kolostrum", "taurin", "carnitin", "glutamin", "apfelessig", "spirulina", "gruentee", "coq10", "berberin"]; /* Supplemente mit Wirkungsübersicht */
 const supList = () => SUPPS.filter(id => AVAILABLE.includes(id)).sort((a, b) => findTitle(a).localeCompare(findTitle(b), "de"));
 const $ = (id) => document.getElementById(id);
 const evLabel = { hoch: "Evidenz hoch", moderat: "Evidenz moderat", niedrig: "Evidenz niedrig" };

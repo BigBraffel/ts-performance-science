@@ -1,0 +1,245 @@
+{
+ "id": "tongkatali",
+ "title": "Tongkat Ali (Eurycoma longifolia)",
+ "stand": "2026-12-08",
+ "lead": "Hebt Tongkat Ali das Testosteron, wie es auf Social Media heißt? Zusammengefasst aus Metaanalysen und einem unabhängigen Review zu „Testosteron-Boostern“.",
+ "kurz": "Tongkat Ali steigerte das Testosteron in kleinen, meist herstellernahen Studien; unabhängige Übersichten halten das nur für möglich, und für Leistung, Muskel oder Erektion fehlen belastbare Belege.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Männer, die über einen „natürlichen Testosteron-Booster“ nachdenken. Ein ärztlich festgestellter Testosteronmangel gehört in ärztliche Behandlung.",
+ "rx": [
+  {
+   "label": "Erwartung",
+   "value": "höchstens kleiner Hormoneffekt",
+   "text": "Der Anstieg ist in kleinen Studien gezeigt; ob er bei normalen Werten Muskel oder Leistung verändert, ist nicht untersucht.",
+   "cite": "Leisegang et al. 2022; Morgado et al. 2024"
+  },
+  {
+   "label": "Präparat",
+   "value": "standardisierter Wurzelextrakt",
+   "text": "Die Studien nutzten meist standardisierte Extrakte bestimmter Hersteller; Ergebnisse lassen sich nicht auf beliebige Produkte übertragen.",
+   "cite": "Leisegang et al. 2022"
+  },
+  {
+   "label": "Sexualfunktion",
+   "value": "nicht belegt",
+   "text": "Die Metaanalyse fand insgesamt keinen Effekt auf die Erektionsfunktion.",
+   "cite": "Kotirum et al. 2015"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Die positiven Befunde stammen aus wenigen, kleinen und oft herstellernahen Studien. Pflanzliche „Booster“ sind zudem besonders häufig mit nicht deklarierten Substanzen verunreinigt.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Testosteron: möglich, aber unsicher",
+   "ev": "niedrig",
+   "p": "Eine Metaanalyse fand einen großen Anstieg (5 kleine RCTs); ein unabhängiges Review stuft Tongkat Ali nur als „möglicherweise wirksam“ ein.",
+   "s": [
+    "leisegang2022",
+    "morgado2024"
+   ]
+  },
+  {
+   "t": "Kein belegter Effekt auf die Erektion",
+   "ev": "niedrig",
+   "p": "Insgesamt kein Unterschied zu Placebo; nur Männer mit schlechtem Ausgangswert verbesserten sich etwas.",
+   "s": [
+    "kotirum2015",
+    "thu2017"
+   ]
+  },
+  {
+   "t": "Leistung und Muskelmasse nicht untersucht",
+   "ev": "niedrig",
+   "p": "Für Kraft, Muskelaufbau oder Ausdauer fanden sich keine Metaanalysen.",
+   "s": [
+    "morgado2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "hormone",
+   "name": "Testosteron",
+   "q": "Steigert Tongkat Ali das Testosteron?",
+   "ev": "niedrig",
+   "key": [
+    "5 RCTs in der Metaanalyse (9 Studien im Review): Gesamttestosteron stieg mit Eurycoma longifolia deutlich (SMD 1,35 [0,57; 2,14]), bestätigt in der Untergruppe mit Hypogonadismus (Leisegang et al., 2022).",
+    "Review von 52 Studien zu 27 „Testosteron-Boostern“ aus Social Media und Onlinehandel: Die meisten steigerten das Testosteron nicht; Eurycoma longifolia gilt als „möglicherweise wirksam“ bei Männern mit spätem Hypogonadismus und bei gesunden Männern – auf Basis von nur 3 Studien (Morgado et al., 2024)."
+   ],
+   "critic": "Die große Effektstärke beruht auf 5 kleinen Studien, die überwiegend von Herstellern standardisierter Extrakte stammen; Hypogonadale und Gesunde sind gemischt. Ein SMD von 1,35 ist für ein Pflanzenextrakt ungewöhnlich groß und spricht eher für Verzerrung als für einen sicheren Effekt. Das unabhängige Review von 2024 stuft Tongkat Ali daher nur als „möglicherweise wirksam“ ein. Ob ein Anstieg bei Männern mit normalen Werten Muskel oder Leistung verbessert, wurde nicht untersucht.",
+   "figs": [
+    {
+     "id": "ta-t",
+     "title": "Tongkat Ali: Gesamttestosteron",
+     "cap": "SMD gegenüber Kontrolle mit 95-%-KI (5 RCTs).",
+     "type": "forest",
+     "data": [
+      {
+       "l": "5 RCTs",
+       "sub": "Leisegang et al., 2022",
+       "es": 1.352,
+       "lo": 0.565,
+       "hi": 2.138
+      }
+     ],
+     "opts": {
+      "min": -0.5,
+      "max": 2.5,
+      "ticks": [
+       -0.5,
+       0,
+       0.5,
+       1,
+       1.5,
+       2,
+       2.5
+      ],
+      "ref": 0,
+      "leftLab": "Placebo besser",
+      "rightLab": "Supplement besser"
+     }
+    }
+   ],
+   "s": [
+    "leisegang2022",
+    "morgado2024"
+   ]
+  },
+  {
+   "id": "sexualfunktion",
+   "name": "Sexualfunktion",
+   "q": "Hilft Tongkat Ali bei Erektionsproblemen?",
+   "ev": "niedrig",
+   "key": [
+    "2 RCTs mit 139 Männern: kein signifikanter Unterschied im IIEF-5 nach 12 Wochen (+0,91 [−1,50; 3,33]) bei hoher Heterogenität; nur bei schlechterem Ausgangswert +2,15 Punkte [1,03; 3,27] (Kotirum et al., 2015).",
+    "11 klinische Studien: 7 fanden Vorteile für die männliche Sexualgesundheit, 4 keine ausreichenden Effekte (Thu et al., 2017)."
+   ],
+   "critic": "Die einzige Metaanalyse findet insgesamt keinen Effekt; der positive Review zählt lediglich Studien und bewertet ihre Qualität kaum. Die Datenbasis ist zu klein für eine Empfehlung.",
+   "s": [
+    "kotirum2015",
+    "thu2017"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2015,
+   "t": "Erektion: kein Gesamteffekt",
+   "p": "Nur bei schlechtem Ausgangswert besser.",
+   "tag": "neu",
+   "s": "kotirum2015"
+  },
+  {
+   "y": 2017,
+   "t": "Viele positive Einzelstudien",
+   "p": "7 von 11 Studien positiv.",
+   "tag": "neu",
+   "s": "thu2017"
+  },
+  {
+   "y": 2022,
+   "t": "Testosteron steigt",
+   "p": "SMD 1,35 aus 5 kleinen RCTs.",
+   "tag": "neu",
+   "s": "leisegang2022"
+  },
+  {
+   "y": 2024,
+   "t": "Nur „möglicherweise wirksam“",
+   "p": "Unabhängiges Review relativiert.",
+   "tag": "rel",
+   "s": "morgado2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 101 Einträgen, 17 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 4 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Hormone",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Gesamttestosteron",
+     "g": "B",
+     "d": "auf",
+     "m": 3,
+     "b": "nutzen",
+     "k": 5,
+     "p": null,
+     "s": [
+      "leisegang2022",
+      "morgado2024"
+     ],
+     "t": "SMD 1,35 [0,57; 2,14] in 5 kleinen RCTs; unabhängig nur als „möglicherweise wirksam“ eingestuft.",
+     "v": "hormone",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sexualfunktion",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Erektionsfunktion (IIEF-5)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 2,
+     "p": 139,
+     "s": [
+      "kotirum2015"
+     ],
+     "t": "+0,91 Punkte [−1,50; 3,33], nicht signifikant.",
+     "v": "sexualfunktion",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "leisegang2022": {
+   "short": "Leisegang et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "36013514",
+   "apa": "Leisegang, K., Finelli, R., Sikka, S. C. &amp; Panner Selvam, M. K. (2022). Eurycoma longifolia (Jack) improves serum total testosterone in men: A systematic review and meta-analysis of clinical trials. <em>Medicina, 58</em>(8), 1047.",
+   "doi": "10.3390/medicina58081047"
+  },
+  "morgado2024": {
+   "short": "Morgado et al., 2024",
+   "year": 2024,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "37697053",
+   "apa": "Morgado, A., Tsampoukas, G., Sokolakis, I., Schoentgen, N., Urkmez, A. &amp; Sarikaya, S. (2024). Do \"testosterone boosters\" really increase serum total testosterone? A systematic review. <em>International Journal of Impotence Research, 36</em>(4), 348–364.",
+   "doi": "10.1038/s41443-023-00763-9"
+  },
+  "kotirum2015": {
+   "short": "Kotirum et al., 2015",
+   "year": 2015,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "26365449",
+   "apa": "Kotirum, S., Ismail, S. B. &amp; Chaiyakunapruk, N. (2015). Efficacy of Tongkat Ali (Eurycoma longifolia) on erectile function improvement: systematic review and meta-analysis of randomized controlled trials. <em>Complementary Therapies in Medicine, 23</em>(5), 693–8.",
+   "doi": "10.1016/j.ctim.2015.07.009"
+  },
+  "thu2017": {
+   "short": "Thu et al., 2017",
+   "year": 2017,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "28259255",
+   "apa": "Thu, H. E., Mohamed, I. N., Hussain, Z., Jayusman, P. A. &amp; Shuid, A. N. (2017). Eurycoma longifolia as a potential adoptogen of male sexual health: a systematic review on clinical studies. <em>Chinese Journal of Natural Medicines, 15</em>(1), 71–80.",
+   "doi": "10.1016/S1875-5364(17)30010-9"
+  }
+ }
+}

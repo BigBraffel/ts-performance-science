@@ -1,0 +1,285 @@
+{
+ "id": "kolostrum",
+ "title": "Kolostrum (Biestmilch)",
+ "stand": "2026-12-08",
+ "lead": "Rinder-Kolostrum wird als Immun-, Darm- und Muskel-Booster beworben. Was zeigen Metaanalysen und Reviews zum Sport?",
+ "kurz": "Kolostrum senkte in kleinen Studien Atemwegsinfekte bei trainierenden Erwachsenen und Darmdurchlässigkeitsmarker; für Leistung, Muskel oder IGF-1 fehlen Belege.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für Sportler in intensiven Trainingsphasen. Nicht für Menschen mit Milcheiweißallergie.",
+ "rx": [
+  {
+   "label": "Infekte",
+   "value": "möglicher Schutz in harten Phasen",
+   "text": "Weniger Tage mit Atemwegsbeschwerden über 8–12 Wochen.",
+   "cite": "Jones et al. 2016"
+  },
+  {
+   "label": "Leistung",
+   "value": "kein belegter Effekt",
+   "text": "Weder Leistung noch IGF-1 steigen verlässlich.",
+   "cite": "Davison 2021"
+  },
+  {
+   "label": "Produkt",
+   "value": "Qualität schwankt",
+   "text": "Die Bioaktivität unterscheidet sich zwischen Produkten deutlich.",
+   "cite": "Davison 2021"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Kolostrum gehört zu den wenigen „Immun“-Supplementen mit sportbezogenen RCTs – die Datenbasis ist aber klein.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Weniger Atemwegsinfekte bei Trainierenden",
+   "ev": "niedrig",
+   "p": "Rate Ratio 0,56 für Tage mit Beschwerden, aber nur 152 Personen und schwache Studien.",
+   "s": [
+    "jones2016",
+    "davison2021"
+   ]
+  },
+  {
+   "t": "Darmmarker sinken",
+   "ev": "niedrig",
+   "p": "Laktulose-Verhältnis niedriger, bei extremer Heterogenität.",
+   "s": [
+    "hajihashemi2024",
+    "chantler2022"
+   ]
+  },
+  {
+   "t": "Kein belegter Muskel- oder Leistungseffekt",
+   "ev": "niedrig",
+   "p": "IGF-1 steigt nicht verlässlich; wenig Daten zur Leistung.",
+   "s": [
+    "davison2021"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "infekte",
+   "name": "Infekte bei Sportlern",
+   "q": "Schützt Kolostrum Sportler vor Infekten?",
+   "ev": "niedrig",
+   "key": [
+    "5 RCTs mit 152 trainierenden Erwachsenen über 8–12 Wochen: 44 % weniger Tage mit Atemwegsbeschwerden (Rate Ratio 0,56 [0,43; 0,72]) und 38 % weniger Episoden (0,62 [0,40; 0,99]); 4 von 5 Studien mit mittlerem oder hohem Verzerrungsrisiko (Jones et al., 2016).",
+    "Übersicht zum Einsatz im Sport: stärkere Hinweise für Immunfunktion und Infektrisiko, vor allem in intensiven Trainingsphasen (Davison, 2021)."
+   ],
+   "critic": "Der Effekt ist groß, beruht aber auf nur 152 Personen und schwach berichteten Studien; die meisten Einzelstudien waren für sich nicht signifikant.",
+   "figs": [
+    {
+     "id": "ko-urs",
+     "title": "Kolostrum: Atemwegsbeschwerden",
+     "cap": "Rate Ratio gegenüber Placebo mit 95-%-KI (5 RCTs). Unter 1 = seltener.",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Tage mit Beschwerden",
+       "sub": "Jones et al., 2016",
+       "es": 0.56,
+       "lo": 0.43,
+       "hi": 0.72
+      },
+      {
+       "l": "Episoden",
+       "sub": "Jones et al., 2016",
+       "es": 0.62,
+       "lo": 0.4,
+       "hi": 0.99
+      }
+     ],
+     "opts": {
+      "min": 0.25,
+      "max": 1.25,
+      "ticks": [
+       0.25,
+       0.5,
+       0.75,
+       1,
+       1.25
+      ],
+      "ref": 1,
+      "leftLab": "Kolostrum besser",
+      "rightLab": "Placebo besser"
+     }
+    }
+   ],
+   "s": [
+    "jones2016",
+    "davison2021"
+   ]
+  },
+  {
+   "id": "darm",
+   "name": "Darmdurchlässigkeit",
+   "q": "Schützt Kolostrum den Darm bei Belastung?",
+   "ev": "niedrig",
+   "key": [
+    "10 Studien mit Sportlern und Patienten: Laktulose/Rhamnose-Verhältnis −0,24 [−0,43; −0,04] bei extremer Heterogenität (I² = 99 %); I-FABP unverändert (Hajihashemi et al., 2024).",
+    "Review zu belastungsbedingten Darmschäden: Die meisten Studien mit Kolostrum und Glutamin fanden weniger Darmschadens- und Durchlässigkeitsmarker als mit Placebo (Chantler et al., 2022)."
+   ],
+   "critic": "Die Marker sinken, aber ob das Magen-Darm-Beschwerden oder Leistung verbessert, ist nicht untersucht.",
+   "s": [
+    "hajihashemi2024",
+    "chantler2022"
+   ]
+  },
+  {
+   "id": "leistung",
+   "name": "Leistung, Körperbau und IGF-1",
+   "q": "Steigert Kolostrum Leistung oder Muskel?",
+   "ev": "niedrig",
+   "key": [
+    "Begrenzte Belege für Körperbau und Leistung; ein Anstieg des IGF-1 im Blut, wie früher vermutet, bestätigt sich in der Gesamtheit der Studien nicht (Davison, 2021)."
+   ],
+   "critic": "Für Leistung und Muskelaufbau gibt es keine Metaanalyse; die Wirkung schwankt zudem stark zwischen Produkten.",
+   "s": [
+    "davison2021"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2016,
+   "t": "Weniger Infekte",
+   "p": "5 RCTs mit Trainierenden.",
+   "tag": "neu",
+   "s": "jones2016"
+  },
+  {
+   "y": 2021,
+   "t": "Kein IGF-1-Anstieg",
+   "p": "Übersicht Sport.",
+   "tag": "rel",
+   "s": "davison2021"
+  },
+  {
+   "y": 2022,
+   "t": "Darmschaden geringer",
+   "p": "Systematischer Review.",
+   "tag": "neu",
+   "s": "chantler2022"
+  },
+  {
+   "y": 2024,
+   "t": "Darmdurchlässigkeit sinkt",
+   "p": "Metaanalyse.",
+   "tag": "conf",
+   "s": "hajihashemi2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 769 Einträgen, 100 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 4 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Infekte",
+   "kat": "infekte",
+   "items": [
+    {
+     "n": "Tage mit Atemwegsbeschwerden",
+     "g": "B",
+     "d": "ab",
+     "m": 3,
+     "b": "nutzen",
+     "k": 5,
+     "p": 152,
+     "s": [
+      "jones2016"
+     ],
+     "t": "Rate Ratio 0,56 [0,43; 0,72].",
+     "v": "infekte",
+     "pop": "trainiert"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Darm",
+   "kat": "darm",
+   "items": [
+    {
+     "n": "Darmdurchlässigkeit",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 10,
+     "p": null,
+     "s": [
+      "hajihashemi2024",
+      "chantler2022"
+     ],
+     "t": "Laktulose/Rhamnose −0,24; I-FABP unverändert.",
+     "v": "darm",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Leistung und Muskel",
+   "kat": "masse",
+   "items": [
+    {
+     "n": "Körperbau und Leistung",
+     "g": "D",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "davison2021"
+     ],
+     "t": "Begrenzte Belege; IGF-1 steigt nicht verlässlich.",
+     "v": "leistung",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "jones2016": {
+   "short": "Jones et al., 2016",
+   "year": 2016,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "27462401",
+   "apa": "Jones, A. W., March, D. S., Curtis, F. &amp; Bridle, C. (2016). Bovine colostrum supplementation and upper respiratory symptoms during exercise training: a systematic review and meta-analysis of randomised controlled trials. <em>BMC Sports Science, Medicine and Rehabilitation, 8</em>, 21.",
+   "doi": "10.1186/s13102-016-0047-8"
+  },
+  "hajihashemi2024": {
+   "short": "Hajihashemi et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38361147",
+   "apa": "Hajihashemi, P., Haghighatdoost, F., Kassaian, N., Hoveida, L., Tamizifar, B., Nili, H., Rahim Khorasani, M. &amp; Adibi, P. (2024). Bovine colostrum in increased intestinal permeability in healthy athletes and patients: A meta-analysis of randomized clinical trials. <em>Digestive Diseases and Sciences, 69</em>(4), 1345–1360.",
+   "doi": "10.1007/s10620-023-08219-2"
+  },
+  "davison2021": {
+   "short": "Davison, 2021",
+   "year": 2021,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "34073917",
+   "apa": "Davison, G. (2021). The use of bovine colostrum in sport and exercise. <em>Nutrients, 13</em>(6), 1789.",
+   "doi": "10.3390/nu13061789"
+  },
+  "chantler2022": {
+   "short": "Chantler et al., 2022",
+   "year": 2022,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "35417467",
+   "apa": "Chantler, S., Griffiths, A., Matu, J., Davison, G., Holliday, A. &amp; Jones, B. (2022). A systematic review: Role of dietary supplements on markers of exercise-associated gut damage and permeability. <em>PLOS ONE, 17</em>(4), e0266379.",
+   "doi": "10.1371/journal.pone.0266379"
+  }
+ }
+}

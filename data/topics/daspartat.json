@@ -1,0 +1,236 @@
+{
+ "id": "daspartat",
+ "title": "D-Asparaginsäure (DAA)",
+ "stand": "2026-12-08",
+ "lead": "D-Asparaginsäure wird als Testosteron-Booster für Kraftsportler beworben. Was zeigen Studien mit Menschen, die trainieren?",
+ "kurz": "D-Asparaginsäure hebt bei trainierenden Männern das Testosteron nicht und verbessert weder Kraft noch Muskelaufbau; 6 g pro Tag senkten das Testosteron sogar.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für Kraftsportler und gesunde Männer.",
+ "rx": [
+  {
+   "label": "Testosteron",
+   "value": "kein Anstieg",
+   "text": "Drei RCTs mit Trainierenden fanden keinen Anstieg; 6 g/Tag senkten die Werte.",
+   "cite": "Willoughby &amp; Leutholtz 2013; Melville et al. 2015; Płoszczyca et al. 2023"
+  },
+  {
+   "label": "Kraft und Muskel",
+   "value": "kein Zusatznutzen",
+   "text": "Zuwächse durch Training waren mit und ohne D-Asparaginsäure gleich.",
+   "cite": "Willoughby &amp; Leutholtz 2013"
+  },
+  {
+   "label": "Dosis",
+   "value": "keine sinnvolle",
+   "text": "3 g ohne Effekt, 6 g ungünstig.",
+   "cite": "Melville et al. 2015"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Hohe Testosteronanstiege stammen aus Tierversuchen; sie lassen sich bei trainierenden Menschen nicht bestätigen.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kein Testosteronanstieg bei Trainierenden",
+   "ev": "moderat",
+   "p": "Drei RCTs übereinstimmend; 6 g/Tag senkten Gesamt- und freies Testosteron.",
+   "s": [
+    "willoughby2013",
+    "melville2015",
+    "ploszczyca2023"
+   ]
+  },
+  {
+   "t": "Kein Effekt auf Kraft und Körperbau",
+   "ev": "niedrig",
+   "p": "Trainingszuwächse unterschieden sich nicht von Placebo.",
+   "s": [
+    "willoughby2013"
+   ]
+  },
+  {
+   "t": "Belege vor allem aus Tierversuchen",
+   "ev": "moderat",
+   "p": "Beim Menschen sind die Daten wenige, schwach und uneinheitlich.",
+   "s": [
+    "roshanzamir2017",
+    "morgado2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "hormone",
+   "name": "Testosteron und Training",
+   "q": "Hebt D-Asparaginsäure das Testosteron und verbessert sie das Training?",
+   "ev": "moderat",
+   "key": [
+    "4 Studien am Menschen und 23 an Tieren: Bei Tieren stieg das Testosteron, beim Menschen waren die Ergebnisse uneinheitlich und die Studien wenige und schwach (Roshanzamir & Safavi, 2017).",
+    "28 Tage schweres Krafttraining mit D-Asparaginsäure: Kraft und Körperzusammensetzung stiegen in beiden Gruppen gleich; Testosteron, LH und Östradiol blieben unverändert (Willoughby & Leutholtz, 2013).",
+    "Krafttrainierte Männer: 3 g/Tag ohne Effekt, 6 g/Tag senkten Gesamt- und freies Testosteron (Melville et al., 2015).",
+    "Boxer, 6 g/Tag über 14 Tage: kein Effekt auf Testosteron, LH oder Blutbildung (Płoszczyca et al., 2023).",
+    "Review zu Testosteron-Boostern: D-Asparaginsäure zählt nicht zu den möglicherweise wirksamen Mitteln (Morgado et al., 2024)."
+   ],
+   "critic": "Die Idee stammt aus Tierstudien und einer frühen Studie an untrainierten Männern. Alle RCTs mit Trainierenden fanden keinen Anstieg; die höhere Dosis senkte das Testosteron sogar. Damit ist die Aussage für Sportler recht klar.",
+   "figs": [],
+   "s": [
+    "roshanzamir2017",
+    "willoughby2013",
+    "melville2015",
+    "ploszczyca2023",
+    "morgado2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2013,
+   "t": "Kein Effekt mit Krafttraining",
+   "p": "Hormone, Kraft und Körperbau unverändert.",
+   "tag": "neu",
+   "s": "willoughby2013"
+  },
+  {
+   "y": 2015,
+   "t": "6 g senken Testosteron",
+   "p": "3 g ohne Effekt.",
+   "tag": "contra",
+   "s": "melville2015"
+  },
+  {
+   "y": 2017,
+   "t": "Tiere ja, Menschen unklar",
+   "p": "Systematischer Review.",
+   "tag": "rel",
+   "s": "roshanzamir2017"
+  },
+  {
+   "y": 2023,
+   "t": "Boxer: kein Effekt",
+   "p": "6 g/Tag über 14 Tage.",
+   "tag": "conf",
+   "s": "ploszczyca2023"
+  },
+  {
+   "y": 2024,
+   "t": "Nicht unter den wirksamen Boostern",
+   "p": "Review zu Testosteron-Boostern.",
+   "tag": "conf",
+   "s": "morgado2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 184 Einträgen, 41 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Hormone",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Testosteron (3 g/Tag)",
+     "g": "D",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 3,
+     "p": null,
+     "s": [
+      "willoughby2013",
+      "melville2015"
+     ],
+     "t": "Unverändert bei krafttrainierten Männern.",
+     "v": "hormone",
+     "pop": "trainiert"
+    },
+    {
+     "n": "Testosteron (6 g/Tag)",
+     "g": "D",
+     "d": "ab",
+     "m": 1,
+     "b": "schaden",
+     "k": 2,
+     "p": null,
+     "s": [
+      "melville2015",
+      "ploszczyca2023"
+     ],
+     "t": "In einer Studie gesenkt, in einer unverändert.",
+     "v": "hormone",
+     "pop": "trainiert"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Kraft und Muskel",
+   "kat": "kraft",
+   "items": [
+    {
+     "n": "Kraft und fettfreie Masse mit Training",
+     "g": "D",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 1,
+     "p": null,
+     "s": [
+      "willoughby2013"
+     ],
+     "t": "Zuwächse gleich wie mit Placebo.",
+     "v": "hormone",
+     "pop": "trainiert"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "roshanzamir2017": {
+   "short": "Roshanzamir & Safavi, 2017",
+   "year": 2017,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "28280794",
+   "apa": "Roshanzamir, F. &amp; Safavi, S. M. (2017). The putative effects of D-aspartic acid on blood testosterone levels: A systematic review. <em>International Journal of Reproductive BioMedicine, 15</em>(1), 1–10."
+  },
+  "willoughby2013": {
+   "short": "Willoughby & Leutholtz, 2013",
+   "year": 2013,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "24074738",
+   "apa": "Willoughby, D. S. &amp; Leutholtz, B. (2013). D-aspartic acid supplementation combined with 28 days of heavy resistance training has no effect on body composition, muscle strength, and serum hormones associated with the hypothalamo-pituitary-gonadal axis in resistance-trained men. <em>Nutrition Research, 33</em>(10), 803–10.",
+   "doi": "10.1016/j.nutres.2013.07.010"
+  },
+  "melville2015": {
+   "short": "Melville et al., 2015",
+   "year": 2015,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "25844073",
+   "apa": "Melville, G. W., Siegler, J. C. &amp; Marshall, P. W. (2015). Three and six grams supplementation of d-aspartic acid in resistance trained men. <em>Journal of the International Society of Sports Nutrition, 12</em>, 15.",
+   "doi": "10.1186/s12970-015-0078-7"
+  },
+  "ploszczyca2023": {
+   "short": "Płoszczyca et al., 2023",
+   "year": 2023,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "38201906",
+   "apa": "Płoszczyca, K., Czuba, M., Zakrzeska, A. &amp; Gajda, R. (2023). The effects of six-gram D-aspartic acid supplementation on the testosterone, cortisol, and hematological responses of male boxers subjected to 11 days of nocturnal exposure to normobaric hypoxia. <em>Nutrients, 16</em>(1), 76.",
+   "doi": "10.3390/nu16010076"
+  },
+  "morgado2024": {
+   "short": "Morgado et al., 2024",
+   "year": 2024,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "37697053",
+   "apa": "Morgado, A., Tsampoukas, G., Sokolakis, I., Schoentgen, N., Urkmez, A. &amp; Sarikaya, S. (2024). Do \"testosterone boosters\" really increase serum total testosterone? A systematic review. <em>International Journal of Impotence Research, 36</em>(4), 348–364.",
+   "doi": "10.1038/s41443-023-00763-9"
+  }
+ }
+}

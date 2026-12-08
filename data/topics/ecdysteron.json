@@ -1,0 +1,189 @@
+{
+ "id": "ecdysteron",
+ "title": "Ecdysteron und Turkesteron",
+ "stand": "2026-12-08",
+ "lead": "Ecdysteroide aus Spinat, Quinoa oder Ajuga („Turkesteron“) werden als „natürliches Steroid“ beworben. Was ist am Menschen belegt?",
+ "kurz": "Eine kleine Studie fand mehr Muskel und Kraft mit Ecdysteron, eine zweite fand im Handelsprodukt kaum Wirkstoff und keinen Effekt; zu Turkesteron gibt es keine einzige Studie am Menschen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für Kraftsportler, die über „natürliche Anabolika“ nachdenken.",
+ "rx": [
+  {
+   "label": "Erwartung",
+   "value": "unklar",
+   "text": "Ein positives RCT, unabhängig nicht bestätigt.",
+   "cite": "Isenmann et al. 2019; Dissemond et al. 2025"
+  },
+  {
+   "label": "Produktqualität",
+   "value": "großes Risiko",
+   "text": "Ein geprüftes Handelsprodukt enthielt weniger als 1 % der angegebenen Menge.",
+   "cite": "Dissemond et al. 2025"
+  },
+  {
+   "label": "Wettkampfsport",
+   "value": "Dopingrisiko beachten",
+   "text": "Die Autoren der positiven Studie empfehlen, Ecdysteron als anaboles Mittel zu verbieten.",
+   "cite": "Isenmann et al. 2019"
+  }
+ ],
+ "note": "<b>Einordnung:</b> „Turkesteron“ ist ein Beispiel dafür, wie ein Supplement allein über Social Media populär werden kann – ohne jede Studie am Menschen.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Eine positive Studie, unbestätigt",
+   "ev": "niedrig",
+   "p": "Mehr Muskelmasse und Bankdrückkraft in einem 10-wöchigen RCT.",
+   "s": [
+    "isenmann2019"
+   ]
+  },
+  {
+   "t": "Handelsprodukte oft ohne Wirkstoff",
+   "ev": "niedrig",
+   "p": "Ein getestetes Produkt enthielt weniger als 1 % der Angabe und wirkte nicht.",
+   "s": [
+    "dissemond2025"
+   ]
+  },
+  {
+   "t": "Turkesteron ohne Humanstudien",
+   "ev": "niedrig",
+   "p": "Für Turkesteron gibt es keine Studie am Menschen; die Wirkweise der Ecdysteroide ist ungeklärt.",
+   "s": [
+    "bathori2008"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "muskel",
+   "name": "Muskelmasse und Kraft",
+   "q": "Wirken Ecdysteron oder Turkesteron anabol?",
+   "ev": "niedrig",
+   "key": [
+    "10 Wochen Krafttraining mit 46 jungen Männern: Mit Ecdysteron-Präparaten nahmen Muskelmasse und 1RM im Bankdrücken signifikant stärker zu; keine Leber- oder Nierenschäden; die Autoren empfehlen, Ecdysteron auf die Dopingliste zu setzen (Isenmann et al., 2019).",
+    "12 Wochen, doppelblind: Kraft und Muskel stiegen in beiden Gruppen gleich. Die Analyse der Kapseln ergab weniger als 1 % der angegebenen Ecdysteron-Menge – das Produkt war praktisch wirkungslos (Dissemond et al., 2025).",
+    "Ecdysteroide binden nicht an die klassischen Steroidrezeptoren; für die vielfach im Internet zitierte Muskelwirkung fehlte 2008 eine überzeugende Erklärung und strenge Forschung (Báthori et al., 2008).",
+    "Zu Turkesteron (aus Ajuga turkestanica) fand sich in PubMed keine einzige Studie am Menschen."
+   ],
+   "critic": "Es gibt genau eine positive Studie am Menschen; sie ist klein, teils mit unterschiedlichen Dosen, und wurde nicht unabhängig wiederholt. Die zweite Studie zeigt das praktische Hauptproblem: Handelsprodukte enthalten oft kaum Wirkstoff. Für Turkesteron, das auf Social Media am stärksten beworben wird, gibt es überhaupt keine Humandaten.",
+   "s": [
+    "isenmann2019",
+    "dissemond2025",
+    "bathori2008"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2008,
+   "t": "Wirkweise ungeklärt",
+   "p": "Kein Steroidrezeptor, strenge Forschung fehlt.",
+   "tag": "neu",
+   "s": "bathori2008"
+  },
+  {
+   "y": 2019,
+   "t": "Mehr Muskel und Kraft",
+   "p": "Erstes RCT mit Krafttraining.",
+   "tag": "neu",
+   "s": "isenmann2019"
+  },
+  {
+   "y": 2025,
+   "t": "Produkt praktisch ohne Wirkstoff",
+   "p": "Kein Effekt, unter 1 % der Angabe.",
+   "tag": "rel",
+   "s": "dissemond2025"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 285 Einträgen, 39 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Muskel und Kraft",
+   "kat": "masse",
+   "items": [
+    {
+     "n": "Muskelmasse mit Krafttraining",
+     "g": "D",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 1,
+     "p": 46,
+     "s": [
+      "isenmann2019"
+     ],
+     "t": "Signifikant stärkerer Zuwachs in einem RCT; nicht unabhängig bestätigt.",
+     "v": "muskel",
+     "pop": "einsteiger"
+    },
+    {
+     "n": "1RM Bankdrücken",
+     "g": "D",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 1,
+     "p": 46,
+     "s": [
+      "isenmann2019"
+     ],
+     "t": "Signifikant stärkerer Zuwachs in einem RCT.",
+     "v": "muskel",
+     "pop": "einsteiger"
+    },
+    {
+     "n": "Handelsprodukt mit Phytosteroiden",
+     "g": "D",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 1,
+     "p": 24,
+     "s": [
+      "dissemond2025"
+     ],
+     "t": "Kein Unterschied zu Placebo; Kapseln mit unter 1 % der angegebenen Ecdysteron-Menge.",
+     "v": "muskel",
+     "pop": "einsteiger"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "bathori2008": {
+   "short": "Báthori et al., 2008",
+   "year": 2008,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "18220764",
+   "apa": "Báthori, M., Tóth, N., Hunyadi, A., Márki, A. &amp; Zádor, E. (2008). Phytoecdysteroids and anabolic-androgenic steroids – structure and effects on humans. <em>Current Medicinal Chemistry, 15</em>(1), 75–91.",
+   "doi": "10.2174/092986708783330674"
+  },
+  "isenmann2019": {
+   "short": "Isenmann et al., 2019",
+   "year": 2019,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "31123801",
+   "apa": "Isenmann, E., Ambrosio, G., Joseph, J. F., Mazzarino, M., de la Torre, X., Zimmer, P., Kazlauskas, R., Goebel, C., Botrè, F., Diel, P. &amp; Parr, M. K. (2019). Ecdysteroids as non-conventional anabolic agent: performance enhancement by ecdysterone supplementation in humans. <em>Archives of Toxicology, 93</em>(7), 1807–1816.",
+   "doi": "10.1007/s00204-019-02490-x"
+  },
+  "dissemond2025": {
+   "short": "Dissemond et al., 2025",
+   "year": 2025,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "40781783",
+   "apa": "Dissemond, J., Havers, T., Held, S., Geisler, S., Kostov, T., Diel, P., Türschmann, S., Parr, M. K. &amp; Isenmann, E. (2025). How reliable is the labeling of a commercial phytosteroid product? A 12-week randomized double-blind training study. <em>Journal of the International Society of Sports Nutrition, 22</em>(1), 2540408.",
+   "doi": "10.1080/15502783.2025.2540408"
+  }
+ }
+}

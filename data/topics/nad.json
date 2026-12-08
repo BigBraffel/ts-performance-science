@@ -1,0 +1,300 @@
+{
+ "id": "nad",
+ "title": "NMN und NR (NAD+-Vorstufen)",
+ "stand": "2026-12-08",
+ "lead": "Nicotinamid-Mononukleotid (NMN) und Nicotinamid-Ribosid (NR) werden als „Longevity“-Supplemente vermarktet. Was zeigen Studien am Menschen?",
+ "kurz": "NMN und NR heben die NAD-Spiegel im Blut, verbesserten aber weder Muskel und Kraft im Alter noch Blutzucker oder Blutfette; für NAD+-Infusionen gibt es keine Ergebnisstudien.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene mittleren und höheren Alters.",
+ "rx": [
+  {
+   "label": "Erwartung",
+   "value": "kein messbarer Nutzen",
+   "text": "Muskel, Kraft und Stoffwechselwerte blieben in Metaanalysen unverändert.",
+   "cite": "Prokopidis et al. 2025; Chen et al. 2024"
+  },
+  {
+   "label": "Sicherheit",
+   "value": "kurzfristig gut verträglich",
+   "text": "Bis 2000 mg/Tag über bis zu 24 Wochen keine erhöhten Nebenwirkungen; Langzeitdaten fehlen.",
+   "cite": "Yang et al. 2026"
+  },
+  {
+   "label": "Infusionen",
+   "value": "nicht untersucht",
+   "text": "Für NAD+-Infusionen gibt es keine Studien mit klinischen Endpunkten.",
+   "cite": "Gallagher &amp; Emmanuel 2026"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Steigende Blutwerte eines Stoffes sind noch keine Wirkung. Das ist bei NAD+-Vorstufen der Kern der Kritik.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kein Effekt auf Muskel und Kraft",
+   "ev": "moderat",
+   "p": "Muskelmasse, Handkraft und Gehgeschwindigkeit bei Älteren unverändert.",
+   "s": [
+    "prokopidis2025",
+    "wen2024"
+   ]
+  },
+  {
+   "t": "Kein Effekt auf Blutzucker und Blutfette",
+   "ev": "moderat",
+   "p": "Zwei Metaanalysen übereinstimmend; nur der diastolische Blutdruck sank leicht.",
+   "s": [
+    "chen2024",
+    "yang2026"
+   ]
+  },
+  {
+   "t": "NAD steigt, Nutzen offen",
+   "ev": "niedrig",
+   "p": "Biochemische Wirkung belegt, gesundheitlicher Nutzen nicht.",
+   "s": [
+    "gallagher2026"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "muskel",
+   "name": "Muskel und körperliche Funktion",
+   "q": "Erhalten NMN oder NR Muskel und Kraft im Alter?",
+   "ev": "moderat",
+   "key": [
+    "Metaanalyse bei über 60-Jährigen: NMN veränderte weder Muskelmasseindex (−0,42 [−0,99; 0,14]) noch Handkraft, Gehgeschwindigkeit oder Aufsteh-Test; auch Kniestreckkraft und SPPB nicht (Prokopidis et al., 2025).",
+    "10 Studien mit 437 Personen (150–1200 mg/Tag, 4–12 Wochen): Handkraft und Muskelmasse vorher und nachher nahezu gleich; keine schweren Nebenwirkungen (Wen et al., 2024)."
+   ],
+   "critic": "Beide Übersichten finden keinen relevanten Effekt; die Studien sind kurz und klein. Für junge Sportler gibt es keine Daten.",
+   "s": [
+    "prokopidis2025",
+    "wen2024"
+   ]
+  },
+  {
+   "id": "stoffwechsel",
+   "name": "Stoffwechsel und „Anti-Aging“",
+   "q": "Verbessern NAD+-Vorstufen Stoffwechsel und Gesundheit?",
+   "ev": "moderat",
+   "key": [
+    "8 RCTs mit 342 Erwachsenen mittleren und höheren Alters: kein Effekt auf Nüchternblutzucker, Insulin, HbA1c, HOMA-IR oder Blutfette (Chen et al., 2024).",
+    "15 Studien: keine Effekte auf Gewicht, Blutzucker, HbA1c, Blutfette oder systolischen Blutdruck; diastolischer Blutdruck leicht gesenkt; nicht mehr Nebenwirkungen und keine erhöhten Leberwerte (Yang et al., 2026).",
+    "Systematischer Review „Anti-Aging und Wellness“: NR und NMN erhöhen zuverlässig NAD-Stoffwechselprodukte im Blut, aber Effekte auf funktionelle und gesundheitliche Endpunkte sind uneinheitlich und oft null; zu NAD+-Infusionen gibt es keine Ergebnisstudien (Gallagher &amp; Emmanuel, 2026)."
+   ],
+   "critic": "Das biologische Prinzip ist belegt (NAD-Spiegel steigen), ein Nutzen für Gesundheit oder Altern am Menschen nicht. Die beworbenen NAD+-Infusionen sind gar nicht klinisch untersucht.",
+   "s": [
+    "chen2024",
+    "yang2026",
+    "gallagher2026"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2024,
+   "t": "Kein Stoffwechseleffekt",
+   "p": "8 RCTs mit NMN.",
+   "tag": "neu",
+   "s": "chen2024"
+  },
+  {
+   "y": 2024,
+   "t": "Keine bessere körperliche Funktion",
+   "p": "10 Studien.",
+   "tag": "neu",
+   "s": "wen2024"
+  },
+  {
+   "y": 2025,
+   "t": "Muskel im Alter unverändert",
+   "p": "Metaanalyse NMN und NR.",
+   "tag": "conf",
+   "s": "prokopidis2025"
+  },
+  {
+   "y": 2026,
+   "t": "Sicher, aber ohne breiten Nutzen",
+   "p": "Metaanalyse 15 Studien.",
+   "tag": "conf",
+   "s": "yang2026"
+  },
+  {
+   "y": 2026,
+   "t": "Anti-Aging nicht belegt",
+   "p": "Systematischer Review.",
+   "tag": "conf",
+   "s": "gallagher2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 1121 Einträgen, 178 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Muskel und Funktion",
+   "kat": "masse",
+   "items": [
+    {
+     "n": "Muskelmasseindex",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 3,
+     "p": null,
+     "s": [
+      "prokopidis2025"
+     ],
+     "t": "MD −0,42 [−0,99; 0,14].",
+     "v": "muskel",
+     "pop": "aelter"
+    },
+    {
+     "n": "Handkraft und Gehgeschwindigkeit",
+     "g": "A",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 10,
+     "p": 437,
+     "s": [
+      "prokopidis2025",
+      "wen2024"
+     ],
+     "t": "Keine signifikanten Änderungen.",
+     "v": "muskel",
+     "pop": "aelter"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Stoffwechsel",
+   "kat": "stoffwechsel",
+   "items": [
+    {
+     "n": "Blutzucker und Insulin",
+     "g": "A",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 15,
+     "p": 342,
+     "s": [
+      "chen2024",
+      "yang2026"
+     ],
+     "t": "Kein Effekt auf Nüchternblutzucker, HbA1c, Insulin, HOMA-IR.",
+     "v": "stoffwechsel",
+     "pop": "alle"
+    },
+    {
+     "n": "Blutfette",
+     "g": "A",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 15,
+     "p": null,
+     "s": [
+      "chen2024",
+      "yang2026"
+     ],
+     "t": "Keine Änderung.",
+     "v": "stoffwechsel",
+     "pop": "alle"
+    },
+    {
+     "n": "Diastolischer Blutdruck",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 15,
+     "p": null,
+     "s": [
+      "yang2026"
+     ],
+     "t": "Leicht gesenkt; systolisch unverändert.",
+     "v": "stoffwechsel",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Nebenwirkungen und Leberwerte",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 10,
+     "p": null,
+     "s": [
+      "yang2026",
+      "wen2024"
+     ],
+     "t": "Nicht häufiger als mit Placebo; ALT und AST unverändert.",
+     "v": "stoffwechsel",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "prokopidis2025": {
+   "short": "Prokopidis et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40275690",
+   "apa": "Prokopidis, K., Moriarty, F., Bahat, G., McLean, J., Church, D. D. &amp; Patel, H. P. (2025). The effect of nicotinamide mononucleotide and riboside on skeletal muscle mass and function: A systematic review and meta-analysis. <em>Journal of Cachexia, Sarcopenia and Muscle, 16</em>(3), e13799.",
+   "doi": "10.1002/jcsm.13799"
+  },
+  "wen2024": {
+   "short": "Wen et al., 2024",
+   "year": 2024,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "39221308",
+   "apa": "Wen, J., Syed, B., Kim, S., Shehabat, M., Ansari, U., Razick, D. I., Akhtar, M. &amp; Pai, D. (2024). Improved physical performance parameters in patients taking nicotinamide mononucleotide (NMN): A systematic review of randomized control trials. <em>Cureus, 16</em>(8), e65961.",
+   "doi": "10.7759/cureus.65961"
+  },
+  "yang2026": {
+   "short": "Yang et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42514320",
+   "apa": "Yang, W., Huang, J., Tang, Z., Chen, C. &amp; Sun, Y. (2026). Safety and metabolism-related outcomes of oral nicotinamide mononucleotide supplementation in adults: A systematic review and meta-analysis. <em>Nutrients, 18</em>(14), 2251.",
+   "doi": "10.3390/nu18142251"
+  },
+  "chen2024": {
+   "short": "Chen et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "39531138",
+   "apa": "Chen, F., Zhou, D., Kong, A. P., Yim, N. T., Dai, S., Chen, Y. N. &amp; Hui, L. L. (2024). Effects of nicotinamide mononucleotide on glucose and lipid metabolism in adults: A systematic review and meta-analysis of randomised controlled trials. <em>Current Diabetes Reports, 25</em>(1), 4.",
+   "doi": "10.1007/s11892-024-01557-z"
+  },
+  "gallagher2026": {
+   "short": "Gallagher & Emmanuel, 2026",
+   "year": 2026,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "41655607",
+   "apa": "Gallagher, C. &amp; Emmanuel, O. O. (2026). NAD⁺ supplementation for anti-aging and wellness: A PRISMA-guided systematic review of preclinical and clinical evidence. <em>Ageing Research Reviews, 116</em>, 103057.",
+   "doi": "10.1016/j.arr.2026.103057"
+  }
+ }
+}

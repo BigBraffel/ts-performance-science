@@ -1,0 +1,277 @@
+{
+ "id": "carnitin",
+ "title": "L-Carnitin",
+ "stand": "2026-12-08",
+ "lead": "L-Carnitin wird seit Jahrzehnten als „Fettverbrenner“ und Leistungs-Booster verkauft. Was zeigen Metaanalysen?",
+ "kurz": "L-Carnitin senkte das Gewicht im Mittel um gut 1 kg, vor allem bei Übergewicht; Muskelkater nimmt etwas ab, für die Ausdauerleistung gibt es keinen Beleg.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene und Sportler. Wer sich ausgewogen ernährt, hat keinen Carnitinmangel.",
+ "rx": [
+  {
+   "label": "Abnehmen",
+   "value": "kleiner Effekt",
+   "text": "Rund 1 kg Gewichtsverlust, am größten um 2000 mg/Tag; kein Ersatz für ein Kaloriendefizit.",
+   "cite": "Talenezhad et al. 2020"
+  },
+  {
+   "label": "Erholung",
+   "value": "etwas weniger Muskelkater",
+   "text": "Vor allem nach Krafttraining und bei Untrainierten.",
+   "cite": "Yarizadh et al. 2020"
+  },
+  {
+   "label": "Ausdauer",
+   "value": "kein Effekt",
+   "text": "Bei moderaten Ausdauerbelastungen keine Verbesserung.",
+   "cite": "Mielgo-Ayuso et al. 2021"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Die Idee, mehr Carnitin transportiere mehr Fett in die Mitochondrien, bestätigt sich in Leistungsstudien nicht.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Etwas Gewichtsverlust, kein Fettanteil-Effekt",
+   "ev": "moderat",
+   "p": "−1,2 kg Gewicht und −2,1 kg Fettmasse in 37 RCTs; Körperfettanteil unverändert.",
+   "s": [
+    "talenezhad2020"
+   ]
+  },
+  {
+   "t": "Weniger Muskelkater",
+   "ev": "niedrig",
+   "p": "Für bis zu 96 h; Schadensmarker nur nach 24 h niedriger.",
+   "s": [
+    "yarizadeh2020"
+   ]
+  },
+  {
+   "t": "Keine bessere Ausdauer",
+   "ev": "niedrig",
+   "p": "Moderate Ausdauer unverändert; hochintensive Leistung in einzelnen Studien besser.",
+   "s": [
+    "mielgoayuso2021",
+    "vecchio2021"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "abnehmen",
+   "name": "Abnehmen",
+   "q": "Ist L-Carnitin ein „Fettverbrenner“?",
+   "ev": "moderat",
+   "key": [
+    "37 RCTs mit 2292 Personen: Gewicht −1,21 kg [−1,73; −0,68], BMI −0,24, Fettmasse −2,08 kg [−3,44; −0,72]; Taillenumfang und Körperfettanteil unverändert; maximaler Effekt um 2000 mg/Tag; vor allem bei Übergewicht (Talenezhad et al., 2020)."
+   ],
+   "critic": "Rund 1 kg in Studien, die meist bei übergewichtigen Menschen und oft zusammen mit einer Diät liefen – messbar, aber praktisch klein. Dass der Körperfettanteil sich nicht änderte, passt schlecht zum Bild des „Fettverbrenners“.",
+   "s": [
+    "talenezhad2020"
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Leistung und Erholung",
+   "q": "Hilft L-Carnitin im Training?",
+   "ev": "niedrig",
+   "key": [
+    "7 RCTs: weniger Muskelkater zu allen Zeitpunkten bis 96 h und niedrigere Kreatinkinase, Myoglobin und LDH nach 24 h, danach nicht mehr; Effekte vor allem bei Krafttraining und Untrainierten (Yarizadh et al., 2020).",
+    "Review: 3–4 g 60–90 min vorher oder 2–2,7 g/Tag über 9–24 Wochen verbesserten hochintensive Leistung, aber nicht moderate Ausdauerbelastungen (Mielgo-Ayuso et al., 2021).",
+    "Metaanalyse bei Gesunden: Laktat in Ruhe und nach Belastung unverändert; Carnitin im Blut stieg (Vecchio et al., 2021)."
+   ],
+   "critic": "Die Erholungseffekte stammen aus 7 kleinen Studien und halten nur einen Tag an. Für Leistung gibt es nur einen systematischen Review ohne gepoolte Zahlen.",
+   "s": [
+    "yarizadeh2020",
+    "mielgoayuso2021",
+    "vecchio2021"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2020,
+   "t": "Gut 1 kg weniger",
+   "p": "37 RCTs.",
+   "tag": "neu",
+   "s": "talenezhad2020"
+  },
+  {
+   "y": 2020,
+   "t": "Weniger Muskelkater",
+   "p": "7 RCTs.",
+   "tag": "neu",
+   "s": "yarizadeh2020"
+  },
+  {
+   "y": 2021,
+   "t": "Nur hochintensive Leistung",
+   "p": "Systematischer Review.",
+   "tag": "rel",
+   "s": "mielgoayuso2021"
+  },
+  {
+   "y": 2021,
+   "t": "Laktat unverändert",
+   "p": "Metaanalyse Gesunde.",
+   "tag": "conf",
+   "s": "vecchio2021"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 1854 Einträgen, 244 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 4 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Körperbau",
+   "kat": "koerper",
+   "items": [
+    {
+     "n": "Körpergewicht",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 37,
+     "p": 2292,
+     "s": [
+      "talenezhad2020"
+     ],
+     "t": "−1,21 kg [−1,73; −0,68].",
+     "v": "abnehmen",
+     "pop": "alle"
+    },
+    {
+     "n": "Körperfettanteil",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 37,
+     "p": 2292,
+     "s": [
+      "talenezhad2020"
+     ],
+     "t": "Kein signifikanter Effekt.",
+     "v": "abnehmen",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Regeneration",
+   "ziel": "Erholung",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Muskelkater",
+     "g": "B",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 7,
+     "p": null,
+     "s": [
+      "yarizadeh2020"
+     ],
+     "t": "Geringer zu allen Zeitpunkten bis 96 h.",
+     "v": "sport",
+     "pop": "alle"
+    },
+    {
+     "n": "Muskelschadensmarker",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 7,
+     "p": null,
+     "s": [
+      "yarizadeh2020"
+     ],
+     "t": "Kreatinkinase, Myoglobin und LDH nur nach 24 h niedriger.",
+     "v": "sport",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Moderate Ausdauerleistung",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 6,
+     "p": null,
+     "s": [
+      "mielgoayuso2021"
+     ],
+     "t": "Keine Verbesserung, akut oder chronisch.",
+     "v": "sport",
+     "pop": "alle"
+    },
+    {
+     "n": "Laktat",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "vecchio2021"
+     ],
+     "t": "In Ruhe und nach Belastung unverändert.",
+     "v": "sport",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "talenezhad2020": {
+   "short": "Talenezhad et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32359762",
+   "apa": "Talenezhad, N., Mohammadi, M., Ramezani-Jolfaie, N., Mozaffari-Khosravi, H. &amp; Salehi-Abargouei, A. (2020). Effects of l-carnitine supplementation on weight loss and body composition: A systematic review and meta-analysis of 37 randomized controlled clinical trials with dose-response analysis. <em>Clinical Nutrition ESPEN, 37</em>, 9–23.",
+   "doi": "10.1016/j.clnesp.2020.03.008"
+  },
+  "yarizadeh2020": {
+   "short": "Yarizadh et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32154768",
+   "apa": "Yarizadh, H., Shab-Bidar, S., Zamani, B., Vanani, A. N., Baharlooi, H. &amp; Djafarian, K. (2020). The effect of L-Carnitine supplementation on exercise-induced muscle damage: A systematic review and meta-analysis of randomized clinical trials. <em>Journal of the American College of Nutrition, 39</em>(5), 457–468.",
+   "doi": "10.1080/07315724.2019.1661804"
+  },
+  "mielgoayuso2021": {
+   "short": "Mielgo-Ayuso et al., 2021",
+   "year": 2021,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "34959912",
+   "apa": "Mielgo-Ayuso, J., Pietrantonio, L., Viribay, A., Calleja-González, J., González-Bernal, J. &amp; Fernández-Lázaro, D. (2021). Effect of acute and chronic oral l-Carnitine supplementation on exercise performance based on the exercise intensity: A systematic review. <em>Nutrients, 13</em>(12), 4359.",
+   "doi": "10.3390/nu13124359"
+  },
+  "vecchio2021": {
+   "short": "Vecchio et al., 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "34842765",
+   "apa": "Vecchio, M., Chiaramonte, R., Testa, G. &amp; Pavone, V. (2021). Clinical effects of L-Carnitine supplementation on physical performance in healthy subjects, the key to success in rehabilitation: A systematic review and meta-analysis from the rehabilitation point of view. <em>Journal of Functional Morphology and Kinesiology, 6</em>(4), 93.",
+   "doi": "10.3390/jfmk6040093"
+  }
+ }
+}

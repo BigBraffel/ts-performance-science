@@ -1,0 +1,313 @@
+{
+ "id": "tribulus",
+ "title": "Tribulus terrestris",
+ "stand": "2026-12-08",
+ "lead": "Tribulus wird seit Jahrzehnten als natürlicher Testosteron-Booster für Kraftsportler verkauft. Was sagen systematische Reviews und Metaanalysen?",
+ "kurz": "Tribulus steigert das Testosteron nicht und bringt Sportlern keinen belegten Vorteil; bei Erektionsstörungen gibt es schwache Hinweise auf einen Nutzen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Männer und Kraftsportler.",
+ "rx": [
+  {
+   "label": "Testosteron",
+   "value": "kein Effekt",
+   "text": "Alle Übersichten seit 2014 finden keinen Anstieg bei Einnahme als Einzelmittel.",
+   "cite": "Qureshi et al. 2014; Vilar Neto et al. 2025"
+  },
+  {
+   "label": "Sport",
+   "value": "kein belegter Nutzen",
+   "text": "Weder Kraft noch Muskelaufbau oder Erholung verbesserten sich belastbar.",
+   "cite": "Fernández-Lázaro et al. 2022b"
+  },
+  {
+   "label": "Erektionsstörung",
+   "value": "ärztlich abklären",
+   "text": "Kleine Studien zeigen Verbesserungen; die Ursache sollte ärztlich geklärt werden.",
+   "cite": "Suharyani et al. 2026"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Bei Kombinationspräparaten ist ein Anstieg möglich – dann vermutlich durch andere Inhaltsstoffe.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kein Testosteronanstieg",
+   "ev": "moderat",
+   "p": "Übereinstimmend in Reviews von 2014 bis 2026; positive Befunde nur in Kombinationspräparaten.",
+   "s": [
+    "qureshi2014",
+    "vilarneto2025",
+    "suharyani2026",
+    "morgado2024"
+   ]
+  },
+  {
+   "t": "Kein belegter Nutzen für Sportler",
+   "ev": "niedrig",
+   "p": "Blutfette etwas besser, aber kein Effekt auf Muskelschaden, Hormone oder Leistung.",
+   "s": [
+    "fernandezlazaro2022",
+    "fernandezlazaro2022a"
+   ]
+  },
+  {
+   "t": "Erektion: schwache Hinweise",
+   "ev": "niedrig",
+   "p": "Bessere IIEF-Werte bei Männern mit Erektionsstörung, aber methodisch schwache Studien.",
+   "s": [
+    "suharyani2026",
+    "vilarneto2025"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "hormone",
+   "name": "Testosteron",
+   "q": "Steigert Tribulus das Testosteron?",
+   "ev": "moderat",
+   "key": [
+    "11 Studien: Ein Testosteronanstieg zeigte sich beim Menschen nur, wenn Tribulus Teil eines Kombinationspräparats war; als Einzelmittel unwirksam, Werbeaussagen unbelegt (Qureshi et al., 2014).",
+    "10 Studien (483 Männer): 8 fanden keine Änderung der Androgene; die 2 positiven zeigten +60 bis 70 ng/dl bei Hypogonadismus, jeweils ohne Kontrollgruppenvergleich (Vilar Neto et al., 2025).",
+    "8 Studien zu Erektionsstörungen: Testosteron unterschied sich nicht von Placebo (Suharyani et al., 2026).",
+    "4 Studien im Review zu Testosteron-Boostern: Tribulus zählt nicht zu den möglicherweise wirksamen Mitteln (Morgado et al., 2024)."
+   ],
+   "critic": "Hier stimmen alle Übersichten seit 2014 überein: Tribulus hebt das Testosteron nicht. Das ist eine der klarsten Aussagen unter den Social-Media-Supplementen.",
+   "s": [
+    "qureshi2014",
+    "vilarneto2025",
+    "suharyani2026",
+    "morgado2024"
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Training und Erholung",
+   "q": "Hilft Tribulus Sportlern?",
+   "ev": "niedrig",
+   "key": [
+    "7 Studien mit aktiven Männern: Blutfette besser, Entzündungs- und Blutwerte etwas günstiger; kein klarer Nutzen für Muskelschadensmarker oder Hormone, keine Toxizität (Fernández-Lázaro et al., 2022b).",
+    "Einfach verblindetes RCT mit 30 CrossFit-Athleten, 770 mg/Tag über 6 Wochen: Muskelschadens- und Entzündungsmarker sanken nicht signifikant, nur ein leichter Trend (Fernández-Lázaro et al., 2022a)."
+   ],
+   "critic": "Für Kraft oder Muskelaufbau fehlt jeder Beleg; die Marker-Befunde sind uneinheitlich und stammen aus kleinen Studien.",
+   "s": [
+    "fernandezlazaro2022",
+    "fernandezlazaro2022a"
+   ]
+  },
+  {
+   "id": "sexualfunktion",
+   "name": "Sexualfunktion",
+   "q": "Hilft Tribulus bei Erektionsstörungen?",
+   "ev": "niedrig",
+   "key": [
+    "8 Studien bei Männern mit Erektionsstörung: IIEF-5 +3,23 [1,89; 4,58] und IIEF-15 +14,44 [5,75; 23,14] gegenüber Placebo; Nebenwirkungen nicht häufiger (Suharyani et al., 2026).",
+    "10 Studien: Erektion in 3 von 5 Studien verbessert, bei geringer methodischer Qualität der Hälfte der Studien (Vilar Neto et al., 2025)."
+   ],
+   "critic": "Ein Effekt bei diagnostizierter Erektionsstörung ist möglich, aber die Studienqualität ist niedrig. Mit Testosteron hat er nichts zu tun.",
+   "s": [
+    "suharyani2026",
+    "vilarneto2025"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2014,
+   "t": "Werbeaussagen unbelegt",
+   "p": "Kein Testosteronanstieg als Einzelmittel.",
+   "tag": "neu",
+   "s": "qureshi2014"
+  },
+  {
+   "y": 2022,
+   "t": "Sportler: kaum Effekte",
+   "p": "Nur Blutfette besser.",
+   "tag": "conf",
+   "s": "fernandezlazaro2022"
+  },
+  {
+   "y": 2022,
+   "t": "CrossFit-RCT",
+   "p": "Kein signifikanter Effekt auf Muskelschaden.",
+   "tag": "conf",
+   "s": "fernandezlazaro2022a"
+  },
+  {
+   "y": 2024,
+   "t": "Nicht unter den wirksamen Boostern",
+   "p": "Review zu Testosteron-Boostern.",
+   "tag": "conf",
+   "s": "morgado2024"
+  },
+  {
+   "y": 2025,
+   "t": "Testosteron bleibt gleich",
+   "p": "8 von 10 Studien ohne Änderung.",
+   "tag": "conf",
+   "s": "vilarneto2025"
+  },
+  {
+   "y": 2026,
+   "t": "Erektion besser, Testosteron nicht",
+   "p": "Metaanalyse bei Erektionsstörung.",
+   "tag": "neu",
+   "s": "suharyani2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 175 Einträgen, 34 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 6 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Hormone",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Gesamttestosteron",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 10,
+     "p": 483,
+     "s": [
+      "vilarneto2025",
+      "suharyani2026",
+      "qureshi2014"
+     ],
+     "t": "Kein Unterschied zu Placebo; Anstieg nur in Kombinationspräparaten.",
+     "v": "hormone",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Training und Erholung",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Muskelschadens- und Entzündungsmarker",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 7,
+     "p": null,
+     "s": [
+      "fernandezlazaro2022",
+      "fernandezlazaro2022a"
+     ],
+     "t": "Kein klarer Nutzen bei aktiven Männern.",
+     "v": "sport",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sexualfunktion",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Erektionsfunktion bei Erektionsstörung",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 8,
+     "p": null,
+     "s": [
+      "suharyani2026"
+     ],
+     "t": "IIEF-5 +3,23 [1,89; 4,58] gegenüber Placebo; Studienqualität niedrig.",
+     "v": "sexualfunktion",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Nebenwirkungen",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 8,
+     "p": null,
+     "s": [
+      "suharyani2026",
+      "fernandezlazaro2022"
+     ],
+     "t": "Nicht häufiger als mit Placebo; keine Toxizität berichtet.",
+     "v": "sport",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "qureshi2014": {
+   "short": "Qureshi et al., 2014",
+   "year": 2014,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "24559105",
+   "apa": "Qureshi, A., Naughton, D. P. &amp; Petroczi, A. (2014). A systematic review on the herbal extract Tribulus terrestris and the roots of its putative aphrodisiac and performance enhancing effect. <em>Journal of Dietary Supplements, 11</em>(1), 64–79.",
+   "doi": "10.3109/19390211.2014.887602"
+  },
+  "fernandezlazaro2022": {
+   "short": "Fernández-Lázaro et al., 2022b",
+   "year": 2022,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "35954909",
+   "apa": "Fernández-Lázaro, D., Fernandez-Lazaro, C. I., Seco-Calvo, J., Garrosa, E., Adams, D. P. &amp; Mielgo-Ayuso, J. (2022b). Effects of Tribulus terrestris L. on sport and health biomarkers in physically active adult males: A systematic review. <em>International Journal of Environmental Research and Public Health, 19</em>(15), 9533.",
+   "doi": "10.3390/ijerph19159533"
+  },
+  "vilarneto2025": {
+   "short": "Vilar Neto et al., 2025",
+   "year": 2025,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "40219032",
+   "apa": "Vilar Neto, J. O., de Moraes, W. M. A. M., Pinto, D. V., da Silva, C. A., Caminha, J. S. R., Nunes Filho, J. C. C., Reis, C. E. G., Prestes, J., Santos, H. O. &amp; De Francesco Daher, E. (2025). Effects of Tribulus (Tribulus terrestris L.) supplementation on erectile dysfunction and testosterone levels in men-a systematic review of clinical trials. <em>Nutrients, 17</em>(7), 1275.",
+   "doi": "10.3390/nu17071275"
+  },
+  "suharyani2026": {
+   "short": "Suharyani et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40360723",
+   "apa": "Suharyani, S., Amanda, B., Angellee, J., William, W., Hariyanto, T. I. &amp; I'tishom, R. (2026). Tribulus terrestris for management of patients with erectile dysfunction: a systematic review and meta-analysis of randomized trials. <em>International Journal of Impotence Research, 38</em>(1), 11–18.",
+   "doi": "10.1038/s41443-025-01086-7"
+  },
+  "morgado2024": {
+   "short": "Morgado et al., 2024",
+   "year": 2024,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "37697053",
+   "apa": "Morgado, A., Tsampoukas, G., Sokolakis, I., Schoentgen, N., Urkmez, A. &amp; Sarikaya, S. (2024). Do \"testosterone boosters\" really increase serum total testosterone? A systematic review. <em>International Journal of Impotence Research, 36</em>(4), 348–364.",
+   "doi": "10.1038/s41443-023-00763-9"
+  },
+  "fernandezlazaro2022a": {
+   "short": "Fernández-Lázaro et al., 2022a",
+   "year": 2022,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "36498228",
+   "apa": "Fernández-Lázaro, D., Seco-Calvo, J., Pascual-Fernández, J., Domínguez-Ortega, C., Del Valle Soto, M. &amp; Mielgo-Ayuso, J. (2022a). 6-Week supplementation with Tribulus terrestris L. to trained male CrossFit® athletes on muscle, inflammation, and antioxidant biomarkers: A randomized, single-blind, placebo-controlled trial. <em>International Journal of Environmental Research and Public Health, 19</em>(23), 16158.",
+   "doi": "10.3390/ijerph192316158"
+  }
+ }
+}

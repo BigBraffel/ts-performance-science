@@ -1,0 +1,238 @@
+{
+ "id": "loewenmaehne",
+ "title": "Löwenmähne (Hericium erinaceus)",
+ "stand": "2026-12-08",
+ "lead": "Der Löwenmähnen-Pilz („Lion's Mane“) wird als Nootropikum für Fokus und Gedächtnis gefeiert. Was zeigen Studien am Menschen?",
+ "kurz": "Löwenmähne verbesserte bei jungen Gesunden Kognition und Stimmung insgesamt nicht; Hinweise gibt es nur aus einer kleinen Studie bei Älteren mit kognitiver Störung, der Rest stammt aus Tier- und Zellversuchen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene, die ihre Konzentration verbessern wollen.",
+ "rx": [
+  {
+   "label": "Erwartung",
+   "value": "kein belegter Fokus-Effekt",
+   "text": "Die beiden jüngsten RCTs mit jungen Gesunden fanden keinen Gesamteffekt.",
+   "cite": "Docherty et al. 2023; Surendran et al. 2025"
+  },
+  {
+   "label": "Ältere",
+   "value": "möglicher Nutzen",
+   "text": "Bei leichter kognitiver Störung stiegen die Werte – nur solange eingenommen wurde.",
+   "cite": "Mori et al. 2009"
+  },
+  {
+   "label": "Bessere Hebel",
+   "value": "Schlaf, Bewegung",
+   "text": "Für Konzentration sind Schlaf und Training deutlich besser belegt.",
+   "cite": "Menon et al. 2025"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Ein klassischer Fall, in dem Laborbefunde zu Nervenwachstumsfaktoren als Wirkung beim Menschen vermarktet werden.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Keine Wirkung bei jungen Gesunden",
+   "ev": "niedrig",
+   "p": "Zwei RCTs: kein Gesamteffekt auf Kognition oder Stimmung, nur einzelne Tests besser.",
+   "s": [
+    "docherty2023",
+    "surendran2025"
+   ]
+  },
+  {
+   "t": "Ältere mit kognitiver Störung: Hinweise",
+   "ev": "niedrig",
+   "p": "Höhere Kognitionswerte unter Einnahme, Rückgang nach dem Absetzen; nur 30 Personen.",
+   "s": [
+    "mori2009",
+    "menon2025"
+   ]
+  },
+  {
+   "t": "Belege vor allem aus Labor und Tier",
+   "ev": "niedrig",
+   "p": "Nur 5 RCTs am Menschen; Nervenwachstum ist im Menschen nicht gezeigt.",
+   "s": [
+    "menon2025",
+    "nagano2010"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gehirn",
+   "name": "Gedächtnis, Konzentration und Stimmung",
+   "q": "Macht Löwenmähne schlauer oder ausgeglichener?",
+   "ev": "niedrig",
+   "key": [
+    "Systematischer Review: nur 5 RCTs und 3 Pilotstudien am Menschen; in zwei Studien stieg der Mini-Mental-Status im Mittel um 1,17 Punkte, die meisten übrigen Befunde stammen aus Labor- und Tierstudien (Menon et al., 2025).",
+    "41 junge Gesunde: nach einer Einzeldosis schneller im Stroop-Test, nach 28 Tagen nur ein Trend zu weniger Stress (p = 0,051); auch Null- und negative Befunde (Docherty et al., 2023).",
+    "Junge Gesunde, standardisierter Extrakt als Einzeldosis: kein Effekt auf Gesamtkognition oder Stimmung, nur in einem einzelnen Geschicklichkeitstest besser (Surendran et al., 2025).",
+    "30 Ältere mit leichter kognitiver Störung, 3 g/Tag über 16 Wochen: Kognitionswerte stiegen, fielen nach dem Absetzen aber wieder (Mori et al., 2009).",
+    "30 Frauen, 4 Wochen: Depressions- und Beschwerdewerte sanken gegenüber vorher; im Vergleich zu Placebo nur einzelne Fragen signifikant (Nagano et al., 2010)."
+   ],
+   "critic": "Die Social-Media-Versprechen („Nervenwachstum“, „Fokus“) stützen sich fast ausschließlich auf Zell- und Tierstudien. Die wenigen Humanstudien sind klein, oft ohne Korrektur für viele getestete Maße; bei jungen Gesunden zeigten die beiden aktuellsten RCTs keinen Gesamteffekt. Am ehesten profitieren Ältere mit beginnender kognitiver Störung, was aber nur eine kleine Studie zeigt.",
+   "s": [
+    "menon2025",
+    "docherty2023",
+    "surendran2025",
+    "mori2009",
+    "nagano2010"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2009,
+   "t": "Kognition im Alter",
+   "p": "16 Wochen bei leichter Störung.",
+   "tag": "neu",
+   "s": "mori2009"
+  },
+  {
+   "y": 2010,
+   "t": "Weniger depressive Beschwerden?",
+   "p": "Kleine Studie, kaum Placeboeffekt.",
+   "tag": "neu",
+   "s": "nagano2010"
+  },
+  {
+   "y": 2023,
+   "t": "Junge Gesunde: kaum Effekt",
+   "p": "Pilot-RCT.",
+   "tag": "rel",
+   "s": "docherty2023"
+  },
+  {
+   "y": 2025,
+   "t": "Kein Gesamteffekt",
+   "p": "Akutstudie mit Extrakt.",
+   "tag": "contra",
+   "s": "surendran2025"
+  },
+  {
+   "y": 2025,
+   "t": "Systematischer Review",
+   "p": "Wenige Humanstudien, viel Labor.",
+   "tag": "rel",
+   "s": "menon2025"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 224 Einträgen, 44 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Kognition bei jungen Gesunden",
+     "g": "D",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 2,
+     "p": null,
+     "s": [
+      "docherty2023",
+      "surendran2025"
+     ],
+     "t": "Kein Gesamteffekt; einzelne Tests besser.",
+     "v": "gehirn",
+     "pop": "einsteiger"
+    },
+    {
+     "n": "Kognition bei leichter kognitiver Störung",
+     "g": "C",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 2,
+     "p": 30,
+     "s": [
+      "mori2009",
+      "menon2025"
+     ],
+     "t": "Mini-Mental-Status im Mittel +1,17 Punkte (2 Studien).",
+     "v": "gehirn",
+     "pop": "aelter"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Psyche",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Stress und Stimmung",
+     "g": "D",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 3,
+     "p": null,
+     "s": [
+      "docherty2023",
+      "surendran2025",
+      "nagano2010"
+     ],
+     "t": "Höchstens Trends oder Einzelfragen besser als Placebo.",
+     "v": "gehirn",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "menon2025": {
+   "short": "Menon et al., 2025",
+   "year": 2025,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "40959699",
+   "apa": "Menon, A., Jalal, A., Arshad, Z., Nawaz, F. A. &amp; Kashyap, R. (2025). Benefits, side effects, and uses of Hericium erinaceus as a supplement: a systematic review. <em>Frontiers in Nutrition, 12</em>, 1641246.",
+   "doi": "10.3389/fnut.2025.1641246"
+  },
+  "docherty2023": {
+   "short": "Docherty et al., 2023",
+   "year": 2023,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "38004235",
+   "apa": "Docherty, S., Doughty, F. L. &amp; Smith, E. F. (2023). The acute and chronic effects of Lion's mane mushroom supplementation on cognitive function, stress and mood in young adults: A double-blind, parallel groups, pilot study. <em>Nutrients, 15</em>(22), 4842.",
+   "doi": "10.3390/nu15224842"
+  },
+  "surendran2025": {
+   "short": "Surendran et al., 2025",
+   "year": 2025,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "40276537",
+   "apa": "Surendran, G., Saye, J., Binti Mohd Jalil, S., Spreadborough, J., Duong, K., Shatwan, I. M., Lilley, D., Heinrich, M., Dodd, G. F. &amp; Surendran, S. (2025). Acute effects of a standardised extract of Hericium erinaceus (Lion's mane mushroom) on cognition and mood in healthy younger adults: a double-blind randomised placebo-controlled study. <em>Frontiers in Nutrition, 12</em>, 1405796.",
+   "doi": "10.3389/fnut.2025.1405796"
+  },
+  "mori2009": {
+   "short": "Mori et al., 2009",
+   "year": 2009,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "18844328",
+   "apa": "Mori, K., Inatomi, S., Ouchi, K., Azumi, Y. &amp; Tuchida, T. (2009). Improving effects of the mushroom Yamabushitake (Hericium erinaceus) on mild cognitive impairment: a double-blind placebo-controlled clinical trial. <em>Phytotherapy Research, 23</em>(3), 367–72.",
+   "doi": "10.1002/ptr.2634"
+  },
+  "nagano2010": {
+   "short": "Nagano et al., 2010",
+   "year": 2010,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "20834180",
+   "apa": "Nagano, M., Shimizu, K., Kondo, R., Hayashi, C., Sato, D., Kitagawa, K. &amp; Ohnuki, K. (2010). Reduction of depression and anxiety by 4 weeks Hericium erinaceus intake. <em>Biomedical Research, 31</em>(4), 231–7.",
+   "doi": "10.2220/biomedres.31.231"
+  }
+ }
+}

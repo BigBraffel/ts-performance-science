@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04",
+ "stand": "2026-12-08",
  "hinweis": "Abgleich der Einstufung auf dieser Seite mit dem IOC-Konsensus (2018) und dem ABCD-System des Australian Institute of Sport (Version 5). Beide bewerten vor allem den Nutzen für die sportliche Leistung.",
  "sources": {
   "maughan2018": {
@@ -503,6 +503,266 @@
    "abgleich": "passt",
    "t": "Das AIS führt Polyphenole aus Früchten (u. a. Kirschen) in Gruppe B. Das deckt sich: Hinweise auf schnellere Erholung, zum Schlaf nur wenige kleine Studien.",
    "ais_text": "Gruppe B: erste Hinweise, weitere Forschung nötig (als „Fruit Derived Polyphenols“, u. a. Kirschen)",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "tongkatali": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Tongkat Ali. Die Testosteron-Effekte stammen aus kleinen, oft herstellernahen Studien. Das AIS nennt den Stoff nicht namentlich, führt „Testosteron-Booster“ als Klasse aber in Gruppe D (Verbot oder hohes Verunreinigungsrisiko).",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "shilajit": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Shilajit; es gibt nur wenige kleine Studien mit einem Markenextrakt. Das AIS nennt den Stoff nicht namentlich, führt „Testosteron-Booster“ als Klasse aber in Gruppe D (Verbot oder hohes Verunreinigungsrisiko).",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "tribulus": {
+   "ais": "D",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Deckt sich: Auch hier zeigt sich kein Testosteron- oder Leistungseffekt. Das AIS rät zusätzlich wegen des Verunreinigungsrisikos ab.",
+   "ais_text": "Gruppe D: verboten oder hohes Risiko für Verunreinigung mit Dopingsubstanzen (als „Tribulus terrestris und andere Testosteron-Booster“)",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "daspartat": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten D-Asparaginsäure namentlich. Die Studien hier zeigen bei Trainierenden keinen Nutzen. Das AIS nennt den Stoff nicht namentlich, führt „Testosteron-Booster“ als Klasse aber in Gruppe D (Verbot oder hohes Verunreinigungsrisiko).",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "ecdysteron": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Ecdysteron ; es gibt nur zwei kleine Studien am Menschen. Das AIS nennt den Stoff nicht namentlich, führt „Testosteron-Booster“ als Klasse aber in Gruppe D (Verbot oder hohes Verunreinigungsrisiko).",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "maca": {
+   "ais": "D",
+   "ioc": false,
+   "abgleich": "teilweise",
+   "t": "Das AIS stuft Maca wegen des Verunreinigungsrisikos in Gruppe D ein. Das deckt sich mit dem fehlenden Leistungsnutzen hier; die Hinweise zur sexuellen Lust bewertet das AIS nicht.",
+   "ais_text": "Gruppe D: verboten oder hohes Risiko für Verunreinigung mit Dopingsubstanzen (als „Maca-Wurzelpulver“)",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "bockshornklee": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Bockshornklee namentlich. Der leichte Testosteron-Anstieg hier bringt keinen gesicherten Kraft- oder Muskeleffekt. Das AIS nennt den Stoff nicht namentlich, führt „Testosteron-Booster“ als Klasse aber in Gruppe D (Verbot oder hohes Verunreinigungsrisiko).",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "loewenmaehne": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Löwenmähne; beide befassen sich nicht mit Kognition ohne Leistungsbezug.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "cordyceps": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Cordyceps. Der knappe Ausdauereffekt hier stammt aus kleinen Studien, oft mit Mischungen.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "rhodiola": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Rhodiola. Die Metaanalysen hier sind uneinheitlich; ein gesicherter Leistungsnutzen fehlt.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "nad": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten NMN, NR oder NAD+-Präparate.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "kolostrum": {
+   "ais": "D",
+   "ioc": false,
+   "abgleich": "teilweise",
+   "t": "Das AIS stuft Kolostrum in Gruppe D ein, weil es natürlich Wachstumsfaktoren wie IGF-1 enthält, die im Sport verboten sind. Hier zeigt sich kein Leistungsnutzen, aber Hinweise auf weniger Atemwegsinfekte; für Kadersportler gilt die AIS-Einstufung.",
+   "ais_text": "Gruppe D: verboten oder hohes Risiko für Verunreinigung mit Dopingsubstanzen",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "taurin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "abweichend",
+   "t": "Weder IOC noch AIS führen Taurin als belegtes Leistungs-Supplement. Die Metaanalysen hier zeigen einen kleinen bis mittleren Ausdauereffekt aus überwiegend kleinen Studien; die Einstufung daher vorsichtig lesen.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "carnitin": {
+   "ais": "B",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Gruppe B beim AIS deckt sich: kein gesicherter Leistungsnutzen; nur weniger Muskelkater und ein kleiner Gewichtseffekt bei Übergewicht.",
+   "ais_text": "Gruppe B: erste Hinweise, weitere Forschung nötig",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "glutamin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS führen Glutamin als belegtes Supplement; die Studien hier zeigen ebenfalls keinen Nutzen für Immunsystem oder Leistung.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "apfelessig": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Apfelessig; beide befassen sich nicht mit Gewicht oder Blutzucker ohne Leistungsbezug.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "spirulina": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Spirulina.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "gruentee": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS führen Grüntee-Extrakt als belegtes Supplement. Der Gewichtseffekt hier ist klein und hängt am Koffein, das das AIS in Gruppe A führt.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "coq10": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS führen Coenzym Q10 als belegtes Leistungs-Supplement; auch hier zeigt sich höchstens ein kleiner Effekt.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "berberin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Berberin; beide befassen sich nicht mit Stoffwechselerkrankungen.",
+   "ais_text": "Nicht eingestuft",
    "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
    "eu": {
     "art": "keine",

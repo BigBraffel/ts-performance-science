@@ -1,0 +1,335 @@
+{
+ "id": "taurin",
+ "title": "Taurin",
+ "stand": "2026-12-08",
+ "lead": "Taurin ist Bestandteil vieler Energydrinks und wird auch als Longevity-Supplement beworben. Was zeigen Metaanalysen?",
+ "kurz": "Taurin verbesserte die Ausdauer klein bis mittel und wirkte zusammen mit Koffein auf Sprintleistung und Reaktionszeit; Blutdruck und Puls sinken leicht.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene und Sportler.",
+ "rx": [
+  {
+   "label": "Leistung",
+   "value": "1–6 g vor der Belastung",
+   "text": "Ausdauer g ≈ 0,4; die Dosis innerhalb dieses Bereichs spielte keine Rolle.",
+   "cite": "Waldron et al. 2018"
+  },
+  {
+   "label": "Mit Koffein",
+   "value": "kombiniert wirksamer",
+   "text": "Anaerobe Leistung und Reaktionszeit besser als mit jedem Stoff allein.",
+   "cite": "Deng et al. 2025"
+  },
+  {
+   "label": "Gesundheit",
+   "value": "kleiner Blutdruckeffekt",
+   "text": "Systolisch etwa −4 mmHg, Puls etwa −3,6 Schläge/min.",
+   "cite": "Tzang et al. 2024"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Taurin ist eines der wenigen Social-Media-Supplemente mit Metaanalysen zur Leistung – die Studien sind aber klein.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kleiner bis mittlerer Ausdauereffekt",
+   "ev": "moderat",
+   "p": "g = 0,40, unabhängig von Dosis und Dauer.",
+   "s": [
+    "waldron2018",
+    "lopeztorres2022"
+   ]
+  },
+  {
+   "t": "Mit Koffein am wirksamsten",
+   "ev": "niedrig",
+   "p": "Netzwerk-Metaanalyse: bessere anaerobe Leistung und Reaktionszeit.",
+   "s": [
+    "deng2025"
+   ]
+  },
+  {
+   "t": "Blutdruck und Puls sinken leicht",
+   "ev": "moderat",
+   "p": "20 RCTs, auch bei Gesunden.",
+   "s": [
+    "tzang2024",
+    "sun2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "ausdauer",
+   "name": "Ausdauer und Energydrinks",
+   "q": "Verbessert Taurin die Leistung?",
+   "ev": "moderat",
+   "key": [
+    "Ausdauerleistung insgesamt g = 0,40 [0,12; 0,67], bei Zeit bis zur Erschöpfung 0,43 [0,12; 0,75]; akute und mehrwöchige Einnahme wirkten gleich, die Dosis (1–6 g) spielte keine Rolle (Waldron et al., 2018).",
+    "Netzwerk-Metaanalyse (12 Studien): Koffein plus Taurin verbesserte die anaerobe Leistung (g = 0,46) und die Reaktionszeit (g = 0,75) gegenüber jedem Stoff allein; Effekte auf die Ausdauer waren uneinheitlich (Deng et al., 2025).",
+    "Bei Sportlerinnen könnten Taurin, Koffein und Beta-Alanin aerobe Tests verbessern; Studien zu Taurin bei Frauen sind sehr selten (López-Torres et al., 2022)."
+   ],
+   "critic": "Der Ausdauereffekt beruht auf wenigen kleinen Studien. In Energydrinks wirkt vor allem das Koffein; Taurin ergänzt es in der Netzwerk-Metaanalyse, die aber nur 12 Studien umfasst.",
+   "figs": [
+    {
+     "id": "ta-ausd",
+     "title": "Taurin: Ausdauerleistung",
+     "cap": "Hedges g gegenüber Placebo mit 95-%-KI.",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Gesamt",
+       "sub": "Waldron et al., 2018",
+       "es": 0.4,
+       "lo": 0.12,
+       "hi": 0.67
+      },
+      {
+       "l": "Zeit bis Erschöpfung",
+       "sub": "Waldron et al., 2018",
+       "es": 0.43,
+       "lo": 0.12,
+       "hi": 0.75
+      }
+     ],
+     "opts": {
+      "min": -0.25,
+      "max": 1,
+      "ticks": [
+       -0.25,
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1
+      ],
+      "ref": 0,
+      "leftLab": "Placebo besser",
+      "rightLab": "Supplement besser"
+     }
+    }
+   ],
+   "s": [
+    "waldron2018",
+    "deng2025",
+    "lopeztorres2022"
+   ]
+  },
+  {
+   "id": "herz",
+   "name": "Herz-Kreislauf und Stoffwechsel",
+   "q": "Wirkt Taurin auf Blutdruck und Stoffwechsel?",
+   "ev": "moderat",
+   "key": [
+    "20 RCTs mit 808 Personen: Herzfrequenz −3,6 Schläge/min, systolischer Blutdruck −4,0 mmHg, diastolisch −1,4 mmHg; auch bei Gesunden; keine Nebenwirkungen (Tzang et al., 2024).",
+    "9 RCTs bei Übergewicht: Triglyceride, Cholesterin und Nüchterninsulin sanken; HbA1c und HOMA-IR nur bei Adipositas (Sun et al., 2024)."
+   ],
+   "critic": "Viele Studien schlossen Patienten mit Herzschwäche ein; der Blutdruckeffekt bei Gesunden ist klein.",
+   "s": [
+    "tzang2024",
+    "sun2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2018,
+   "t": "Ausdauer besser",
+   "p": "Metaanalyse, Dosis egal.",
+   "tag": "neu",
+   "s": "waldron2018"
+  },
+  {
+   "y": 2022,
+   "t": "Frauen: kaum Studien",
+   "p": "Metaanalyse Sportlerinnen.",
+   "tag": "rel",
+   "s": "lopeztorres2022"
+  },
+  {
+   "y": 2024,
+   "t": "Blutdruck und Puls",
+   "p": "20 RCTs.",
+   "tag": "neu",
+   "s": "tzang2024"
+  },
+  {
+   "y": 2024,
+   "t": "Stoffwechsel bei Übergewicht",
+   "p": "9 RCTs.",
+   "tag": "neu",
+   "s": "sun2024"
+  },
+  {
+   "y": 2025,
+   "t": "Mit Koffein am besten",
+   "p": "Netzwerk-Metaanalyse.",
+   "tag": "neu",
+   "s": "deng2025"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 856 Einträgen, 110 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Ausdauerleistung",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "waldron2018"
+     ],
+     "t": "g = 0,40 [0,12; 0,67].",
+     "v": "ausdauer",
+     "pop": "alle"
+    },
+    {
+     "n": "Anaerobe Leistung (mit Koffein)",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 12,
+     "p": null,
+     "s": [
+      "deng2025"
+     ],
+     "t": "g = 0,46 gegenüber Koffein oder Taurin allein.",
+     "v": "ausdauer",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Reaktionszeit (mit Koffein)",
+     "g": "B",
+     "d": "auf",
+     "m": 3,
+     "b": "nutzen",
+     "k": 12,
+     "p": null,
+     "s": [
+      "deng2025"
+     ],
+     "t": "g = 0,75 gegenüber jedem Stoff allein.",
+     "v": "ausdauer",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Systolischer Blutdruck",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 20,
+     "p": 808,
+     "s": [
+      "tzang2024"
+     ],
+     "t": "−4,0 mmHg [−7,3; −0,7].",
+     "v": "herz",
+     "pop": "alle"
+    },
+    {
+     "n": "Ruhepuls",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 20,
+     "p": 808,
+     "s": [
+      "tzang2024"
+     ],
+     "t": "−3,6 Schläge/min.",
+     "v": "herz",
+     "pop": "alle"
+    },
+    {
+     "n": "Blutfette und Insulin bei Übergewicht",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 9,
+     "p": null,
+     "s": [
+      "sun2024"
+     ],
+     "t": "Triglyceride, Cholesterin und Nüchterninsulin gesenkt.",
+     "v": "herz",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "waldron2018": {
+   "short": "Waldron et al., 2018",
+   "year": 2018,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "29546641",
+   "apa": "Waldron, M., Patterson, S. D., Tallent, J. &amp; Jeffries, O. (2018). The effects of an oral taurine dose and supplementation period on endurance exercise performance in humans: A meta-analysis. <em>Sports Medicine, 48</em>(5), 1247–1253.",
+   "doi": "10.1007/s40279-018-0896-2"
+  },
+  "deng2025": {
+   "short": "Deng et al., 2025",
+   "year": 2025,
+   "type": "Netzwerk-Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41032459",
+   "apa": "Deng, H., Wang, L., Liu, P., Bin Naharudin, M. N. &amp; Fan, X. (2025). Caffeine and taurine: a systematic review and network meta-analysis of their individual and combined effects on physical capacity, cognitive function, and physiological markers. <em>Journal of the International Society of Sports Nutrition, 22</em>(1), 2566371.",
+   "doi": "10.1080/15502783.2025.2566371"
+  },
+  "tzang2024": {
+   "short": "Tzang et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "39148075",
+   "apa": "Tzang, C. C., Lin, W. C., Lin, L. H., Lin, T. Y., Chang, K. V., Wu, W. T. &amp; Özçakar, L. (2024). Insights into the cardiovascular benefits of taurine: a systematic review and meta-analysis. <em>Nutrition Journal, 23</em>(1), 93.",
+   "doi": "10.1186/s12937-024-00995-5"
+  },
+  "lopeztorres2022": {
+   "short": "López-Torres et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "36615738",
+   "apa": "López-Torres, O., Rodríguez-Longobardo, C., Capel-Escoriza, R. &amp; Fernández-Elías, V. E. (2022). Ergogenic aids to improve physical performance in female athletes: A systematic review with meta-analysis. <em>Nutrients, 15</em>(1), 81.",
+   "doi": "10.3390/nu15010081"
+  },
+  "sun2024": {
+   "short": "Sun et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "39796489",
+   "apa": "Sun, Q., Wang, J., Wang, H., Yu, H., Wan, K., Ma, F. &amp; Wang, R. (2024). Effect of long-term taurine supplementation on the lipid and glycaemic profile in adults with overweight or obesity: A systematic review and meta-analysis. <em>Nutrients, 17</em>(1), 55.",
+   "doi": "10.3390/nu17010055"
+  }
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "id": "apfelessig",
+ "title": "Apfelessig",
+ "stand": "2026-12-08",
+ "lead": "Apfelessig ist ein Social-Media-Klassiker gegen Bauchfett und Blutzuckerspitzen. Was zeigen Metaanalysen – und was ist mit der viel geteilten Studie von 2024?",
+ "kurz": "Apfelessig dämpft den Blutzuckeranstieg nach dem Essen und senkt Blutzuckerwerte vor allem bei Diabetes; der Gewichtseffekt ist klein und umstritten, die bekannteste Abnehmstudie wurde zurückgezogen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene und Menschen mit Übergewicht. Wer Diabetes-Medikamente nimmt, sollte das ärztlich besprechen, weil Apfelessig den Blutzucker senkt.",
+ "rx": [
+  {
+   "label": "Blutzucker",
+   "value": "zur Mahlzeit",
+   "text": "Essig zur Mahlzeit dämpft Blutzucker- und Insulinanstieg.",
+   "cite": "Shishehbor et al. 2017"
+  },
+  {
+   "label": "Abnehmen",
+   "value": "höchstens kleiner Effekt",
+   "text": "Eine Metaanalyse fand einen kleinen Effekt bei Übergewicht, eine andere keinen beim BMI.",
+   "cite": "Castagna et al. 2025; Tehrani et al. 2025"
+  },
+  {
+   "label": "Menge",
+   "value": "verdünnt, etwa 15–30 ml/Tag",
+   "text": "Die Studien nutzten meist 15–30 ml pro Tag, verdünnt.",
+   "cite": "Hadi et al. 2021; Castagna et al. 2025"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Die virale Abnehmstudie mit libanesischen Jugendlichen wurde 2025 zurückgezogen; sie taugt nicht als Beleg.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Blutzucker nach dem Essen sinkt",
+   "ev": "moderat",
+   "p": "Geringere Blutzucker- und Insulinantwort zur Mahlzeit.",
+   "s": [
+    "shishehbor2017"
+   ]
+  },
+  {
+   "t": "Bessere Werte vor allem bei Diabetes",
+   "ev": "moderat",
+   "p": "Nüchternblutzucker, HbA1c und Cholesterin sinken, vor allem bei Typ-2-Diabetes.",
+   "s": [
+    "tehrani2025",
+    "hadi2021"
+   ]
+  },
+  {
+   "t": "Gewicht: klein und umstritten",
+   "ev": "niedrig",
+   "p": "Kleiner Effekt in einer Metaanalyse, keiner beim BMI in einer anderen; die bekannteste Studie ist zurückgezogen.",
+   "s": [
+    "castagna2025",
+    "tehrani2025",
+    "aboukhalil2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gewicht",
+   "name": "Körpergewicht",
+   "q": "Hilft Apfelessig beim Abnehmen?",
+   "ev": "niedrig",
+   "key": [
+    "10 RCTs mit 789 Personen mit Übergewicht oder Typ-2-Diabetes: Gewicht SMD −0,39 [−0,63; −0,15], BMI −0,65, Taillenumfang −0,34; andere Körpermaße unverändert; vor allem bei 30 ml/Tag über bis zu 12 Wochen (Castagna et al., 2025).",
+    "25 Studien mit 1320 Erwachsenen: BMI unverändert (Tehrani et al., 2025).",
+    "Das viel geteilte RCT mit libanesischen Jugendlichen und jungen Erwachsenen, das große Gewichtsverluste meldete, wurde 2025 zurückgezogen (Abou-Khalil et al., 2024)."
+   ],
+   "critic": "Die Befunde zum Gewicht widersprechen sich zwischen den beiden aktuellen Metaanalysen; der Effekt beruht auf kleinen, kurzen Studien mit Übergewichtigen. Ob die Metaanalyse von 2025 die zurückgezogene Studie enthält, geht aus dem Abstract nicht hervor – das wäre ein relevanter Mangel.",
+   "s": [
+    "castagna2025",
+    "tehrani2025",
+    "aboukhalil2024"
+   ]
+  },
+  {
+   "id": "blutzucker",
+   "name": "Blutzucker und Blutfette",
+   "q": "Wirkt Apfelessig auf Blutzucker und Cholesterin?",
+   "ev": "moderat",
+   "key": [
+    "11 Studien: Essig zur Mahlzeit senkte die Blutzucker- (SMD −0,60) und Insulinantwort (−1,30) nach dem Essen (Shishehbor et al., 2017).",
+    "25 Studien: Nüchternblutzucker −21,2 mg/dl, HbA1c −0,91, Gesamtcholesterin −6,7 mg/dl; vor allem bei Typ-2-Diabetes; extreme Heterogenität (Tehrani et al., 2025).",
+    "9 Studien: Gesamtcholesterin −6,1 mg/dl, Nüchternblutzucker −8,0 mg/dl, HbA1c −0,50; bei scheinbar Gesunden eher ein Anstieg des Nüchternblutzuckers (Hadi et al., 2021)."
+   ],
+   "critic": "Der Effekt auf den Blutzucker nach einer Mahlzeit ist plausibel und konsistent. Die Langzeitwerte verbessern sich vor allem bei Diabetes; bei Gesunden ist kein Nutzen gezeigt.",
+   "s": [
+    "shishehbor2017",
+    "tehrani2025",
+    "hadi2021"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2017,
+   "t": "Blutzucker nach dem Essen",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "shishehbor2017"
+  },
+  {
+   "y": 2021,
+   "t": "Blutzucker und Cholesterin",
+   "p": "9 Studien.",
+   "tag": "neu",
+   "s": "hadi2021"
+  },
+  {
+   "y": 2024,
+   "t": "Großer Gewichtsverlust – zurückgezogen",
+   "p": "Die Studie wurde 2025 zurückgezogen und zählt nicht mehr als Beleg.",
+   "tag": "contra",
+   "s": "aboukhalil2024"
+  },
+  {
+   "y": 2025,
+   "t": "Kleiner Gewichtseffekt",
+   "p": "Metaanalyse bei Übergewicht.",
+   "tag": "neu",
+   "s": "castagna2025"
+  },
+  {
+   "y": 2025,
+   "t": "BMI unverändert",
+   "p": "Metaanalyse 25 Studien.",
+   "tag": "rel",
+   "s": "tehrani2025"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 760 Einträgen, 92 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Stoffwechsel",
+   "kat": "stoffwechsel",
+   "items": [
+    {
+     "n": "Blutzucker nach der Mahlzeit",
+     "g": "B",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 11,
+     "p": null,
+     "s": [
+      "shishehbor2017"
+     ],
+     "t": "SMD −0,60; Insulin −1,30.",
+     "v": "blutzucker",
+     "pop": "alle"
+    },
+    {
+     "n": "Nüchternblutzucker und HbA1c",
+     "g": "A",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 25,
+     "p": 1320,
+     "s": [
+      "tehrani2025",
+      "hadi2021"
+     ],
+     "t": "Vor allem bei Typ-2-Diabetes; bei Gesunden kein Nutzen.",
+     "v": "blutzucker",
+     "pop": "alle"
+    },
+    {
+     "n": "Gesamtcholesterin",
+     "g": "A",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 25,
+     "p": 1320,
+     "s": [
+      "tehrani2025",
+      "hadi2021"
+     ],
+     "t": "−6 bis −7 mg/dl.",
+     "v": "blutzucker",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Körperbau",
+   "kat": "koerper",
+   "items": [
+    {
+     "n": "Körpergewicht",
+     "g": "A",
+     "d": "ab",
+     "m": null,
+     "b": "nutzen",
+     "k": 10,
+     "p": 789,
+     "s": [
+      "castagna2025",
+      "tehrani2025"
+     ],
+     "t": "SMD −0,39 bei Übergewicht in einer Metaanalyse; BMI unverändert in einer anderen.",
+     "v": "gewicht",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "castagna2025": {
+   "short": "Castagna et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41010525",
+   "apa": "Castagna, A., Ferro, Y., Noto, F. R., Bruno, R., Aragao Guimaraes, A., Pujia, C., Mazza, E., Maurotti, S., Montalcini, T. &amp; Pujia, A. (2025). Effect of apple cider vinegar intake on body composition in humans with Type 2 diabetes and/or overweight: A systematic review and meta-analysis of randomized controlled trials. <em>Nutrients, 17</em>(18), 3000.",
+   "doi": "10.3390/nu17183000"
+  },
+  "tehrani2025": {
+   "short": "Tehrani et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "37608660",
+   "apa": "Tehrani, S. D., Keshani, M., Rouhani, M. H., Moallem, S. A., Bagherniya, M. &amp; Sahebkar, A. (2025). The effects of apple cider vinegar on cardiometabolic risk factors: A systematic review and meta-analysis of clinical trials. <em>Current Medicinal Chemistry, 32</em>(11), 2257–2274.",
+   "doi": "10.2174/0929867331666230822102021"
+  },
+  "hadi2021": {
+   "short": "Hadi et al., 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "34187442",
+   "apa": "Hadi, A., Pourmasoumi, M., Najafgholizadeh, A., Clark, C. C. T. &amp; Esmaillzadeh, A. (2021). The effect of apple cider vinegar on lipid profiles and glycemic parameters: a systematic review and meta-analysis of randomized clinical trials. <em>BMC Complementary Medicine and Therapies, 21</em>(1), 179.",
+   "doi": "10.1186/s12906-021-03351-w"
+  },
+  "shishehbor2017": {
+   "short": "Shishehbor et al., 2017",
+   "year": 2017,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "28292654",
+   "apa": "Shishehbor, F., Mansoori, A. &amp; Shirani, F. (2017). Vinegar consumption can attenuate postprandial glucose and insulin responses; a systematic review and meta-analysis of clinical trials. <em>Diabetes Research and Clinical Practice, 127</em>, 1–9.",
+   "doi": "10.1016/j.diabres.2017.01.021"
+  },
+  "aboukhalil2024": {
+   "short": "Abou-Khalil et al., 2024",
+   "year": 2024,
+   "type": "RCT (zurückgezogen)",
+   "basis": "Abstract",
+   "pmid": "38966098",
+   "apa": "Abou-Khalil, R., Andary, J. &amp; El-Hayek, E. (2024). Apple cider vinegar for weight management in Lebanese adolescents and young adults with overweight and obesity: a randomised, double-blind, placebo-controlled study. <em>BMJ Nutrition, Prevention &amp; Health, 7</em>(1), 61–67. (Rückzug veröffentlicht 2025, <em>BMJ Nutrition, Prevention &amp; Health, 8</em>(2), 693)",
+   "doi": "10.1136/bmjnph-2023-000823",
+   "flag": "zurückgezogen"
+  }
+ }
+}

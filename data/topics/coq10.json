@@ -1,0 +1,280 @@
+{
+ "id": "coq10",
+ "title": "Coenzym Q10",
+ "stand": "2026-12-08",
+ "lead": "Coenzym Q10 wird als Energie- und Anti-Aging-Supplement beworben. Was zeigen Metaanalysen für Sport und Gesundheit?",
+ "kurz": "Coenzym Q10 erhöht die Blutspiegel, verbessert die Leistung aber höchstens wenig; es senkt Muskelschadensmarker und etwas die Müdigkeit, den Blutdruck nicht.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene und Sportler. Wer Statine nimmt und Muskelschmerzen hat, sollte das ärztlich besprechen.",
+ "rx": [
+  {
+   "label": "Leistung",
+   "value": "kein verlässlicher Effekt",
+   "text": "Höchstens kleine, unsichere Vorteile bei längerer Einnahme.",
+   "cite": "Deng et al. 2025"
+  },
+  {
+   "label": "Erholung",
+   "value": "Marker sinken",
+   "text": "Kreatinkinase und LDH niedriger, Bedeutung für die Leistung offen.",
+   "cite": "Qu &amp; Qu 2025"
+  },
+  {
+   "label": "Statine",
+   "value": "möglicher Nutzen",
+   "text": "Muskelschmerzen sanken leicht.",
+   "cite": "Kovacic et al. 2025"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Ein höherer Blutspiegel ist noch kein Nutzen – bei Q10 übersetzt er sich kaum in Leistung.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kaum Effekt auf die Leistung",
+   "ev": "niedrig",
+   "p": "Blutspiegel steigen, Leistung höchstens wenig.",
+   "s": [
+    "deng2025b"
+   ]
+  },
+  {
+   "t": "Weniger Muskelschadensmarker und Müdigkeit",
+   "ev": "niedrig",
+   "p": "Kreatinkinase −72 U/l bei Sportlern; Müdigkeit g −0,40.",
+   "s": [
+    "qu2025",
+    "tsai2022"
+   ]
+  },
+  {
+   "t": "Kein Blutdruckeffekt",
+   "ev": "moderat",
+   "p": "Cochrane-Review ohne klinisch relevanten Effekt.",
+   "s": [
+    "ho2016"
+   ]
+  },
+  {
+   "t": "Statin-Muskelschmerzen etwas geringer",
+   "ev": "niedrig",
+   "p": "Knapp ein Punkt weniger Schmerz in 7 RCTs.",
+   "s": [
+    "kovacic2025"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "leistung",
+   "name": "Leistung und Erholung",
+   "q": "Verbessert Q10 die sportliche Leistung?",
+   "ev": "niedrig",
+   "key": [
+    "Metaanalyse: Q10 erhöht zuverlässig die Blutspiegel, bringt für die Leistung aber höchstens kleine, kontextabhängige Vorteile, vor allem bei längerer Einnahme; Ausdauer nur grenzwertig, Kraft und anaerobe Leistung kaum verändert; Vertrauenswürdigkeit sehr niedrig bis niedrig (Deng et al., 2025).",
+    "17 Studien mit 440 Sportlern: Kreatinkinase −72 U/l, LDH −70 U/l und MDA sanken; antioxidative Kapazität unverändert; Evidenz niedrig bis sehr niedrig (Qu &amp; Qu, 2025)."
+   ],
+   "critic": "Marker sinken, Leistung kaum. Für gesunde junge Sportler gibt es keinen Mangel, den Q10 ausgleichen müsste.",
+   "s": [
+    "deng2025b",
+    "qu2025"
+   ]
+  },
+  {
+   "id": "gesundheit",
+   "name": "Müdigkeit, Blutdruck und Statine",
+   "q": "Wofür ist Q10 belegt?",
+   "ev": "moderat",
+   "key": [
+    "Müdigkeit sank (Hedges g −0,40), bei Gesunden und Kranken in die gleiche Richtung, mit höherer Dosis und längerer Dauer stärker (Tsai et al., 2022).",
+    "Cochrane-Review: kein klinisch relevanter Effekt auf den Blutdruck (systolisch −3,7 mmHg [−8,9; 1,5]) (Ho et al., 2016).",
+    "7 RCTs mit 389 Patienten unter Statinen: Muskelschmerzen sanken um knapp einen Punkt (Kovacic et al., 2025)."
+   ],
+   "critic": "Der Müdigkeitseffekt mischt viele Erkrankungen. Bei Statin-Muskelschmerzen ist der Effekt klein, aber für Betroffene relevant.",
+   "s": [
+    "tsai2022",
+    "ho2016",
+    "kovacic2025"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2016,
+   "t": "Kein Blutdruckeffekt",
+   "p": "Cochrane-Review.",
+   "tag": "neu",
+   "s": "ho2016"
+  },
+  {
+   "y": 2022,
+   "t": "Weniger Müdigkeit",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "tsai2022"
+  },
+  {
+   "y": 2025,
+   "t": "Leistung höchstens wenig",
+   "p": "Metaanalyse Sport.",
+   "tag": "neu",
+   "s": "deng2025b"
+  },
+  {
+   "y": 2025,
+   "t": "Weniger Muskelschaden",
+   "p": "17 Studien mit Sportlern.",
+   "tag": "neu",
+   "s": "qu2025"
+  },
+  {
+   "y": 2025,
+   "t": "Statin-Muskelschmerz",
+   "p": "7 RCTs.",
+   "tag": "neu",
+   "s": "kovacic2025"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 1328 Einträgen, 212 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Leistung",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Ausdauer, Kraft und anaerobe Leistung",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "deng2025b"
+     ],
+     "t": "Höchstens kleine, kontextabhängige Effekte; Vertrauenswürdigkeit sehr niedrig bis niedrig.",
+     "v": "leistung",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Regeneration",
+   "ziel": "Erholung",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Kreatinkinase und LDH",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 17,
+     "p": 440,
+     "s": [
+      "qu2025"
+     ],
+     "t": "CK −72 U/l, LDH −70 U/l.",
+     "v": "leistung",
+     "pop": "trainiert"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Psyche",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Müdigkeit",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "tsai2022"
+     ],
+     "t": "Hedges g −0,40 [−0,64; −0,16].",
+     "v": "gesundheit",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Blutdruck",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 2,
+     "p": 50,
+     "s": [
+      "ho2016"
+     ],
+     "t": "Systolisch −3,7 mmHg [−8,9; 1,5], nicht signifikant.",
+     "v": "gesundheit",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "deng2025b": {
+   "short": "Deng et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41457257",
+   "apa": "Deng, H., Song, T., Yin, M., Xu, K., Zhong, Y., Mohd, N. B., Naharudin, M. N. B., Yusof, A. &amp; Fan, X. (2025). Coenzyme Q10 supplementation increases blood concentrations but shows limited and inconsistent effects on exercise performance: a systematic review and meta-analysis. <em>British Journal of Nutrition, None</em>, 1–21.",
+   "doi": "10.1017/S0007114525106211"
+  },
+  "qu2025": {
+   "short": "Qu & Qu, 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40367843",
+   "apa": "Qu, H. &amp; Qu, Y. (2025). Can coenzyme Q10 supplementation reduce exercise-induced muscle damage and oxidative stress in athletes? A systematic review and meta-analysis. <em>Complementary Therapies in Clinical Practice, 60</em>, 102001.",
+   "doi": "10.1016/j.ctcp.2025.102001"
+  },
+  "tsai2022": {
+   "short": "Tsai et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "36091835",
+   "apa": "Tsai, I. C., Hsu, C. W., Chang, C. H., Tseng, P. T. &amp; Chang, K. V. (2022). Effectiveness of coenzyme Q10 supplementation for reducing fatigue: A systematic review and meta-analysis of randomized controlled trials. <em>Frontiers in Pharmacology, 13</em>, 883251.",
+   "doi": "10.3389/fphar.2022.883251"
+  },
+  "ho2016": {
+   "short": "Ho et al., 2016",
+   "year": 2016,
+   "type": "Cochrane-Review",
+   "basis": "Abstract",
+   "pmid": "26935713",
+   "apa": "Ho, M. J., Li, E. C. &amp; Wright, J. M. (2016). Blood pressure lowering efficacy of coenzyme Q10 for primary hypertension. <em>Cochrane Database of Systematic Reviews, 3</em>(3), CD007435.",
+   "doi": "10.1002/14651858.CD007435.pub3"
+  },
+  "kovacic2025": {
+   "short": "Kovacic et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41158831",
+   "apa": "Kovacic, S., Habicht, S. D. &amp; Eckert, G. P. (2025). Effects of coenzyme Q10 supplementation on myopathy in statin-treated patients: a systematic review and meta-analysis. <em>Journal of Nutritional Science, 14</em>, e72.",
+   "doi": "10.1017/jns.2025.10043"
+  }
+ }
+}

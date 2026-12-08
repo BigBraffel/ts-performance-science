@@ -1,0 +1,291 @@
+{
+ "id": "gruentee",
+ "title": "Grüntee-Extrakt (EGCG)",
+ "stand": "2026-12-08",
+ "lead": "Grüntee-Extrakt steckt in vielen „Fatburnern“. Was zeigen Metaanalysen zu Abnehmen und Sicherheit?",
+ "kurz": "Grüntee-Extrakt senkt das Gewicht nur um 1 bis 2 kg, und das vor allem zusammen mit Koffein; hoch dosierte Kapseln können die Leber schädigen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene mit Abnehmwunsch.",
+ "rx": [
+  {
+   "label": "Erwartung",
+   "value": "1–2 kg",
+   "text": "Kleiner Effekt, der vermutlich vom Koffein abhängt.",
+   "cite": "Lin et al. 2020; Phung et al. 2010"
+  },
+  {
+   "label": "Mit Training",
+   "value": "kaum Zusatznutzen",
+   "text": "Zusätzlich zu Training nur SMD −0,30 beim Gewicht.",
+   "cite": "Gholami et al. 2024"
+  },
+  {
+   "label": "Sicherheit",
+   "value": "höchstens 338 mg EGCG/Tag als Kapsel",
+   "text": "Nicht nüchtern in großen Einzeldosen; Tee als Getränk ist unproblematisch.",
+   "cite": "Hu et al. 2018"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Das Kaloriendefizit bleibt entscheidend; Grüntee-Extrakt ändert daran wenig und hat ein reales Leberrisiko.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kleiner Gewichtseffekt",
+   "ev": "moderat",
+   "p": "Etwa −1,4 bis −1,8 kg; ohne Koffein kein Effekt.",
+   "s": [
+    "lin2020",
+    "asbaghi2024",
+    "phung2010"
+   ]
+  },
+  {
+   "t": "Kaum Zusatznutzen zum Training",
+   "ev": "moderat",
+   "p": "Zusätzlich zu Training nur ein kleiner Effekt.",
+   "s": [
+    "gholami2024"
+   ]
+  },
+  {
+   "t": "Leberschäden bei hoch dosierten Kapseln",
+   "ev": "moderat",
+   "p": "Dosisabhängig, vor allem bei Einnahme in großen Einzeldosen und nüchtern.",
+   "s": [
+    "hu2018"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gewicht",
+   "name": "Abnehmen und Fettverbrennung",
+   "q": "Hilft Grüntee-Extrakt beim Abnehmen?",
+   "ev": "moderat",
+   "key": [
+    "Gewicht −1,78 kg [−2,80; −0,75] und BMI −0,65 mit Grüntee-Präparaten (Lin et al., 2020).",
+    "59 Studien mit 3802 Personen: Gewicht, BMI und Körperfettanteil sanken; Fettmasse, Leptin und Ghrelin unverändert (Asbaghi et al., 2024).",
+    "10 RCTs mit Training bei Übergewicht: zusätzlich zum Training nur ein kleiner Zusatzeffekt auf Gewicht (SMD −0,30) und Fett (−0,29) (Gholami et al., 2024).",
+    "15 Studien: Catechine mit Koffein −1,38 kg gegenüber Koffein allein; Catechine ohne Koffein ohne Effekt; klinisch bescheiden (Phung et al., 2010)."
+   ],
+   "critic": "Der Effekt ist konsistent, aber klein (1–2 kg) und hängt offenbar am Koffein. Zusätzlich zu Training bringt er kaum etwas.",
+   "figs": [
+    {
+     "id": "gt-gew",
+     "title": "Grüntee: Körpergewicht",
+     "cap": "Mittlere Differenz in kg mit 95-%-KI.",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Grüntee-Präparate",
+       "sub": "Lin et al., 2020",
+       "es": -1.78,
+       "lo": -2.8,
+       "hi": -0.75
+      },
+      {
+       "l": "Catechine mit Koffein vs. Koffein",
+       "sub": "Phung et al., 2010",
+       "es": -1.38,
+       "lo": -1.7,
+       "hi": -1.06
+      },
+      {
+       "l": "Catechine mit Koffein vs. ohne",
+       "sub": "Phung et al., 2010",
+       "es": -0.44,
+       "lo": -0.72,
+       "hi": -0.15
+      }
+     ],
+     "opts": {
+      "min": -3,
+      "max": 1,
+      "ticks": [
+       -3,
+       -2,
+       -1,
+       0,
+       1
+      ],
+      "ref": 0,
+      "leftLab": "Grüntee besser",
+      "rightLab": "Kontrolle besser"
+     }
+    }
+   ],
+   "s": [
+    "lin2020",
+    "asbaghi2024",
+    "gholami2024",
+    "phung2010"
+   ]
+  },
+  {
+   "id": "sicherheit",
+   "name": "Sicherheit",
+   "q": "Ist Grüntee-Extrakt sicher?",
+   "ev": "moderat",
+   "key": [
+    "Toxikologische Daten und 159 Humanstudien: Leberschäden traten dosisabhängig bei konzentrierten, catechinreichen Präparaten in großen Einzeldosen auf, nicht bei Tee oder Extrakt in Getränken; als sichere Menge gelten 338 mg EGCG/Tag in Kapselform und 704 mg/Tag in Getränkeform (Hu et al., 2018)."
+   ],
+   "critic": "Das Risiko betrifft konzentrierte Extrakte, besonders nüchtern eingenommen – also genau die Form vieler „Fatburner“.",
+   "s": [
+    "hu2018"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2010,
+   "t": "Wirkt nur mit Koffein",
+   "p": "15 Studien.",
+   "tag": "neu",
+   "s": "phung2010"
+  },
+  {
+   "y": 2018,
+   "t": "Leberrisiko dosisabhängig",
+   "p": "Sicherheitsreview.",
+   "tag": "neu",
+   "s": "hu2018"
+  },
+  {
+   "y": 2020,
+   "t": "−1,8 kg",
+   "p": "Dosis-Wirkungs-Metaanalyse.",
+   "tag": "conf",
+   "s": "lin2020"
+  },
+  {
+   "y": 2024,
+   "t": "Bestätigt, aber klein",
+   "p": "59 Studien.",
+   "tag": "conf",
+   "s": "asbaghi2024"
+  },
+  {
+   "y": 2024,
+   "t": "Kaum Zusatz zum Training",
+   "p": "10 RCTs.",
+   "tag": "rel",
+   "s": "gholami2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 6499 Einträgen, 583 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Körperbau",
+   "kat": "koerper",
+   "items": [
+    {
+     "n": "Körpergewicht",
+     "g": "A",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 59,
+     "p": 3802,
+     "s": [
+      "lin2020",
+      "asbaghi2024",
+      "phung2010"
+     ],
+     "t": "−1,4 bis −1,8 kg; ohne Koffein kein Effekt.",
+     "v": "gewicht",
+     "pop": "alle"
+    },
+    {
+     "n": "Fettabbau zusätzlich zum Training",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 10,
+     "p": null,
+     "s": [
+      "gholami2024"
+     ],
+     "t": "SMD −0,29.",
+     "v": "gewicht",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Leberschäden (konzentrierte Extrakte)",
+     "g": "C",
+     "d": "auf",
+     "m": 2,
+     "b": "schaden",
+     "k": 159,
+     "p": null,
+     "s": [
+      "hu2018"
+     ],
+     "t": "Dosisabhängig bei hohen Einzeldosen; sichere Menge 338 mg EGCG/Tag als Kapsel.",
+     "v": "sicherheit",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "lin2020": {
+   "short": "Lin et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32372444",
+   "apa": "Lin, Y., Shi, D., Su, B., Wei, J., Găman, M. A., Sedanur Macit, M., Borges do Nascimento, I. J. &amp; Guimaraes, N. S. (2020). The effect of green tea supplementation on obesity: A systematic review and dose-response meta-analysis of randomized controlled trials. <em>Phytotherapy Research, 34</em>(10), 2459–2470.",
+   "doi": "10.1002/ptr.6697"
+  },
+  "asbaghi2024": {
+   "short": "Asbaghi et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38031409",
+   "apa": "Asbaghi, O., Rezaei Kelishadi, M., Larky, D. A., Bagheri, R., Amirani, N., Goudarzi, K., Kargar, F., Ghanavati, M. &amp; Zamani, M. (2024). The effects of green tea extract supplementation on body composition, obesity-related hormones and oxidative stress markers: a grade-assessed systematic review and dose-response meta-analysis of randomised controlled trials. <em>British Journal of Nutrition, 131</em>(7), 1125–1157.",
+   "doi": "10.1017/S000711452300260X"
+  },
+  "gholami2024": {
+   "short": "Gholami et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "39350601",
+   "apa": "Gholami, F., Antonio, J., Iranpour, M., Curtis, J. &amp; Pereira, F. (2024). Does green tea catechin enhance weight-loss effect of exercise training in overweight and obese individuals? a systematic review and meta-analysis of randomized trials. <em>Journal of the International Society of Sports Nutrition, 21</em>(1), 2411029.",
+   "doi": "10.1080/15502783.2024.2411029"
+  },
+  "phung2010": {
+   "short": "Phung et al., 2010",
+   "year": 2010,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "19906797",
+   "apa": "Phung, O. J., Baker, W. L., Matthews, L. J., Lanosa, M., Thorne, A. &amp; Coleman, C. I. (2010). Effect of green tea catechins with or without caffeine on anthropometric measures: a systematic review and meta-analysis. <em>The American Journal of Clinical Nutrition, 91</em>(1), 73–81.",
+   "doi": "10.3945/ajcn.2009.28157"
+  },
+  "hu2018": {
+   "short": "Hu et al., 2018",
+   "year": 2018,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "29580974",
+   "apa": "Hu, J., Webster, D., Cao, J. &amp; Shao, A. (2018). The safety of green tea and green tea extract consumption in adults - results of a systematic review. <em>Regulatory Toxicology and Pharmacology, 95</em>, 412–433.",
+   "doi": "10.1016/j.yrtph.2018.03.019"
+  }
+ }
+}

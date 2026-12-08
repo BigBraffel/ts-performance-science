@@ -1,0 +1,278 @@
+{
+ "id": "cordyceps",
+ "title": "Cordyceps",
+ "stand": "2026-12-08",
+ "lead": "Cordyceps-Pilze werden als natürlicher Ausdauer- und Energie-Booster beworben. Was zeigen Studien mit Sportlern?",
+ "kurz": "Cordyceps verbesserte Ausdauerwerte in einer Metaanalyse nur knapp, bei gut trainierten Radfahrern gar nicht; die Studien sind klein und nutzen oft Mischungen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für Ausdauersportler und aktive Erwachsene.",
+ "rx": [
+  {
+   "label": "Erwartung",
+   "value": "höchstens kleiner Effekt",
+   "text": "Knapp signifikante Verbesserungen bei gemischten Präparaten; bei Trainierten kein Effekt.",
+   "cite": "Shu et al. 2025; Parcell et al. 2004"
+  },
+  {
+   "label": "Studiendosis",
+   "value": "3–4 g/Tag über 3–12 Wochen",
+   "text": "Kurzzeiteinnahme (1 Woche) wirkte nicht.",
+   "cite": "Hirsch et al. 2017; Chen et al. 2010"
+  },
+  {
+   "label": "Präparat",
+   "value": "Art und Extrakt unterscheiden sich",
+   "text": "C. sinensis (meist kultiviertes Myzel Cs-4) und C. militaris sind verschiedene Pilze; Ergebnisse sind nicht übertragbar.",
+   "cite": "Shu et al. 2025"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Wildes Cordyceps sinensis ist extrem teuer; Supplemente enthalten fast immer kultiviertes Myzel oder C. militaris mit anderer Zusammensetzung.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Ausdauer: knapp und uneinheitlich",
+   "ev": "niedrig",
+   "p": "Metaanalyse knapp positiv (p = 0,03–0,05), trainierte Radfahrer ohne Effekt.",
+   "s": [
+    "shu2025",
+    "parcell2004"
+   ]
+  },
+  {
+   "t": "Schwellen bei Älteren höher",
+   "ev": "niedrig",
+   "p": "Stoffwechsel- und Ventilationsschwelle +8 bis 11 % nach 12 Wochen, VO₂max unverändert.",
+   "s": [
+    "chen2010"
+   ]
+  },
+  {
+   "t": "Mischungen machen die Zuordnung schwer",
+   "ev": "niedrig",
+   "p": "Positive Kurzstudien nutzten Pilzmischungen.",
+   "s": [
+    "hirsch2017",
+    "farzan2026",
+    "nakamura2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "ausdauer",
+   "name": "Ausdauer und Sauerstoffaufnahme",
+   "q": "Verbessert Cordyceps die Ausdauer?",
+   "ev": "niedrig",
+   "key": [
+    "Metaanalyse zu Pilzpräparaten bei Sportlern (8 Studien, 288 Personen in der Synthese): Cordyceps sinensis verbesserte Ausdauerleistung (p = 0,05), Ventilationsschwelle (p = 0,03) und VO₂peak (p = 0,04) knapp signifikant (Shu et al., 2025).",
+    "Trainierte Radfahrer, 3 g/Tag CordyMax Cs-4 über 5 Wochen: keine Änderung von VO₂peak, Schwelle oder Zeitfahren (Parcell et al., 2004).",
+    "Ältere Gesunde, 12 Wochen Cs-4: Stoffwechselschwelle +10,5 %, Ventilationsschwelle +8,5 %; VO₂max unverändert (Chen et al., 2010).",
+    "Pilzmischung mit Cordyceps militaris: nach 3 Wochen VO₂max +4,8 ml/kg/min und längere Zeit bis zur Erschöpfung; nach 1 Woche kein Effekt (Hirsch et al., 2017).",
+    "Einzeldosis Cordyceps militaris: Ruhe-Sauerstoffaufnahme höher, Spitzen-VO₂ unverändert; Reaktionszeit nach Belastung schneller (Farzan &amp; Koushkie Jahromi, 2026)."
+   ],
+   "critic": "Die Metaanalyse liegt mit p-Werten von 0,03 bis 0,05 an der Signifikanzgrenze und fasst unterschiedliche Pilzarten und Präparate zusammen. Die einzige Studie mit gut trainierten Ausdauersportlern war negativ. Hinzu kommt: Viele Studien nutzten Mischungen; ob der Effekt vom Cordyceps stammt, ist offen.",
+   "s": [
+    "shu2025",
+    "parcell2004",
+    "chen2010",
+    "hirsch2017",
+    "farzan2026"
+   ]
+  },
+  {
+   "id": "erholung",
+   "name": "Erholung und Blutwerte",
+   "q": "Hilft Cordyceps der Erholung?",
+   "ev": "niedrig",
+   "key": [
+    "Langstreckenläufer, 16 Wochen Cordyceps-militaris-Extrakt: Ferritin blieb in der Vorbereitung stabiler, Kreatinkinase war niedriger als mit Placebo (Nakamura et al., 2024)."
+   ],
+   "critic": "Ein einzelnes RCT mit Blutmarkern; ob daraus bessere Leistung oder weniger Verletzungen folgen, wurde nicht untersucht.",
+   "s": [
+    "nakamura2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2004,
+   "t": "Radfahrer: kein Effekt",
+   "p": "CordyMax Cs-4, 5 Wochen.",
+   "tag": "neu",
+   "s": "parcell2004"
+  },
+  {
+   "y": 2010,
+   "t": "Höhere Schwellen bei Älteren",
+   "p": "12 Wochen Cs-4.",
+   "tag": "neu",
+   "s": "chen2010"
+  },
+  {
+   "y": 2017,
+   "t": "VO₂max nach 3 Wochen",
+   "p": "Pilzmischung.",
+   "tag": "neu",
+   "s": "hirsch2017"
+  },
+  {
+   "y": 2024,
+   "t": "Läufer: stabileres Ferritin",
+   "p": "C. militaris, 16 Wochen.",
+   "tag": "neu",
+   "s": "nakamura2024"
+  },
+  {
+   "y": 2025,
+   "t": "Metaanalyse knapp positiv",
+   "p": "Pilzpräparate bei Sportlern.",
+   "tag": "neu",
+   "s": "shu2025"
+  },
+  {
+   "y": 2026,
+   "t": "Akut: Reaktionszeit",
+   "p": "Spitzen-VO₂ unverändert.",
+   "tag": "rel",
+   "s": "farzan2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 851 Einträgen, 72 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 6 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Ausdauerleistung und VO₂peak",
+     "g": "B",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 8,
+     "p": 288,
+     "s": [
+      "shu2025"
+     ],
+     "t": "Knapp signifikant (p = 0,04–0,05) in einer Metaanalyse gemischter Pilzpräparate.",
+     "v": "ausdauer",
+     "pop": "alle"
+    },
+    {
+     "n": "VO₂peak bei trainierten Radfahrern",
+     "g": "D",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 1,
+     "p": null,
+     "s": [
+      "parcell2004"
+     ],
+     "t": "Keine Änderung nach 5 Wochen.",
+     "v": "ausdauer",
+     "pop": "trainiert"
+    },
+    {
+     "n": "Ventilations- und Stoffwechselschwelle",
+     "g": "D",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 1,
+     "p": null,
+     "s": [
+      "chen2010"
+     ],
+     "t": "+8,5 % bzw. +10,5 % bei Älteren.",
+     "v": "ausdauer",
+     "pop": "aelter"
+    }
+   ]
+  },
+  {
+   "bereich": "Regeneration",
+   "ziel": "Erholung",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Kreatinkinase und Ferritin bei Läufern",
+     "g": "D",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 1,
+     "p": null,
+     "s": [
+      "nakamura2024"
+     ],
+     "t": "Kreatinkinase niedriger, Ferritin stabiler als mit Placebo.",
+     "v": "erholung",
+     "pop": "trainiert"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "shu2025": {
+   "short": "Shu et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41280379",
+   "apa": "Shu, M. Y., Zhang, X. C., Zuo, L., Jiang, F. L., Liang, J. &amp; Li, F. (2025). Effects of fungal supplementation on endurance, immune function, and hematological profiles in adult athletes: a systematic review and meta-analysis. <em>Frontiers in Nutrition, 12</em>, 1670416.",
+   "doi": "10.3389/fnut.2025.1670416"
+  },
+  "parcell2004": {
+   "short": "Parcell et al., 2004",
+   "year": 2004,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "15118196",
+   "apa": "Parcell, A. C., Smith, J. M., Schulthies, S. S., Myrer, J. W. &amp; Fellingham, G. (2004). Cordyceps Sinensis (CordyMax Cs-4) supplementation does not improve endurance exercise performance. <em>International Journal of Sport Nutrition and Exercise Metabolism, 14</em>(2), 236–42.",
+   "doi": "10.1123/ijsnem.14.2.236"
+  },
+  "hirsch2017": {
+   "short": "Hirsch et al., 2017",
+   "year": 2017,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "27408987",
+   "apa": "Hirsch, K. R., Smith-Ryan, A. E., Roelofs, E. J., Trexler, E. T. &amp; Mock, M. G. (2017). Cordyceps militaris improves tolerance to high-intensity exercise after acute and chronic supplementation. <em>Journal of Dietary Supplements, 14</em>(1), 42–53.",
+   "doi": "10.1080/19390211.2016.1203386"
+  },
+  "chen2010": {
+   "short": "Chen et al., 2010",
+   "year": 2010,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "20804368",
+   "apa": "Chen, S., Li, Z., Krochmal, R., Abrazado, M., Kim, W. &amp; Cooper, C. B. (2010). Effect of Cs-4 (Cordyceps Sinensis) on exercise performance in healthy older subjects: a double-blind, placebo-controlled trial. <em>Journal of Alternative and Complementary Medicine, 16</em>(5), 585–90.",
+   "doi": "10.1089/acm.2009.0226"
+  },
+  "farzan2026": {
+   "short": "Farzan & Koushkie Jahromi, 2026",
+   "year": 2026,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "42455764",
+   "apa": "Farzan, H. &amp; Koushkie Jahromi, M. (2026). Acute Cordyceps militaris supplementation and elevated resting oxygen uptake with faster reaction times: A randomized crossover trial. <em>PLOS ONE, 21</em>(7), e0351725.",
+   "doi": "10.1371/journal.pone.0351725"
+  },
+  "nakamura2024": {
+   "short": "Nakamura et al., 2024",
+   "year": 2024,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "38931190",
+   "apa": "Nakamura, A., Shinozaki, E., Suzuki, Y., Santa, K., Kumazawa, Y., Kobayashi, F., Nagaoka, I. &amp; Koikawa, N. (2024). Effect of the administration of Cordyceps militaris mycelium extract on blood markers for anemia in long-distance runners. <em>Nutrients, 16</em>(12), 1835.",
+   "doi": "10.3390/nu16121835"
+  }
+ }
+}

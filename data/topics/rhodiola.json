@@ -1,0 +1,300 @@
+{
+ "id": "rhodiola",
+ "title": "Rhodiola rosea (Rosenwurz)",
+ "stand": "2026-12-08",
+ "lead": "Rosenwurz gilt als „Adaptogen“ gegen Stress und Erschöpfung und als Ausdauer-Booster. Was zeigen Metaanalysen?",
+ "kurz": "Rhodiola verbesserte die Ausdauer in einer Metaanalyse klein, in einer anderen nicht; antioxidative Marker steigen, gegen Erschöpfung ist die Wirkung unsicher.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für Ausdauersportler und gestresste Erwachsene.",
+ "rx": [
+  {
+   "label": "Erwartung",
+   "value": "kleiner, unsicherer Effekt",
+   "text": "Zwei aktuelle Metaanalysen widersprechen sich bei der VO₂max.",
+   "cite": "Wang et al. 2025; Mou et al. 2026"
+  },
+  {
+   "label": "Studiendosis",
+   "value": "über 600 mg/Tag",
+   "text": "Größere VO₂max-Effekte bei mehr als 600 mg/Tag in der positiven Metaanalyse.",
+   "cite": "Wang et al. 2025"
+  },
+  {
+   "label": "Höhe",
+   "value": "kein Schutz",
+   "text": "Höhenkrankheit wurde nicht verhindert.",
+   "cite": "Mou et al. 2026"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Steigende Antioxidantien und sinkende Muskelschadensmarker sind keine Leistungsverbesserung; entscheidend sind Leistungstests, und dort ist das Bild uneinheitlich.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Ausdauer: widersprüchlich",
+   "ev": "niedrig",
+   "p": "Eine Metaanalyse fand ES 0,32 für die VO₂max, eine zweite keinen Effekt.",
+   "s": [
+    "wang2025",
+    "mou2026"
+   ]
+  },
+  {
+   "t": "Antioxidative Kapazität steigt",
+   "ev": "moderat",
+   "p": "Beide Metaanalysen fanden höhere antioxidative Marker.",
+   "s": [
+    "wang2025",
+    "mou2026"
+   ]
+  },
+  {
+   "t": "Erschöpfung: unsicher",
+   "ev": "niedrig",
+   "p": "Nur ein Teil der Studien positiv, alle methodisch schwach.",
+   "s": [
+    "ishaque2012",
+    "sanzbarrio2023",
+    "lu2022"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "ausdauer",
+   "name": "Ausdauer",
+   "q": "Verbessert Rhodiola die Ausdauer?",
+   "ev": "niedrig",
+   "key": [
+    "26 RCTs mit 668 Gesunden: VO₂max ES 0,32 (11 Studien), Zeit bis zur Erschöpfung 0,38 (7 Studien), Zeitfahren −0,40 (5 Studien); Kreatinkinase −0,84 und Laktat −0,87; Entzündungsmarker unverändert (Wang et al., 2025).",
+    "Metaanalyse bei gesunden Erwachsenen: kein Effekt auf die VO₂max (95-%-KI −0,91 bis 2,99) und kein Schutz vor Höhenkrankheit (OR 1,02); nur die antioxidative Kapazität stieg (Mou et al., 2026).",
+    "13 RCTs: akut positive Effekte auf Ausdauer und Anstrengungsempfinden, chronisch auf anaerobe, nicht auf Ausdauerleistung; meist unklares oder hohes Verzerrungsrisiko (Sanz-Barrio et al., 2023).",
+    "10 Studien: überwiegend positive Effekte und keine Nebenwirkungen berichtet (Lu et al., 2022)."
+   ],
+   "critic": "Zwei aktuelle Metaanalysen widersprechen sich direkt: eine findet einen kleinen VO₂max-Effekt, die andere keinen. Unterschiede in den eingeschlossenen Studien (auch chinesische Datenbanken, verschiedene Rhodiola-Arten) erklären das vermutlich. Bei hoher Heterogenität und Verzerrungsrisiko ist ein Leistungseffekt allenfalls klein und unsicher.",
+   "s": [
+    "wang2025",
+    "mou2026",
+    "sanzbarrio2023",
+    "lu2022"
+   ]
+  },
+  {
+   "id": "ermuedung",
+   "name": "Körperliche und geistige Erschöpfung",
+   "q": "Hilft Rhodiola gegen Erschöpfung?",
+   "ev": "niedrig",
+   "key": [
+    "11 Studien: 2 von 6 Studien zur körperlichen und 3 von 5 zur geistigen Erschöpfung positiv; alle mit hohem oder unklarem Verzerrungsrisiko (Ishaque et al., 2012)."
+   ],
+   "critic": "Widersprüchlich und methodisch schwach – kein verlässlicher Beleg.",
+   "s": [
+    "ishaque2012"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2012,
+   "t": "Erschöpfung: widersprüchlich",
+   "p": "Methodisch schwache Studien.",
+   "tag": "neu",
+   "s": "ishaque2012"
+  },
+  {
+   "y": 2022,
+   "t": "Überwiegend positiv",
+   "p": "Systematischer Review Sport.",
+   "tag": "neu",
+   "s": "lu2022"
+  },
+  {
+   "y": 2023,
+   "t": "Akut ja, chronisch kaum",
+   "p": "Systematischer Review RCTs.",
+   "tag": "rel",
+   "s": "sanzbarrio2023"
+  },
+  {
+   "y": 2025,
+   "t": "Kleiner Ausdauereffekt",
+   "p": "Metaanalyse 26 RCTs.",
+   "tag": "conf",
+   "s": "wang2025"
+  },
+  {
+   "y": 2026,
+   "t": "Antioxidativ, aber nicht leistungssteigernd",
+   "p": "Metaanalyse bei Gesunden.",
+   "tag": "contra",
+   "s": "mou2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 618 Einträgen, 73 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "VO₂max",
+     "g": "A",
+     "d": "auf",
+     "m": null,
+     "b": "nutzen",
+     "k": 11,
+     "p": null,
+     "s": [
+      "wang2025",
+      "mou2026"
+     ],
+     "t": "ES 0,32 in einer Metaanalyse, kein Effekt in einer zweiten.",
+     "v": "ausdauer",
+     "pop": "alle"
+    },
+    {
+     "n": "Zeit bis Erschöpfung",
+     "g": "B",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 7,
+     "p": null,
+     "s": [
+      "wang2025"
+     ],
+     "t": "ES 0,38.",
+     "v": "ausdauer",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Regeneration",
+   "ziel": "Erholung",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Antioxidative Kapazität",
+     "g": "A",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 6,
+     "p": null,
+     "s": [
+      "wang2025",
+      "mou2026"
+     ],
+     "t": "TAC ES 0,59; in der zweiten Metaanalyse ebenfalls erhöht.",
+     "v": "ausdauer",
+     "pop": "alle"
+    },
+    {
+     "n": "Kreatinkinase",
+     "g": "B",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 9,
+     "p": null,
+     "s": [
+      "wang2025"
+     ],
+     "t": "ES −0,84.",
+     "v": "ausdauer",
+     "pop": "alle"
+    },
+    {
+     "n": "Entzündungsmarker (IL-6, CRP)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "wang2025"
+     ],
+     "t": "Keine signifikante Änderung.",
+     "v": "ausdauer",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Höhe",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Akute Höhenkrankheit",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "mou2026"
+     ],
+     "t": "OR 1,02 [0,69; 1,52].",
+     "v": "ausdauer",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "wang2025": {
+   "short": "Wang et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41080184",
+   "apa": "Wang, X., Yang, X., Gao, Z., Zeng, J. &amp; Liu, Y. (2025). The effect of Rhodiola rosea supplementation on endurance performance and related biomarkers: a systematic review and meta-analysis. <em>Frontiers in Nutrition, 12</em>, 1645346.",
+   "doi": "10.3389/fnut.2025.1645346"
+  },
+  "mou2026": {
+   "short": "Mou et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42908635",
+   "apa": "Mou, J., Yin, J., Fan, L., Zhang, W., He, J. &amp; Sun, H. (2026). Antioxidant but not ergogenic or altitude-protective: a meta-analysis of Rhodiola species in healthy adults. <em>Frontiers in Physiology, 17</em>, 1908897.",
+   "doi": "10.3389/fphys.2026.1908897"
+  },
+  "sanzbarrio2023": {
+   "short": "Sanz-Barrio et al., 2023",
+   "year": 2023,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "37495266",
+   "apa": "Sanz-Barrio, P. M., Noreen, E. E., Gilsanz-Estebaranz, L., Lorenzo-Calvo, J., Martínez-Ferrán, M. &amp; Pareja-Galeano, H. (2023). Rhodiola rosea supplementation on sports performance: A systematic review of randomized controlled trials. <em>Phytotherapy Research, 37</em>(10), 4414–4428.",
+   "doi": "10.1002/ptr.7950"
+  },
+  "lu2022": {
+   "short": "Lu et al., 2022",
+   "year": 2022,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "35464040",
+   "apa": "Lu, Y., Deng, B., Xu, L., Liu, H., Song, Y. &amp; Lin, F. (2022). Effects of Rhodiola rosea supplementation on exercise and sport: A systematic review. <em>Frontiers in Nutrition, 9</em>, 856287.",
+   "doi": "10.3389/fnut.2022.856287"
+  },
+  "ishaque2012": {
+   "short": "Ishaque et al., 2012",
+   "year": 2012,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "22643043",
+   "apa": "Ishaque, S., Shamseer, L., Bukutu, C. &amp; Vohra, S. (2012). Rhodiola rosea for physical and mental fatigue: a systematic review. <em>BMC Complementary and Alternative Medicine, 12</em>, 70.",
+   "doi": "10.1186/1472-6882-12-70"
+  }
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "id": "maca",
+ "title": "Maca (Lepidium meyenii)",
+ "stand": "2026-12-08",
+ "lead": "Maca, eine Knolle aus den Anden, gilt auf Social Media als Libido-, Energie- und Hormon-Booster. Was ist belegt?",
+ "kurz": "Maca steigerte in kleinen Studien die sexuelle Lust, ohne die Hormone zu verändern; einen Leistungsvorteil gibt es bisher nur in Tierversuchen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Libido",
+   "value": "möglicher kleiner Effekt",
+   "text": "Mehr sexuelle Lust ab etwa 8 Wochen in kleinen RCTs.",
+   "cite": "Gonzales et al. 2002; Shin et al. 2010"
+  },
+  {
+   "label": "Studiendosis",
+   "value": "1,5–3 g/Tag",
+   "text": "Über 8 bis 12 Wochen in den Studien zur Libido.",
+   "cite": "Gonzales et al. 2002"
+  },
+  {
+   "label": "Hormone und Leistung",
+   "value": "kein Effekt belegt",
+   "text": "Testosteron unverändert; bei Sportlern kein Leistungsvorteil.",
+   "cite": "Gonzales et al. 2002; Wu et al. 2025"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Die einzige Metaanalyse zur Leistung mischt Tier- und Humanstudien; ihre großen Effekte sind für Menschen nicht aussagekräftig.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Etwas mehr Lust, aber kein Hormoneffekt",
+   "ev": "niedrig",
+   "p": "Kleine RCTs fanden mehr sexuelle Lust; Testosteron und Östradiol blieben gleich.",
+   "s": [
+    "gonzales2002",
+    "shin2010",
+    "morgado2024"
+   ]
+  },
+  {
+   "t": "Leistung: nur im Tierversuch",
+   "ev": "niedrig",
+   "p": "Große Effekte vor allem bei Tieren; Sportler profitierten in einer Studie nicht.",
+   "s": [
+    "huertaojeda2024",
+    "wu2025"
+   ]
+  },
+  {
+   "t": "Erektion: sehr vorläufig",
+   "ev": "niedrig",
+   "p": "Einzelne kleine Studien positiv, Qualität begrenzt.",
+   "s": [
+    "borrelli2018",
+    "shin2023"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "libido",
+   "name": "Libido und Sexualfunktion",
+   "q": "Steigert Maca die Lust oder die Sexualfunktion?",
+   "ev": "niedrig",
+   "key": [
+    "4 RCTs: zwei positive Studien zu sexueller Lust bzw. Funktion bei gesunden Männern und Frauen in den Wechseljahren, eine ohne Effekt bei Radfahrern, eine positive bei Erektionsstörung; Zahl, Größe und Qualität der Studien reichen für feste Schlüsse nicht (Shin et al., 2010).",
+    "12 Wochen, 1500 oder 3000 mg/Tag bei 21- bis 56-jährigen Männern: Die sexuelle Lust stieg ab Woche 8, unabhängig von Stimmung; Testosteron und Östradiol blieben unverändert (Gonzales et al., 2002).",
+    "Metaanalyse pflanzlicher Mittel bei Erektionsstörung: für Maca nur „sehr vorläufige“ positive Ergebnisse aus einer Studie mit 50 Männern (Borrelli et al., 2018).",
+    "RCT mit 80 Männern mit Symptomen eines Altershypogonadismus bei normalem Testosteron: Beschwerdeskalen und Erektionsfunktion besser als mit Placebo (Shin et al., 2023)."
+   ],
+   "critic": "Die Hinweise auf mehr Lust sind konsistent, aber die Studien sind wenige und klein. Wichtig für Social-Media-Behauptungen: Maca veränderte die Hormone nicht – es ist kein Testosteron-Booster.",
+   "s": [
+    "shin2010",
+    "gonzales2002",
+    "borrelli2018",
+    "shin2023"
+   ]
+  },
+  {
+   "id": "leistung",
+   "name": "Leistung und Hormone",
+   "q": "Verbessert Maca die sportliche Leistung?",
+   "ev": "niedrig",
+   "key": [
+    "21 Studien an Tieren und Menschen, 16 in der Metaanalyse: große Effekte auf Ausdauer- und Belastungstests, mit Dosis-Wirkungs-Beziehung (Huerta Ojeda et al., 2024).",
+    "Crossover-RCT mit 10 trainierten Basketballspielern, 2000 mg/Tag über 2 Wochen: kein Unterschied bei Sprung, Wurfgenauigkeit, Wiederholungssprints oder Laktatabbau (Wu et al., 2025).",
+    "Review zu Testosteron-Boostern: In 2 Studien hob Maca das Testosteron nicht (Morgado et al., 2024)."
+   ],
+   "critic": "Die großen Effekte der Metaanalyse stammen überwiegend aus Tierversuchen (Schwimm- und Laufbandtests mit Mäusen); für Menschen lassen sie sich nicht übernehmen. Die einzige jüngere Studie mit Sportlern fand keinen Effekt.",
+   "s": [
+    "huertaojeda2024",
+    "wu2025",
+    "morgado2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2002,
+   "t": "Mehr Lust ohne Hormoneffekt",
+   "p": "RCT über 12 Wochen.",
+   "tag": "neu",
+   "s": "gonzales2002"
+  },
+  {
+   "y": 2010,
+   "t": "Begrenzte Evidenz",
+   "p": "Nur 4 kleine RCTs.",
+   "tag": "rel",
+   "s": "shin2010"
+  },
+  {
+   "y": 2018,
+   "t": "Erektion: sehr vorläufig",
+   "p": "Metaanalyse pflanzlicher Mittel.",
+   "tag": "rel",
+   "s": "borrelli2018"
+  },
+  {
+   "y": 2023,
+   "t": "Beschwerden im Alter besser",
+   "p": "RCT bei normalem Testosteron.",
+   "tag": "neu",
+   "s": "shin2023"
+  },
+  {
+   "y": 2024,
+   "t": "Große Effekte – vor allem bei Tieren",
+   "p": "Metaanalyse Leistung.",
+   "tag": "neu",
+   "s": "huertaojeda2024"
+  },
+  {
+   "y": 2025,
+   "t": "Basketballer: kein Effekt",
+   "p": "Crossover-RCT.",
+   "tag": "contra",
+   "s": "wu2025"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 205 Einträgen, 35 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 7 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sexualfunktion",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Sexuelle Lust",
+     "g": "C",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 4,
+     "p": null,
+     "s": [
+      "shin2010",
+      "gonzales2002"
+     ],
+     "t": "Ab Woche 8 gesteigert in kleinen RCTs.",
+     "v": "libido",
+     "pop": "alle"
+    },
+    {
+     "n": "Testosteron",
+     "g": "D",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 2,
+     "p": null,
+     "s": [
+      "gonzales2002",
+      "morgado2024"
+     ],
+     "t": "Unverändert gegenüber Placebo.",
+     "v": "libido",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Leistung bei Sportlern",
+     "g": "D",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 1,
+     "p": 10,
+     "s": [
+      "wu2025"
+     ],
+     "t": "Kein Unterschied bei Sprung, Wurf, Sprints und Laktat.",
+     "v": "leistung",
+     "pop": "trainiert"
+    },
+    {
+     "n": "Ausdauer (überwiegend Tierstudien)",
+     "g": "B",
+     "d": "auf",
+     "m": 3,
+     "b": "nutzen",
+     "k": 16,
+     "p": null,
+     "s": [
+      "huertaojeda2024"
+     ],
+     "t": "Große Effekte, überwiegend aus Tierversuchen; für Menschen nicht übertragbar.",
+     "v": "leistung",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "huertaojeda2024": {
+   "short": "Huerta Ojeda et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "39796542",
+   "apa": "Huerta Ojeda, Á., Rodríguez Rojas, J., Cancino-López, J., Barahona-Fuentes, G., Pavez, L., Yeomans-Cabrera, M. M. &amp; Jorquera-Aguilera, C. (2024). Effects of maca (Lepidium meyenii Walp.) on physical performance in animals and humans: A systematic review and meta-analysis. <em>Nutrients, 17</em>(1), 107.",
+   "doi": "10.3390/nu17010107"
+  },
+  "shin2010": {
+   "short": "Shin et al., 2010",
+   "year": 2010,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "20691074",
+   "apa": "Shin, B. C., Lee, M. S., Yang, E. J., Lim, H. S. &amp; Ernst, E. (2010). Maca (L. meyenii) for improving sexual function: a systematic review. <em>BMC Complementary and Alternative Medicine, 10</em>, 44.",
+   "doi": "10.1186/1472-6882-10-44"
+  },
+  "borrelli2018": {
+   "short": "Borrelli et al., 2018",
+   "year": 2018,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "29633089",
+   "apa": "Borrelli, F., Colalto, C., Delfino, D. V., Iriti, M. &amp; Izzo, A. A. (2018). Herbal dietary supplements for erectile dysfunction: A systematic review and meta-analysis. <em>Drugs, 78</em>(6), 643–673.",
+   "doi": "10.1007/s40265-018-0897-3"
+  },
+  "gonzales2002": {
+   "short": "Gonzales et al., 2002",
+   "year": 2002,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "12472620",
+   "apa": "Gonzales, G. F., Córdova, A., Vega, K., Chung, A., Villena, A., Góñez, C. &amp; Castillo, S. (2002). Effect of Lepidium meyenii (MACA) on sexual desire and its absent relationship with serum testosterone levels in adult healthy men. <em>Andrologia, 34</em>(6), 367–72.",
+   "doi": "10.1046/j.1439-0272.2002.00519.x"
+  },
+  "shin2023": {
+   "short": "Shin et al., 2023",
+   "year": 2023,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "36593713",
+   "apa": "Shin, D., Jeon, S. H., Piao, J., Park, H. J., Tian, W. J., Moon, D. G., Ahn, S. T., Jeon, K. H., Zhu, G. Q., Park, I., Park, H. J., Bae, W. J., Cho, H. J., Hong, S. H. &amp; Kim, S. W. (2023). Efficacy and safety of maca (Lepidium meyenii) in patients with symptoms of late-onset hypogonadism: A randomized, double-blind, placebo-controlled clinical trial. <em>The World Journal of Men's Health, 41</em>(3), 692–700.",
+   "doi": "10.5534/wjmh.220112"
+  },
+  "wu2025": {
+   "short": "Wu et al., 2025",
+   "year": 2025,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "40960048",
+   "apa": "Wu, P. S., Wu, S. H., Jiang, R. S., Chen, C. H., Chen, B. W. &amp; Chiu, C. H. (2025). The impact of Lepidium meyenii (MACA) supplementation on basketball-related performance and antifatigue ability: A double-blind crossover study. <em>Journal of Physiological Investigation, 68</em>(5), 297–304.",
+   "doi": "10.4103/ejpi.EJPI-D-25-00037"
+  },
+  "morgado2024": {
+   "short": "Morgado et al., 2024",
+   "year": 2024,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "37697053",
+   "apa": "Morgado, A., Tsampoukas, G., Sokolakis, I., Schoentgen, N., Urkmez, A. &amp; Sarikaya, S. (2024). Do \"testosterone boosters\" really increase serum total testosterone? A systematic review. <em>International Journal of Impotence Research, 36</em>(4), 348–364.",
+   "doi": "10.1038/s41443-023-00763-9"
+  }
+ }
+}

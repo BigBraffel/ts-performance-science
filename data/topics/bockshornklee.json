@@ -1,0 +1,343 @@
+{
+ "id": "bockshornklee",
+ "title": "Bockshornklee (Fenugreek)",
+ "stand": "2026-12-08",
+ "lead": "Bockshornklee-Extrakte werden als natürlicher Testosteron-Booster für Kraftsportler verkauft. Was zeigen Metaanalysen?",
+ "kurz": "Bockshornklee hebt das Testosteron leicht, ein gesicherter Effekt auf Kraft oder Muskelmasse fehlt; Blutfette verbessern sich etwas.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene und Kraftsportler.",
+ "rx": [
+  {
+   "label": "Erwartung",
+   "value": "kleiner Hormoneffekt",
+   "text": "Testosteron leicht höher; Kraft und Magermasse nicht signifikant.",
+   "cite": "Isenmann et al. 2023"
+  },
+  {
+   "label": "Präparat",
+   "value": "standardisierte Extrakte",
+   "text": "Die Studien nutzten meist Extrakte mit definiertem Glykosidgehalt, nicht ganze Samen.",
+   "cite": "Albaker 2023"
+  },
+  {
+   "label": "Vorsicht",
+   "value": "Dopingtests und Leber",
+   "text": "Auf Verunreinigungen achten; die Autoren weisen auf Doping-, Leber- und Nierenrisiken hin.",
+   "cite": "Albaker 2023"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Ein Anstieg des Testosterons im Normalbereich führt nicht automatisch zu mehr Muskel; genau das zeigt die Metaanalyse.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Testosteron: kleiner Anstieg",
+   "ev": "moderat",
+   "p": "SMD 0,32 bei männlichen Sportlern; auch eine zweite Metaanalyse fand einen Anstieg.",
+   "s": [
+    "isenmann2023",
+    "mansoori2020"
+   ]
+  },
+  {
+   "t": "Kraft und Muskel nicht gesichert",
+   "ev": "niedrig",
+   "p": "Beinpresse und fettfreie Masse knapp nicht signifikant.",
+   "s": [
+    "isenmann2023",
+    "albaker2023"
+   ]
+  },
+  {
+   "t": "Etwas bessere Blutfette",
+   "ev": "moderat",
+   "p": "Cholesterin und Triglyceride sinken leicht; das Gewicht nicht.",
+   "s": [
+    "askarpour2020",
+    "shabil2023"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "hormone",
+   "name": "Testosteron, Kraft und Körperbau",
+   "q": "Wirkt Bockshornklee anabol?",
+   "ev": "niedrig",
+   "key": [
+    "7 Studien mit 449 Teilnehmenden: kleiner Effekt auf das Gesamttestosteron (SMD 0,32 [0,09; 0,55]); freies Testosteron (0,24 [−0,04; 0,52]), fettfreie Masse (0,19 [−0,10; 0,49]), Fettmasse (−0,19 [−0,44; 0,05]) und Beinpresse (0,22 [−0,02; 0,47]) nicht signifikant (Isenmann et al., 2023).",
+    "4 RCTs: signifikanter Anstieg des Gesamttestosterons bei Männern (Mansoori et al., 2020).",
+    "6 RCTs: 4 fanden mehr Kraft, Wiederholungen und Magermasse; die übrigen beiden waren sehr klein; Hinweis auf Doping-, Leber- und Nierenrisiken (Albaker, 2023)."
+   ],
+   "critic": "Nur das Testosteron steigt gesichert und klein; Kraft und Körperbau verfehlen die Signifikanz. Die Autoren der Metaanalyse ziehen dennoch einen positiven Schluss, der über die eigenen Konfidenzintervalle hinausgeht. Viele Studien nutzten patentierte Glykosid-Extrakte mit Herstellerbeteiligung.",
+   "figs": [
+    {
+     "id": "bk-meta",
+     "title": "Bockshornklee bei männlichen Sportlern",
+     "cap": "SMD gegenüber Placebo mit 95-%-KI (7 Studien).",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Gesamttestosteron",
+       "sub": "Isenmann et al., 2023",
+       "es": 0.32,
+       "lo": 0.09,
+       "hi": 0.55
+      },
+      {
+       "l": "Freies Testosteron",
+       "sub": "Isenmann et al., 2023",
+       "es": 0.24,
+       "lo": -0.04,
+       "hi": 0.52
+      },
+      {
+       "l": "Fettfreie Masse",
+       "sub": "Isenmann et al., 2023",
+       "es": 0.19,
+       "lo": -0.1,
+       "hi": 0.49
+      },
+      {
+       "l": "Beinpresse",
+       "sub": "Isenmann et al., 2023",
+       "es": 0.22,
+       "lo": -0.02,
+       "hi": 0.47
+      }
+     ],
+     "opts": {
+      "min": -0.25,
+      "max": 0.75,
+      "ticks": [
+       -0.25,
+       0,
+       0.25,
+       0.5,
+       0.75
+      ],
+      "ref": 0,
+      "leftLab": "Placebo besser",
+      "rightLab": "Supplement besser"
+     }
+    }
+   ],
+   "s": [
+    "isenmann2023",
+    "mansoori2020",
+    "albaker2023"
+   ]
+  },
+  {
+   "id": "stoffwechsel",
+   "name": "Blutfette und Blutzucker",
+   "q": "Wirkt Bockshornklee auf Stoffwechselwerte?",
+   "ev": "moderat",
+   "key": [
+    "12 RCTs mit 560 Personen: Gesamtcholesterin −9,4 mg/dl, Triglyceride −13,8 mg/dl, LDL −6,6 mg/dl, HDL +3,5 mg/dl; Körpergewicht unverändert (+0,22 kg [−0,51; 0,96]) (Askarpour et al., 2020).",
+    "14 Studien mit 894 Personen: HbA1c −0,88 [−1,49; −0,27]; Nüchtern- und Nachmahlzeit-Blutzucker nicht signifikant verändert (Shabil et al., 2023)."
+   ],
+   "critic": "Die Effekte sind klein und vor allem bei erhöhten Ausgangswerten relevant; die Studienqualität ist heterogen.",
+   "s": [
+    "askarpour2020",
+    "shabil2023"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2020,
+   "t": "Testosteron steigt",
+   "p": "4 RCTs.",
+   "tag": "neu",
+   "s": "mansoori2020"
+  },
+  {
+   "y": 2020,
+   "t": "Blutfette besser",
+   "p": "12 RCTs, Gewicht unverändert.",
+   "tag": "neu",
+   "s": "askarpour2020"
+  },
+  {
+   "y": 2023,
+   "t": "Kleiner Hormoneffekt, Kraft unsicher",
+   "p": "Metaanalyse mit Sportlern.",
+   "tag": "rel",
+   "s": "isenmann2023"
+  },
+  {
+   "y": 2023,
+   "t": "HbA1c leicht gesenkt",
+   "p": "Metaanalyse Blutzucker.",
+   "tag": "neu",
+   "s": "shabil2023"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 557 Einträgen, 91 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Hormone",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Gesamttestosteron",
+     "g": "A",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 7,
+     "p": 449,
+     "s": [
+      "isenmann2023",
+      "mansoori2020"
+     ],
+     "t": "SMD 0,32 [0,09; 0,55].",
+     "v": "hormone",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Kraft und Muskel",
+   "kat": "kraft",
+   "items": [
+    {
+     "n": "Beinpresse",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 7,
+     "p": 449,
+     "s": [
+      "isenmann2023"
+     ],
+     "t": "SMD 0,22 [−0,02; 0,47], nicht signifikant.",
+     "v": "hormone",
+     "pop": "trainiert"
+    },
+    {
+     "n": "Fettfreie Masse",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 7,
+     "p": 449,
+     "s": [
+      "isenmann2023"
+     ],
+     "t": "SMD 0,19 [−0,10; 0,49], nicht signifikant.",
+     "v": "hormone",
+     "pop": "trainiert"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Stoffwechsel",
+   "kat": "stoffwechsel",
+   "items": [
+    {
+     "n": "Blutfette",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 12,
+     "p": 560,
+     "s": [
+      "askarpour2020"
+     ],
+     "t": "Gesamtcholesterin −9,4 mg/dl, LDL −6,6 mg/dl, HDL +3,5 mg/dl.",
+     "v": "stoffwechsel",
+     "pop": "alle"
+    },
+    {
+     "n": "Körpergewicht",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 12,
+     "p": 560,
+     "s": [
+      "askarpour2020"
+     ],
+     "t": "+0,22 kg [−0,51; 0,96].",
+     "v": "stoffwechsel",
+     "pop": "alle"
+    },
+    {
+     "n": "HbA1c",
+     "g": "B",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 14,
+     "p": 894,
+     "s": [
+      "shabil2023"
+     ],
+     "t": "−0,88 [−1,49; −0,27]; vor allem bei erhöhtem Blutzucker.",
+     "v": "stoffwechsel",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "mansoori2020": {
+   "short": "Mansoori et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32048383",
+   "apa": "Mansoori, A., Hosseini, S., Zilaee, M., Hormoznejad, R. &amp; Fathi, M. (2020). Effect of fenugreek extract supplement on testosterone levels in male: A meta-analysis of clinical trials. <em>Phytotherapy Research, 34</em>(7), 1550–1555.",
+   "doi": "10.1002/ptr.6627"
+  },
+  "isenmann2023": {
+   "short": "Isenmann et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "37253363",
+   "apa": "Isenmann, E., Alisauskas, P., Flenker, U., Schalla, J. &amp; Diel, P. (2023). The anabolic effect of fenugreek: A systematic review with meta-analysis. <em>International Journal of Sports Medicine, 44</em>(10), 692–703.",
+   "doi": "10.1055/a-2048-5925"
+  },
+  "albaker2023": {
+   "short": "Albaker, 2023",
+   "year": 2023,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "36983608",
+   "apa": "Albaker, W. I. (2023). Fenugreek and its effects on muscle performance: A systematic review. <em>Journal of Personalized Medicine, 13</em>(3), 427.",
+   "doi": "10.3390/jpm13030427"
+  },
+  "askarpour2020": {
+   "short": "Askarpour et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32087319",
+   "apa": "Askarpour, M., Alami, F., Campbell, M. S., Venkatakrishnan, K., Hadi, A. &amp; Ghaedi, E. (2020). Effect of fenugreek supplementation on blood lipids and body weight: A systematic review and meta-analysis of randomized controlled trials. <em>Journal of Ethnopharmacology, 253</em>, 112538.",
+   "doi": "10.1016/j.jep.2019.112538"
+  },
+  "shabil2023": {
+   "short": "Shabil et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "36837450",
+   "apa": "Shabil, M., Bushi, G., Bodige, P. K., Maradi, P. S., Patra, B. P., Padhi, B. K. &amp; Khubchandani, J. (2023). Effect of fenugreek on hyperglycemia: A systematic review and meta-analysis. <em>Medicina, 59</em>(2), 248.",
+   "doi": "10.3390/medicina59020248"
+  }
+ }
+}

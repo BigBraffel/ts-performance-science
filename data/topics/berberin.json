@@ -1,0 +1,252 @@
+{
+ "id": "berberin",
+ "title": "Berberin",
+ "stand": "2026-12-08",
+ "lead": "Berberin wird auf Social Media als „Natur-Ozempic“ zum Abnehmen beworben. Was zeigen Umbrella Reviews und Metaanalysen?",
+ "kurz": "Berberin senkte das Gewicht um etwa 1 bis 2 kg und verbessert Blutzucker und Blutfette bei Stoffwechselerkrankungen; mit Abnehmspritzen ist das nicht vergleichbar.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für Erwachsene mit Abnehmwunsch. Bei Diabetes-Medikamenten, anderen Dauermedikamenten, Schwangerschaft oder Stillzeit nur nach ärztlicher Rücksprache.",
+ "rx": [
+  {
+   "label": "Abnehmen",
+   "value": "etwa 1–2 kg",
+   "text": "Kleiner Effekt, vor allem bei Stoffwechselerkrankungen untersucht.",
+   "cite": "Elahi Vahed et al. 2026; Asbaghi et al. 2020"
+  },
+  {
+   "label": "Nebenwirkungen",
+   "value": "Magen-Darm",
+   "text": "Verstopfung und Durchfall sind häufig.",
+   "cite": "Li et al. 2023"
+  },
+  {
+   "label": "Medikamente",
+   "value": "ärztlich abklären",
+   "text": "Berberin wirkt in Studien wie ein Stoffwechselmedikament auf Blutzucker und Blutfette; bei Dauermedikation vorher ärztlich besprechen.",
+   "cite": "Li et al. 2023"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Die Qualität der Übersichtsarbeiten ist überwiegend sehr niedrig; die Effekte bei Gesunden sind kaum untersucht.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kleiner Gewichtseffekt",
+   "ev": "moderat",
+   "p": "Etwa −0,9 bis −2,1 kg; weit entfernt von Abnehmspritzen.",
+   "s": [
+    "elahivahed2026",
+    "asbaghi2020"
+   ]
+  },
+  {
+   "t": "Besserer Stoffwechsel bei Erkrankung",
+   "ev": "moderat",
+   "p": "Blutzucker und Blutfette verbessern sich vor allem bei Diabetes und Fettstoffwechselstörung.",
+   "s": [
+    "li2023",
+    "shi2025"
+   ]
+  },
+  {
+   "t": "Magen-Darm-Nebenwirkungen",
+   "ev": "moderat",
+   "p": "Verstopfung und Durchfall häufig; Leberwerte unverändert.",
+   "s": [
+    "li2023",
+    "asbaghi2020"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gewicht",
+   "name": "Körpergewicht",
+   "q": "Ist Berberin „Natur-Ozempic“?",
+   "ev": "moderat",
+   "key": [
+    "23 Studien: Gewicht −0,88 kg [−1,36; −0,39], BMI −0,48, Taillenumfang −1,3 cm; Taille-Hüft-Verhältnis unverändert (Elahi Vahed et al., 2026).",
+    "12 Studien: Gewicht −2,07 kg, CRP −0,42 mg/l; Leberwerte unverändert (Asbaghi et al., 2020)."
+   ],
+   "critic": "Rund 1 bis 2 kg in Studien meist mit Stoffwechselerkrankten – der Vergleich mit Abnehmspritzen ist nicht gedeckt. Die Autoren bemängeln fehlende Angaben zu Reinheit und Dosis sowie fehlende Verblindung.",
+   "s": [
+    "elahivahed2026",
+    "asbaghi2020"
+   ]
+  },
+  {
+   "id": "stoffwechsel",
+   "name": "Blutzucker und Blutfette",
+   "q": "Wirkt Berberin auf den Stoffwechsel?",
+   "ev": "moderat",
+   "key": [
+    "Umbrella Review aus 11 Metaanalysen: Berberin verbessert Blutzucker, Insulinresistenz, Blutfette und Körpermaße; häufigste Nebenwirkungen sind Verstopfung und Durchfall; die methodische Qualität der Metaanalysen muss besser werden (Li et al., 2023).",
+    "54 systematische Reviews: Verbesserungen vor allem bei Typ-2-Diabetes, Fettstoffwechselstörungen und metabolischem Syndrom; nur 1 Review hoher Qualität, 45 sehr niedriger Qualität (Shi et al., 2025)."
+   ],
+   "critic": "Die Effekte sind für Menschen mit Diabetes oder Fettstoffwechselstörung belegt, nicht für Gesunde. Viele Primärstudien stammen aus China mit unklarer Qualität.",
+   "s": [
+    "li2023",
+    "shi2025"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2020,
+   "t": "−2 kg",
+   "p": "Metaanalyse 12 Studien.",
+   "tag": "neu",
+   "s": "asbaghi2020"
+  },
+  {
+   "y": 2023,
+   "t": "Umbrella Review",
+   "p": "Stoffwechsel besser, Qualität mangelhaft.",
+   "tag": "neu",
+   "s": "li2023"
+  },
+  {
+   "y": 2025,
+   "t": "54 Reviews, meist sehr niedrige Qualität",
+   "p": "Übersicht der Reviews.",
+   "tag": "rel",
+   "s": "shi2025"
+  },
+  {
+   "y": 2026,
+   "t": "−0,9 kg",
+   "p": "Metaanalyse 23 Studien.",
+   "tag": "rel",
+   "s": "elahivahed2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 3028 Einträgen, 301 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 4 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Körperbau",
+   "kat": "koerper",
+   "items": [
+    {
+     "n": "Körpergewicht",
+     "g": "A",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 23,
+     "p": null,
+     "s": [
+      "elahivahed2026",
+      "asbaghi2020"
+     ],
+     "t": "−0,88 kg bis −2,07 kg.",
+     "v": "gewicht",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Stoffwechsel",
+   "kat": "stoffwechsel",
+   "items": [
+    {
+     "n": "Blutzucker und Insulinresistenz",
+     "g": "A",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 11,
+     "p": null,
+     "s": [
+      "li2023",
+      "shi2025"
+     ],
+     "t": "Vor allem bei Typ-2-Diabetes verbessert.",
+     "v": "stoffwechsel",
+     "pop": "alle"
+    },
+    {
+     "n": "Blutfette",
+     "g": "A",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 11,
+     "p": null,
+     "s": [
+      "li2023",
+      "shi2025"
+     ],
+     "t": "Verbessert, vor allem bei Fettstoffwechselstörung.",
+     "v": "stoffwechsel",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Magen-Darm-Beschwerden",
+     "g": "A",
+     "d": "auf",
+     "m": 1,
+     "b": "schaden",
+     "k": 11,
+     "p": null,
+     "s": [
+      "li2023"
+     ],
+     "t": "Verstopfung und Durchfall häufig.",
+     "v": "stoffwechsel",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "li2023": {
+   "short": "Li et al., 2023",
+   "year": 2023,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "36999891",
+   "apa": "Li, Z., Wang, Y., Xu, Q., Ma, J., Li, X., Yan, J., Tian, Y., Wen, Y. &amp; Chen, T. (2023). Berberine and health outcomes: An umbrella review. <em>Phytotherapy Research, 37</em>(5), 2051–2066.",
+   "doi": "10.1002/ptr.7806"
+  },
+  "shi2025": {
+   "short": "Shi et al., 2025",
+   "year": 2025,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "40269802",
+   "apa": "Shi, L., Wang, W., Jing, C., Hu, J. &amp; Liao, X. (2025). Berberine and health outcomes: an overview of systematic reviews. <em>BMC Complementary Medicine and Therapies, 25</em>(1), 147.",
+   "doi": "10.1186/s12906-025-04872-4"
+  },
+  "elahivahed2026": {
+   "short": "Elahi Vahed et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41310257",
+   "apa": "Elahi Vahed, I., Shahir-Roudi, E., Nojumi, S., Golmohammadi, S., Moradi Shahrebabak, M., Sharafi Tafreshi Moghadam, N., Bagheryan, A. S., Moftakhar, M., Shamsipour, F., Jafari, M., Soltaninejad, H. &amp; Rahmanian, M. (2026). The effect of berberine on obesity indices: a systematic review and meta-analysis. <em>International Journal of Obesity, 50</em>(1), 53–73.",
+   "doi": "10.1038/s41366-025-01943-x"
+  },
+  "asbaghi2020": {
+   "short": "Asbaghi et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32690176",
+   "apa": "Asbaghi, O., Ghanbari, N., Shekari, M., Reiner, Ž., Amirani, E., Hallajzadeh, J., Mirsafaei, L. &amp; Asemi, Z. (2020). The effect of berberine supplementation on obesity parameters, inflammation and liver function enzymes: A systematic review and meta-analysis of randomized controlled trials. <em>Clinical Nutrition ESPEN, 38</em>, 43–49.",
+   "doi": "10.1016/j.clnesp.2020.04.010"
+  }
+ }
+}

@@ -1,0 +1,312 @@
+{
+ "id": "spirulina",
+ "title": "Spirulina",
+ "stand": "2026-12-08",
+ "lead": "Spirulina gilt als „Superfood“ für Energie, Entgiftung und Gesundheit. Was zeigen Metaanalysen?",
+ "kurz": "Spirulina senkt Blutfette und Blutdruck moderat, vor allem bei erhöhten Werten; Gewicht und Hämoglobin ändern sich nur wenig, Eisenspeicher nicht.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Herz-Kreislauf",
+   "value": "über 3 g/Tag, mindestens 12 Wochen",
+   "text": "Blutdruck und Blutfette sinken am stärksten bei erhöhten Ausgangswerten.",
+   "cite": "Casas-Agustench et al. 2025; Rahnama et al. 2023"
+  },
+  {
+   "label": "Abnehmen",
+   "value": "höchstens 1–2 kg",
+   "text": "Kleine Effekte bei Übergewicht.",
+   "cite": "Moradi et al. 2019"
+  },
+  {
+   "label": "Eisen",
+   "value": "kein Ersatz",
+   "text": "Hämoglobin leicht höher, Ferritin unverändert.",
+   "cite": "Rajabalinejad &amp; Rajabi 2026"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Begriffe wie „Entgiftung“ sind wissenschaftlich nicht definiert und wurden nicht untersucht.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Blutfette und Blutdruck sinken",
+   "ev": "moderat",
+   "p": "LDL und Triglyceride SMD −0,6; Blutdruck mit Spirulina etwa −5/−4 mmHg.",
+   "s": [
+    "rahnama2023",
+    "casasagustench2025"
+   ]
+  },
+  {
+   "t": "Etwas weniger Gewicht",
+   "ev": "niedrig",
+   "p": "Etwa −1,6 bis −1,9 kg bei Übergewicht.",
+   "s": [
+    "moradi2019",
+    "zarezadeh2021"
+   ]
+  },
+  {
+   "t": "Kaum Effekt auf Eisen und Entzündung",
+   "ev": "niedrig",
+   "p": "Hämoglobin leicht höher, Ferritin und Entzündungsmarker kaum verändert.",
+   "s": [
+    "rajabalinejad2026",
+    "mohiti2021"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "herz",
+   "name": "Blutfette und Blutdruck",
+   "q": "Verbessert Spirulina Herz-Kreislauf-Werte?",
+   "ev": "moderat",
+   "key": [
+    "20 Studien mit 1076 Personen: LDL, Gesamtcholesterin und Triglyceride sanken (je SMD −0,6), HDL stieg (SMD 0,3) (Rahnama et al., 2023).",
+    "29 RCTs zu essbaren Algen: systolisch −2,1 mmHg, diastolisch −1,9 mmHg; Spirulina am wirksamsten (−5,3/−3,6 mmHg), vor allem über 3 g/Tag, mindestens 12 Wochen und bei erhöhtem Blutdruck (Casas-Agustench et al., 2025)."
+   ],
+   "critic": "Konsistente, moderate Effekte, am größten bei erhöhten Ausgangswerten. Für Gesunde mit normalen Werten ist der Nutzen klein.",
+   "s": [
+    "rahnama2023",
+    "casasagustench2025"
+   ]
+  },
+  {
+   "id": "gewicht",
+   "name": "Körpergewicht",
+   "q": "Hilft Spirulina beim Abnehmen?",
+   "ev": "niedrig",
+   "key": [
+    "5 Studien: Gewicht −1,56 kg, bei Adipositas −2,06 kg; Körperfettanteil −1,0 Prozentpunkte; BMI unverändert (Moradi et al., 2019).",
+    "Gewicht −1,85 kg und Taille −1,09 cm; BMI nur in Studien ab 12 Wochen gesenkt (Zarezadeh et al., 2021)."
+   ],
+   "critic": "Kleine Effekte aus wenigen, heterogenen Studien bei Übergewicht.",
+   "s": [
+    "moradi2019",
+    "zarezadeh2021"
+   ]
+  },
+  {
+   "id": "blut",
+   "name": "Blutbildung und Entzündung",
+   "q": "Hilft Spirulina gegen Eisenmangel oder Entzündung?",
+   "ev": "niedrig",
+   "key": [
+    "12 RCTs mit 836 Personen: Hämoglobin +0,39 g/dl; Ferritin unverändert (Rajabalinejad &amp; Rajabi, 2026).",
+    "Entzündungs- und Oxidationsmarker: höchstens marginale Effekte, TNF-α und MDA unverändert (Mohiti et al., 2021)."
+   ],
+   "critic": "Ein kleiner Hämoglobinanstieg ersetzt keine Eisentherapie bei Mangel; die Eisenspeicher stiegen nicht.",
+   "s": [
+    "rajabalinejad2026",
+    "mohiti2021"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2019,
+   "t": "Weniger Gewicht",
+   "p": "5 Studien.",
+   "tag": "neu",
+   "s": "moradi2019"
+  },
+  {
+   "y": 2021,
+   "t": "Bestätigt, BMI nur langfristig",
+   "p": "Metaanalyse.",
+   "tag": "conf",
+   "s": "zarezadeh2021"
+  },
+  {
+   "y": 2021,
+   "t": "Entzündung kaum verändert",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "mohiti2021"
+  },
+  {
+   "y": 2023,
+   "t": "Blutfette besser",
+   "p": "20 Studien, GRADE.",
+   "tag": "neu",
+   "s": "rahnama2023"
+  },
+  {
+   "y": 2025,
+   "t": "Blutdruck sinkt",
+   "p": "Essbare Algen, 29 RCTs.",
+   "tag": "neu",
+   "s": "casasagustench2025"
+  },
+  {
+   "y": 2026,
+   "t": "Hämoglobin leicht höher",
+   "p": "12 RCTs.",
+   "tag": "neu",
+   "s": "rajabalinejad2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 795 Einträgen, 120 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 6 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "LDL-Cholesterin und Triglyceride",
+     "g": "B",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 20,
+     "p": 1076,
+     "s": [
+      "rahnama2023"
+     ],
+     "t": "Je SMD −0,6; HDL +0,3.",
+     "v": "herz",
+     "pop": "alle"
+    },
+    {
+     "n": "Blutdruck",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 29,
+     "p": 1583,
+     "s": [
+      "casasagustench2025"
+     ],
+     "t": "Algen insgesamt −2,1/−1,9 mmHg, Spirulina −5,3/−3,6 mmHg.",
+     "v": "herz",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Körperbau",
+   "kat": "koerper",
+   "items": [
+    {
+     "n": "Körpergewicht",
+     "g": "A",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 5,
+     "p": null,
+     "s": [
+      "moradi2019",
+      "zarezadeh2021"
+     ],
+     "t": "−1,56 bis −1,85 kg; BMI nur bei längerer Einnahme.",
+     "v": "gewicht",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Nährstoffstatus",
+   "kat": "status",
+   "items": [
+    {
+     "n": "Hämoglobin",
+     "g": "B",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 12,
+     "p": 836,
+     "s": [
+      "rajabalinejad2026"
+     ],
+     "t": "+0,39 g/dl; Ferritin unverändert.",
+     "v": "blut",
+     "pop": "alle"
+    },
+    {
+     "n": "Entzündungsmarker",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "mohiti2021"
+     ],
+     "t": "TNF-α unverändert, IL-6 nur marginal.",
+     "v": "blut",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "moradi2019": {
+   "short": "Moradi et al., 2019",
+   "year": 2019,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "31780031",
+   "apa": "Moradi, S., Ziaei, R., Foshati, S., Mohammadi, H., Nachvak, S. M. &amp; Rouhani, M. H. (2019). Effects of Spirulina supplementation on obesity: A systematic review and meta-analysis of randomized clinical trials. <em>Complementary Therapies in Medicine, 47</em>, 102211.",
+   "doi": "10.1016/j.ctim.2019.102211"
+  },
+  "zarezadeh2021": {
+   "short": "Zarezadeh et al., 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32967062",
+   "apa": "Zarezadeh, M., Faghfouri, A. H., Radkhah, N., Foroumandi, E., Khorshidi, M., Rasouli, A., Zarei, M., Mohammadzadeh Honarvar, N., Hazhir Karzar, N. &amp; Ebrahimi Mamaghani, M. (2021). Spirulina supplementation and anthropometric indices: A systematic review and meta-analysis of controlled clinical trials. <em>Phytotherapy Research, 35</em>(2), 577–586.",
+   "doi": "10.1002/ptr.6834"
+  },
+  "rahnama2023": {
+   "short": "Rahnama et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "37263369",
+   "apa": "Rahnama, I., Arabi, S. M., Chambari, M., Bahrami, L. S., Hadi, V., Mirghazanfari, S. M., Rizzo, M., Hadi, S. &amp; Sahebkar, A. (2023). The effect of Spirulina supplementation on lipid profile: GRADE-assessed systematic review and dose-response meta-analysis of data from randomized controlled trials. <em>Pharmacological Research, 193</em>, 106802.",
+   "doi": "10.1016/j.phrs.2023.106802"
+  },
+  "casasagustench2025": {
+   "short": "Casas-Agustench et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40726022",
+   "apa": "Casas-Agustench, P., Mínguez, S., Brookes, Z. &amp; Bescos, R. (2025). Edible algae reduce blood pressure in humans: A systematic review and meta-analysis of randomised controlled trials. <em>Journal of Human Nutrition and Dietetics, 38</em>(4), e70095.",
+   "doi": "10.1111/jhn.70095"
+  },
+  "rajabalinejad2026": {
+   "short": "Rajabalinejad & Rajabi, 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "43125631",
+   "apa": "Rajabalinejad, A. &amp; Rajabi, R. (2026). Effects of Spirulina supplementation on iron-related biomarkers in humans: A systematic review and meta-analysis of randomized controlled trials. <em>Applied Physiology, Nutrition, and Metabolism, None</em>, 10.1139/apnm–2026–0335.",
+   "doi": "10.1139/apnm-2026-0335"
+  },
+  "mohiti2021": {
+   "short": "Mohiti et al., 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "33908048",
+   "apa": "Mohiti, S., Zarezadeh, M., Naeini, F., Tutunchi, H., Ostadrahimi, A., Ghoreishi, Z. &amp; Ebrahimi Mamaghani, M. (2021). Spirulina supplementation and oxidative stress and pro-inflammatory biomarkers: A systematic review and meta-analysis of controlled clinical trials. <em>Clinical and Experimental Pharmacology &amp; Physiology, 48</em>(8), 1059–1069.",
+   "doi": "10.1111/1440-1681.13510"
+  }
+ }
+}
