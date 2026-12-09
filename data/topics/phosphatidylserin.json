@@ -1,0 +1,185 @@
+{
+ "id": "phosphatidylserin",
+ "title": "Phosphatidylserin",
+ "stand": "2026-12-08",
+ "lead": "Phosphatidylserin wird als Cortisol-Senker und für Konzentration beworben. Was zeigen Studien?",
+ "kurz": "Die Cortisol-Senkung beruht auf einer alten Studie mit Infusion aus Rinderhirn; für heutige Kapseln gibt es nur kleine Einzelstudien mit schwachen Effekten.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Cortisol",
+   "value": "kein belegter Effekt mit Kapseln",
+   "text": "Die bekannte Studie nutzte eine Infusion.",
+   "cite": "Monteleone et al. 1990"
+  },
+  {
+   "label": "Konzentration",
+   "value": "höchstens Versuch",
+   "text": "Kleine Studien, z. B. bei Golfern.",
+   "cite": "Jäger et al. 2007"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Cortisol-Effekt nicht auf Kapseln übertragbar",
+   "ev": "niedrig",
+   "p": "Studie mit Infusion aus Rinderhirn, 8 Männer.",
+   "s": [
+    "monteleone1990"
+   ]
+  },
+  {
+   "t": "Kleine Einzelstudien zu Konzentration",
+   "ev": "niedrig",
+   "p": "Golf und EEG.",
+   "s": [
+    "jaeger2007",
+    "baumeister2008"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "stress",
+   "name": "Stress, Cortisol und Konzentration",
+   "q": "Senkt Phosphatidylserin das Stresshormon?",
+   "ev": "niedrig",
+   "key": [
+    "8 gesunde Männer: Phosphatidylserin aus Rinderhirn, als Infusion gegeben, dämpfte den Anstieg von ACTH und Cortisol bei Belastung (Monteleone et al., 1990).",
+    "RCT bei Golfern: mehr gute Abschläge (von 8,3 auf 10,1), Stress beim Abschlag nur tendenziell geringer (Jäger et al., 2007).",
+    "EEG-Studie: nach mehrwöchiger Einnahme Hirnstrommuster, das zu einem entspannteren Zustand passt (Baumeister et al., 2008).",
+    "Review: Phosphatidylserin (300–800 mg/Tag) wird gut aufgenommen und ist am Gehirnstoffwechsel beteiligt (Glade &amp; Smith, 2015)."
+   ],
+   "critic": "Die Cortisol-Daten stammen aus einer alten Studie mit Phosphatidylserin aus Rinderhirn als Infusion – heutige Präparate sind pflanzlich (Soja, Sonnenblume) und werden geschluckt. Die übrigen Studien sind klein.",
+   "s": [
+    "monteleone1990",
+    "jaeger2007",
+    "baumeister2008",
+    "glade2015"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 1990,
+   "t": "Cortisol gedämpft (Infusion)",
+   "p": "8 Männer.",
+   "tag": "neu",
+   "s": "monteleone1990"
+  },
+  {
+   "y": 2007,
+   "t": "Mehr gute Abschläge im Golf",
+   "p": "RCT.",
+   "tag": "neu",
+   "s": "jaeger2007"
+  },
+  {
+   "y": 2008,
+   "t": "Entspannteres EEG-Muster",
+   "p": "RCT.",
+   "tag": "neu",
+   "s": "baumeister2008"
+  },
+  {
+   "y": 2015,
+   "t": "Review zum Gehirn",
+   "p": "Narrativer Review.",
+   "tag": "neu",
+   "s": "glade2015"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 132 Einträgen, 7 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 4 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Hormone",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Cortisol bei Belastung",
+     "g": "D",
+     "d": "ab",
+     "m": null,
+     "b": "nutzen",
+     "k": 1,
+     "p": 8,
+     "s": [
+      "monteleone1990"
+     ],
+     "t": "Gedämpft nach Infusion; für Kapseln nicht untersucht.",
+     "v": "stress",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Konzentration im Sport",
+     "g": "D",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 1,
+     "p": null,
+     "s": [
+      "jaeger2007"
+     ],
+     "t": "Mehr gute Golfabschläge.",
+     "v": "stress",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "glade2015": {
+   "short": "Glade & Smith, 2015",
+   "year": 2015,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "25933483",
+   "apa": "Glade, M. J. &amp; Smith, K. (2015). Phosphatidylserine and the human brain. <em>Nutrition, 31</em>(6), 781–6.",
+   "doi": "10.1016/j.nut.2014.10.014"
+  },
+  "jaeger2007": {
+   "short": "Jäger et al., 2007",
+   "year": 2007,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "18053194",
+   "apa": "Jäger, R., Purpura, M., Geiss, K. R., Weiß, M., Baumeister, J., Amatulli, F., Schröder, L. &amp; Herwegen, H. (2007). The effect of phosphatidylserine on golf performance. <em>Journal of the International Society of Sports Nutrition, 4</em>, 23.",
+   "doi": "10.1186/1550-2783-4-23"
+  },
+  "baumeister2008": {
+   "short": "Baumeister et al., 2008",
+   "year": 2008,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "18616866",
+   "apa": "Baumeister, J., Barthel, T., Geiss, K. R. &amp; Weiss, M. (2008). Influence of phosphatidylserine on cognitive performance and cortical activity after induced stress. <em>Nutritional Neuroscience, 11</em>(3), 103–10.",
+   "doi": "10.1179/147683008X301478"
+  },
+  "monteleone1990": {
+   "short": "Monteleone et al., 1990",
+   "year": 1990,
+   "type": "RCT (Crossover)",
+   "basis": "Abstract",
+   "pmid": "2170852",
+   "apa": "Monteleone, P., Beinat, L., Tanzillo, C., Maj, M. &amp; Kemali, D. (1990). Effects of phosphatidylserine on the neuroendocrine response to physical stress in humans. <em>Neuroendocrinology, 52</em>(3), 243–8.",
+   "doi": "10.1159/000125593"
+  }
+ }
+}

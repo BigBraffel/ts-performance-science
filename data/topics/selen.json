@@ -1,0 +1,189 @@
+{
+ "id": "selen",
+ "title": "Selen",
+ "stand": "2026-12-08",
+ "lead": "Selen wird als Antioxidans, für die Schilddrüse und zum Krebsschutz beworben. Was zeigen Cochrane und Metaanalysen?",
+ "kurz": "Selen schützt laut Cochrane nicht vor Krebs und könnte das Diabetesrisiko leicht erhöhen; nur bei Hashimoto senkte es Schilddrüsen-Antikörper.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene; Hashimoto-Daten nur zur Einordnung.",
+ "rx": [
+  {
+   "label": "Gesunde",
+   "value": "nicht ergänzen",
+   "text": "Kein Krebsschutz, eher mehr Diabetes.",
+   "cite": "Vinceti et al. 2018; Kohler et al. 2018"
+  },
+  {
+   "label": "Hashimoto",
+   "value": "nur ärztlich begleitet",
+   "text": "Antikörper und TSH sanken.",
+   "cite": "Huwiler et al. 2024"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kein Krebsschutz",
+   "ev": "hoch",
+   "p": "RR 1,01 in RCTs mit 27 232 Personen.",
+   "s": [
+    "vinceti2018"
+   ]
+  },
+  {
+   "t": "Tendenziell mehr Diabetes",
+   "ev": "moderat",
+   "p": "OR 1,18, nicht signifikant.",
+   "s": [
+    "kohler2018"
+   ]
+  },
+  {
+   "t": "Hashimoto: Antikörper sinken",
+   "ev": "moderat",
+   "p": "Ohne Hormonersatz.",
+   "s": [
+    "huwiler2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gesundheit",
+   "name": "Krebs, Diabetes und Schilddrüse",
+   "q": "Schützt Selen vor Krebs?",
+   "ev": "hoch",
+   "key": [
+    "Cochrane-Review, RCTs mit 27 232 Personen: kein Schutz vor Krebs (RR 1,01 [0,93; 1,10]; hohe Vertrauenswürdigkeit) (Vinceti et al., 2018).",
+    "RCTs: tendenziell eher mehr Typ-2-Diabetes mit Selen (OR 1,18 [0,95; 1,47]) (Kohler et al., 2018).",
+    "Hashimoto-Thyreoiditis ohne Hormonersatz: Selen senkte TSH und Schilddrüsen-Antikörper; moderate Vertrauenswürdigkeit (Huwiler et al., 2024)."
+   ],
+   "critic": "Für die Allgemeinbevölkerung ist die Studienlage eindeutig: kein Schutz vor Krebs und möglicherweise ein Diabetesrisiko. Nur bei Hashimoto gibt es einen Nutzen, und das gehört in ärztliche Hände.",
+   "s": [
+    "vinceti2018",
+    "kohler2018",
+    "huwiler2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2018,
+   "t": "Kein Krebsschutz",
+   "p": "Cochrane-Review.",
+   "tag": "neu",
+   "s": "vinceti2018"
+  },
+  {
+   "y": 2018,
+   "t": "Diabetesrisiko eher höher",
+   "p": "Systematischer Review.",
+   "tag": "contra",
+   "s": "kohler2018"
+  },
+  {
+   "y": 2024,
+   "t": "Hashimoto: Nutzen",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "huwiler2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 500 Einträgen, 37 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Krebs und Stoffwechsel",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Krebsrisiko",
+     "g": "A",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 10,
+     "p": 27232,
+     "s": [
+      "vinceti2018"
+     ],
+     "t": "RR 1,01 [0,93; 1,10].",
+     "v": "gesundheit",
+     "pop": "alle"
+    },
+    {
+     "n": "Diabetesrisiko",
+     "g": "B",
+     "d": "auf",
+     "m": 1,
+     "b": "schaden",
+     "k": null,
+     "p": null,
+     "s": [
+      "kohler2018"
+     ],
+     "t": "OR 1,18 [0,95; 1,47].",
+     "v": "gesundheit",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Schilddrüse",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Schilddrüsen-Antikörper (Hashimoto)",
+     "g": "B",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "huwiler2024"
+     ],
+     "t": "TSH und TPO-Antikörper gesenkt.",
+     "v": "gesundheit",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "vinceti2018": {
+   "short": "Vinceti et al., 2018",
+   "year": 2018,
+   "type": "Cochrane-Review",
+   "basis": "Abstract",
+   "pmid": "29376219",
+   "apa": "Vinceti, M., Filippini, T., Del Giovane, C., Dennert, G., Zwahlen, M., Brinkman, M., Zeegers, M. P., Horneber, M., D'Amico, R. &amp; Crespi, C. M. (2018). Selenium for preventing cancer. <em>Cochrane Database of Systematic Reviews, 1</em>(1), CD005195.",
+   "doi": "10.1002/14651858.CD005195.pub4"
+  },
+  "kohler2018": {
+   "short": "Kohler et al., 2018",
+   "year": 2018,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "30563119",
+   "apa": "Kohler, L. N., Foote, J., Kelley, C. P., Florea, A., Shelly, C., Chow, H. S., Hsu, P., Batai, K., Ellis, N., Saboda, K., Lance, P. &amp; Jacobs, E. T. (2018). Selenium and type 2 diabetes: Systematic review. <em>Nutrients, 10</em>(12), 1924.",
+   "doi": "10.3390/nu10121924"
+  },
+  "huwiler2024": {
+   "short": "Huwiler et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38243784",
+   "apa": "Huwiler, V. V., Maissen-Abgottspon, S., Stanga, Z., Mühlebach, S., Trepp, R., Bally, L. &amp; Bano, A. (2024). Selenium supplementation in patients with Hashimoto thyroiditis: A systematic review and meta-analysis of randomized clinical trials. <em>Thyroid, 34</em>(3), 295–313.",
+   "doi": "10.1089/thy.2023.0556"
+  }
+ }
+}

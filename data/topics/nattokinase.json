@@ -1,0 +1,151 @@
+{
+ "id": "nattokinase",
+ "title": "Nattokinase",
+ "stand": "2026-12-08",
+ "lead": "Nattokinase, ein Enzym aus fermentierten Sojabohnen, wird als natürlicher „Blutverdünner“ und Gefäßschutz beworben.",
+ "kurz": "Im langfristigen RCT bremste Nattokinase die Arteriosklerose nicht; die kleine Blutdrucksenkung in einer Metaanalyse geht mit ungünstigeren Blutfetten einher.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Gefäße",
+   "value": "kein Nutzen belegt",
+   "text": "Kein Effekt auf Arteriosklerose über 3 Jahre.",
+   "cite": "Hodis et al. 2021"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kein Schutz vor Arteriosklerose",
+   "ev": "moderat",
+   "p": "RCT über 3 Jahre.",
+   "s": [
+    "hodis2021"
+   ]
+  },
+  {
+   "t": "Blutdruck leicht gesenkt, Blutfette eher schlechter",
+   "ev": "niedrig",
+   "p": "−3,45/−2,32 mmHg; Cholesterin teils höher.",
+   "s": [
+    "li2023nk"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "herz",
+   "name": "Arteriosklerose und Blutdruck",
+   "q": "Schützt Nattokinase die Gefäße?",
+   "ev": "moderat",
+   "key": [
+    "RCT über median 3 Jahre bei Gesunden mit niedrigem Risiko: kein Effekt auf das Fortschreiten der Arteriosklerose (Halsschlagader), den Blutdruck oder Laborwerte (Hodis et al., 2021).",
+    "6 Studien mit 546 Personen: Blutdruck −3,45/−2,32 mmHg, aber leicht höherer Blutzucker und – je nach Dosis – höheres Cholesterin (Li et al., 2023)."
+   ],
+   "critic": "Das langfristige RCT ist die aussagekräftigste Studie und fand keinen Nutzen. Die Blutdrucksenkung in der Metaanalyse ist klein und geht mit ungünstigen Blutfettwerten einher.",
+   "s": [
+    "hodis2021",
+    "li2023nk"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2021,
+   "t": "Kein Effekt auf Arteriosklerose",
+   "p": "RCT über 3 Jahre.",
+   "tag": "neu",
+   "s": "hodis2021"
+  },
+  {
+   "y": 2023,
+   "t": "Blutdruck leicht gesenkt",
+   "p": "Metaanalyse.",
+   "tag": "rel",
+   "s": "li2023nk"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 103 Einträgen, 12 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Arteriosklerose-Fortschritt",
+     "g": "D",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 1,
+     "p": null,
+     "s": [
+      "hodis2021"
+     ],
+     "t": "Kein Unterschied zu Placebo nach 3 Jahren.",
+     "v": "herz",
+     "pop": "alle"
+    },
+    {
+     "n": "Blutdruck",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 6,
+     "p": 546,
+     "s": [
+      "li2023nk",
+      "hodis2021"
+     ],
+     "t": "−3,45/−2,32 mmHg; im Langzeit-RCT kein Effekt.",
+     "v": "herz",
+     "pop": "alle"
+    },
+    {
+     "n": "Cholesterin",
+     "g": "B",
+     "d": "auf",
+     "m": 1,
+     "b": "schaden",
+     "k": 6,
+     "p": 546,
+     "s": [
+      "li2023nk"
+     ],
+     "t": "Je nach Dosis höher.",
+     "v": "herz",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "hodis2021": {
+   "short": "Hodis et al., 2021",
+   "year": 2021,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "33843667",
+   "apa": "Hodis, H. N., Mack, W. J., Meiselman, H. J., Kalra, V., Liebman, H., Hwang-Levine, J., Dustin, L., Kono, N., Mert, M., Wenby, R. B., Huesca, E., Rochanda, L., Li, Y., Yan, M., St John, J. A. &amp; Whitfield, L. (2021). Nattokinase atherothrombotic prevention study: A randomized controlled trial. <em>Clinical Hemorheology and Microcirculation, 78</em>(4), 339–353.",
+   "doi": "10.3233/CH-211147"
+  },
+  "li2023nk": {
+   "short": "Li et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "39076715",
+   "apa": "Li, X., Long, J., Gao, Q., Pan, M., Wang, J., Yang, F. &amp; Zhang, Y. (2023). Nattokinase supplementation and cardiovascular risk factors: A systematic review and meta-analysis of randomized controlled trials. <em>Reviews in Cardiovascular Medicine, 24</em>(8), 234.",
+   "doi": "10.31083/j.rcm2408234"
+  }
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "id": "betaglucan",
+ "title": "Beta-Glucan",
+ "stand": "2026-12-08",
+ "lead": "Beta-Glucane aus Hefe werden für das Immunsystem, solche aus Hafer für das Cholesterin beworben.",
+ "kurz": "Hefe-Beta-Glucan senkte in einer Metaanalyse das Risiko für Atemwegsinfekte, auch bei Marathonläufern; Hafer-Beta-Glucan senkt ab 3 g/Tag zuverlässig LDL-Cholesterin.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde, trainierende Erwachsene.",
+ "rx": [
+  {
+   "label": "Infekte",
+   "value": "Hefe-Beta-Glucan in Phasen hoher Belastung erwägen",
+   "text": "Weniger Atemwegsinfekte, auch nach dem Marathon.",
+   "cite": "Zhong et al. 2021; Mah et al. 2020"
+  },
+  {
+   "label": "Cholesterin",
+   "value": "mindestens 3 g Hafer-Beta-Glucan pro Tag",
+   "text": "Der Effekt war bei höherem LDL-Ausgangswert größer.",
+   "cite": "Whitehead et al. 2014"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Weniger Atemwegsinfekte (Hefe)",
+   "ev": "moderat",
+   "p": "OR 0,35.",
+   "s": [
+    "zhong2021",
+    "mah2020"
+   ]
+  },
+  {
+   "t": "LDL-Cholesterin sinkt (Hafer)",
+   "ev": "hoch",
+   "p": "−0,25 mmol/l ab 3 g/Tag.",
+   "s": [
+    "whitehead2014"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "infekte",
+   "name": "Infekte",
+   "q": "Schützt Hefe-Beta-Glucan vor Infekten?",
+   "ev": "moderat",
+   "key": [
+    "Metaanalyse bei Gesunden: Hefe-Beta-Glucan senkte das Risiko für Atemwegsinfekte (OR 0,35 [0,19; 0,62]) sowie Zahl und Dauer der Infekte (Zhong et al., 2021).",
+    "RCT bei Marathonläufern: weniger Schnupfen nach dem Lauf, mit unlöslichem Beta-Glucan auch weniger Tage mit Infektzeichen (Mah et al., 2020)."
+   ],
+   "critic": "Die Effekte sind beachtlich, die Studien aber teils klein und von Herstellern unterstützt.",
+   "s": [
+    "zhong2021",
+    "mah2020"
+   ]
+  },
+  {
+   "id": "cholesterin",
+   "name": "Cholesterin (Hafer-Beta-Glucan)",
+   "q": "Senkt Hafer-Beta-Glucan das Cholesterin?",
+   "ev": "hoch",
+   "key": [
+    "28 RCTs: Mindestens 3 g Hafer-Beta-Glucan pro Tag senkten LDL-Cholesterin um 0,25 mmol/l (Whitehead et al., 2014)."
+   ],
+   "critic": "Gut belegt und einheitlich; der Effekt war bei höherem Ausgangs-LDL größer.",
+   "s": [
+    "whitehead2014"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2014,
+   "t": "Hafer senkt LDL",
+   "p": "28 RCTs.",
+   "tag": "neu",
+   "s": "whitehead2014"
+  },
+  {
+   "y": 2020,
+   "t": "Marathonläufer: weniger Schnupfen",
+   "p": "RCT.",
+   "tag": "neu",
+   "s": "mah2020"
+  },
+  {
+   "y": 2021,
+   "t": "Weniger Atemwegsinfekte",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "zhong2021"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 380 Einträgen, 69 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Infekte",
+   "kat": "infekte",
+   "items": [
+    {
+     "n": "Atemwegsinfekte (Hefe-Beta-Glucan)",
+     "g": "B",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "zhong2021",
+      "mah2020"
+     ],
+     "t": "OR 0,35 [0,19; 0,62].",
+     "v": "infekte",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "LDL-Cholesterin (Hafer-Beta-Glucan)",
+     "g": "B",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 28,
+     "p": null,
+     "s": [
+      "whitehead2014"
+     ],
+     "t": "−0,25 mmol/l [−0,30; −0,20].",
+     "v": "cholesterin",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "zhong2021": {
+   "short": "Zhong et al., 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "33900466",
+   "apa": "Zhong, K., Liu, Z., Lu, Y. &amp; Xu, X. (2021). Effects of yeast β-glucans for the prevention and treatment of upper respiratory tract infection in healthy subjects: A systematic review and meta-analysis. <em>European Journal of Nutrition, 60</em>(8), 4175–4187.",
+   "doi": "10.1007/s00394-021-02566-4"
+  },
+  "mah2020": {
+   "short": "Mah et al., 2020",
+   "year": 2020,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "31573387",
+   "apa": "Mah, E., Kaden, V. N., Kelley, K. M. &amp; Liska, D. J. (2020). Soluble and insoluble yeast β-glucan differentially affect upper respiratory tract infection in marathon runners: A double-blind, randomized placebo-controlled trial. <em>Journal of Medicinal Food, 23</em>(4), 416–419.",
+   "doi": "10.1089/jmf.2019.0076"
+  },
+  "whitehead2014": {
+   "short": "Whitehead et al., 2014",
+   "year": 2014,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "25411276",
+   "apa": "Whitehead, A., Beck, E. J., Tosh, S. &amp; Wolever, T. M. (2014). Cholesterol-lowering effects of oat β-glucan: A meta-analysis of randomized controlled trials. <em>The American Journal of Clinical Nutrition, 100</em>(6), 1413–21.",
+   "doi": "10.3945/ajcn.114.086108"
+  }
+ }
+}

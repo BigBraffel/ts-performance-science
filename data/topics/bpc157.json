@@ -1,0 +1,150 @@
+{
+ "id": "bpc157",
+ "title": "BPC-157 (Peptid)",
+ "stand": "2026-12-08",
+ "lead": "Das Peptid BPC-157 wird in Sport- und Social-Media-Kreisen zur schnelleren Heilung von Sehnen und Muskeln gespritzt oder geschluckt.",
+ "kurz": "BPC-157 beschleunigt die Heilung nur im Tierversuch; Studien am Menschen und Sicherheitsdaten fehlen, es ist nicht zugelassen und im Profisport verboten.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Keine kontrollierten Studien am Menschen.",
+ "rx": [
+  {
+   "label": "Empfehlung",
+   "value": "nicht verwenden",
+   "text": "Kein Wirksamkeits- oder Sicherheitsnachweis am Menschen; Verunreinigungen möglich.",
+   "cite": "Vasireddi et al. 2025; Mendias &amp; Awan 2026"
+  },
+  {
+   "label": "Wettkampfsport",
+   "value": "verboten",
+   "text": "Im Profisport nicht erlaubt.",
+   "cite": "Vasireddi et al. 2025"
+  }
+ ],
+ "note": "<b>Warnung:</b> BPC-157 ist kein Nahrungsergänzungsmittel und nicht als Arzneimittel zugelassen.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Nur Tierversuche",
+   "ev": "niedrig",
+   "p": "Keine kontrollierten Studien am Menschen.",
+   "s": [
+    "vasireddi2025"
+   ]
+  },
+  {
+   "t": "Sicherheit unbekannt, im Profisport verboten",
+   "ev": "niedrig",
+   "p": "Unregulierte Herstellung, mögliche Verunreinigung.",
+   "s": [
+    "vasireddi2025",
+    "mendias2026"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "heilung",
+   "name": "Heilung von Sehnen und Muskeln",
+   "q": "Heilt BPC-157 Verletzungen schneller?",
+   "ev": "niedrig",
+   "key": [
+    "Systematischer Review: Tierstudien zeigen beschleunigte Heilung von Knochen, Sehnen, Bändern und Muskeln; es gibt keine klinischen Sicherheitsdaten am Menschen. BPC-157 ist nicht zugelassen und im Profisport verboten; durch unregulierte Herstellung und Verunreinigung sind Nebenwirkungen möglich (Vasireddi et al., 2025).",
+    "Übersicht zu Peptidtherapien: belastbare Sicherheitsdaten am Menschen sind rar, ein ernster Schaden ist möglich; der Placeboeffekt, verstärkt durch soziale Medien, erklärt einen Teil der berichteten Wirkung (Mendias &amp; Awan, 2026)."
+   ],
+   "critic": "Die Wirkung ist nur im Tierversuch gezeigt; Die übrigen Studien haben die niedrigsten Evidenzstufen (IV und V). Präparate stammen meist aus nicht regulierten Quellen.",
+   "s": [
+    "vasireddi2025",
+    "mendias2026"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2025,
+   "t": "Review: nur Tierdaten, im Sport verboten",
+   "p": "Systematischer Review.",
+   "tag": "neu",
+   "s": "vasireddi2025"
+  },
+  {
+   "y": 2026,
+   "t": "Warnung vor Peptidtherapien",
+   "p": "Narrativer Review.",
+   "tag": "conf",
+   "s": "mendias2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 235 Einträgen, 38 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Verletzungen",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Heilung von Sehnen und Muskeln",
+     "g": "D",
+     "d": null,
+     "m": null,
+     "b": "neutral",
+     "k": 0,
+     "p": null,
+     "s": [
+      "vasireddi2025"
+     ],
+     "t": "Nur Tierversuche.",
+     "v": "heilung",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Sicherheit",
+     "g": "C",
+     "d": null,
+     "m": null,
+     "b": "schaden",
+     "k": null,
+     "p": null,
+     "s": [
+      "vasireddi2025",
+      "mendias2026"
+     ],
+     "t": "Keine Sicherheitsdaten; Verunreinigung möglich.",
+     "v": "heilung",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "vasireddi2025": {
+   "short": "Vasireddi et al., 2025",
+   "year": 2025,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "40756949",
+   "apa": "Vasireddi, N., Hahamyan, H., Salata, M. J., Karns, M., Calcei, J. G., Voos, J. E. &amp; Apostolakos, J. M. (2025). Emerging use of BPC-157 in orthopaedic sports medicine: A systematic review. <em>HSS Journal, 21</em>(4), 485–495.",
+   "doi": "10.1177/15563316251355551"
+  },
+  "mendias2026": {
+   "short": "Mendias & Awan, 2026",
+   "year": 2026,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "41966639",
+   "apa": "Mendias, C. L. &amp; Awan, T. M. (2026). Safety and efficacy of approved and unapproved peptide therapies for musculoskeletal injuries and athletic performance. <em>Sports Medicine, 56</em>(8), 1921–1935.",
+   "doi": "10.1007/s40279-026-02437-0"
+  }
+ }
+}

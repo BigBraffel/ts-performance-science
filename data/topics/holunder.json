@@ -1,0 +1,163 @@
+{
+ "id": "holunder",
+ "title": "Holunder",
+ "stand": "2026-12-08",
+ "lead": "Holunderbeer-Extrakt ist als Erkältungs- und Grippemittel populär. Was zeigen Studien?",
+ "kurz": "Holunder senkt das Erkältungsrisiko wahrscheinlich nicht; Dauer und Stärke könnten etwas sinken, die Evidenz ist aber unsicher.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Vorbeugung",
+   "value": "kein Nutzen belegt",
+   "text": "Nicht weniger Erkältungen.",
+   "cite": "Wieland et al. 2021"
+  },
+  {
+   "label": "Bei Erkältung",
+   "value": "höchstens Versuch",
+   "text": "Möglicherweise kürzer und milder.",
+   "cite": "Tiralongo et al. 2016"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Keine Vorbeugung",
+   "ev": "niedrig",
+   "p": "Systematischer Review mit 5 RCTs.",
+   "s": [
+    "wieland2021"
+   ]
+  },
+  {
+   "t": "Möglicherweise kürzere Erkältung",
+   "ev": "niedrig",
+   "p": "Kleine Studien.",
+   "s": [
+    "hawkins2019",
+    "tiralongo2016"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "erkaeltung",
+   "name": "Erkältung und Grippe",
+   "q": "Hilft Holunder bei Erkältung?",
+   "ev": "niedrig",
+   "key": [
+    "Systematischer Review mit 5 RCTs: Holunder senkt das Erkältungsrisiko wahrscheinlich nicht; Dauer und Stärke von Erkältungen und Grippe könnten sinken, die Evidenz ist aber unsicher (Wieland et al., 2021).",
+    "Metaanalyse mit 180 Personen: deutlich weniger Atemwegsbeschwerden (Hawkins et al., 2019).",
+    "RCT bei Flugreisenden: nicht weniger Erkältungen (12 gegenüber 17, nicht signifikant), aber kürzere (57 gegenüber 117 Krankheitstage insgesamt) und mildere (Tiralongo et al., 2016)."
+   ],
+   "critic": "Die positive Metaanalyse beruht auf nur 180 Personen; der unabhängige systematische Review bewertet die Evidenz als unsicher.",
+   "s": [
+    "wieland2021",
+    "hawkins2019",
+    "tiralongo2016"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2016,
+   "t": "Kürzere Erkältung bei Flugreisenden",
+   "p": "RCT.",
+   "tag": "neu",
+   "s": "tiralongo2016"
+  },
+  {
+   "y": 2019,
+   "t": "Weniger Beschwerden",
+   "p": "Metaanalyse mit 180 Personen.",
+   "tag": "neu",
+   "s": "hawkins2019"
+  },
+  {
+   "y": 2021,
+   "t": "Evidenz unsicher",
+   "p": "Systematischer Review.",
+   "tag": "rel",
+   "s": "wieland2021"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 40 Einträgen, 7 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Infekte",
+   "kat": "infekte",
+   "items": [
+    {
+     "n": "Erkältungsrisiko",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 5,
+     "p": null,
+     "s": [
+      "wieland2021",
+      "tiralongo2016"
+     ],
+     "t": "Wahrscheinlich kein Effekt.",
+     "v": "erkaeltung",
+     "pop": "alle"
+    },
+    {
+     "n": "Dauer und Stärke",
+     "g": "C",
+     "d": "ab",
+     "m": null,
+     "b": "nutzen",
+     "k": null,
+     "p": 180,
+     "s": [
+      "hawkins2019",
+      "tiralongo2016",
+      "wieland2021"
+     ],
+     "t": "Möglicherweise geringer, unsichere Evidenz.",
+     "v": "erkaeltung",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "wieland2021": {
+   "short": "Wieland et al., 2021",
+   "year": 2021,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "33827515",
+   "apa": "Wieland, L. S., Piechotta, V., Feinberg, T., Ludeman, E., Hutton, B., Kanji, S., Seely, D. &amp; Garritty, C. (2021). Elderberry for prevention and treatment of viral respiratory illnesses: A systematic review. <em>BMC Complementary Medicine and Therapies, 21</em>(1), 112.",
+   "doi": "10.1186/s12906-021-03283-5"
+  },
+  "hawkins2019": {
+   "short": "Hawkins et al., 2019",
+   "year": 2019,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "30670267",
+   "apa": "Hawkins, J., Baker, C., Cherry, L. &amp; Dunne, E. (2019). Black elderberry (Sambucus nigra) supplementation effectively treats upper respiratory symptoms: A meta-analysis of randomized, controlled clinical trials. <em>Complementary Therapies in Medicine, 42</em>, 361–365.",
+   "doi": "10.1016/j.ctim.2018.12.004"
+  },
+  "tiralongo2016": {
+   "short": "Tiralongo et al., 2016",
+   "year": 2016,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "27023596",
+   "apa": "Tiralongo, E., Wee, S. S. &amp; Lea, R. A. (2016). Elderberry supplementation reduces cold duration and symptoms in air-travellers: A randomized, double-blind placebo-controlled clinical trial. <em>Nutrients, 8</em>(4), 182.",
+   "doi": "10.3390/nu8040182"
+  }
+ }
+}

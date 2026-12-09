@@ -67,7 +67,8 @@ const NAV = [
       { id: "ketone", title: "Ketone (Ketonester)" },
       { id: "glycerin", title: "Glycerin" },
       { id: "arginin", title: "L-Arginin" },
-      { id: "quercetin", title: "Quercetin" } ] },
+      { id: "quercetin", title: "Quercetin" },
+      { id: "nac", title: "N-Acetylcystein (NAC)" } ] },
     { title: "Hormone und Libido", sort: true, children: [
       { id: "bockshornklee", title: "Bockshornklee" },
       { id: "daspartat", title: "D-Asparaginsäure" },
@@ -76,7 +77,9 @@ const NAV = [
       { id: "shilajit", title: "Shilajit" },
       { id: "tongkatali", title: "Tongkat Ali" },
       { id: "tribulus", title: "Tribulus" },
-      { id: "bor", title: "Bor" } ] },
+      { id: "bor", title: "Bor" },
+      { id: "dhea", title: "DHEA" },
+      { id: "fadogia", title: "Fadogia agrestis" } ] },
     { title: "Gehirn und Longevity", sort: true, children: [
       { id: "coq10", title: "Coenzym Q10" },
       { id: "loewenmaehne", title: "Löwenmähne (Lion's Mane)" },
@@ -87,7 +90,12 @@ const NAV = [
       { id: "ginkgo", title: "Ginkgo" },
       { id: "ginseng", title: "Ginseng" },
       { id: "resveratrol", title: "Resveratrol" },
-      { id: "tyrosin", title: "L-Tyrosin" } ] },
+      { id: "tyrosin", title: "L-Tyrosin" },
+      { id: "lutein", title: "Lutein und Zeaxanthin" },
+      { id: "methylenblau", title: "Methylenblau" },
+      { id: "phosphatidylserin", title: "Phosphatidylserin" },
+      { id: "spermidin", title: "Spermidin" },
+      { id: "urolithin", title: "Urolithin A" } ] },
     { title: "Abnehmen und Stoffwechsel", sort: true, children: [
       { id: "apfelessig", title: "Apfelessig" },
       { id: "berberin", title: "Berberin" },
@@ -104,13 +112,32 @@ const NAV = [
       { id: "vitamin-c", title: "Vitamin C" },
       { id: "vitamin-d-k2", title: "Vitamin D3 und K2" },
       { id: "zink", title: "Zink" } ] },
+    { title: "Herz und Cholesterin", sort: true, children: [
+      { id: "bergamotte", title: "Bergamotte" },
+      { id: "knoblauch", title: "Knoblauch" },
+      { id: "nattokinase", title: "Nattokinase" },
+      { id: "pycnogenol", title: "Pinienrinde (Pycnogenol)" },
+      { id: "rotereis", title: "Rotes Reismehl" } ] },
+    { title: "Gelenke und Sehnen", sort: true, children: [
+      { id: "boswellia", title: "Boswellia (Weihrauch)" },
+      { id: "bpc157", title: "BPC-157 (Peptid)" },
+      { id: "glucosamin", title: "Glucosamin und Chondroitin" },
+      { id: "hyaluron", title: "Hyaluronsäure" },
+      { id: "kollagen2", title: "Kollagen Typ II (UC-II)" },
+      { id: "msm", title: "MSM" } ] },
+    { title: "Immunsystem und Leber", sort: true, children: [
+      { id: "betaglucan", title: "Beta-Glucan" },
+      { id: "echinacea", title: "Echinacea" },
+      { id: "holunder", title: "Holunder" },
+      { id: "mariendistel", title: "Mariendistel" },
+      { id: "reishi", title: "Reishi" },
+      { id: "selen", title: "Selen" } ] },
     { title: "Weitere", sort: true, children: [
       { id: "ashwagandha", title: "Ashwagandha" },
       { id: "curcumin", title: "Curcumin (Kurkuma)" },
       { id: "kollagen", title: "Kollagen" },
       { id: "omega-3", title: "Omega-3-Fettsäuren" },
       { id: "probiotika", title: "Probiotika" },
-      { id: "glucosamin", title: "Glucosamin und Chondroitin" },
       { id: "granatapfel", title: "Granatapfel" },
       { id: "ingwer", title: "Ingwer" },
       { id: "kakao", title: "Kakaoflavanole" },
@@ -130,10 +157,10 @@ const NAV = [
 /* Werkzeuge: als kompakte Leiste unter der Suche */
 const TOOLS = [{ id: "start", title: "Start" }, { id: "ziel", title: "Mein Ziel" }, { id: "mythen", title: "Mythen-Check" }, { id: "neu", title: "Neu" }, { id: "glossar", title: "Glossar" }, { id: "arbeitsweise", title: "So arbeiten wir" }];
 NAV.forEach(g => g.items.forEach(it => { if (it.sort) it.children.sort((x, y) => x.title.localeCompare(y.title, "de")); }));
-const AVAILABLE = ["maximalkraft", "hypertrophie", "ausdauer", "regeneration", "protein", "kreatin", "omega-3", "zink", "magnesium", "vitamin-d-k2", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "kollagen", "multivitamin", "vitamin-c", "eisen", "calcium", "ashwagandha", "b-vitamine", "probiotika", "kohlenhydrate", "fette", "dehnen", "aufwaermen", "verletzungspraevention", "koerpergewicht", "tapering", "zyklus", "schlaf", "energiebilanz", "fluessigkeit", "timing", "natriumbicarbonat", "citrullin", "hmb", "melatonin", "curcumin", "interferenz", "periodisierung", "hiit", "alter", "vegan", "vegetarisch", "histamin", "alkohol", "kraftdiagnostik", "ausdauerdiagnostik", "kraftausdauer", "baldrian", "theanin", "glycin", "sauerkirsche", "tryptophan", "lavendel", "gaba", "cbd", "tongkatali", "shilajit", "tribulus", "daspartat", "ecdysteron", "maca", "bockshornklee", "loewenmaehne", "cordyceps", "rhodiola", "nad", "kolostrum", "taurin", "carnitin", "glutamin", "apfelessig", "spirulina", "gruentee", "coq10", "berberin", "ketone", "glycerin", "arginin", "quercetin", "bor", "alphagpc", "astaxanthin", "bacopa", "ginkgo", "ginseng", "resveratrol", "tyrosin", "flohsamen", "inositol", "glucosamin", "granatapfel", "ingwer", "kakao", "schwarzkuemmel", "safran"];
+const AVAILABLE = ["maximalkraft", "hypertrophie", "ausdauer", "regeneration", "protein", "kreatin", "omega-3", "zink", "magnesium", "vitamin-d-k2", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "kollagen", "multivitamin", "vitamin-c", "eisen", "calcium", "ashwagandha", "b-vitamine", "probiotika", "kohlenhydrate", "fette", "dehnen", "aufwaermen", "verletzungspraevention", "koerpergewicht", "tapering", "zyklus", "schlaf", "energiebilanz", "fluessigkeit", "timing", "natriumbicarbonat", "citrullin", "hmb", "melatonin", "curcumin", "interferenz", "periodisierung", "hiit", "alter", "vegan", "vegetarisch", "histamin", "alkohol", "kraftdiagnostik", "ausdauerdiagnostik", "kraftausdauer", "baldrian", "theanin", "glycin", "sauerkirsche", "tryptophan", "lavendel", "gaba", "cbd", "tongkatali", "shilajit", "tribulus", "daspartat", "ecdysteron", "maca", "bockshornklee", "loewenmaehne", "cordyceps", "rhodiola", "nad", "kolostrum", "taurin", "carnitin", "glutamin", "apfelessig", "spirulina", "gruentee", "coq10", "berberin", "ketone", "glycerin", "arginin", "quercetin", "bor", "alphagpc", "astaxanthin", "bacopa", "ginkgo", "ginseng", "resveratrol", "tyrosin", "flohsamen", "inositol", "glucosamin", "granatapfel", "ingwer", "kakao", "schwarzkuemmel", "safran", "nac", "dhea", "fadogia", "lutein", "methylenblau", "phosphatidylserin", "spermidin", "urolithin", "bergamotte", "knoblauch", "nattokinase", "pycnogenol", "rotereis", "boswellia", "bpc157", "hyaluron", "kollagen2", "msm", "betaglucan", "echinacea", "holunder", "mariendistel", "reishi", "selen"];
 
 const PAGES = ["start", "ziel", "mythen", "vergleich", "sicherheit", "wechselwirkungen", "stack", "supplemente", "suche", "neu", "glossar", "hinweis", "arbeitsweise"]; /* Seiten ohne eigene Themendatei */
-const SUPPS = ["protein", "kreatin", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "natriumbicarbonat", "citrullin", "hmb", "vitamin-d-k2", "vitamin-c", "b-vitamine", "multivitamin", "magnesium", "zink", "eisen", "calcium", "omega-3", "kollagen", "probiotika", "ashwagandha", "melatonin", "curcumin", "baldrian", "theanin", "glycin", "sauerkirsche", "tryptophan", "lavendel", "gaba", "cbd", "tongkatali", "shilajit", "tribulus", "daspartat", "ecdysteron", "maca", "bockshornklee", "loewenmaehne", "cordyceps", "rhodiola", "nad", "kolostrum", "taurin", "carnitin", "glutamin", "apfelessig", "spirulina", "gruentee", "coq10", "berberin", "ketone", "glycerin", "arginin", "quercetin", "bor", "alphagpc", "astaxanthin", "bacopa", "ginkgo", "ginseng", "resveratrol", "tyrosin", "flohsamen", "inositol", "glucosamin", "granatapfel", "ingwer", "kakao", "schwarzkuemmel", "safran"]; /* Supplemente mit Wirkungsübersicht */
+const SUPPS = ["protein", "kreatin", "koffein", "beta-alanin", "nitrat", "aminosaeuren", "natriumbicarbonat", "citrullin", "hmb", "vitamin-d-k2", "vitamin-c", "b-vitamine", "multivitamin", "magnesium", "zink", "eisen", "calcium", "omega-3", "kollagen", "probiotika", "ashwagandha", "melatonin", "curcumin", "baldrian", "theanin", "glycin", "sauerkirsche", "tryptophan", "lavendel", "gaba", "cbd", "tongkatali", "shilajit", "tribulus", "daspartat", "ecdysteron", "maca", "bockshornklee", "loewenmaehne", "cordyceps", "rhodiola", "nad", "kolostrum", "taurin", "carnitin", "glutamin", "apfelessig", "spirulina", "gruentee", "coq10", "berberin", "ketone", "glycerin", "arginin", "quercetin", "bor", "alphagpc", "astaxanthin", "bacopa", "ginkgo", "ginseng", "resveratrol", "tyrosin", "flohsamen", "inositol", "glucosamin", "granatapfel", "ingwer", "kakao", "schwarzkuemmel", "safran", "nac", "dhea", "fadogia", "lutein", "methylenblau", "phosphatidylserin", "spermidin", "urolithin", "bergamotte", "knoblauch", "nattokinase", "pycnogenol", "rotereis", "boswellia", "bpc157", "hyaluron", "kollagen2", "msm", "betaglucan", "echinacea", "holunder", "mariendistel", "reishi", "selen"]; /* Supplemente mit Wirkungsübersicht */
 const supList = () => SUPPS.filter(id => AVAILABLE.includes(id)).sort((a, b) => findTitle(a).localeCompare(findTitle(b), "de"));
 const $ = (id) => document.getElementById(id);
 const evLabel = { hoch: "Evidenz hoch", moderat: "Evidenz moderat", niedrig: "Evidenz niedrig" };

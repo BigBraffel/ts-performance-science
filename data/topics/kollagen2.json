@@ -1,0 +1,160 @@
+{
+ "id": "kollagen2",
+ "title": "Kollagen Typ II (UC-II)",
+ "stand": "2026-12-08",
+ "lead": "Nicht denaturiertes Kollagen Typ II (UC-II) wird in sehr kleiner Dosis für Kniegelenke beworben, auch für Sportler.",
+ "kurz": "In RCTs verbesserte UC-II die Kniebeweglichkeit bei Gesunden mit Belastungsbeschwerden und Arthrosebeschwerden; die Studien nutzen aber überwiegend ein einziges Markenprodukt.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für Erwachsene mit Kniebeschwerden.",
+ "rx": [
+  {
+   "label": "Dosis",
+   "value": "40 mg täglich über mehrere Monate",
+   "text": "So in den Studien.",
+   "cite": "Gupta &amp; Maffulli 2025"
+  },
+  {
+   "label": "Abgrenzung",
+   "value": "nicht mit Kollagenpulver verwechseln",
+   "text": "Wirkt anders als Kollagenhydrolysat; siehe <a href=\"#kollagen\">Kollagen</a>.",
+   "cite": "Gupta &amp; Maffulli 2025"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Bessere Kniebeweglichkeit",
+   "ev": "niedrig",
+   "p": "81,0° gegenüber 74,0° nach 120 Tagen.",
+   "s": [
+    "lugo2013"
+   ]
+  },
+  {
+   "t": "Weniger Arthrosebeschwerden",
+   "ev": "niedrig",
+   "p": "Besser als Placebo und als Glucosamin plus Chondroitin.",
+   "s": [
+    "lugo2016"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gelenke",
+   "name": "Knie: Beweglichkeit und Schmerzen",
+   "q": "Hilft nicht denaturiertes Kollagen Typ II dem Knie?",
+   "ev": "niedrig",
+   "key": [
+    "RCT mit gesunden Menschen mit Kniebeschwerden bei Belastung: nach 120 Tagen bessere Kniestreckung als mit Placebo (81,0° gegenüber 74,0°) (Lugo et al., 2013).",
+    "RCT bei Kniearthrose über 180 Tage: WOMAC-Gesamtwert, Schmerzen, Steifigkeit und Funktion besser als mit Placebo und als mit Glucosamin plus Chondroitin (Lugo et al., 2016).",
+    "Systematischer Review: 40 mg täglich in Studien kurz- bis mittelfristig sicher und wirksam (Gupta &amp; Maffulli, 2025)."
+   ],
+   "critic": "Die Studien nutzen überwiegend ein einziges Markenprodukt (UC-II) und sind klein. Das ist etwas anderes als Kollagenhydrolysat (siehe <a href=\"#kollagen\">Kollagen</a>): Hier wirkt eine kleine Menge über das Immunsystem.",
+   "s": [
+    "lugo2013",
+    "lugo2016",
+    "gupta2025"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2013,
+   "t": "Bessere Kniestreckung bei Gesunden",
+   "p": "RCT.",
+   "tag": "neu",
+   "s": "lugo2013"
+  },
+  {
+   "y": 2016,
+   "t": "Arthrose: besser als Glucosamin plus Chondroitin",
+   "p": "RCT.",
+   "tag": "neu",
+   "s": "lugo2016"
+  },
+  {
+   "y": 2025,
+   "t": "Review: sicher und wirksam",
+   "p": "Systematischer Review.",
+   "tag": "conf",
+   "s": "gupta2025"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 24 Einträgen, 1 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gelenke",
+   "kat": "entzuendung",
+   "items": [
+    {
+     "n": "Kniebeweglichkeit (Belastungsbeschwerden)",
+     "g": "D",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 1,
+     "p": null,
+     "s": [
+      "lugo2013"
+     ],
+     "t": "81,0° gegenüber 74,0°.",
+     "v": "gelenke",
+     "pop": "alle"
+    },
+    {
+     "n": "Arthrosebeschwerden",
+     "g": "C",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 8,
+     "p": null,
+     "s": [
+      "lugo2016",
+      "gupta2025"
+     ],
+     "t": "WOMAC besser als Placebo.",
+     "v": "gelenke",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "gupta2025": {
+   "short": "Gupta & Maffulli, 2025",
+   "year": 2025,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "40253594",
+   "apa": "Gupta, A. &amp; Maffulli, N. (2025). Undenatured type II collagen for knee osteoarthritis. <em>Annals of Medicine, 57</em>(1), 2493306.",
+   "doi": "10.1080/07853890.2025.2493306"
+  },
+  "lugo2013": {
+   "short": "Lugo et al., 2013",
+   "year": 2013,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "24153020",
+   "apa": "Lugo, J. P., Saiyed, Z. M., Lau, F. C., Molina, J. P., Pakdaman, M. N., Shamie, A. N. &amp; Udani, J. K. (2013). Undenatured type II collagen (UC-II®) for joint support: A randomized, double-blind, placebo-controlled study in healthy volunteers. <em>Journal of the International Society of Sports Nutrition, 10</em>(1), 48.",
+   "doi": "10.1186/1550-2783-10-48"
+  },
+  "lugo2016": {
+   "short": "Lugo et al., 2016",
+   "year": 2016,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "26822714",
+   "apa": "Lugo, J. P., Saiyed, Z. M. &amp; Lane, N. E. (2016). Efficacy and tolerability of an undenatured type II collagen supplement in modulating knee osteoarthritis symptoms: A multicenter randomized, double-blind, placebo-controlled study. <em>Nutrition Journal, 15</em>, 14.",
+   "doi": "10.1186/s12937-016-0130-8"
+  }
+ }
+}

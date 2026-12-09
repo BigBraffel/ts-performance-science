@@ -1,0 +1,171 @@
+{
+ "id": "rotereis",
+ "title": "Rotes Reismehl (Monacolin K)",
+ "stand": "2026-12-08",
+ "lead": "Rotes Reismehl wird als „natürliches Statin“ gegen hohes Cholesterin verkauft. Was zeigen Studien zu Wirkung und Sicherheit?",
+ "kurz": "Rotes Reismehl senkt LDL-Cholesterin zuverlässig, weil sein Wirkstoff Monacolin K einem Statin entspricht; deshalb sollte es nur mit ärztlicher Kontrolle genommen werden.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für Erwachsene mit leicht bis mäßig erhöhtem Cholesterin.",
+ "rx": [
+  {
+   "label": "Einsatz",
+   "value": "nur nach ärztlicher Rücksprache",
+   "text": "Wirkt wie ein Statin; regelmäßige Kontrolle empfohlen.",
+   "cite": "Liasi et al. 2024; Cicero et al. 2021"
+  },
+  {
+   "label": "Statine",
+   "value": "nicht eigenmächtig kombinieren",
+   "text": "Monacolin K hat denselben Wirkmechanismus wie Statine.",
+   "cite": "Cicero et al. 2021"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "LDL-Cholesterin sinkt",
+   "ev": "moderat",
+   "p": "Signifikante Senkung in Metaanalyse.",
+   "s": [
+    "trogkanis2024",
+    "liasi2024"
+   ]
+  },
+  {
+   "t": "Wirkt wie ein Statin",
+   "ev": "moderat",
+   "p": "Monacolin K; Nebenwirkungen möglich.",
+   "s": [
+    "cicero2021",
+    "liasi2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "cholesterin",
+   "name": "Cholesterin und Sicherheit",
+   "q": "Wie wirkt Rotes Reismehl?",
+   "ev": "moderat",
+   "key": [
+    "Rotes Reismehl enthält Monacolin K, das wie ein Statin wirkt; bei 3–10 mg Monacolin K pro Tag ist das Risiko gering (leichte Muskelschmerzen bei Statin-unverträglichen Personen) (Cicero et al., 2021).",
+    "Metaanalyse: signifikante Senkung von Gesamt- und LDL-Cholesterin bei erhöhten Werten, ohne mehr lebensbedrohliche Nebenwirkungen (Trogkanis et al., 2024).",
+    "Schon 3 mg Monacolin K pro Tag senkten das Cholesterin; in 3 Studien traten Nebenwirkungen auf, deshalb wird eine regelmäßige ärztliche Kontrolle empfohlen (Liasi et al., 2024)."
+   ],
+   "critic": "Die Wirkung ist gut belegt – gerade weil der Wirkstoff einem Medikament entspricht. Damit gelten auch die Risiken und Wechselwirkungen eines Statins.",
+   "s": [
+    "cicero2021",
+    "trogkanis2024",
+    "liasi2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2021,
+   "t": "Wirkt wie ein Statin",
+   "p": "Review.",
+   "tag": "neu",
+   "s": "cicero2021"
+  },
+  {
+   "y": 2024,
+   "t": "Cholesterin gesenkt, sicher",
+   "p": "Metaanalyse.",
+   "tag": "conf",
+   "s": "trogkanis2024"
+  },
+  {
+   "y": 2024,
+   "t": "Ärztliche Kontrolle empfohlen",
+   "p": "Systematischer Review.",
+   "tag": "rel",
+   "s": "liasi2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 368 Einträgen, 74 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "LDL-Cholesterin",
+     "g": "B",
+     "d": "ab",
+     "m": 3,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "trogkanis2024",
+      "liasi2024",
+      "cicero2021"
+     ],
+     "t": "Deutliche Senkung, wirkt wie ein Statin.",
+     "v": "cholesterin",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Muskelbeschwerden",
+     "g": "C",
+     "d": "auf",
+     "m": 1,
+     "b": "schaden",
+     "k": 3,
+     "p": null,
+     "s": [
+      "liasi2024",
+      "cicero2021"
+     ],
+     "t": "Nebenwirkungen in 3 Studien; vor allem bei Statin-Unverträglichkeit.",
+     "v": "cholesterin",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "cicero2021": {
+   "short": "Cicero et al., 2021",
+   "year": 2021,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "33538260",
+   "apa": "Cicero, A. F. G., Fogacci, F. &amp; Zambon, A. (2021). Red yeast rice for hypercholesterolemia: JACC focus seminar. <em>Journal of the American College of Cardiology, 77</em>(5), 620–628.",
+   "doi": "10.1016/j.jacc.2020.11.056"
+  },
+  "trogkanis2024": {
+   "short": "Trogkanis et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38794691",
+   "apa": "Trogkanis, E., Karalexi, M. A., Sergentanis, T. N., Kornarou, E. &amp; Vassilakou, T. (2024). Safety and efficacy of the consumption of the nutraceutical \"red yeast rice extract\" for the reduction of hypercholesterolemia in humans: A systematic review and meta-analysis. <em>Nutrients, 16</em>(10), 1453.",
+   "doi": "10.3390/nu16101453"
+  },
+  "liasi2024": {
+   "short": "Liasi et al., 2024",
+   "year": 2024,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "38310834",
+   "apa": "Liasi, E., Kantilafti, M., Hadjimbei, E. &amp; Chrysostomou, S. (2024). Monacolin K supplementation in patients with hypercholesterolemia: A systematic review of clinical trials. <em>Semergen, 50</em>(4), 102156.",
+   "doi": "10.1016/j.semerg.2023.102156"
+  }
+ }
+}

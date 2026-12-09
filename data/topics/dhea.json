@@ -1,0 +1,175 @@
+{
+ "id": "dhea",
+ "title": "DHEA",
+ "stand": "2026-12-08",
+ "lead": "DHEA ist eine Vorstufe von Testosteron und Östrogen und wird als „Anti-Aging“- und Hormon-Booster beworben.",
+ "kurz": "DHEA erhöht Testosteron leicht, bringt älteren Männern aber kaum Vorteile für Körper, Knochen oder Sexualfunktion; als Hormonvorstufe gehört es nicht in eigenständige Einnahme.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Die Studien betreffen überwiegend ältere Erwachsene.",
+ "rx": [
+  {
+   "label": "Empfehlung",
+   "value": "nicht eigenständig einnehmen",
+   "text": "Hormonvorstufe mit kleinen Effekten; nur ärztlich begleitet.",
+   "cite": "Corona et al. 2013"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Testosteron steigt leicht",
+   "ev": "moderat",
+   "p": "+28 ng/dl in 42 Studien.",
+   "s": [
+    "li2020d"
+   ]
+  },
+  {
+   "t": "Kaum Nutzen bei älteren Männern",
+   "ev": "moderat",
+   "p": "Nur etwas weniger Fettmasse.",
+   "s": [
+    "corona2013"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "hormone",
+   "name": "Testosteron, Körper und Knochen",
+   "q": "Was bringt DHEA?",
+   "ev": "moderat",
+   "key": [
+    "42 Studien: DHEA erhöhte Testosteron um 28 ng/dl, stärker bei Frauen und bei Dosen über 50 mg/Tag (Li et al., 2020).",
+    "25 RCTs mit 1 353 älteren Männern: etwas weniger Fettmasse (SMD −0,35), aber kein Effekt auf Blutfette, Blutzucker, Knochen, Sexualfunktion oder Lebensqualität (Corona et al., 2013).",
+    "Knochen: bei Frauen etwas höhere Knochendichte an der Hüfte, bei Männern nicht (Lin et al., 2019)."
+   ],
+   "critic": "DHEA ist eine Hormonvorstufe, kein harmloses Nahrungsergänzungsmittel. Die Effekte bei Älteren sind klein; zu jungen Sportlern gibt es keine verwertbaren Daten.",
+   "s": [
+    "li2020d",
+    "corona2013",
+    "lin2019"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2013,
+   "t": "Ältere Männer: kaum Nutzen",
+   "p": "25 RCTs.",
+   "tag": "neu",
+   "s": "corona2013"
+  },
+  {
+   "y": 2019,
+   "t": "Knochen: nur bei Frauen",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "lin2019"
+  },
+  {
+   "y": 2020,
+   "t": "Testosteron steigt",
+   "p": "42 Studien.",
+   "tag": "neu",
+   "s": "li2020d"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 108 Einträgen, 29 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Hormone",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Testosteron",
+     "g": "A",
+     "d": "auf",
+     "m": 1,
+     "b": "neutral",
+     "k": 42,
+     "p": null,
+     "s": [
+      "li2020d"
+     ],
+     "t": "+28 ng/dl.",
+     "v": "hormone",
+     "pop": "alle"
+    },
+    {
+     "n": "Sexualfunktion (ältere Männer)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 25,
+     "p": 1353,
+     "s": [
+      "corona2013"
+     ],
+     "t": "Kein Effekt.",
+     "v": "hormone",
+     "pop": "aelter"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Körper",
+   "kat": "koerper",
+   "items": [
+    {
+     "n": "Fettmasse (ältere Männer)",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 25,
+     "p": 1353,
+     "s": [
+      "corona2013"
+     ],
+     "t": "SMD −0,35.",
+     "v": "hormone",
+     "pop": "aelter"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "corona2013": {
+   "short": "Corona et al., 2013",
+   "year": 2013,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "23824417",
+   "apa": "Corona, G., Rastrelli, G., Giagulli, V. A., Sila, A., Sforza, A., Forti, G., Mannucci, E. &amp; Maggi, M. (2013). Dehydroepiandrosterone supplementation in elderly men: A meta-analysis study of placebo-controlled trials. <em>The Journal of Clinical Endocrinology &amp; Metabolism, 98</em>(9), 3615–26.",
+   "doi": "10.1210/jc.2013-1358"
+  },
+  "li2020d": {
+   "short": "Li et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "33045358",
+   "apa": "Li, Y., Ren, J., Li, N., Liu, J., Tan, S. C., Low, T. Y. &amp; Ma, Z. (2020). A dose-response and meta-analysis of dehydroepiandrosterone (DHEA) supplementation on testosterone levels: Perinatal prediction of randomized clinical trials. <em>Experimental Gerontology, 141</em>, 111110.",
+   "doi": "10.1016/j.exger.2020.111110"
+  },
+  "lin2019": {
+   "short": "Lin et al., 2019",
+   "year": 2019,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "31237150",
+   "apa": "Lin, H., Li, L., Wang, Q., Wang, Y., Wang, J. &amp; Long, X. (2019). A systematic review and meta-analysis of randomized placebo-controlled trials of DHEA supplementation of bone mineral density in healthy adults. <em>Gynecological Endocrinology, 35</em>(11), 924–931.",
+   "doi": "10.1080/09513590.2019.1616175"
+  }
+ }
+}

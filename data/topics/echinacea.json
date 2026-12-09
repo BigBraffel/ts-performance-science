@@ -1,0 +1,178 @@
+{
+ "id": "echinacea",
+ "title": "Echinacea (Sonnenhut)",
+ "stand": "2026-12-08",
+ "lead": "Echinacea ist eines der beliebtesten Erkältungsmittel. Was zeigen Cochrane und neuere Metaanalysen?",
+ "kurz": "Echinacea senkt das Erkältungsrisiko vermutlich leicht (etwa 10–20 %), verkürzt eine bestehende Erkältung aber nicht.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Vorbeugung",
+   "value": "kleiner Effekt möglich",
+   "text": "Etwa 10–22 % weniger Infekte in Analysen; Präparate sehr unterschiedlich.",
+   "cite": "Karsch-Völk et al. 2014; David &amp; Cunningham 2019"
+  },
+  {
+   "label": "Behandlung",
+   "value": "kein Nutzen",
+   "text": "Erkältung wird nicht kürzer.",
+   "cite": "David &amp; Cunningham 2019"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Leicht weniger Erkältungen",
+   "ev": "moderat",
+   "p": "RR 0,78; Cochrane 10–20 %.",
+   "s": [
+    "david2019",
+    "karschvoelk2014"
+   ]
+  },
+  {
+   "t": "Keine kürzere Erkältung",
+   "ev": "moderat",
+   "p": "−0,45 Tage, nicht signifikant.",
+   "s": [
+    "david2019"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "erkaeltung",
+   "name": "Erkältungen",
+   "q": "Schützt Echinacea vor Erkältungen?",
+   "ev": "moderat",
+   "key": [
+    "Cochrane-Review mit 24 Studien (4 631 Personen): Keiner der Vorbeugungs-Vergleiche war einzeln signifikant; zusammengefasst möglicherweise 10–20 % weniger Erkältungen. Nur eine von 7 Behandlungsstudien verkürzte die Erkältung (Karsch-Völk et al., 2014).",
+    "Neuere Metaanalyse: 22 % weniger Atemwegsinfekte zur Vorbeugung (RR 0,78 [0,68; 0,88]), aber keine kürzere Krankheitsdauer (−0,45 Tage, nicht signifikant) (David &amp; Cunningham, 2019)."
+   ],
+   "critic": "Sehr unterschiedliche Präparate (Arten, Pflanzenteile) erschweren die Bewertung. Wahrscheinlichste Lesart: ein kleiner vorbeugender Effekt, kein Nutzen bei bereits bestehender Erkältung.",
+   "figs": [
+    {
+     "id": "ech-prev",
+     "title": "Echinacea zur Vorbeugung von Atemwegsinfekten",
+     "cap": "Risk Ratio mit 95-%-KI (David &amp; Cunningham, 2019). Werte unter 1 bedeuten weniger Infekte.",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Atemwegsinfekte",
+       "sub": "David & Cunningham, 2019",
+       "es": 0.78,
+       "lo": 0.68,
+       "hi": 0.88
+      }
+     ],
+     "opts": {
+      "min": 0.5,
+      "max": 1.2,
+      "ticks": [
+       0.5,
+       0.6,
+       0.7,
+       0.8,
+       0.9,
+       1,
+       1.1,
+       1.2
+      ],
+      "ref": 1,
+      "leftLab": "weniger Infekte",
+      "rightLab": "mehr Infekte"
+     }
+    }
+   ],
+   "s": [
+    "karschvoelk2014",
+    "david2019"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2014,
+   "t": "Cochrane: kleiner vorbeugender Effekt",
+   "p": "24 Studien.",
+   "tag": "neu",
+   "s": "karschvoelk2014"
+  },
+  {
+   "y": 2019,
+   "t": "22 % weniger Infekte",
+   "p": "Metaanalyse.",
+   "tag": "conf",
+   "s": "david2019"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 184 Einträgen, 33 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Infekte",
+   "kat": "infekte",
+   "items": [
+    {
+     "n": "Atemwegsinfekte (Vorbeugung)",
+     "g": "A",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": null,
+     "p": 4631,
+     "s": [
+      "david2019",
+      "karschvoelk2014"
+     ],
+     "t": "RR 0,78 [0,68; 0,88].",
+     "v": "erkaeltung",
+     "pop": "alle"
+    },
+    {
+     "n": "Erkältungsdauer",
+     "g": "A",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 7,
+     "p": null,
+     "s": [
+      "david2019",
+      "karschvoelk2014"
+     ],
+     "t": "−0,45 Tage, nicht signifikant.",
+     "v": "erkaeltung",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "karschvoelk2014": {
+   "short": "Karsch-Völk et al., 2014",
+   "year": 2014,
+   "type": "Cochrane-Review",
+   "basis": "Abstract",
+   "pmid": "24554461",
+   "apa": "Karsch-Völk, M., Barrett, B., Kiefer, D., Bauer, R., Ardjomand-Woelkart, K. &amp; Linde, K. (2014). Echinacea for preventing and treating the common cold. <em>Cochrane Database of Systematic Reviews, 2014</em>(2), CD000530.",
+   "doi": "10.1002/14651858.CD000530.pub3"
+  },
+  "david2019": {
+   "short": "David & Cunningham, 2019",
+   "year": 2019,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "31126553",
+   "apa": "David, S. &amp; Cunningham, R. (2019). Echinacea for the prevention and treatment of upper respiratory tract infections: A systematic review and meta-analysis. <em>Complementary Therapies in Medicine, 44</em>, 18–26.",
+   "doi": "10.1016/j.ctim.2019.03.011"
+  }
+ }
+}

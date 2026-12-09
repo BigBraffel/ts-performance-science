@@ -1,0 +1,126 @@
+{
+ "id": "msm",
+ "title": "MSM (Methylsulfonylmethan)",
+ "stand": "2026-12-08",
+ "lead": "MSM ist eine Schwefelverbindung, die für Gelenke, Haut und Erholung beworben wird.",
+ "kurz": "MSM verbesserte in einem RCT leichte Knieschmerzen knapp signifikant und ist gut verträglich; mehr Belege gibt es nicht.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Gelenke",
+   "value": "höchstens Versuch",
+   "text": "Ein knapp signifikantes RCT.",
+   "cite": "Toguchi et al. 2023"
+  },
+  {
+   "label": "Sicherheit",
+   "value": "bis 4 g/Tag gut verträglich",
+   "text": "Wenige, leichte Nebenwirkungen.",
+   "cite": "Butawan et al. 2017"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Leichte Knieschmerzen etwas besser",
+   "ev": "niedrig",
+   "p": "p = 0,046 in einem RCT.",
+   "s": [
+    "toguchi2023"
+   ]
+  },
+  {
+   "t": "Gut verträglich",
+   "ev": "niedrig",
+   "p": "Bis 4 g/Tag.",
+   "s": [
+    "butawan2017"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gelenke",
+   "name": "Gelenke und Sicherheit",
+   "q": "Hilft MSM den Gelenken?",
+   "ev": "niedrig",
+   "key": [
+    "RCT über 12 Wochen bei Gesunden mit leichten Knieschmerzen: bessere Werte im Knie-Fragebogen als mit Placebo (p = 0,046) (Toguchi et al., 2023).",
+    "Review: MSM ist bis 4 g täglich gut verträglich, mit wenigen leichten Nebenwirkungen; Dosis und Dauer für einen Nutzen sind noch unklar (Butawan et al., 2017)."
+   ],
+   "critic": "Ein einzelnes, knapp signifikantes RCT; keine Metaanalyse. Viele Produkte kombinieren MSM mit anderen Stoffen, was die Bewertung erschwert.",
+   "s": [
+    "toguchi2023",
+    "butawan2017"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2017,
+   "t": "Review zu Anwendung und Sicherheit",
+   "p": "Narrativer Review.",
+   "tag": "neu",
+   "s": "butawan2017"
+  },
+  {
+   "y": 2023,
+   "t": "Knieschmerzen etwas besser",
+   "p": "RCT.",
+   "tag": "neu",
+   "s": "toguchi2023"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 111 Einträgen, 7 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gelenke",
+   "kat": "entzuendung",
+   "items": [
+    {
+     "n": "Knieschmerzen",
+     "g": "D",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 1,
+     "p": null,
+     "s": [
+      "toguchi2023"
+     ],
+     "t": "Fragebogen besser als Placebo (p = 0,046).",
+     "v": "gelenke",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "toguchi2023": {
+   "short": "Toguchi et al., 2023",
+   "year": 2023,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "37447322",
+   "apa": "Toguchi, A., Noguchi, N., Kanno, T. &amp; Yamada, A. (2023). Methylsulfonylmethane improves knee quality of life in participants with mild knee pain: A randomized, double-blind, placebo-controlled trial. <em>Nutrients, 15</em>(13), 2995.",
+   "doi": "10.3390/nu15132995"
+  },
+  "butawan2017": {
+   "short": "Butawan et al., 2017",
+   "year": 2017,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "28300758",
+   "apa": "Butawan, M., Benjamin, R. L. &amp; Bloomer, R. J. (2017). Methylsulfonylmethane: Applications and safety of a novel dietary supplement. <em>Nutrients, 9</em>(3), 290.",
+   "doi": "10.3390/nu9030290"
+  }
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "id": "hyaluron",
+ "title": "Hyaluronsäure (oral)",
+ "stand": "2026-12-08",
+ "lead": "Hyaluronsäure-Kapseln werden für Haut und Gelenke beworben. Was zeigen Studien zur Einnahme über den Mund?",
+ "kurz": "In zwei RCTs wurde die Haut nach einigen Wochen feuchter und glatter; für Gelenke gibt es zu Kapseln kaum Daten.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Haut",
+   "value": "Versuch möglich",
+   "text": "Feuchtigkeit stieg in zwei RCTs.",
+   "cite": "Michelotti et al. 2021; Gao et al. 2023"
+  },
+  {
+   "label": "Gelenke",
+   "value": "kein Nutzen belegt",
+   "text": "Studien zu Gelenken betreffen Spritzen, nicht Kapseln.",
+   "cite": "Gao et al. 2023"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Haut etwas feuchter",
+   "ev": "niedrig",
+   "p": "Zwei RCTs, keine Metaanalyse.",
+   "s": [
+    "michelotti2021",
+    "gao2023"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "haut",
+   "name": "Haut",
+   "q": "Verbessert Hyaluronsäure zum Schlucken die Haut?",
+   "ev": "niedrig",
+   "key": [
+    "RCT über 28 Tage: Haut feuchter (+10,6 %), Faltentiefe −18,8 %, Elastizität +5,1 % (Michelotti et al., 2021).",
+    "RCT: mehr Hautfeuchtigkeit nach 2–8 Wochen bei Jüngeren und Älteren, später auch dickere Oberhaut (Gao et al., 2023)."
+   ],
+   "critic": "Nur zwei kleine Studien mit unterschiedlichen Produkten; keine Metaanalyse. Für Gelenke gibt es zu Hyaluronsäure als Kapsel kaum Daten – die Gelenkstudien betreffen Spritzen ins Gelenk.",
+   "s": [
+    "michelotti2021",
+    "gao2023"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2021,
+   "t": "Haut glatter und feuchter",
+   "p": "RCT.",
+   "tag": "neu",
+   "s": "michelotti2021"
+  },
+  {
+   "y": 2023,
+   "t": "Mehr Hautfeuchtigkeit",
+   "p": "RCT.",
+   "tag": "conf",
+   "s": "gao2023"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 91 Einträgen, 5 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Haut",
+   "kat": "haut",
+   "items": [
+    {
+     "n": "Hautfeuchtigkeit",
+     "g": "D",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 2,
+     "p": null,
+     "s": [
+      "michelotti2021",
+      "gao2023"
+     ],
+     "t": "+10,6 % nach 28 Tagen.",
+     "v": "haut",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "michelotti2021": {
+   "short": "Michelotti et al., 2021",
+   "year": 2021,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "34933842",
+   "apa": "Michelotti, A., Cestone, E., De Ponti, I., Pisati, M., Sparta, E. &amp; Tursi, F. (2021). Oral intake of a new full-spectrum hyaluronan improves skin profilometry and ageing: A randomized, double-blind, placebo-controlled clinical trial. <em>European Journal of Dermatology, 31</em>(6), 798–805.",
+   "doi": "10.1684/ejd.2021.4176"
+  },
+  "gao2023": {
+   "short": "Gao et al., 2023",
+   "year": 2023,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "38009035",
+   "apa": "Gao, Y. R., Wang, R. P., Zhang, L., Fan, Y., Luan, J., Liu, Z. &amp; Yuan, C. (2023). Oral administration of hyaluronic acid to improve skin conditions via a randomized double-blind clinical test. <em>Skin Research and Technology, 29</em>(11), e13531.",
+   "doi": "10.1111/srt.13531"
+  }
+ }
+}

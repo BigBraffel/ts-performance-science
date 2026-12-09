@@ -1,0 +1,121 @@
+{
+ "id": "bergamotte",
+ "title": "Bergamotte",
+ "stand": "2026-12-08",
+ "lead": "Bergamotte-Extrakt wird als „natürlicher Cholesterinsenker“ beworben. Was zeigen Studien?",
+ "kurz": "Eine Metaanalyse zeigt unplausibel große Cholesterinsenkungen, ein RCT bei Gesunden dagegen keinen Effekt; die Studienlage ist schwach.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Cholesterin",
+   "value": "kein verlässlicher Nutzen",
+   "text": "Unplausibel große Effekte in schwachen Studien, kein Effekt im RCT bei Gesunden.",
+   "cite": "Sadeghi-Dehsahraei et al. 2022; Maggiolo et al. 2024"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Große Effekte, aber schwache Studien",
+   "ev": "niedrig",
+   "p": "LDL −55 mg/dl in einer Metaanalyse.",
+   "s": [
+    "sadeghi2022"
+   ]
+  },
+  {
+   "t": "Kein Effekt bei Gesunden",
+   "ev": "niedrig",
+   "p": "RCT mit Bergamotte-Getränk.",
+   "s": [
+    "maggiolo2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "cholesterin",
+   "name": "Cholesterin",
+   "q": "Senkt Bergamotte das Cholesterin?",
+   "ev": "niedrig",
+   "key": [
+    "14 Studien: Bergamotte-Präparate senkten Gesamt- und LDL-Cholesterin (LDL −55,43 mg/dl) und erhöhten HDL; Kombinationspräparate mit Bergamotte zeigten uneinheitliche Ergebnisse; höherwertige Studien sind nötig (Sadeghi-Dehsahraei et al., 2022).",
+    "Erstes RCT mit einem Bergamotte-Getränk bei Gesunden: kein Effekt auf Blutzucker, Blutfette oder Entzündung (Maggiolo et al., 2024)."
+   ],
+   "critic": "Eine LDL-Senkung um über 50 mg/dl entspräche einem Statin und ist für ein Pflanzenpräparat unplausibel groß. Das spricht für kleine, verzerrte Studien. Das unabhängige RCT bei Gesunden fand keinen Effekt.",
+   "s": [
+    "sadeghi2022",
+    "maggiolo2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2022,
+   "t": "Starke Senkung in Metaanalyse",
+   "p": "14 Studien.",
+   "tag": "neu",
+   "s": "sadeghi2022"
+  },
+  {
+   "y": 2024,
+   "t": "Kein Effekt im RCT bei Gesunden",
+   "p": "RCT.",
+   "tag": "contra",
+   "s": "maggiolo2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 37 Einträgen, 6 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "LDL-Cholesterin",
+     "g": "C",
+     "d": "ab",
+     "m": null,
+     "b": "nutzen",
+     "k": 14,
+     "p": null,
+     "s": [
+      "sadeghi2022",
+      "maggiolo2024"
+     ],
+     "t": "Metaanalyse −55 mg/dl (unplausibel groß); RCT bei Gesunden ohne Effekt.",
+     "v": "cholesterin",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sadeghi2022": {
+   "short": "Sadeghi-Dehsahraei et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "36251526",
+   "apa": "Sadeghi-Dehsahraei, H., Esmaeili Gouvarchin Ghaleh, H., Mirnejad, R. &amp; Parastouei, K. (2022). The effect of bergamot (KoksalGarry) supplementation on lipid profiles: A systematic review and meta-analysis of randomized controlled trials. <em>Phytotherapy Research, 36</em>(12), 4409–4424.",
+   "doi": "10.1002/ptr.7647"
+  },
+  "maggiolo2024": {
+   "short": "Maggiolo et al., 2024",
+   "year": 2024,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "38767145",
+   "apa": "Maggiolo, G., Aldigeri, R., Savini, C., Mengani, M., Maggi, M., Frigeri, G., Spigoni, V., Cinquegrani, G., Fantuzzi, F., Di Donna, L., Tosi, N., Bergamo, F., Bresciani, L., Rosi, A., Mena, P., Scazzina, F., Del Rio, D., Bonadonna, R. C. &amp; Dei Cas, A. (2024). Chronic consumption of a bergamot-based beverage does not affect glucose, lipid and inflammatory biomarkers of cardiometabolic risk in healthy subjects: A randomised controlled intervention study. <em>Food &amp; Function, 15</em>(11), 5842–5854.",
+   "doi": "10.1039/d4fo00877d"
+  }
+ }
+}

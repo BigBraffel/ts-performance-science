@@ -1,0 +1,154 @@
+{
+ "id": "pycnogenol",
+ "title": "Pinienrindenextrakt (Pycnogenol)",
+ "stand": "2026-12-08",
+ "lead": "Pycnogenol aus der Rinde der Seekiefer wird für Gefäße, Haut, Libido und Konzentration beworben.",
+ "kurz": "Laut Cochrane reicht die Evidenz für keine chronische Erkrankung aus, und Metaanalysen fanden keinen Effekt auf Blutfette oder Blutdruck.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Empfehlung",
+   "value": "kein belegter Nutzen",
+   "text": "Drei Analysen ohne überzeugenden Effekt.",
+   "cite": "Schoonees et al. 2012; Sahebkar 2014; Fogacci et al. 2020"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kein belegter Nutzen bei chronischen Erkrankungen",
+   "ev": "moderat",
+   "p": "Cochrane-Review.",
+   "s": [
+    "schoonees2012"
+   ]
+  },
+  {
+   "t": "Kein Effekt auf Blutfette und Blutdruck",
+   "ev": "moderat",
+   "p": "Zwei Metaanalysen.",
+   "s": [
+    "sahebkar2014",
+    "fogacci2020"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gesundheit",
+   "name": "Chronische Erkrankungen, Blutfette und Blutdruck",
+   "q": "Wirkt Pinienrindenextrakt?",
+   "ev": "moderat",
+   "key": [
+    "Cochrane-Review mit 15 Studien (791 Personen) zu sieben chronischen Erkrankungen: Die Evidenz reicht nicht aus, um Pycnogenol für irgendeine chronische Erkrankung zu empfehlen (Schoonees et al., 2012).",
+    "7 Studien mit 442 Personen: kein Effekt auf Cholesterin oder Triglyzeride (Sahebkar, 2014).",
+    "Metaanalyse verblindeter RCTs: kein Effekt auf den Blutdruck (Fogacci et al., 2020)."
+   ],
+   "critic": "Drei unabhängige Analysen kommen übereinstimmend zu keinem belegten Nutzen.",
+   "s": [
+    "schoonees2012",
+    "sahebkar2014",
+    "fogacci2020"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2012,
+   "t": "Cochrane: Evidenz unzureichend",
+   "p": "15 Studien.",
+   "tag": "neu",
+   "s": "schoonees2012"
+  },
+  {
+   "y": 2014,
+   "t": "Kein Effekt auf Blutfette",
+   "p": "Metaanalyse.",
+   "tag": "conf",
+   "s": "sahebkar2014"
+  },
+  {
+   "y": 2020,
+   "t": "Kein Effekt auf den Blutdruck",
+   "p": "Metaanalyse.",
+   "tag": "conf",
+   "s": "fogacci2020"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 354 Einträgen, 45 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Blutfette",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 7,
+     "p": 442,
+     "s": [
+      "sahebkar2014"
+     ],
+     "t": "LDL −0,07 mmol/l, nicht signifikant.",
+     "v": "gesundheit",
+     "pop": "alle"
+    },
+    {
+     "n": "Blutdruck",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "fogacci2020"
+     ],
+     "t": "Kein signifikanter Effekt.",
+     "v": "gesundheit",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "schoonees2012": {
+   "short": "Schoonees et al., 2012",
+   "year": 2012,
+   "type": "Cochrane-Review",
+   "basis": "Abstract",
+   "pmid": "22513958",
+   "apa": "Schoonees, A., Visser, J., Musekiwa, A. &amp; Volmink, J. (2012). Pycnogenol® (extract of French maritime pine bark) for the treatment of chronic disorders. <em>Cochrane Database of Systematic Reviews, None</em>(4), CD008294.",
+   "doi": "10.1002/14651858.CD008294.pub4"
+  },
+  "sahebkar2014": {
+   "short": "Sahebkar, 2014",
+   "year": 2014,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "24346156",
+   "apa": "Sahebkar, A. (2014). A systematic review and meta-analysis of the effects of pycnogenol on plasma lipids. <em>Journal of Cardiovascular Pharmacology and Therapeutics, 19</em>(3), 244–55.",
+   "doi": "10.1177/1074248413511691"
+  },
+  "fogacci2020": {
+   "short": "Fogacci et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "31763928",
+   "apa": "Fogacci, F., Tocci, G., Sahebkar, A., Presta, V., Banach, M. &amp; Cicero, A. F. G. (2020). Effect of pycnogenol on blood pressure: Findings from a PRISMA compliant systematic review and meta-analysis of randomized, double-blind, placebo-controlled, clinical studies. <em>Angiology, 71</em>(3), 217–225.",
+   "doi": "10.1177/0003319719889428"
+  }
+ }
+}

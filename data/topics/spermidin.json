@@ -1,0 +1,145 @@
+{
+ "id": "spermidin",
+ "title": "Spermidin",
+ "stand": "2026-12-08",
+ "lead": "Spermidin aus Weizenkeimen soll die Autophagie anregen und das Altern bremsen. Was zeigen Studien am Menschen?",
+ "kurz": "Das einzige größere RCT fand nach 12 Monaten keinen Effekt aufs Gedächtnis, und Beobachtungsstudien zur Lebenserwartung widersprechen sich.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene; das RCT betraf Ältere.",
+ "rx": [
+  {
+   "label": "Longevity",
+   "value": "kein Nutzen belegt",
+   "text": "Kein RCT zeigt längeres Leben oder besseres Gedächtnis.",
+   "cite": "Schwarz et al. 2022"
+  },
+  {
+   "label": "Ernährung",
+   "value": "Zusammenhang nur mit der Nahrung beobachtet",
+   "text": "Die günstige Kohorte untersuchte Spermidin aus normalen Lebensmitteln, nicht aus Kapseln.",
+   "cite": "Kiechl et al. 2018"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kein Effekt aufs Gedächtnis",
+   "ev": "niedrig",
+   "p": "RCT mit 100 Älteren über 12 Monate.",
+   "s": [
+    "schwarz2022"
+   ]
+  },
+  {
+   "t": "Sterblichkeit: widersprüchliche Kohorten",
+   "ev": "niedrig",
+   "p": "HR 0,74 in Bruneck, kein Zusammenhang in Japan.",
+   "s": [
+    "kiechl2018",
+    "nagata2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "longevity",
+   "name": "Gedächtnis und Lebenserwartung",
+   "q": "Verlängert Spermidin das Leben?",
+   "ev": "niedrig",
+   "key": [
+    "RCT mit 100 Älteren mit subjektiven Gedächtnisproblemen über 12 Monate: kein Effekt auf das Gedächtnis (Unterschied −0,03 [−0,11; 0,05]) und die Biomarker; Hinweise auf Effekte bei verbalem Gedächtnis und Entzündung nur in explorativen Analysen (Schwarz et al., 2022).",
+    "Bruneck-Kohorte: höhere Spermidin-Aufnahme mit der Nahrung ging mit geringerer Sterblichkeit einher (HR 0,74 je Standardabweichung) (Kiechl et al., 2018).",
+    "Japanische Takayama-Kohorte: kein Zusammenhang mit der Sterblichkeit, bei Frauen ein Hinweis auf höhere Krebssterblichkeit bei hoher Aufnahme (Nagata et al., 2024)."
+   ],
+   "critic": "Die Beobachtungsstudien widersprechen sich, und das einzige größere RCT fand keinen Effekt. Der Longevity-Hype stützt sich vor allem auf Tierversuche.",
+   "s": [
+    "schwarz2022",
+    "kiechl2018",
+    "nagata2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2018,
+   "t": "Weniger Sterblichkeit (Kohorte)",
+   "p": "Bruneck-Studie.",
+   "tag": "neu",
+   "s": "kiechl2018"
+  },
+  {
+   "y": 2022,
+   "t": "RCT ohne Effekt",
+   "p": "SmartAge-Studie.",
+   "tag": "contra",
+   "s": "schwarz2022"
+  },
+  {
+   "y": 2024,
+   "t": "Kein Zusammenhang in Japan",
+   "p": "Takayama-Kohorte.",
+   "tag": "contra",
+   "s": "nagata2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 251 Einträgen, 34 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Gedächtnis (Ältere)",
+     "g": "D",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 1,
+     "p": 100,
+     "s": [
+      "schwarz2022"
+     ],
+     "t": "Kein Effekt nach 12 Monaten.",
+     "v": "longevity",
+     "pop": "aelter"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "schwarz2022": {
+   "short": "Schwarz et al., 2022",
+   "year": 2022,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "35616942",
+   "apa": "Schwarz, C., Benson, G. S., Horn, N., Wurdack, K., Grittner, U., Schilling, R., Märschenz, S., Köbe, T., Hofer, S. J., Magnes, C., Stekovic, S., Eisenberg, T., Sigrist, S. J., Schmitz, D., Wirth, M., Madeo, F. &amp; Flöel, A. (2022). Effects of spermidine supplementation on cognition and biomarkers in older adults with subjective cognitive decline: A randomized clinical trial. <em>JAMA Network Open, 5</em>(5), e2213875.",
+   "doi": "10.1001/jamanetworkopen.2022.13875"
+  },
+  "kiechl2018": {
+   "short": "Kiechl et al., 2018",
+   "year": 2018,
+   "type": "Kohortenstudie",
+   "basis": "Abstract",
+   "pmid": "29955838",
+   "apa": "Kiechl, S., Pechlaner, R., Willeit, P., Notdurfter, M., Paulweber, B., Willeit, K., Werner, P., Ruckenstuhl, C., Iglseder, B., Weger, S., Mairhofer, B., Gartner, M., Kedenko, L., Chmelikova, M., Stekovic, S., Stuppner, H., Oberhollenzer, F., Kroemer, G., Mayr, M., … Willeit, J. (2018). Higher spermidine intake is linked to lower mortality: A prospective population-based study. <em>The American Journal of Clinical Nutrition, 108</em>(2), 371–380.",
+   "doi": "10.1093/ajcn/nqy102"
+  },
+  "nagata2024": {
+   "short": "Nagata et al., 2024",
+   "year": 2024,
+   "type": "Kohortenstudie",
+   "basis": "Abstract",
+   "pmid": "37964604",
+   "apa": "Nagata, C., Wada, K., Yamakawa, M., Nakashima, Y., Sugino, M. &amp; Mori, T. (2024). Dietary polyamine intake and all-cause and cause-specific mortality in Japanese adults in the Takayama study. <em>The British Journal of Nutrition, 131</em>(2), 343–350.",
+   "doi": "10.1017/S0007114523002465"
+  }
+ }
+}

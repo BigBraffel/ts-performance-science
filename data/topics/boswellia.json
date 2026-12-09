@@ -1,0 +1,120 @@
+{
+ "id": "boswellia",
+ "title": "Boswellia (Weihrauch)",
+ "stand": "2026-12-08",
+ "lead": "Weihrauch-Extrakt wird gegen Gelenkschmerzen und Entzündungen beworben. Was zeigen Metaanalysen?",
+ "kurz": "Boswellia linderte in Metaanalysen Arthroseschmerzen und Steifigkeit; die Studien sind aber klein und heterogen, und für gesunde Sportler gibt es keine Daten.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Die Studien betreffen Menschen mit Kniearthrose.",
+ "rx": [
+  {
+   "label": "Arthrose",
+   "value": "Versuch über mindestens 4 Wochen",
+   "text": "Schmerzen und Steifigkeit sanken.",
+   "cite": "Yu et al. 2020"
+  },
+  {
+   "label": "Gesunde Sportler",
+   "value": "kein Nutzen belegt",
+   "text": "Keine Studien.",
+   "cite": "Dalmonte et al. 2024"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Weniger Arthroseschmerzen",
+   "ev": "moderat",
+   "p": "VAS −8,33, WOMAC-Schmerz −14,22.",
+   "s": [
+    "yu2020",
+    "dalmonte2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gelenke",
+   "name": "Arthroseschmerzen",
+   "q": "Lindert Weihrauch Gelenkschmerzen?",
+   "ev": "moderat",
+   "key": [
+    "Metaanalyse bei Arthrose: Boswellia senkte Schmerzen (VAS −8,33 Punkte, WOMAC-Schmerz −14,22) und Steifigkeit und verbesserte die Funktion; empfohlen wurden mindestens 4 Wochen (Yu et al., 2020).",
+    "Neuere Metaanalyse zur Kniearthrose: insgesamt sehr heterogen; in der Untergruppenanalyse gegenüber Placebo besser; hochwertigere Studien nötig (Dalmonte et al., 2024)."
+   ],
+   "critic": "Die Richtung ist in beiden Analysen positiv, die Studien sind aber klein, heterogen und oft mit Markenextrakten. Für gesunde Sportler gibt es keine Daten.",
+   "s": [
+    "yu2020",
+    "dalmonte2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2020,
+   "t": "Weniger Schmerzen bei Arthrose",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "yu2020"
+  },
+  {
+   "y": 2024,
+   "t": "Heterogen, aber in Untergruppen wirksam",
+   "p": "Metaanalyse.",
+   "tag": "conf",
+   "s": "dalmonte2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 639 Einträgen, 54 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gelenke (Arthrose)",
+   "kat": "entzuendung",
+   "items": [
+    {
+     "n": "Schmerzen und Steifigkeit",
+     "g": "A",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "yu2020",
+      "dalmonte2024"
+     ],
+     "t": "VAS −8,33 [−11,19; −5,46].",
+     "v": "gelenke",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "yu2020": {
+   "short": "Yu et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32680575",
+   "apa": "Yu, G., Xiang, W., Zhang, T., Zeng, L., Yang, K. &amp; Li, J. (2020). Effectiveness of Boswellia and Boswellia extract for osteoarthritis patients: A systematic review and meta-analysis. <em>BMC Complementary Medicine and Therapies, 20</em>(1), 225.",
+   "doi": "10.1186/s12906-020-02985-6"
+  },
+  "dalmonte2024": {
+   "short": "Dalmonte et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "39314013",
+   "apa": "Dalmonte, T., Andreani, G., Rudelli, C. &amp; Isani, G. (2024). Efficacy of extracts of oleogum resin of Boswellia in the treatment of knee osteoarthritis: A systematic review and meta-analysis. <em>Phytotherapy Research, 38</em>(12), 5672–5689.",
+   "doi": "10.1002/ptr.8336"
+  }
+ }
+}

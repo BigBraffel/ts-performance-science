@@ -1,0 +1,143 @@
+{
+ "id": "fadogia",
+ "title": "Fadogia agrestis",
+ "stand": "2026-12-08",
+ "lead": "Fadogia agrestis wird in Podcasts und auf Social Media als Testosteron-Booster empfohlen. Was ist die Datenlage?",
+ "kurz": "Es gibt keine einzige Studie am Menschen; die Testosteron-Behauptung stammt aus Rattenversuchen, die zugleich auf mögliche Schäden an den Hoden hinweisen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Nur Tierstudien.",
+ "rx": [
+  {
+   "label": "Empfehlung",
+   "value": "nicht einnehmen",
+   "text": "Keine Daten am Menschen, mögliche Hodenschäden bei Ratten.",
+   "cite": "Yakubu et al. 2008"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Keine Studien am Menschen",
+   "ev": "niedrig",
+   "p": "Nur Rattenversuche.",
+   "s": [
+    "yakubu2005",
+    "yakubu2008"
+   ]
+  },
+  {
+   "t": "Mögliche Hodenschäden bei Ratten",
+   "ev": "niedrig",
+   "p": "Veränderte Funktionswerte nach 28 Tagen.",
+   "s": [
+    "yakubu2008"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "hormone",
+   "name": "Testosteron: nur Rattenstudien",
+   "q": "Erhöht Fadogia agrestis das Testosteron?",
+   "ev": "niedrig",
+   "key": [
+    "Bei männlichen Ratten erhöhte ein Stängel-Extrakt das Testosteron und das Sexualverhalten (Yakubu et al., 2005).",
+    "Nach 28 Tagen veränderten sich bei Ratten zahlreiche Funktionswerte der Hoden; die Autoren werteten das als Hinweis auf eine mögliche Schädigung, die sich nur teilweise zurückbildete (Yakubu et al., 2008)."
+   ],
+   "critic": "Es gibt keine einzige Studie am Menschen. Die Tierdaten deuten eher auf mögliche Schäden an den Hoden hin.",
+   "s": [
+    "yakubu2005",
+    "yakubu2008"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2005,
+   "t": "Ratten: mehr Testosteron",
+   "p": "Tierstudie.",
+   "tag": "neu",
+   "s": "yakubu2005"
+  },
+  {
+   "y": 2008,
+   "t": "Ratten: veränderte Hodenfunktion",
+   "p": "Tierstudie.",
+   "tag": "contra",
+   "s": "yakubu2008"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 20 Einträgen, 0 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Hormone",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Testosteron (nur Ratten)",
+     "g": "D",
+     "d": null,
+     "m": null,
+     "b": "neutral",
+     "k": 0,
+     "p": null,
+     "s": [
+      "yakubu2005"
+     ],
+     "t": "Keine Studien am Menschen.",
+     "v": "hormone",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Hodenfunktion (nur Ratten)",
+     "g": "D",
+     "d": null,
+     "m": null,
+     "b": "schaden",
+     "k": 0,
+     "p": null,
+     "s": [
+      "yakubu2008"
+     ],
+     "t": "Veränderte Funktionswerte; Bedeutung für Menschen unklar.",
+     "v": "hormone",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "yakubu2005": {
+   "short": "Yakubu et al., 2005",
+   "year": 2005,
+   "type": "Tierstudie",
+   "basis": "Abstract",
+   "pmid": "16281088",
+   "apa": "Yakubu, M. T., Akanji, M. A. &amp; Oladiji, A. T. (2005). Aphrodisiac potentials of the aqueous extract of Fadogia agrestis (Schweinf. ex Hiern) stem in male albino rats. <em>Asian Journal of Andrology, 7</em>(4), 399–404.",
+   "doi": "10.1111/j.1745-7262.2005.00052.x"
+  },
+  "yakubu2008": {
+   "short": "Yakubu et al., 2008",
+   "year": 2008,
+   "type": "Tierstudie",
+   "basis": "Abstract",
+   "pmid": "18023305",
+   "apa": "Yakubu, M. T., Akanji, M. A. &amp; Oladiji, A. T. (2008). Effects of oral administration of aqueous extract of Fadogia agrestis (Schweinf. ex Hiern) stem on some testicular function indices of male rats. <em>Journal of Ethnopharmacology, 115</em>(2), 288–92.",
+   "doi": "10.1016/j.jep.2007.10.004"
+  }
+ }
+}

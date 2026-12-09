@@ -1,0 +1,188 @@
+{
+ "id": "urolithin",
+ "title": "Urolithin A",
+ "stand": "2026-12-08",
+ "lead": "Urolithin A soll die „Müllabfuhr“ der Mitochondrien (Mitophagie) anregen und wird als Longevity- und Muskel-Supplement vermarktet.",
+ "kurz": "Urolithin A verbesserte in zwei RCTs Nebenziele wie Muskelkraft und -ausdauer, verfehlte aber jeweils das Hauptziel; für junge Trainierende gibt es keine Daten.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Die Studien betreffen Erwachsene mittleren Alters und Ältere.",
+ "rx": [
+  {
+   "label": "Erwartung",
+   "value": "kleine Effekte, unsicher",
+   "text": "Hauptziele wurden in beiden RCTs verfehlt.",
+   "cite": "Singh et al. 2022; Liu et al. 2022"
+  },
+  {
+   "label": "Junge Sportler",
+   "value": "kein Nutzen belegt",
+   "text": "Keine Studien in dieser Gruppe.",
+   "cite": "Kuerec et al. 2024"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Hauptziele verfehlt, Nebenziele positiv",
+   "ev": "niedrig",
+   "p": "Mehr Muskelkraft und -ausdauer, Gehstrecke und Spitzenleistung nicht signifikant.",
+   "s": [
+    "singh2022",
+    "liu2022u"
+   ]
+  },
+  {
+   "t": "Gut verträglich",
+   "ev": "niedrig",
+   "p": "Nur leichte Nebenwirkungen.",
+   "s": [
+    "andreux2019",
+    "kuerec2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "muskel",
+   "name": "Muskelkraft und Ausdauer",
+   "q": "Stärkt Urolithin A die Muskeln?",
+   "ev": "niedrig",
+   "key": [
+    "RCT mit Erwachsenen mittleren Alters über 4 Monate (Präparat Mitopure): etwa 12 % mehr Muskelkraft; die Spitzenleistung auf dem Rad (Hauptziel) verbesserte sich nicht signifikant (Singh et al., 2022).",
+    "RCT mit 66 Älteren: mehr Muskelausdauer in Hand- und Beinmuskel, aber keine signifikante Verbesserung bei Gehstrecke (60,8 gegenüber 42,5 m) und maximaler ATP-Produktion, den Hauptzielen (Liu et al., 2022).",
+    "Systematischer Review: mehr Muskelkraft und -ausdauer, aber keine Wirkung auf Körpermaße, Herz-Kreislauf und körperliche Funktion; Nebenwirkungen nur leicht (Kuerec et al., 2024).",
+    "Erste Studie am Menschen: gut verträglich; 500–1 000 mg über 4 Wochen veränderten Blutmarker und Mitochondrien-Gene im Muskel (Andreux et al., 2019)."
+   ],
+   "critic": "Beide größeren RCTs verfehlten ihr Hauptziel; die positiven Befunde stammen aus Nebenzielen. Es gibt nur wenige Studien, überwiegend mit einem einzigen Markenprodukt. Für junge Trainierende fehlen Daten.",
+   "s": [
+    "singh2022",
+    "liu2022u",
+    "kuerec2024",
+    "andreux2019"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2019,
+   "t": "Erste Studie am Menschen",
+   "p": "Sicher, Blutmarker verändert.",
+   "tag": "neu",
+   "s": "andreux2019"
+  },
+  {
+   "y": 2022,
+   "t": "Mehr Muskelausdauer bei Älteren",
+   "p": "Hauptziel verfehlt.",
+   "tag": "neu",
+   "s": "liu2022u"
+  },
+  {
+   "y": 2022,
+   "t": "Mehr Muskelkraft im mittleren Alter",
+   "p": "Hauptziel verfehlt.",
+   "tag": "neu",
+   "s": "singh2022"
+  },
+  {
+   "y": 2024,
+   "t": "Review: kleine Effekte",
+   "p": "Systematischer Review.",
+   "tag": "conf",
+   "s": "kuerec2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 587 Einträgen, 92 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 4 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Kraft",
+   "kat": "kraft",
+   "items": [
+    {
+     "n": "Muskelkraft",
+     "g": "C",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 2,
+     "p": null,
+     "s": [
+      "singh2022",
+      "kuerec2024"
+     ],
+     "t": "Etwa +12 % (Nebenziel), mittleres Alter.",
+     "v": "muskel",
+     "pop": "aelter"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Spitzenleistung und Gehstrecke",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 2,
+     "p": null,
+     "s": [
+      "singh2022",
+      "liu2022u"
+     ],
+     "t": "Hauptziele nicht signifikant verbessert.",
+     "v": "muskel",
+     "pop": "aelter"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "kuerec2024": {
+   "short": "Kuerec et al., 2024",
+   "year": 2024,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "39002645",
+   "apa": "Kuerec, A. H., Lim, X. K., Khoo, A. L., Sandalova, E., Guan, L., Feng, L. &amp; Maier, A. B. (2024). Targeting aging with urolithin A in humans: A systematic review. <em>Ageing Research Reviews, 100</em>, 102406.",
+   "doi": "10.1016/j.arr.2024.102406"
+  },
+  "singh2022": {
+   "short": "Singh et al., 2022",
+   "year": 2022,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "35584623",
+   "apa": "Singh, A., D'Amico, D., Andreux, P. A., Fouassier, A. M., Blanco-Bose, W., Evans, M., Aebischer, P., Auwerx, J. &amp; Rinsch, C. (2022). Urolithin A improves muscle strength, exercise performance, and biomarkers of mitochondrial health in a randomized trial in middle-aged adults. <em>Cell Reports. Medicine, 3</em>(5), 100633.",
+   "doi": "10.1016/j.xcrm.2022.100633"
+  },
+  "liu2022u": {
+   "short": "Liu et al., 2022",
+   "year": 2022,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "35050355",
+   "apa": "Liu, S., D'Amico, D., Shankland, E., Bhayana, S., Garcia, J. M., Aebischer, P., Rinsch, C., Singh, A. &amp; Marcinek, D. J. (2022). Effect of urolithin A supplementation on muscle endurance and mitochondrial health in older adults: A randomized clinical trial. <em>JAMA Network Open, 5</em>(1), e2144279.",
+   "doi": "10.1001/jamanetworkopen.2021.44279"
+  },
+  "andreux2019": {
+   "short": "Andreux et al., 2019",
+   "year": 2019,
+   "type": "RCT (Phase 1)",
+   "basis": "Abstract",
+   "pmid": "32694802",
+   "apa": "Andreux, P. A., Blanco-Bose, W., Ryu, D., Burdet, F., Ibberson, M., Aebischer, P., Auwerx, J., Singh, A. &amp; Rinsch, C. (2019). The mitophagy activator urolithin A is safe and induces a molecular signature of improved mitochondrial and cellular health in humans. <em>Nature Metabolism, 1</em>(6), 595–603.",
+   "doi": "10.1038/s42255-019-0073-4"
+  }
+ }
+}

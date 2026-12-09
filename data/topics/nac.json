@@ -1,0 +1,186 @@
+{
+ "id": "nac",
+ "title": "N-Acetylcystein (NAC)",
+ "stand": "2026-12-08",
+ "lead": "NAC ist eine Vorstufe des körpereigenen Antioxidans Glutathion und wird für Leistung, Erholung und Leber beworben.",
+ "kurz": "NAC verbesserte die Leistung in der Metaanalyse nicht signifikant; einzelne Studien zeigen Vorteile nach harten Trainingsphasen, höhere Dosen verursachen mehr Nebenwirkungen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde, trainierende Erwachsene.",
+ "rx": [
+  {
+   "label": "Leistung",
+   "value": "kein verlässlicher Nutzen",
+   "text": "Metaanalyse +0,29 %, nicht signifikant.",
+   "cite": "Rhodes &amp; Braakhuis 2017"
+  },
+  {
+   "label": "Dosis",
+   "value": "hohe Dosen meiden",
+   "text": "Mit steigender Dosis mehr Nebenwirkungen.",
+   "cite": "Rhodes &amp; Braakhuis 2017"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kein signifikanter Leistungsgewinn",
+   "ev": "moderat",
+   "p": "+0,29 % in 7 Studien.",
+   "s": [
+    "rhodes2017"
+   ]
+  },
+  {
+   "t": "Einzelne Vorteile nach harter Trainingsphase",
+   "ev": "niedrig",
+   "p": "Bessere Sprintleistung in einem RCT.",
+   "s": [
+    "slattery2014",
+    "fernandezlazaro2023"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "leistung",
+   "name": "Leistung und Nebenwirkungen",
+   "q": "Verbessert NAC die Leistung?",
+   "ev": "moderat",
+   "key": [
+    "Metaanalyse: kein signifikanter Leistungsgewinn (+0,29 % [−0,67; 1,25]; 7 Studien) bei typischen Dosen von 5,8 g/Tag; mit höherer Dosis mehr Nebenwirkungen (Rhodes &amp; Braakhuis, 2017).",
+    "Systematischer Review bei Männern: bessere Leistung, antioxidative Kapazität und Glutathion-Haushalt, aber kein klarer Effekt auf Entzündung und Muskel (Fernández-Lázaro et al., 2023).",
+    "RCT nach intensivierter Trainingsphase: bessere Sprintleistung im Radrennen, weniger oxidative Schäden und Entzündungsmarker (Slattery et al., 2014).",
+    "Review zu Laktat, oxidativem Stress, Immunantwort und Muskelschaden: uneinheitliche Ergebnisse (Sadowski et al., 2024)."
+   ],
+   "critic": "Die einzige Metaanalyse findet keinen Leistungseffekt; einzelne Studien sind positiv. Wie bei anderen Antioxidantien ist offen, ob eine dauerhafte Einnahme Trainingsanpassungen dämpft. Magen-Darm-Beschwerden nehmen mit der Dosis zu.",
+   "s": [
+    "rhodes2017",
+    "fernandezlazaro2023",
+    "slattery2014",
+    "sadowski2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2014,
+   "t": "Bessere Sprintleistung",
+   "p": "RCT nach intensiver Trainingsphase.",
+   "tag": "neu",
+   "s": "slattery2014"
+  },
+  {
+   "y": 2017,
+   "t": "Metaanalyse: kein Leistungsgewinn",
+   "p": "7 Studien.",
+   "tag": "contra",
+   "s": "rhodes2017"
+  },
+  {
+   "y": 2023,
+   "t": "Review bei Männern positiv",
+   "p": "Systematischer Review.",
+   "tag": "rel",
+   "s": "fernandezlazaro2023"
+  },
+  {
+   "y": 2024,
+   "t": "Uneinheitliche Blutmarker",
+   "p": "Systematischer Review.",
+   "tag": "conf",
+   "s": "sadowski2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 600 Einträgen, 32 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 4 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Leistung",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 7,
+     "p": null,
+     "s": [
+      "rhodes2017",
+      "fernandezlazaro2023"
+     ],
+     "t": "+0,29 % [−0,67; 1,25].",
+     "v": "leistung",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Nebenwirkungen",
+     "g": "B",
+     "d": "auf",
+     "m": 1,
+     "b": "schaden",
+     "k": 17,
+     "p": null,
+     "s": [
+      "rhodes2017"
+     ],
+     "t": "OR 1,11 insgesamt; mehr bei hoher Dosis.",
+     "v": "leistung",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "rhodes2017": {
+   "short": "Rhodes & Braakhuis, 2017",
+   "year": 2017,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "28102488",
+   "apa": "Rhodes, K. &amp; Braakhuis, A. (2017). Performance and side effects of supplementation with N-acetylcysteine: A systematic review and meta-analysis. <em>Sports Medicine, 47</em>(8), 1619–1636.",
+   "doi": "10.1007/s40279-017-0677-3"
+  },
+  "fernandezlazaro2023": {
+   "short": "Fernández-Lázaro et al., 2023",
+   "year": 2023,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "37299425",
+   "apa": "Fernández-Lázaro, D., Domínguez-Ortega, C., Busto, N., Santamaría-Peláez, M., Roche, E., Gutiérez-Abejón, E. &amp; Mielgo-Ayuso, J. (2023). Influence of N-acetylcysteine supplementation on physical performance and laboratory biomarkers in adult males: A systematic review of controlled trials. <em>Nutrients, 15</em>(11), 2463.",
+   "doi": "10.3390/nu15112463"
+  },
+  "slattery2014": {
+   "short": "Slattery et al., 2014",
+   "year": 2014,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "24576857",
+   "apa": "Slattery, K. M., Dascombe, B., Wallace, L. K., Bentley, D. J. &amp; Coutts, A. J. (2014). Effect of N-acetylcysteine on cycling performance after intensified training. <em>Medicine &amp; Science in Sports &amp; Exercise, 46</em>(6), 1114–23.",
+   "doi": "10.1249/MSS.0000000000000222"
+  },
+  "sadowski2024": {
+   "short": "Sadowski et al., 2024",
+   "year": 2024,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "39632267",
+   "apa": "Sadowski, M., Zawieja, E. &amp; Chmurzynska, A. (2024). The impact of N-acetylcysteine on lactate, biomarkers of oxidative stress, immune response, and muscle damage: A systematic review and meta-analysis. <em>Journal of Cellular and Molecular Medicine, 28</em>(23), e70198.",
+   "doi": "10.1111/jcmm.70198"
+  }
+ }
+}

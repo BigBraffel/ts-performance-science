@@ -1,0 +1,137 @@
+{
+ "id": "mariendistel",
+ "title": "Mariendistel (Silymarin)",
+ "stand": "2026-12-08",
+ "lead": "Mariendistel wird als „Leber-Detox“ beworben, etwa nach Alkohol oder zur Kur. Was zeigen Metaanalysen und Cochrane?",
+ "kurz": "Silymarin senkt bei Fettleber möglicherweise Leberwerte, die Evidenz ist laut Cochrane aber sehr unsicher; für gesunde Menschen gibt es keine Belege für einen „Detox“-Effekt.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Die Studien betreffen Menschen mit Fettleber.",
+ "rx": [
+  {
+   "label": "Gesunde",
+   "value": "kein Nutzen belegt",
+   "text": "Keine Studien zum „Entgiften“ gesunder Lebern.",
+   "cite": "Wang et al. 2025"
+  },
+  {
+   "label": "Fettleber",
+   "value": "Lebensstil zuerst",
+   "text": "Silymarin höchstens als Ergänzung nach Rücksprache.",
+   "cite": "Wang et al. 2025"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Leberwerte möglicherweise niedriger",
+   "ev": "niedrig",
+   "p": "ALT −7,21 U/l, Evidenz sehr unsicher.",
+   "s": [
+    "wang2025m",
+    "li2024m"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "leber",
+   "name": "Leberwerte",
+   "q": "Schützt Mariendistel die Leber?",
+   "ev": "niedrig",
+   "key": [
+    "Cochrane-Review zur Fettleber: Silymarin senkte möglicherweise den Leberwert ALT (−7,21 U/l), die Evidenz ist aber sehr unsicher; schwere Nebenwirkungen nicht häufiger als ohne Behandlung (Wang et al., 2025).",
+    "26 RCTs mit 2 375 Patienten mit Fettleber: niedrigere Blutfette, Insulin und Leberwerte (Li et al., 2024)."
+   ],
+   "critic": "Die Cochrane-Analyse bewertet die Evidenz als sehr unsicher, die andere Metaanalyse ist deutlich positiver. Nach der strengeren Bewertung ist ein Nutzen möglich, aber nicht gesichert. Für gesunde Lebern gibt es keine Daten.",
+   "s": [
+    "wang2025m",
+    "li2024m",
+    "mohammadi2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2024,
+   "t": "Fettleber: positive Metaanalyse",
+   "p": "26 RCTs.",
+   "tag": "neu",
+   "s": "li2024m"
+  },
+  {
+   "y": 2024,
+   "t": "Leber- und Nierenwerte",
+   "p": "Dosis-Wirkungs-Metaanalyse.",
+   "tag": "neu",
+   "s": "mohammadi2024"
+  },
+  {
+   "y": 2025,
+   "t": "Cochrane: sehr unsichere Evidenz",
+   "p": "Cochrane-Review.",
+   "tag": "rel",
+   "s": "wang2025m"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 90 Einträgen, 6 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Leber",
+   "kat": "stoffwechsel",
+   "items": [
+    {
+     "n": "Leberwert ALT (Fettleber)",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 6,
+     "p": 409,
+     "s": [
+      "wang2025m",
+      "li2024m"
+     ],
+     "t": "−7,21 U/l, sehr unsichere Evidenz.",
+     "v": "leber",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "wang2025m": {
+   "short": "Wang et al., 2025",
+   "year": 2025,
+   "type": "Cochrane-Review",
+   "basis": "Abstract",
+   "pmid": "40552569",
+   "apa": "Wang, C., Shang, Y., Kanaan, G., Chai, L., Li, H. &amp; Qi, X. (2025). Silymarin for adults with metabolic dysfunction-associated steatotic liver disease. <em>Cochrane Database of Systematic Reviews, 6</em>(6), CD015524.",
+   "doi": "10.1002/14651858.CD015524.pub2"
+  },
+  "li2024m": {
+   "short": "Li et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38579127",
+   "apa": "Li, S., Duan, F., Li, S. &amp; Lu, B. (2024). Administration of silymarin in NAFLD/NASH: A systematic review and meta-analysis. <em>Annals of Hepatology, 29</em>(2), 101174.",
+   "doi": "10.1016/j.aohep.2023.101174"
+  },
+  "mohammadi2024": {
+   "short": "Mohammadi et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38475999",
+   "apa": "Mohammadi, S., Ashtary-Larky, D., Asbaghi, O., Farrokhi, V., Jadidi, Y., Mofidi, F., Mohammadian, M. &amp; Afrisham, R. (2024). Effects of silymarin supplementation on liver and kidney functions: A systematic review and dose-response meta-analysis. <em>Phytotherapy Research, 38</em>(5), 2572–2593.",
+   "doi": "10.1002/ptr.8173"
+  }
+ }
+}

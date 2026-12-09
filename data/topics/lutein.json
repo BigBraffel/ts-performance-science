@@ -1,0 +1,162 @@
+{
+ "id": "lutein",
+ "title": "Lutein und Zeaxanthin",
+ "stand": "2026-12-08",
+ "lead": "Lutein und Zeaxanthin werden für Augen, Bildschirmarbeit und Gehirn beworben. Was zeigen Metaanalysen?",
+ "kurz": "Lutein erhöht die Pigmentdichte der Makula, besonders in höheren Dosen; ein Nutzen für Sehen im Alltag oder die geistige Leistung ist nicht gesichert.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Dosis",
+   "value": "ab etwa 20 mg/Tag über Monate",
+   "text": "In diesem Bereich stieg das Makulapigment am deutlichsten; unter 5 mg/Tag war der Effekt unklar.",
+   "cite": "Wilson et al. 2021"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Mehr Makulapigment",
+   "ev": "moderat",
+   "p": "Besonders ab etwa 20 mg/Tag.",
+   "s": [
+    "wilson2021",
+    "hu2024"
+   ]
+  },
+  {
+   "t": "Kein klarer Effekt auf Kognition",
+   "ev": "niedrig",
+   "p": "Metaanalyse nicht signifikant.",
+   "s": [
+    "li2021l"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "augen",
+   "name": "Augen und Gehirn",
+   "q": "Was bringt Lutein für Augen und Gehirn?",
+   "ev": "moderat",
+   "key": [
+    "Metaanalyse: Lutein und Zeaxanthin erhöhten die Pigmentdichte der Makula bei Erwachsenen mit gesunden Augen, besonders in höheren Dosen (ab etwa 20 mg/Tag über 3–12 Monate); unter 5 mg/Tag oder über die Nahrung war der Effekt unklar (Wilson et al., 2021).",
+    "Netzwerk-Metaanalyse: Antioxidantien-Kombinationen verbesserten Makulapigment und einzelne Sehfunktionen; geringe Evidenzqualität (Hu et al., 2024).",
+    "Metaanalyse zur Kognition: kein signifikanter Effekt; Lutein könnte höchstens den Abbau des Gedächtnisses und der exekutiven Funktionen bremsen (Li &amp; Abdel-Aal, 2021)."
+   ],
+   "critic": "Mehr Makulapigment ist ein Zwischenmarker; ob sich das Sehen im Alltag (z. B. beim Sport oder am Bildschirm) spürbar verbessert, ist nicht gesichert.",
+   "s": [
+    "wilson2021",
+    "hu2024",
+    "li2021l"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2021,
+   "t": "Makulapigment steigt",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "wilson2021"
+  },
+  {
+   "y": 2021,
+   "t": "Kognition nicht signifikant",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "li2021l"
+  },
+  {
+   "y": 2024,
+   "t": "Antioxidantien-Kombinationen",
+   "p": "Netzwerk-Metaanalyse.",
+   "tag": "conf",
+   "s": "hu2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 467 Einträgen, 58 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Augen",
+   "kat": "status",
+   "items": [
+    {
+     "n": "Makulapigment",
+     "g": "A",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "wilson2021",
+      "hu2024"
+     ],
+     "t": "Anstieg, besonders bei höheren Dosen.",
+     "v": "augen",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Kognition",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "li2021l"
+     ],
+     "t": "Nicht signifikant.",
+     "v": "augen",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "wilson2021": {
+   "short": "Wilson et al., 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "34157098",
+   "apa": "Wilson, L. M., Tharmarajah, S., Jia, Y., Semba, R. D., Schaumberg, D. A. &amp; Robinson, K. A. (2021). The effect of lutein/zeaxanthin intake on human macular pigment optical density: A systematic review and meta-analysis. <em>Advances in Nutrition, 12</em>(6), 2244–2254.",
+   "doi": "10.1093/advances/nmab071"
+  },
+  "hu2024": {
+   "short": "Hu et al., 2024",
+   "year": 2024,
+   "type": "Netzwerk-Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38582248",
+   "apa": "Hu, W., Seah, V., Huang, V. &amp; Kim, J. E. (2024). Effect of antioxidant supplementation on macular pigment optical density and visual functions: A systematic review and network meta-analysis of randomized controlled trials. <em>Advances in Nutrition, 15</em>(5), 100216.",
+   "doi": "10.1016/j.advnut.2024.100216"
+  },
+  "li2021l": {
+   "short": "Li &amp; Abdel-Aal, 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "34641336",
+   "apa": "Li, J. &amp; Abdel-Aal, E. M. (2021). Dietary lutein and cognitive function in adults: A meta-analysis of randomized controlled trials. <em>Molecules, 26</em>(19), 5794.",
+   "doi": "10.3390/molecules26195794"
+  }
+ }
+}

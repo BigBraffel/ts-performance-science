@@ -1031,6 +1031,324 @@
     "angaben": [],
     "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
    }
+  },
+  "urolithin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Urolithin A.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "spermidin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Spermidin.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "methylenblau": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Methylenblau; es ist ein Arzneimittel, kein Supplement.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "phosphatidylserin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Phosphatidylserin.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "lutein": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Lutein.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "reishi": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Reishi.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "nac": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS führen NAC als belegtes Leistungs-Supplement; auch hier kein signifikanter Leistungsgewinn.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "mariendistel": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Mariendistel.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "selen": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS führen Selen als Leistungs-Supplement.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "zugelassen",
+    "angaben": [
+     "Angaben zu: Immunsystem, Schilddrüsenfunktion, Schutz der Zellen vor oxidativem Stress, Haare, Nägel und Spermienbildung (Kurzfassung)."
+    ],
+    "t": "Keine Angabe zum Krebsschutz – passend dazu schützt Selen laut Cochrane nicht vor Krebs."
+   }
+  },
+  "echinacea": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Echinacea.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "holunder": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Holunder.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "betaglucan": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Beta-Glucan.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "zugelassen",
+    "angaben": [
+     "Beta-Glucane aus Hafer und Gerste tragen zur Aufrechterhaltung eines normalen Cholesterinspiegels bei."
+    ],
+    "t": "Keine Angabe zum Immunsystem für Hefe-Beta-Glucan."
+   }
+  },
+  "knoblauch": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Knoblauch.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "bergamotte": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Bergamotte.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "rotereis": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Rotes Reismehl; es wirkt wie ein Statin.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "einzeln",
+    "angaben": [
+     "Für Monacolin K aus Rotem Reismehl war eine Angabe zum Cholesterinspiegel bei 10 mg/Tag zugelassen; seit 2022 begrenzt die EU Monacoline in Nahrungsergänzungsmitteln jedoch auf unter 3 mg pro Tagesportion."
+    ],
+    "t": ""
+   }
+  },
+  "nattokinase": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Nattokinase.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "pycnogenol": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Pinienrindenextrakt.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "dhea": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten DHEA namentlich. Das AIS nennt den Stoff nicht namentlich, führt „Testosteron-Booster“ als Klasse aber in Gruppe D (Verbot oder hohes Verunreinigungsrisiko).",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "fadogia": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Fadogia agrestis. Das AIS nennt den Stoff nicht namentlich, führt „Testosteron-Booster“ als Klasse aber in Gruppe D (Verbot oder hohes Verunreinigungsrisiko).",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "boswellia": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Boswellia.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "hyaluron": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Hyaluronsäure.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "msm": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten MSM.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "kollagen2": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Kollagen Typ II.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "bpc157": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten BPC-157 als Supplement; laut einem systematischen Review ist es im Profisport verboten und nicht zugelassen.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
   }
  },
  "verunreinigung": {

@@ -1,0 +1,126 @@
+{
+ "id": "reishi",
+ "title": "Reishi (Ganoderma)",
+ "stand": "2026-12-08",
+ "lead": "Reishi-Pilz wird als Immun-, Stress- und Longevity-Mittel beworben. Was zeigen Cochrane-Reviews?",
+ "kurz": "Reishi verbesserte bei Typ-2-Diabetes weder Blutzucker noch Cholesterin, und für gesunde Menschen gibt es keine Belege.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Die Studien betreffen Menschen mit Diabetes oder Krebs.",
+ "rx": [
+  {
+   "label": "Gesunde",
+   "value": "kein Nutzen belegt",
+   "text": "Keine aussagekräftigen Studien.",
+   "cite": "Klupp et al. 2015"
+  },
+  {
+   "label": "Krebs",
+   "value": "kein Ersatz für Behandlung",
+   "text": "Allein nicht wirksam; nur mit Ärztin oder Arzt besprechen.",
+   "cite": "Jin et al. 2016"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kein Effekt auf Blutzucker und Blutfette",
+   "ev": "niedrig",
+   "p": "Cochrane-Review, 5 Studien.",
+   "s": [
+    "klupp2015"
+   ]
+  },
+  {
+   "t": "Krebs: allenfalls Ergänzung, schwache Studien",
+   "ev": "niedrig",
+   "p": "Cochrane-Review.",
+   "s": [
+    "jin2016"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gesundheit",
+   "name": "Herz, Stoffwechsel und Krebs",
+   "q": "Wirkt Reishi?",
+   "ev": "niedrig",
+   "key": [
+    "Cochrane-Review mit 5 Studien (398 Personen): Reishi (1,4–3 g/Tag) senkte bei Typ-2-Diabetes weder HbA1c (−0,10 %) noch Cholesterin oder Blutdruck signifikant (Klupp et al., 2015).",
+    "Cochrane-Review zu Krebs: Studienqualität meist unbefriedigend; als Ergänzung zur Chemotherapie möglicherweise häufigeres Ansprechen, allein nicht wirksam; kein Ersatz für Krebsbehandlung (Jin et al., 2016)."
+   ],
+   "critic": "Beide Cochrane-Reviews finden nur wenige, schwache Studien. Für gesunde Menschen gibt es keine Belege.",
+   "s": [
+    "klupp2015",
+    "jin2016"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2015,
+   "t": "Kein Effekt bei Diabetes",
+   "p": "Cochrane-Review.",
+   "tag": "neu",
+   "s": "klupp2015"
+  },
+  {
+   "y": 2016,
+   "t": "Krebs: schwache Studien",
+   "p": "Cochrane-Review.",
+   "tag": "neu",
+   "s": "jin2016"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 68 Einträgen, 5 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Stoffwechsel",
+   "kat": "stoffwechsel",
+   "items": [
+    {
+     "n": "HbA1c (Typ-2-Diabetes)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 2,
+     "p": 130,
+     "s": [
+      "klupp2015"
+     ],
+     "t": "−0,10 % [−1,05; 0,85], nicht signifikant.",
+     "v": "gesundheit",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "jin2016": {
+   "short": "Jin et al., 2016",
+   "year": 2016,
+   "type": "Cochrane-Review",
+   "basis": "Abstract",
+   "pmid": "27045603",
+   "apa": "Jin, X., Ruiz Beguerie, J., Sze, D. M. &amp; Chan, G. C. (2016). Ganoderma lucidum (Reishi mushroom) for cancer treatment. <em>Cochrane Database of Systematic Reviews, 4</em>(4), CD007731.",
+   "doi": "10.1002/14651858.CD007731.pub3"
+  },
+  "klupp2015": {
+   "short": "Klupp et al., 2015",
+   "year": 2015,
+   "type": "Cochrane-Review",
+   "basis": "Abstract",
+   "pmid": "25686270",
+   "apa": "Klupp, N. L., Chang, D., Hawke, F., Kiat, H., Cao, H., Grant, S. J. &amp; Bensoussan, A. (2015). Ganoderma lucidum mushroom for the treatment of cardiovascular risk factors. <em>Cochrane Database of Systematic Reviews, 2015</em>(2), CD007259.",
+   "doi": "10.1002/14651858.CD007259.pub2"
+  }
+ }
+}

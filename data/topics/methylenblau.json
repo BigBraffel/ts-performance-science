@@ -1,0 +1,168 @@
+{
+ "id": "methylenblau",
+ "title": "Methylenblau",
+ "stand": "2026-12-08",
+ "lead": "Methylenblau wird auf Social Media als „Nootropikum“ und Anti-Aging-Mittel angepriesen. Was steckt dahinter, und welche Risiken gibt es?",
+ "kurz": "Für einen geistigen Nutzen gibt es nur eine kleine Einzelstudie; gut belegt ist dagegen ein gefährliches Serotonin-Syndrom zusammen mit Antidepressiva.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene. Methylenblau ist ein Arzneimittel.",
+ "rx": [
+  {
+   "label": "Empfehlung",
+   "value": "nicht eigenständig einnehmen",
+   "text": "Kaum Belege für einen Nutzen, aber ernste Wechselwirkungen.",
+   "cite": "Rodriguez et al. 2016; Ng &amp; Cameron 2010"
+  },
+  {
+   "label": "Antidepressiva",
+   "value": "auf keinen Fall kombinieren",
+   "text": "Mit Serotonin-Wiederaufnahmehemmern drohen Verwirrtheit und Serotonin-Syndrom.",
+   "cite": "Ng &amp; Cameron 2010"
+  }
+ ],
+ "note": "<b>Warnung:</b> Wer Antidepressiva oder andere serotonerge Medikamente nimmt, darf Methylenblau nicht ohne ärztliche Rücksprache einnehmen.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Nutzen nur in einer Einzelstudie",
+   "ev": "niedrig",
+   "p": "7 % mehr richtige Antworten, 26 Personen, eine Dosis.",
+   "s": [
+    "rodriguez2016"
+   ]
+  },
+  {
+   "t": "Gefährlich mit Antidepressiva",
+   "ev": "moderat",
+   "p": "Serotonin-Syndrom in Fallberichten und Fallserien.",
+   "s": [
+    "ng2010",
+    "hazekamp2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "kognition",
+   "name": "Gedächtnis und Risiken",
+   "q": "Was ist dran am Methylenblau-Hype?",
+   "ev": "niedrig",
+   "key": [
+    "RCT mit 26 Erwachsenen: Eine niedrige Einzeldosis erhöhte die Hirnaktivität im fMRT bei Aufmerksamkeits- und Gedächtnisaufgaben und die richtigen Antworten beim Abruf um 7 % (Rodriguez et al., 2016).",
+    "Systematischer Review: 26 Patienten entwickelten nach Methylenblau-Infusion einen akuten Verwirrtheitszustand, 24 davon nahmen ein Antidepressivum (Serotonin-Wiederaufnahmehemmer); Methylenblau kann mit diesen Medikamenten ein gefährliches Serotonin-Syndrom auslösen (Ng &amp; Cameron, 2010).",
+    "Fallserie eines Giftnotrufs: weitere Fälle von Serotonin-Vergiftung durch Methylenblau (Hazekamp et al., 2024)."
+   ],
+   "critic": "Methylenblau ist ein Arzneimittel, kein Nahrungsergänzungsmittel. Der Nutzen beruht auf einer einzigen kleinen Studie mit einer Dosis; das Risiko einer Wechselwirkung mit Antidepressiva ist dagegen gut dokumentiert.",
+   "s": [
+    "rodriguez2016",
+    "ng2010",
+    "hazekamp2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2010,
+   "t": "Serotonin-Syndrom mit Antidepressiva",
+   "p": "Systematischer Review.",
+   "tag": "neu",
+   "s": "ng2010"
+  },
+  {
+   "y": 2016,
+   "t": "Gedächtnisabruf leicht besser",
+   "p": "RCT mit 26 Personen.",
+   "tag": "neu",
+   "s": "rodriguez2016"
+  },
+  {
+   "y": 2024,
+   "t": "Weitere Vergiftungsfälle",
+   "p": "Fallserie.",
+   "tag": "conf",
+   "s": "hazekamp2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 105 Einträgen, 9 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Gedächtnisabruf (akut)",
+     "g": "D",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 1,
+     "p": 26,
+     "s": [
+      "rodriguez2016"
+     ],
+     "t": "+7 % richtige Antworten nach einer Dosis.",
+     "v": "kognition",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sicherheit",
+   "kat": "sicherheit",
+   "items": [
+    {
+     "n": "Serotonin-Syndrom mit Antidepressiva",
+     "g": "C",
+     "d": "auf",
+     "m": 3,
+     "b": "schaden",
+     "k": null,
+     "p": null,
+     "s": [
+      "ng2010",
+      "hazekamp2024"
+     ],
+     "t": "Fallberichte; 24 von 26 Betroffenen nahmen ein Antidepressivum.",
+     "v": "kognition",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "rodriguez2016": {
+   "short": "Rodriguez et al., 2016",
+   "year": 2016,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "27351678",
+   "apa": "Rodriguez, P., Zhou, W., Barrett, D. W., Altmeyer, W., Gutierrez, J. E., Li, J., Lancaster, J. L., Gonzalez-Lima, F. &amp; Duong, T. Q. (2016). Multimodal randomized functional MR imaging of the effects of methylene blue in the human brain. <em>Radiology, 281</em>(2), 516–526.",
+   "doi": "10.1148/radiol.2016152893"
+  },
+  "ng2010": {
+   "short": "Ng & Cameron, 2010",
+   "year": 2010,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "20484716",
+   "apa": "Ng, B. K. &amp; Cameron, A. J. (2010). The role of methylene blue in serotonin syndrome: A systematic review. <em>Psychosomatics, 51</em>(3), 194–200.",
+   "doi": "10.1176/appi.psy.51.3.194"
+  },
+  "hazekamp2024": {
+   "short": "Hazekamp et al., 2024",
+   "year": 2024,
+   "type": "Fallserie",
+   "basis": "Abstract",
+   "pmid": "37828274",
+   "apa": "Hazekamp, C., Schmitz, Z. &amp; Scoccimarro, A. (2024). Methylene blue-induced serotonin toxicity: Case files of the medical toxicology fellowship at the New York City Poison Control Center. <em>Journal of Medical Toxicology, 20</em>(1), 54–58.",
+   "doi": "10.1007/s13181-023-00972-0"
+  }
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "id": "knoblauch",
+ "title": "Knoblauch",
+ "stand": "2026-12-08",
+ "lead": "Knoblauch-Kapseln und gealterter Knoblauchextrakt werden für Herz und Blutdruck beworben. Was zeigen Metaanalysen?",
+ "kurz": "Knoblauch senkt den Blutdruck, besonders bei Bluthochdruck um etwa 8–9 mmHg, und verbessert Blutfette leicht; bei Gesunden sind die Effekte klein.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene; die größten Effekte zeigten sich bei erhöhten Werten.",
+ "rx": [
+  {
+   "label": "Bluthochdruck",
+   "value": "als Ergänzung, nicht als Ersatz",
+   "text": "Bei erhöhtem Blutdruck −8,7/−6,1 mmHg; Behandlung mit Ärztin oder Arzt abstimmen.",
+   "cite": "Ried 2016"
+  },
+  {
+   "label": "Gesunde",
+   "value": "kleiner Nutzen",
+   "text": "Effekte vor allem bei ungünstigen Ausgangswerten.",
+   "cite": "Behrouz et al. 2026"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Blutdruck sinkt",
+   "ev": "hoch",
+   "p": "−5,1/−2,5 mmHg, bei Hochdruck −8,7/−6,1 mmHg.",
+   "s": [
+    "ried2016",
+    "saadh2024",
+    "behrouz2026"
+   ]
+  },
+  {
+   "t": "Blutfette und Blutzucker besser",
+   "ev": "moderat",
+   "p": "108 RCTs, vor allem bei ungünstigen Ausgangswerten.",
+   "s": [
+    "behrouz2026"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "herz",
+   "name": "Blutdruck und Blutfette",
+   "q": "Senkt Knoblauch den Blutdruck?",
+   "ev": "hoch",
+   "key": [
+    "108 RCTs mit 7 137 Personen: Knoblauch verbesserte Blutfette, Blutzucker, Blutdruck sowie Marker für oxidativen Stress und Entzündung, vor allem bei ungünstigen Ausgangswerten; Gewicht und BMI unverändert (Behrouz et al., 2026).",
+    "20 Studien mit 970 Personen: Blutdruck −5,1/−2,5 mmHg, bei Bluthochdruck −8,7/−6,1 mmHg (Ried, 2016).",
+    "Gealterter Knoblauchextrakt bei Bluthochdruck, 9 RCTs: systolisch −4,03 mmHg (Saadh et al., 2024)."
+   ],
+   "critic": "Viele Studien mit einheitlicher Richtung; die Effekte sind bei erhöhten Ausgangswerten am größten und bei Gesunden klein.",
+   "figs": [
+    {
+     "id": "knob-bp",
+     "title": "Knoblauch und Blutdruck",
+     "cap": "Senkung des systolischen Blutdrucks in mmHg gegenüber Placebo. Ried (2016) berichtet Mittelwert ± Standardfehler; hier als ±1,96 SE dargestellt.",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Alle",
+       "sub": "Ried, 2016",
+       "es": -5.1,
+       "lo": -9.4,
+       "hi": -0.8
+      },
+      {
+       "l": "Bluthochdruck",
+       "sub": "Ried, 2016",
+       "es": -8.7,
+       "lo": -13.0,
+       "hi": -4.4
+      },
+      {
+       "l": "Gealterter Extrakt, Bluthochdruck",
+       "sub": "Saadh et al., 2024",
+       "es": -4.03,
+       "lo": -6.87,
+       "hi": -1.2
+      }
+     ],
+     "opts": {
+      "min": -15,
+      "max": 2,
+      "ticks": [
+       -15,
+       -10,
+       -5,
+       0
+      ],
+      "ref": 0,
+      "leftLab": "Senkung",
+      "rightLab": "Anstieg"
+     }
+    }
+   ],
+   "s": [
+    "behrouz2026",
+    "ried2016",
+    "saadh2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2016,
+   "t": "Blutdruck gesenkt",
+   "p": "20 Studien.",
+   "tag": "neu",
+   "s": "ried2016"
+  },
+  {
+   "y": 2024,
+   "t": "Gealterter Extrakt bei Hochdruck",
+   "p": "9 RCTs.",
+   "tag": "conf",
+   "s": "saadh2024"
+  },
+  {
+   "y": 2026,
+   "t": "Große Metaanalyse mit 108 RCTs",
+   "p": "Mehrere Risikofaktoren.",
+   "tag": "conf",
+   "s": "behrouz2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 206 Einträgen, 32 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Blutdruck",
+     "g": "A",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 20,
+     "p": 970,
+     "s": [
+      "ried2016",
+      "saadh2024",
+      "behrouz2026"
+     ],
+     "t": "−5,1/−2,5 mmHg; bei Hochdruck −8,7/−6,1 mmHg.",
+     "v": "herz",
+     "pop": "alle"
+    },
+    {
+     "n": "Blutfette",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 108,
+     "p": 7137,
+     "s": [
+      "behrouz2026"
+     ],
+     "t": "Verbessert, vor allem bei ungünstigen Ausgangswerten.",
+     "v": "herz",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "behrouz2026": {
+   "short": "Behrouz et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40580481",
+   "apa": "Behrouz, V., Zahroodi, M., Clark, C. C. T., Mir, E., Atashi, N. &amp; Rivaz, R. (2026). Effects of garlic supplementation on cardiovascular risk factors in adults: A comprehensive updated systematic review and meta-analysis of randomized controlled trials. <em>Nutrition Reviews, 84</em>(1), 1–35.",
+   "doi": "10.1093/nutrit/nuaf090"
+  },
+  "ried2016": {
+   "short": "Ried, 2016",
+   "year": 2016,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "26764326",
+   "apa": "Ried, K. (2016). Garlic lowers blood pressure in hypertensive individuals, regulates serum cholesterol, and stimulates immunity: An updated meta-analysis and review. <em>The Journal of Nutrition, 146</em>(2), 389S–396S.",
+   "doi": "10.3945/jn.114.202192"
+  },
+  "saadh2024": {
+   "short": "Saadh et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "39437887",
+   "apa": "Saadh, M. J., Kariem, M., Shukla, M., Ballal, S., Kumar, A., Chahar, M., Saini, S., Kapila, I. &amp; Hasaanzadeh, S. (2024). Effects of aged garlic extract on blood pressure in hypertensive patients: A systematic review and meta-analysis of randomized controlled trials. <em>Prostaglandins &amp; Other Lipid Mediators, 175</em>, 106914.",
+   "doi": "10.1016/j.prostaglandins.2024.106914"
+  }
+ }
+}
