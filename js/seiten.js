@@ -76,15 +76,26 @@ function ballonLayout() {
   }
   P.forEach(p => { p.el.style.left = `${p.x}px`; p.el.style.top = `${p.y}px`; p.el.style.setProperty("--r", `${p.r}px`); });
 }
-/* Antippen: Ballon steigt an den oberen Bildschirmrand, platzt, dann öffnet sich das Thema */
+/* Antippen: Eine Kopie des Ballons steigt über der ganzen Seite bis an den oberen Bildschirmrand, platzt dort, dann öffnet sich das Thema.
+   Die Kopie hängt direkt am <body> (position: fixed), damit Grafik und Karte sie nicht abschneiden. */
 document.addEventListener("click", (e) => {
-  const a = e.target.closest("#b-plot .ballon"); if (!a || e.metaKey || e.ctrlKey) return;
+  const a = e.target.closest("#b-plot .ballon"); if (!a || e.metaKey || e.ctrlKey || document.querySelector(".b-flug")) return;
   e.preventDefault(); pendingScroll = a.dataset.goto;
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { location.hash = a.getAttribute("href"); return; }
-  const k = a.querySelector(".b-kreis"), up = k.getBoundingClientRect().bottom;
-  a.classList.add("fliegt"); a.style.setProperty("--hoch", `${-up}px`);
-  setTimeout(() => { a.classList.add("platzt"); }, 650);
-  setTimeout(() => { location.hash = a.getAttribute("href"); }, 900);
+  const ziel = () => { location.hash = a.getAttribute("href"); };
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches || !Element.prototype.animate) return ziel();
+  const k = a.querySelector(".b-kreis"), r = k.getBoundingClientRect(), flug = document.createElement("div");
+  flug.className = `b-flug ${[...a.classList].find(c => /^e[0-4m]$/.test(c)) || ""}`;
+  flug.style.cssText = `left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px`;
+  flug.innerHTML = `<span class="b-kreis">${k.innerHTML}</span>`;
+  document.body.append(flug); a.style.visibility = "hidden";
+  const hoch = -r.top, dauer = 450 + r.top * 0.6; /* bis die Oberkante den Bildschirmrand berührt */
+  flug.animate([{ transform: "translate(0,0) rotate(0)" }, { transform: `translate(6px,${hoch * 0.5}px) rotate(4deg)`, offset: 0.5 }, { transform: `translate(-4px,${hoch}px) rotate(-3deg)` }],
+    { duration: dauer, easing: "cubic-bezier(.45,0,.8,.55)", fill: "forwards" }).onfinish = () => {
+    for (let i = 0; i < 10; i++) { const f = document.createElement("i"), w = i / 10 * 2 * Math.PI; flug.append(f);
+      f.animate([{ transform: "translate(0,0) scale(1)", opacity: 1 }, { transform: `translate(${Math.cos(w) * r.width}px,${Math.sin(w) * r.width}px) scale(.3)`, opacity: 0 }], { duration: 320, easing: "ease-out", fill: "forwards" }); }
+    flug.querySelector(".b-kreis").animate([{ transform: "scale(1)", opacity: 1 }, { transform: "scale(1.7)", opacity: 0 }], { duration: 160, easing: "ease-out", fill: "forwards" });
+    setTimeout(() => { flug.remove(); ziel(); }, 330);
+  };
 });
 addEventListener("resize", () => { clearTimeout(ballonLayout.t); ballonLayout.t = setTimeout(ballonLayout, 150); });
 function supItems() {
