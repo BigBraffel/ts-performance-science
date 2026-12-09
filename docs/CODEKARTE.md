@@ -60,50 +60,49 @@ Navigation, Laden und Darstellung eines Themas inkl. Wirkungsübersicht und Ziel
 - `renderMx()` – Z. 326
 - `mxLegend()` – Z. 332
 
-## js/seiten.js (587 Zeilen)
+## js/seiten.js (544 Zeilen)
 Werkzeugseiten: Übersicht, Suche, Neu, Mein Ziel, Start, Vergleich, Risiken, Wechselwirkungen, Stack, Mythen, Teilen, Melden
 
 - `renderSupOverview()` – Z. 4
-- `evidenzKarte(items)` – Z. 39
-- `ballonLayout()` – Z. 62 – Ballons anordnen: Zielposition aus Evidenz und Effekt, Überlappungen werden auseinandergeschoben (seitlich inn
-- `supItems()` – Z. 101
-- `supOpt()` – Z. 111
-- `drawSup()` – Z. 116
-- `loadAll()` – Z. 154 – ===== Werkzeuge =====
-- `NOW_YEAR` – Z. 162
-- `OLD_AFTER` – Z. 163
-- `searchEntries(t)` – Z. 167
-- `snippet(text, words)` – Z. 180
-- `renderSearch()` – Z. 190
-- `SUG` – Z. 221
-- `sugIndex()` – Z. 222
-- `sugShow(list)` – Z. 232
-- `sugUpdate()` – Z. 237
-- `sugGo(li)` – Z. 246
-- `fokusHTML(F)` – Z. 274 – Studie im Fokus (data/fokus.json): neueste Besprechung offen, ältere eingeklappt
-- `renderNews()` – Z. 286
-- `allItems(tops)` – Z. 310
-- `GOALS` – Z. 318 – Ziele: Themen sind redaktionell zugeordnet, Supplement-Wirkungen werden über die Kategorie (kat) der Wirkungsü
-- `renderZiel()` – Z. 327
-- `renderStart()` – Z. 354
-- `renderVergleich()` – Z. 400
-- `RISK_RX` – Z. 427
-- `renderSicherheit()` – Z. 428
-- `WW_ART` – Z. 456 – --- Wechselwirkungen (data/wechselwirkungen.json) und Stack-Baukasten ---
-- `WW` – Z. 457
-- `loadWW()` – Z. 458
-- `wwCard(i)` – Z. 460
-- `renderWW()` – Z. 468
-- `MINERALE` – Z. 487
-- `renderStack()` – Z. 488
-- `VERDICT` – Z. 534
-- `renderMythen()` – Z. 535
-- `DISCLAIMER` – Z. 553 – --- Hinweise und Haftungsausschluss ---
-- `disclaimerHTML(short)` – Z. 558
-- `SITE` – Z. 563 – --- Teilen: feste Adresse, damit es auch aus der installierten App und der claude.ai-Fassung klappt ---
-- `REPO` – Z. 573 – --- Melden: schwebender Knopf; Meldungen werden als GitHub-Issues gesammelt und bei der nächsten Aktualisierun
-- `fabText()` – Z. 575
-- `fabOpen(open)` – Z. 579
+- `evidenzKarte(items)` – Z. 38
+- `supItems()` – Z. 58
+- `supOpt()` – Z. 68
+- `drawSup()` – Z. 73
+- `loadAll()` – Z. 111 – ===== Werkzeuge =====
+- `NOW_YEAR` – Z. 119
+- `OLD_AFTER` – Z. 120
+- `searchEntries(t)` – Z. 124
+- `snippet(text, words)` – Z. 137
+- `renderSearch()` – Z. 147
+- `SUG` – Z. 178
+- `sugIndex()` – Z. 179
+- `sugShow(list)` – Z. 189
+- `sugUpdate()` – Z. 194
+- `sugGo(li)` – Z. 203
+- `fokusHTML(F)` – Z. 231 – Studie im Fokus (data/fokus.json): neueste Besprechung offen, ältere eingeklappt
+- `renderNews()` – Z. 243
+- `allItems(tops)` – Z. 267
+- `GOALS` – Z. 275 – Ziele: Themen sind redaktionell zugeordnet, Supplement-Wirkungen werden über die Kategorie (kat) der Wirkungsü
+- `renderZiel()` – Z. 284
+- `renderStart()` – Z. 311
+- `renderVergleich()` – Z. 357
+- `RISK_RX` – Z. 384
+- `renderSicherheit()` – Z. 385
+- `WW_ART` – Z. 413 – --- Wechselwirkungen (data/wechselwirkungen.json) und Stack-Baukasten ---
+- `WW` – Z. 414
+- `loadWW()` – Z. 415
+- `wwCard(i)` – Z. 417
+- `renderWW()` – Z. 425
+- `MINERALE` – Z. 444
+- `renderStack()` – Z. 445
+- `VERDICT` – Z. 491
+- `renderMythen()` – Z. 492
+- `DISCLAIMER` – Z. 510 – --- Hinweise und Haftungsausschluss ---
+- `disclaimerHTML(short)` – Z. 515
+- `SITE` – Z. 520 – --- Teilen: feste Adresse, damit es auch aus der installierten App und der claude.ai-Fassung klappt ---
+- `REPO` – Z. 530 – --- Melden: schwebender Knopf; Meldungen werden als GitHub-Issues gesammelt und bei der nächsten Aktualisierun
+- `fabText()` – Z. 532
+- `fabOpen(open)` – Z. 536
 
 ## js/werkzeuge.js (381 Zeilen)
 Einführung (Tour), Haftungsausschluss, „Für dich berechnet“, Glossar, Forschungsverlauf
