@@ -24,6 +24,7 @@ function tourRect(els) {
   return { top, left, bottom, right, width: right - left, height: bottom - top };
 }
 const tourSeen = () => { try { return localStorage.getItem(TOUR_KEY) === "1"; } catch (e) { return true; } };
+document.addEventListener("click", (e) => { if (e.target.closest("[data-tour]")) startTour(); });
 function startTour() {
   if (!$("tour")) document.body.insertAdjacentHTML("beforeend", `<div id="tour" class="tour" role="dialog" aria-modal="true" aria-labelledby="tour-h"><div class="tour-spot" id="tour-spot"></div>
     <div class="tour-card" id="tour-card"><span class="tour-n" id="tour-n"></span><h2 id="tour-h"></h2><p id="tour-x"></p>

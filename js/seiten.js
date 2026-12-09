@@ -178,7 +178,7 @@ function snippet(text, words) {
 }
 async function renderSearch() {
   page("Suche");
-  const m = location.hash.match(/\?q=([^&]*)/); if (m) searchQ = decodeURIComponent(m[1]);
+  const m = location.hash.match(/\?q=([^&]*)/); if (m) try { searchQ = decodeURIComponent(m[1]); } catch (e) { searchQ = ""; }
   $("main").innerHTML = `<section><h1>Suche</h1>
     <p class="lead">Durchsucht Definitionen, Kurzfazits, Ableitungen, Wirkungen, Befunde und Einordnungen aller Themen.</p>
     <form class="page-input" id="s-form" role="search"><input type="search" id="s-q" value="${esc(searchQ)}" placeholder="z. B. Muskelkater, Schlaf, Blutdruck, 1RM" aria-label="Suchbegriff"></form>

@@ -1,0 +1,7 @@
+# Hält die in den Workflows verwendeten GitHub Actions automatisch aktuell (Sicherheitsupdates)
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"

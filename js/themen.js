@@ -16,7 +16,7 @@ function navItem(it, cur) {
 }
 function renderNav(cur) {
   $("nav-tools").innerHTML = TOOLS.map(t => `<a href="#${t.id}"${t.id === cur ? ' class="active" aria-current="page"' : ""}>${t.title}</a>`).join("")
-    + `<button type="button" class="help" onclick="startTour()">? Hilfe</button><button type="button" class="help" data-share>↗ Teilen</button>`;
+    + `<button type="button" class="help" data-tour>? Hilfe</button><button type="button" class="help" data-share>↗ Teilen</button>`;
   $("nav-topics").innerHTML = NAV.map(g => `<h4>${g.group}</h4><ul class="topics">${g.items.map(it => {
     if (!it.children) return navItem(it, cur);
     const open = it.children.some(c => c.id === cur);
