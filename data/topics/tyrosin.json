@@ -1,0 +1,216 @@
+{
+ "id": "tyrosin",
+ "title": "L-Tyrosin",
+ "stand": "2026-12-08",
+ "lead": "Tyrosin wird als Nootropikum und in Pre-Workouts vermarktet. Was bringt es für Kopf und Körper?",
+ "kurz": "Tyrosin kann die geistige Leistung in akuten Stresssituationen leicht stützen; die körperliche Leistung verbessert es nicht.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene. Es gibt keine Metaanalyse; die Studien sind klein.",
+ "rx": [
+  {
+   "label": "Kopf",
+   "value": "höchstens akut in Stresssituationen",
+   "text": "Ein Nutzen zeigte sich nur bei kurzer, starker geistiger oder körperlicher Belastung, nicht im Alltag.",
+   "cite": "Jongkees et al. 2015"
+  },
+  {
+   "label": "Leistung",
+   "value": "kein Nutzen",
+   "text": "Zeitfahren in der Hitze waren auch mit hohen Dosen nicht schneller.",
+   "cite": "Tumilty et al. 2014; 2020"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kein Nutzen für die körperliche Leistung",
+   "ev": "niedrig",
+   "p": "Mehrere RCTs in der Hitze ohne Effekt.",
+   "s": [
+    "tumilty2014",
+    "tumilty2020"
+   ]
+  },
+  {
+   "t": "Geistige Leistung nur unter akutem Stress",
+   "ev": "niedrig",
+   "p": "Review ohne Metaanalyse.",
+   "s": [
+    "jongkees2015"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "kognition",
+   "name": "Denken unter Stress",
+   "q": "Hilft Tyrosin dem Kopf unter Belastung?",
+   "ev": "niedrig",
+   "key": [
+    "Review: Tyrosin verbesserte die geistige Leistung vor allem in kurzen, stressigen oder sehr fordernden Situationen (z. B. Kälte, Multitasking), wenn Dopamin und Noradrenalin vorübergehend erschöpft sind; ohne solche Belastung kaum Wirkung (Jongkees et al., 2015).",
+    "Bei 36 Stunden Schlafentzug hatte Tyrosin keinen Einfluss auf den Erholungsschlaf (Waters et al., 2003)."
+   ],
+   "critic": "Es gibt keine Metaanalyse; die Studien sind klein und nutzen sehr unterschiedliche Tests. Der Nutzen ist auf akute Stresssituationen begrenzt.",
+   "s": [
+    "jongkees2015",
+    "waters2003"
+   ]
+  },
+  {
+   "id": "leistung",
+   "name": "Leistung in Hitze und Kälte",
+   "q": "Macht Tyrosin in der Hitze leistungsfähiger?",
+   "ev": "niedrig",
+   "key": [
+    "RCT: Zeitfahren in der Hitze mit Tyrosin nicht schneller (34,8 gegenüber 35,2 min), obwohl die Tyrosin-Spiegel deutlich stiegen (Tumilty et al., 2014).",
+    "Niedrige, mittlere und hohe Dosis: keine bessere Leistung in warmer Umgebung (Tumilty et al., 2020).",
+    "Bei Älteren verbesserte Tyrosin die Erhaltung der Körperkerntemperatur bei Kälte (Lang et al., 2020)."
+   ],
+   "critic": "Für die körperliche Leistung zeigen die Studien übereinstimmend keinen Nutzen.",
+   "s": [
+    "tumilty2014",
+    "tumilty2020",
+    "lang2020",
+    "jongkees2015"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2003,
+   "t": "Kein Einfluss auf Schlaf nach Schlafentzug",
+   "p": "RCT.",
+   "tag": "neu",
+   "s": "waters2003"
+  },
+  {
+   "y": 2014,
+   "t": "Keine bessere Leistung in der Hitze",
+   "p": "RCT.",
+   "tag": "neu",
+   "s": "tumilty2014"
+  },
+  {
+   "y": 2015,
+   "t": "Kognition unter Stress",
+   "p": "Review.",
+   "tag": "neu",
+   "s": "jongkees2015"
+  },
+  {
+   "y": 2020,
+   "t": "Auch hohe Dosen ohne Effekt",
+   "p": "RCT.",
+   "tag": "conf",
+   "s": "tumilty2020"
+  },
+  {
+   "y": 2020,
+   "t": "Kälte: bessere Temperaturregulation bei Älteren",
+   "p": "Einzelstudie.",
+   "tag": "neu",
+   "s": "lang2020"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 117 Einträgen, 13 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Ausdauerleistung in der Hitze",
+     "g": "D",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 2,
+     "p": null,
+     "s": [
+      "tumilty2014",
+      "tumilty2020"
+     ],
+     "t": "Keine Verbesserung in 2 RCTs.",
+     "v": "leistung",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Kognition unter akutem Stress",
+     "g": "C",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "jongkees2015"
+     ],
+     "t": "Vorteil in kurzen Stresssituationen, nicht im Alltag.",
+     "v": "kognition",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "jongkees2015": {
+   "short": "Jongkees et al., 2015",
+   "year": 2015,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "26424423",
+   "apa": "Jongkees, B. J., Hommel, B., Kühn, S. &amp; Colzato, L. S. (2015). Effect of tyrosine supplementation on clinical and healthy populations under stress or cognitive demands – A review. <em>Journal of Psychiatric Research, 70</em>, 50–7.",
+   "doi": "10.1016/j.jpsychires.2015.08.014"
+  },
+  "tumilty2014": {
+   "short": "Tumilty et al., 2014",
+   "year": 2014,
+   "type": "RCT (Crossover)",
+   "basis": "Abstract",
+   "pmid": "24389518",
+   "apa": "Tumilty, L., Davison, G., Beckmann, M. &amp; Thatcher, R. (2014). Failure of oral tyrosine supplementation to improve exercise performance in the heat. <em>Medicine &amp; Science in Sports &amp; Exercise, 46</em>(7), 1417–25.",
+   "doi": "10.1249/MSS.0000000000000243"
+  },
+  "tumilty2020": {
+   "short": "Tumilty et al., 2020",
+   "year": 2020,
+   "type": "RCT (Crossover)",
+   "basis": "Abstract",
+   "pmid": "31834099",
+   "apa": "Tumilty, L., Gregory, N., Beckmann, M. &amp; Thatcher, R. (2020). No influence of low-, medium-, or high-dose tyrosine on exercise in a warm environment. <em>Medicine &amp; Science in Sports &amp; Exercise, 52</em>(6), 1404–1413.",
+   "doi": "10.1249/MSS.0000000000002245"
+  },
+  "waters2003": {
+   "short": "Waters et al., 2003",
+   "year": 2003,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "12887139",
+   "apa": "Waters, W. F., Magill, R. A., Bray, G. A., Volaufova, J., Smith, S. R., Lieberman, H. R., Rood, J., Hurry, M., Anderson, T. &amp; Ryan, D. H. (2003). A comparison of tyrosine against placebo, phentermine, caffeine, and D-amphetamine during sleep deprivation. <em>Nutritional Neuroscience, 6</em>(4), 221–35.",
+   "doi": "10.1080/1028415031000120543"
+  },
+  "lang2020": {
+   "short": "Lang et al., 2020",
+   "year": 2020,
+   "type": "Einzelstudie (Crossover)",
+   "basis": "Abstract",
+   "pmid": "31609301",
+   "apa": "Lang, J. A., Krajek, A. C., Schwartz, K. S. &amp; Rand, J. E. (2020). Oral L-tyrosine supplementation improves core temperature maintenance in older adults. <em>Medicine &amp; Science in Sports &amp; Exercise, 52</em>(4), 928–934.",
+   "doi": "10.1249/MSS.0000000000002188"
+  }
+ }
+}

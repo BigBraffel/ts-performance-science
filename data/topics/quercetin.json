@@ -1,0 +1,217 @@
+{
+ "id": "quercetin",
+ "title": "Quercetin",
+ "stand": "2026-12-08",
+ "lead": "Quercetin ist ein Pflanzenstoff aus Zwiebeln, Äpfeln und Tee und wird als Ausdauer- und „Anti-Aging“-Supplement beworben. Was zeigen Studien?",
+ "kurz": "Quercetin verbessert die Ausdauer nur sehr gering (etwa 2 %) und senkt den Blutdruck ab 500 mg/Tag um wenige mmHg.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Dosis",
+   "value": "mindestens 500 mg/Tag, zu einer Mahlzeit",
+   "text": "Erst ab dieser Menge sank der Blutdruck; Fett in der Mahlzeit verbessert die Aufnahme.",
+   "cite": "Serban et al. 2016; Liu et al. 2025"
+  },
+  {
+   "label": "Leistung",
+   "value": "kaum spürbar",
+   "text": "Etwa 2 % Ausdauerverbesserung in der Metaanalyse.",
+   "cite": "Kressler et al. 2011"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Ausdauer nur minimal besser",
+   "ev": "moderat",
+   "p": "ES 0,15, etwa 2 %.",
+   "s": [
+    "kressler2011"
+   ]
+  },
+  {
+   "t": "Blutdruck leicht gesenkt",
+   "ev": "moderat",
+   "p": "−3,04/−2,63 mmHg, ab 500 mg/Tag.",
+   "s": [
+    "serban2016"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "ausdauer",
+   "name": "Ausdauer und Erholung",
+   "q": "Verbessert Quercetin die Ausdauer?",
+   "ev": "moderat",
+   "key": [
+    "Metaanalyse: kleiner Effekt auf VO₂max und Ausdauerleistung (ES 0,15 [0,02; 0,27]), entsprechend etwa 2 % (Kressler et al., 2011).",
+    "RCT über 14 Tage: schnellere Erholung der Kraft und neuromuskulären Funktion nach exzentrischem Training, weniger Schadensmarker (Bazzucchi et al., 2020)."
+   ],
+   "critic": "Der Ausdauereffekt ist klein und stammt aus älteren Studien. Der Erholungsbefund beruht auf einer einzelnen kleinen Studie.",
+   "s": [
+    "kressler2011",
+    "bazzucchi2020"
+   ]
+  },
+  {
+   "id": "herz",
+   "name": "Blutdruck und Aufnahme",
+   "q": "Senkt Quercetin den Blutdruck?",
+   "ev": "moderat",
+   "key": [
+    "7 RCTs mit 587 Personen: −3,04/−2,63 mmHg; der Effekt zeigte sich bei Dosen ab 500 mg/Tag (−4,45 mmHg systolisch), nicht darunter (Serban et al., 2016).",
+    "Die Aufnahme von Quercetin ist schlecht; Formulierungen wie Phytosome oder Komplexe steigerten sie um das 10- bis 62-Fache, Fett und Ballaststoffe in der Mahlzeit etwa um das 2-Fache (Liu et al., 2025)."
+   ],
+   "critic": "Der Blutdruckeffekt ist klein. Da sich die Aufnahme je nach Produkt stark unterscheidet, sind Studienergebnisse schwer auf einzelne Präparate übertragbar.",
+   "s": [
+    "serban2016",
+    "liu2025q"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2011,
+   "t": "Kleiner Ausdauereffekt",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "kressler2011"
+  },
+  {
+   "y": 2016,
+   "t": "Blutdruck gesenkt",
+   "p": "7 RCTs.",
+   "tag": "neu",
+   "s": "serban2016"
+  },
+  {
+   "y": 2020,
+   "t": "Schnellere Erholung nach Muskelschaden",
+   "p": "RCT.",
+   "tag": "neu",
+   "s": "bazzucchi2020"
+  },
+  {
+   "y": 2025,
+   "t": "Aufnahme stark produktabhängig",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "liu2025q"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 123 Einträgen, 15 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 4 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Ausdauer und VO₂max",
+     "g": "B",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "kressler2011"
+     ],
+     "t": "ES 0,15 [0,02; 0,27], etwa 2 %.",
+     "v": "ausdauer",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Erholung",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Kraft nach Muskelschaden",
+     "g": "D",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 1,
+     "p": null,
+     "s": [
+      "bazzucchi2020"
+     ],
+     "t": "Schnellere Erholung in einer kleinen Studie.",
+     "v": "ausdauer",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Blutdruck",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 7,
+     "p": 587,
+     "s": [
+      "serban2016"
+     ],
+     "t": "−3,04/−2,63 mmHg.",
+     "v": "herz",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "kressler2011": {
+   "short": "Kressler et al., 2011",
+   "year": 2011,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "21606866",
+   "apa": "Kressler, J., Millard-Stafford, M. &amp; Warren, G. L. (2011). Quercetin and endurance exercise capacity: A systematic review and meta-analysis. <em>Medicine &amp; Science in Sports &amp; Exercise, 43</em>(12), 2396–404.",
+   "doi": "10.1249/MSS.0b013e31822495a7"
+  },
+  "bazzucchi2020": {
+   "short": "Bazzucchi et al., 2020",
+   "year": 2020,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "32957571",
+   "apa": "Bazzucchi, I., Patrizio, F., Ceci, R., Duranti, G., Sabatini, S., Sgrò, P., Di Luigi, L. &amp; Sacchetti, M. (2020). Quercetin supplementation improves neuromuscular function recovery from muscle damage. <em>Nutrients, 12</em>(9), 2850.",
+   "doi": "10.3390/nu12092850"
+  },
+  "serban2016": {
+   "short": "Serban et al., 2016",
+   "year": 2016,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "27405810",
+   "apa": "Serban, M. C., Sahebkar, A., Zanchetti, A., Mikhailidis, D. P., Howard, G., Antal, D., Andrica, F., Ahmed, A., Aronow, W. S., Muntner, P., Lip, G. Y., Graham, I., Wong, N., Rysz, J., Banach, M. &amp; Lipid and Blood Pressure Meta‐analysis Collaboration (LBPMC) Group (2016). Effects of quercetin on blood pressure: A systematic review and meta-analysis of randomized controlled trials. <em>Journal of the American Heart Association, 5</em>(7), e002713.",
+   "doi": "10.1161/JAHA.115.002713"
+  },
+  "liu2025q": {
+   "short": "Liu et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40037045",
+   "apa": "Liu, L., Barber, E., Kellow, N. J. &amp; Williamson, G. (2025). Improving quercetin bioavailability: A systematic review and meta-analysis of human intervention studies. <em>Food Chemistry, 477</em>, 143630.",
+   "doi": "10.1016/j.foodchem.2025.143630"
+  }
+ }
+}

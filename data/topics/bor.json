@@ -1,0 +1,126 @@
+{
+ "id": "bor",
+ "title": "Bor",
+ "stand": "2026-12-08",
+ "lead": "Bor wird auf Social Media als natürlicher Testosteron-Booster beworben. Worauf stützt sich das?",
+ "kurz": "Die Testosteron-Behauptung beruht auf einer einzigen Studie mit 8 Männern ohne Placebogruppe; ein Nutzen für Muskel oder Kraft ist nicht belegt.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Testosteron",
+   "value": "kein belegter Nutzen",
+   "text": "Nur eine Mini-Studie ohne Kontrollgruppe.",
+   "cite": "Naghii et al. 2011"
+  },
+  {
+   "label": "Dosis",
+   "value": "nicht hoch dosieren",
+   "text": "Die Knochen-Studien nutzten etwa 3 mg/Tag; höhere Mengen bringen keinen belegten Vorteil.",
+   "cite": "Rondanelli et al. 2020"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Testosteron-Effekt nicht belegt",
+   "ev": "niedrig",
+   "p": "Eine Studie mit 8 Männern ohne Placebo.",
+   "s": [
+    "naghii2011"
+   ]
+  },
+  {
+   "t": "Knochen: erste Hinweise",
+   "ev": "niedrig",
+   "p": "Narrativer Review mit 11 Studien.",
+   "s": [
+    "rondanelli2020"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "hormone",
+   "name": "Testosteron und Knochen",
+   "q": "Erhöht Bor das Testosteron?",
+   "ev": "niedrig",
+   "key": [
+    "8 gesunde Männer, 10 mg Bor täglich über eine Woche: freies Testosteron stieg, Östradiol und Entzündungsmarker sanken (Naghii et al., 2011).",
+    "Review mit 11 Studien: Bor (etwa 3 mg/Tag) könnte über Calcium-, Vitamin-D- und Hormonstoffwechsel die Knochen stützen; die Studienzahl ist gering (Rondanelli et al., 2020)."
+   ],
+   "critic": "Der Social-Media-Hype stützt sich im Kern auf eine einzige Studie mit 8 Männern ohne Placebogruppe. Daraus lässt sich kein Nutzen für Muskelaufbau oder Kraft ableiten.",
+   "s": [
+    "naghii2011",
+    "rondanelli2020"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2011,
+   "t": "Freies Testosteron stieg",
+   "p": "8 Männer, ohne Placebo.",
+   "tag": "neu",
+   "s": "naghii2011"
+  },
+  {
+   "y": 2020,
+   "t": "Review zu Knochen",
+   "p": "11 Studien.",
+   "tag": "neu",
+   "s": "rondanelli2020"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 183 Einträgen, 33 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Hormone",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Freies Testosteron",
+     "g": "D",
+     "d": "auf",
+     "m": null,
+     "b": "nutzen",
+     "k": 1,
+     "p": 8,
+     "s": [
+      "naghii2011"
+     ],
+     "t": "Anstieg nach einer Woche bei 8 Männern, ohne Placebogruppe.",
+     "v": "hormone",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "naghii2011": {
+   "short": "Naghii et al., 2011",
+   "year": 2011,
+   "type": "Einzelstudie (ohne Kontrollgruppe)",
+   "basis": "Abstract",
+   "pmid": "21129941",
+   "apa": "Naghii, M. R., Mofid, M., Asgari, A. R., Hedayati, M. &amp; Daneshpour, M. S. (2011). Comparative effects of daily and weekly boron supplementation on plasma steroid hormones and proinflammatory cytokines. <em>Journal of Trace Elements in Medicine and Biology, 25</em>(1), 54–8.",
+   "doi": "10.1016/j.jtemb.2010.10.001"
+  },
+  "rondanelli2020": {
+   "short": "Rondanelli et al., 2020",
+   "year": 2020,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "32540741",
+   "apa": "Rondanelli, M., Faliva, M. A., Peroni, G., Infantino, V., Gasparri, C., Iannello, G., Perna, S., Riva, A., Petrangolini, G. &amp; Tartara, A. (2020). Pivotal role of boron supplementation on bone health: A narrative review. <em>Journal of Trace Elements in Medicine and Biology, 62</em>, 126577.",
+   "doi": "10.1016/j.jtemb.2020.126577"
+  }
+ }
+}

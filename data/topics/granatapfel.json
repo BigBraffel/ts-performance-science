@@ -1,0 +1,210 @@
+{
+ "id": "granatapfel",
+ "title": "Granatapfel (Saft und Extrakt)",
+ "stand": "2026-12-08",
+ "lead": "Granatapfelsaft und -extrakt werden für Erholung und Herzgesundheit beworben. Was zeigen Studien?",
+ "kurz": "Granatapfel verringerte in einer Netzwerk-Metaanalyse den Muskelkater und senkte den Blutdruck kurzfristig um etwa 5 mmHg; ein Leistungsvorteil ist nicht belegt.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde, trainierende Erwachsene.",
+ "rx": [
+  {
+   "label": "Erholung",
+   "value": "als Versuch in harten Trainingsphasen",
+   "text": "Weniger Muskelkater nach 48 Stunden; Kraft erholte sich nicht schneller. Ähnlich wirkt <a href=\"#sauerkirsche\">Sauerkirsche</a>.",
+   "cite": "Xu et al. 2026"
+  },
+  {
+   "label": "Blutdruck",
+   "value": "kein Ersatz für Behandlung",
+   "text": "Der Effekt war nach mehr als 2 Monaten nicht mehr nachweisbar.",
+   "cite": "Ghaemi et al. 2023"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Weniger Muskelkater",
+   "ev": "niedrig",
+   "p": "In der Netzwerk-Metaanalyse neben Sauerkirsche als einziger Extrakt wirksam.",
+   "s": [
+    "xu2026"
+   ]
+  },
+  {
+   "t": "Blutdruck kurzfristig gesenkt",
+   "ev": "moderat",
+   "p": "−5,02 mmHg systolisch, nach über 2 Monaten kein Effekt mehr.",
+   "s": [
+    "ghaemi2023"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "erholung",
+   "name": "Erholung und Leistung",
+   "q": "Hilft Granatapfel bei Muskelkater und Leistung?",
+   "ev": "niedrig",
+   "key": [
+    "Netzwerk-Metaanalyse mit 30 Studien (595 Personen) und 8 Pflanzenextrakten: Nur Granatapfel und Sauerkirsche verringerten den Muskelkater nach 48 Stunden; bei Kraft, Kreatinkinase und CRP zeigte kein Extrakt einen klaren Vorteil (Xu et al., 2026).",
+    "Systematischer Review bei Sportlern: in den meisten Studien positive Effekte auf Durchblutung, antioxidative Kapazität und Erholungsmarker (Urbaniak &amp; Skarpańska-Stejnborn, 2021)."
+   ],
+   "critic": "Die Studien sind klein, verwenden unterschiedliche Produkte (Saft, Extrakt) und messen überwiegend Blutmarker statt Leistung. Der Muskelkater-Effekt ist ein erster Hinweis, keine gesicherte Leistungsverbesserung.",
+   "s": [
+    "xu2026",
+    "urbaniak2021"
+   ]
+  },
+  {
+   "id": "herz",
+   "name": "Blutdruck und Stoffwechsel",
+   "q": "Senkt Granatapfelsaft den Blutdruck?",
+   "ev": "moderat",
+   "key": [
+    "14 Studien mit 573 Personen: Granatapfelsaft senkte den systolischen Blutdruck um 5,02 mmHg [−7,55; −2,48]; bei Einnahme über mehr als 2 Monate ging der Effekt verloren (Ghaemi et al., 2023).",
+    "Dosis-Wirkungs-Metaanalyse: Granatapfel verbesserte einzelne kardiometabolische Risikofaktoren; größere und längere Studien fehlen (Mohammadi et al., 2025)."
+   ],
+   "critic": "Der Blutdruckeffekt ist bemerkenswert, verschwindet aber in längeren Studien – das spricht gegen einen dauerhaften Nutzen. Saft enthält zudem viel Zucker.",
+   "s": [
+    "ghaemi2023",
+    "mohammadi2025"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2021,
+   "t": "Review bei Sportlern",
+   "p": "Überwiegend positive Blutmarker.",
+   "tag": "neu",
+   "s": "urbaniak2021"
+  },
+  {
+   "y": 2023,
+   "t": "Blutdruck kurzfristig gesenkt",
+   "p": "14 Studien.",
+   "tag": "neu",
+   "s": "ghaemi2023"
+  },
+  {
+   "y": 2025,
+   "t": "Kardiometabolische Risikofaktoren",
+   "p": "Dosis-Wirkungs-Metaanalyse.",
+   "tag": "conf",
+   "s": "mohammadi2025"
+  },
+  {
+   "y": 2026,
+   "t": "Weniger Muskelkater",
+   "p": "Netzwerk-Metaanalyse.",
+   "tag": "neu",
+   "s": "xu2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 101 Einträgen, 14 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 4 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Erholung",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Muskelkater nach 48 Stunden",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 30,
+     "p": 595,
+     "s": [
+      "xu2026"
+     ],
+     "t": "Signifikant weniger als Placebo; Kraft und CK ohne klaren Vorteil.",
+     "v": "erholung",
+     "pop": "alle"
+    },
+    {
+     "n": "Kraft nach Muskelschaden",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 30,
+     "p": 595,
+     "s": [
+      "xu2026"
+     ],
+     "t": "Kein klarer Vorteil.",
+     "v": "erholung",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Blutdruck (Saft)",
+     "g": "B",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 14,
+     "p": 573,
+     "s": [
+      "ghaemi2023"
+     ],
+     "t": "−5,02 mmHg systolisch; nach über 2 Monaten kein Effekt.",
+     "v": "herz",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "urbaniak2021": {
+   "short": "Urbaniak & Skarpańska-Stejnborn, 2021",
+   "year": 2021,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "31512981",
+   "apa": "Urbaniak, A. &amp; Skarpańska-Stejnborn, A. (2021). Effect of pomegranate fruit supplementation on performance and various markers in athletes and active subjects: A systematic review. <em>International Journal for Vitamin and Nutrition Research, 91</em>(5-6), 547–561.",
+   "doi": "10.1024/0300-9831/a000601"
+  },
+  "xu2026": {
+   "short": "Xu et al., 2026",
+   "year": 2026,
+   "type": "Netzwerk-Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42666369",
+   "apa": "Xu, K. X., Chang, J., Wu, Y. J., Chen, H. W., Zheng, J. W. &amp; Liu, C. (2026). Comparative effects of plant-derived anthocyanin- and flavanol-rich supplements on recovery outcomes after exercise-induced muscle damage: A systematic review and network meta-analysis. <em>Frontiers in Nutrition, 13</em>, 1857527.",
+   "doi": "10.3389/fnut.2026.1857527"
+  },
+  "ghaemi2023": {
+   "short": "Ghaemi et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "37461211",
+   "apa": "Ghaemi, F., Emadzadeh, M., Atkin, S. L., Jamialahmadi, T., Zengin, G. &amp; Sahebkar, A. (2023). Impact of pomegranate juice on blood pressure: A systematic review and meta-analysis. <em>Phytotherapy Research, 37</em>(10), 4429–4441.",
+   "doi": "10.1002/ptr.7952"
+  },
+  "mohammadi2025": {
+   "short": "Mohammadi et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40617711",
+   "apa": "Mohammadi, S., Heshmati, J., Baziar, N., Ziaei, S., Farsi, F., Ebrahimi, S., Mobaderi, T., Mohammadi, T. &amp; Mir, H. (2025). Impacts of supplementation with pomegranate on cardiometabolic risk factors: A systematic review and dose-response meta-analysis. <em>Nutrition, Metabolism, and Cardiovascular Diseases, 35</em>(10), 104154.",
+   "doi": "10.1016/j.numecd.2025.104154"
+  }
+ }
+}

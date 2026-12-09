@@ -1,0 +1,222 @@
+{
+ "id": "ginseng",
+ "title": "Ginseng (Panax)",
+ "stand": "2026-12-08",
+ "lead": "Ginseng wird als Energie-, Ausdauer- und Libido-Mittel beworben. Was zeigen Metaanalysen und der Cochrane-Review?",
+ "kurz": "Ginseng verbesserte in einer kleinen, explorativen Metaanalyse die Ausdauer und leicht das Gedächtnis; für die Erektionsfunktion ist der Effekt laut Cochrane trivial.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Ausdauer",
+   "value": "höchstens Versuch",
+   "text": "Nur 5 kleine Studien; Rg1-haltige Extrakte schnitten am besten ab.",
+   "cite": "Ikeuchi et al. 2022"
+  },
+  {
+   "label": "Libido",
+   "value": "kein relevanter Nutzen",
+   "text": "Trivialer Effekt im Cochrane-Review.",
+   "cite": "Lee et al. 2021"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Ausdauer leicht besser, Daten dünn",
+   "ev": "niedrig",
+   "p": "SMD 0,58 in 5 Studien mit 90 Personen.",
+   "s": [
+    "ikeuchi2022"
+   ]
+  },
+  {
+   "t": "Gedächtnis leicht besser",
+   "ev": "moderat",
+   "p": "SMD 0,33 in hoher Dosis.",
+   "s": [
+    "zeng2024"
+   ]
+  },
+  {
+   "t": "Erektionsfunktion: trivialer Effekt",
+   "ev": "moderat",
+   "p": "Cochrane-Review.",
+   "s": [
+    "lee2021g"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "ausdauer",
+   "name": "Ausdauer",
+   "q": "Verbessert Ginseng die Ausdauer?",
+   "ev": "niedrig",
+   "key": [
+    "5 Studien mit 90 Personen: Ginseng (Panax) verbesserte die Ausdauer (SMD 0,58 [0,22; 0,95]); vor allem Extrakte mit dem Ginsenosid Rg1 (Ikeuchi et al., 2022)."
+   ],
+   "critic": "Sehr kleine Datenbasis (5 Studien); die Autoren bezeichnen ihre Analyse selbst als explorativ.",
+   "s": [
+    "ikeuchi2022"
+   ]
+  },
+  {
+   "id": "kopf",
+   "name": "Gedächtnis und Erektionsfunktion",
+   "q": "Hilft Ginseng Kopf und Libido?",
+   "ev": "moderat",
+   "key": [
+    "Metaanalyse: Ginseng verbesserte das Gedächtnis, besonders in hoher Dosis (SMD 0,33 [0,04; 0,61]), nicht aber Kognition insgesamt, Aufmerksamkeit oder exekutive Funktionen (Zeng et al., 2024).",
+    "Cochrane-Review mit 9 Studien (587 Männer mit leichter bis mittlerer Erektionsstörung): nur trivialer Effekt gegenüber Placebo (Lee et al., 2021)."
+   ],
+   "critic": "Der Gedächtniseffekt ist klein; der Effekt auf die Erektionsfunktion nach Cochrane kaum relevant.",
+   "s": [
+    "zeng2024",
+    "lee2021g"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2021,
+   "t": "Cochrane: trivialer Effekt auf Erektion",
+   "p": "9 Studien.",
+   "tag": "neu",
+   "s": "lee2021g"
+  },
+  {
+   "y": 2022,
+   "t": "Ausdauer verbessert",
+   "p": "Explorative Metaanalyse.",
+   "tag": "neu",
+   "s": "ikeuchi2022"
+  },
+  {
+   "y": 2024,
+   "t": "Gedächtnis leicht besser",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "zeng2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 388 Einträgen, 65 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Ausdauerleistung",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 5,
+     "p": 90,
+     "s": [
+      "ikeuchi2022"
+     ],
+     "t": "SMD 0,58 [0,22; 0,95]; explorativ.",
+     "v": "ausdauer",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Gedächtnis",
+     "g": "B",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "zeng2024"
+     ],
+     "t": "SMD 0,33 [0,04; 0,61] bei hoher Dosis.",
+     "v": "kopf",
+     "pop": "alle"
+    },
+    {
+     "n": "Aufmerksamkeit",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "zeng2024"
+     ],
+     "t": "SMD 0,06, nicht signifikant.",
+     "v": "kopf",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sexualfunktion",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Erektionsfunktion",
+     "g": "B",
+     "d": "auf",
+     "m": 1,
+     "b": "neutral",
+     "k": 9,
+     "p": 587,
+     "s": [
+      "lee2021g"
+     ],
+     "t": "Trivialer Effekt (IIEF +3,52 Punkte von 30).",
+     "v": "kopf",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "ikeuchi2022": {
+   "short": "Ikeuchi et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "35334841",
+   "apa": "Ikeuchi, S., Minamida, M., Nakamura, T., Konishi, M. &amp; Kamioka, H. (2022). Exploratory systematic review and meta-analysis of Panax genus plant ingestion evaluation in exercise endurance. <em>Nutrients, 14</em>(6), 1185.",
+   "doi": "10.3390/nu14061185"
+  },
+  "zeng2024": {
+   "short": "Zeng et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "39474788",
+   "apa": "Zeng, M., Zhang, K., Yang, J., Zhang, Y., You, P., Yan, L. &amp; Weng, Y. (2024). Effects of ginseng on cognitive function: A systematic review and meta-analysis. <em>Phytotherapy Research, 38</em>(12), 6023–6034.",
+   "doi": "10.1002/ptr.8359"
+  },
+  "lee2021g": {
+   "short": "Lee et al., 2021",
+   "year": 2021,
+   "type": "Cochrane-Review",
+   "basis": "Abstract",
+   "pmid": "33871063",
+   "apa": "Lee, H. W., Lee, M. S., Kim, T. H., Alraek, T., Zaslawski, C., Kim, J. W. &amp; Moon, D. G. (2021). Ginseng for erectile dysfunction. <em>Cochrane Database of Systematic Reviews, 4</em>(4), CD012654.",
+   "doi": "10.1002/14651858.CD012654.pub2"
+  }
+ }
+}

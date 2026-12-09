@@ -1,0 +1,246 @@
+{
+ "id": "ingwer",
+ "title": "Ingwer",
+ "stand": "2026-12-08",
+ "lead": "Ingwer-Shots sind beliebt. Was bringt Ingwer für Muskelkater, Gelenke und Gesundheit?",
+ "kurz": "Ingwer über mehrere Tage verringerte in kleinen Studien den Muskelkater um etwa ein Viertel; am besten belegt ist er gegen Übelkeit und Arthroseschmerzen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde, trainierende Erwachsene.",
+ "rx": [
+  {
+   "label": "Dosis",
+   "value": "etwa 2 g Ingwer pro Tag über mindestens 1–2 Wochen",
+   "text": "Eine einmalige Dosis wirkte nicht.",
+   "cite": "O’Connor 2026; Wilson 2015"
+  },
+  {
+   "label": "Hinweis",
+   "value": "bei Blutverdünnern Rücksprache halten",
+   "text": "Ingwer ist gut verträglich, in Studien wurden Nebenwirkungen aber unzureichend erfasst.",
+   "cite": "Wilson 2015"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Weniger Muskelkater nach mehrtägiger Einnahme",
+   "ev": "niedrig",
+   "p": "−23 bis −25 % nach 11 Tagen mit 2 g.",
+   "s": [
+    "oconnor2026",
+    "wilson2015"
+   ]
+  },
+  {
+   "t": "Gut belegt gegen Übelkeit und Arthroseschmerzen",
+   "ev": "hoch",
+   "p": "Umbrella Review mit 24 Reviews.",
+   "s": [
+    "crichton2022"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "muskel",
+   "name": "Muskelkater und Erholung",
+   "q": "Lindert Ingwer Muskelschmerzen?",
+   "ev": "niedrig",
+   "key": [
+    "Nach 11 Tagen mit 2 g rohem oder erhitztem Ingwer war der Muskelkater nach exzentrischem Training um 23–25 % geringer als mit Placebo; eine einmalige Dosis wirkte nicht (O’Connor, 2026).",
+    "Systematischer Review: Ingwer über 1–2 Wochen kann Schmerzen nach exzentrischem Krafttraining und langem Laufen verringern und die Kraft schneller zurückbringen; Studien oft an Untrainierten, ohne Vergleich mit Schmerzmitteln (Wilson, 2015).",
+    "RCT: 4 g Ingwer beschleunigten die Erholung der Kraft, nicht aber Muskelkater oder Schadensmarker (Matsumura et al., 2015).",
+    "RCT bei leichten Muskel- und Gelenkschmerzen: günstige Effekte auf Schmerzempfinden, Funktion und Entzündungsmarker (Broeckel et al., 2025)."
+   ],
+   "critic": "Die Studien sind klein, und die Ergebnisse sind nicht ganz einheitlich (Schmerz in einigen, Kraft in anderen Studien besser). Wichtig: Wirkung erst nach mehrtägiger Einnahme.",
+   "s": [
+    "oconnor2026",
+    "wilson2015",
+    "matsumura2015",
+    "broeckel2025"
+   ]
+  },
+  {
+   "id": "gesundheit",
+   "name": "Übelkeit, Gelenke und Stoffwechsel",
+   "q": "Wofür ist Ingwer am besten belegt?",
+   "ev": "hoch",
+   "key": [
+    "Umbrella Review mit 24 systematischen Reviews: am besten belegt gegen Schwangerschaftsübelkeit (großer Effekt, hohe Evidenz) und gegen Arthroseschmerzen (kleiner Effekt, hohe Evidenz); weitere Effekte auf Blutdruck, Gewicht und Regelschmerzen mit geringerer Sicherheit (Crichton et al., 2022)."
+   ],
+   "critic": "Für Übelkeit und Arthroseschmerzen ist die Evidenz gut; die anderen Effekte sind schwächer belegt.",
+   "s": [
+    "crichton2022"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2015,
+   "t": "Kraft erholt sich schneller",
+   "p": "RCT mit 4 g.",
+   "tag": "neu",
+   "s": "matsumura2015"
+  },
+  {
+   "y": 2015,
+   "t": "Review: Ingwer im Sport",
+   "p": "Schmerzlindernde Wirkung möglich.",
+   "tag": "neu",
+   "s": "wilson2015"
+  },
+  {
+   "y": 2022,
+   "t": "Umbrella Review",
+   "p": "Übelkeit und Arthrose am besten belegt.",
+   "tag": "neu",
+   "s": "crichton2022"
+  },
+  {
+   "y": 2025,
+   "t": "Muskel- und Gelenkschmerzen",
+   "p": "RCT.",
+   "tag": "conf",
+   "s": "broeckel2025"
+  },
+  {
+   "y": 2026,
+   "t": "Rückblick der Forschung zum Muskelkater",
+   "p": "−23 bis −25 %.",
+   "tag": "conf",
+   "s": "oconnor2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 401 Einträgen, 51 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Erholung",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Muskelkater",
+     "g": "C",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "oconnor2026",
+      "wilson2015",
+      "matsumura2015"
+     ],
+     "t": "−23 bis −25 % nach 11 Tagen; in einer Studie ohne Effekt.",
+     "v": "muskel",
+     "pop": "alle"
+    },
+    {
+     "n": "Kraft nach Muskelschaden",
+     "g": "D",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 1,
+     "p": null,
+     "s": [
+      "matsumura2015"
+     ],
+     "t": "Schnellere Erholung mit 4 g.",
+     "v": "muskel",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gelenke und Übelkeit",
+   "kat": "entzuendung",
+   "items": [
+    {
+     "n": "Arthroseschmerzen",
+     "g": "A",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "crichton2022"
+     ],
+     "t": "Kleiner Effekt, hohe Evidenz.",
+     "v": "gesundheit",
+     "pop": "alle"
+    },
+    {
+     "n": "Übelkeit",
+     "g": "A",
+     "d": "ab",
+     "m": 3,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "crichton2022"
+     ],
+     "t": "Großer Effekt bei Schwangerschaftsübelkeit.",
+     "v": "gesundheit",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "oconnor2026": {
+   "short": "O'Connor, 2026",
+   "year": 2026,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "42186281",
+   "apa": "O'Connor, P. J. (2026). Influence of ginger on exercise-induced muscle pain. <em>Nutrition Reviews, 84</em>(Supplement_1), 25–28.",
+   "doi": "10.1093/nutrit/nuaf309"
+  },
+  "wilson2015": {
+   "short": "Wilson, 2015",
+   "year": 2015,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "26200194",
+   "apa": "Wilson, P. B. (2015). Ginger (Zingiber officinale) as an analgesic and ergogenic aid in sport: A systemic review. <em>Journal of Strength and Conditioning Research, 29</em>(10), 2980–95.",
+   "doi": "10.1519/JSC.0000000000001098"
+  },
+  "matsumura2015": {
+   "short": "Matsumura et al., 2015",
+   "year": 2015,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "25787877",
+   "apa": "Matsumura, M. D., Zavorsky, G. S. &amp; Smoliga, J. M. (2015). The effects of pre-exercise ginger supplementation on muscle damage and delayed onset muscle soreness. <em>Phytotherapy Research, 29</em>(6), 887–93.",
+   "doi": "10.1002/ptr.5328"
+  },
+  "broeckel2025": {
+   "short": "Broeckel et al., 2025",
+   "year": 2025,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "40732990",
+   "apa": "Broeckel, J., Estes, L., Leonard, M., Dickerson, B. L., Gonzalez, D. E., Purpura, M., Jäger, R., Sowinski, R. J., Rasmussen, C. J. &amp; Kreider, R. B. (2025). Effects of ginger supplementation on markers of inflammation and functional capacity in individuals with mild to moderate joint pain. <em>Nutrients, 17</em>(14), 2365.",
+   "doi": "10.3390/nu17142365"
+  },
+  "crichton2022": {
+   "short": "Crichton et al., 2022",
+   "year": 2022,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "35147170",
+   "apa": "Crichton, M., Davidson, A. R., Innerarity, C., Marx, W., Lohning, A., Isenring, E. &amp; Marshall, S. (2022). Orally consumed ginger and human health: An umbrella review. <em>The American Journal of Clinical Nutrition, 115</em>(6), 1511–1527.",
+   "doi": "10.1093/ajcn/nqac035"
+  }
+ }
+}

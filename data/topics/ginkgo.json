@@ -1,0 +1,186 @@
+{
+ "id": "ginkgo",
+ "title": "Ginkgo biloba",
+ "stand": "2026-12-08",
+ "lead": "Ginkgo ist eines der bekanntesten pflanzlichen Mittel für Gedächtnis und Konzentration. Was zeigen Metaanalysen und der Cochrane-Review?",
+ "kurz": "Bei Gesunden verbessert Ginkgo weder Gedächtnis noch Aufmerksamkeit; nur bei Demenz zeigen sich möglicherweise kleine Vorteile.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene; Demenzdaten nur zur Einordnung.",
+ "rx": [
+  {
+   "label": "Gesunde",
+   "value": "kein Nutzen",
+   "text": "Keine Wirkung auf Gedächtnis, Aufmerksamkeit oder exekutive Funktionen.",
+   "cite": "Laws et al. 2012"
+  },
+  {
+   "label": "Gedächtnisstörungen",
+   "value": "ärztlich abklären",
+   "text": "Bei leichter kognitiver Störung zeigte Ginkgo kaum oder keinen Effekt.",
+   "cite": "Wieland et al. 2026"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kein Effekt bei Gesunden",
+   "ev": "moderat",
+   "p": "Effekte um null für Gedächtnis, Exekutive und Aufmerksamkeit.",
+   "s": [
+    "laws2012"
+   ]
+  },
+  {
+   "t": "Demenz: möglicherweise kleine Vorteile",
+   "ev": "moderat",
+   "p": "Cochrane-Review, viele Studien mit Verzerrungsrisiko.",
+   "s": [
+    "wieland2026"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gesunde",
+   "name": "Gesunde",
+   "q": "Macht Ginkgo Gesunde schlauer?",
+   "ev": "moderat",
+   "key": [
+    "Metaanalyse bei Gesunden: keine Wirkung auf Gedächtnis (d = −0,04), exekutive Funktionen (−0,05) oder Aufmerksamkeit (−0,08), unabhängig von Alter, Dosis oder Dauer (Laws et al., 2012).",
+    "Im direkten Vergleich der Netzwerk-Metaanalyse schnitt Ginkgo beim Arbeitsgedächtnis schlechter ab als hoch dosiertes Bacopa (Tiemtad et al., 2026)."
+   ],
+   "critic": "Bei Gesunden ist die Studienlage eindeutig: kein Effekt.",
+   "s": [
+    "laws2012",
+    "tiemtad2026"
+   ]
+  },
+  {
+   "id": "demenz",
+   "name": "Kognitive Störungen und Demenz",
+   "q": "Hilft Ginkgo bei Gedächtnisstörungen?",
+   "ev": "moderat",
+   "key": [
+    "Cochrane-Review mit 82 Studien (10 613 Personen): bei leichter kognitiver Störung wahrscheinlich kaum oder kein Effekt; bei Demenz möglicherweise kleine bis mittlere Vorteile nach 6 Monaten; bei subjektiven Gedächtnisbeschwerden unklar, eventuell mehr Nebenwirkungen (Wieland et al., 2026)."
+   ],
+   "critic": "Nur 4 der 82 Studien hatten in allen Bereichen ein geringes Verzerrungsrisiko.",
+   "s": [
+    "wieland2026"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2012,
+   "t": "Kein Effekt bei Gesunden",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "laws2012"
+  },
+  {
+   "y": 2026,
+   "t": "Cochrane: kleine Vorteile nur bei Demenz",
+   "p": "82 Studien.",
+   "tag": "conf",
+   "s": "wieland2026"
+  },
+  {
+   "y": 2026,
+   "t": "Schwächer als Bacopa",
+   "p": "Netzwerk-Metaanalyse.",
+   "tag": "conf",
+   "s": "tiemtad2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 411 Einträgen, 44 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Gedächtnis (Gesunde)",
+     "g": "A",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "laws2012",
+      "tiemtad2026"
+     ],
+     "t": "d = −0,04 [−0,17; 0,07].",
+     "v": "gesunde",
+     "pop": "alle"
+    },
+    {
+     "n": "Aufmerksamkeit (Gesunde)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "laws2012"
+     ],
+     "t": "d = −0,08 [−0,21; 0,02].",
+     "v": "gesunde",
+     "pop": "alle"
+    },
+    {
+     "n": "Kognition bei Demenz",
+     "g": "B",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 82,
+     "p": 10613,
+     "s": [
+      "wieland2026"
+     ],
+     "t": "Möglicherweise kleine bis mittlere Vorteile nach 6 Monaten.",
+     "v": "demenz",
+     "pop": "aelter"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "laws2012": {
+   "short": "Laws et al., 2012",
+   "year": 2012,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "23001963",
+   "apa": "Laws, K. R., Sweetnam, H. &amp; Kondel, T. K. (2012). Is Ginkgo biloba a cognitive enhancer in healthy individuals? A meta-analysis. <em>Human Psychopharmacology, 27</em>(6), 527–33.",
+   "doi": "10.1002/hup.2259"
+  },
+  "wieland2026": {
+   "short": "Wieland et al., 2026",
+   "year": 2026,
+   "type": "Cochrane-Review",
+   "basis": "Abstract",
+   "pmid": "41641880",
+   "apa": "Wieland, L. S., Ludeman, E., Chi, Y., Feinberg, T. M., Chen, I. H., Chen, K. H., Zhu, Y., Wolverson, E. &amp; Amri, H. (2026). Ginkgo biloba for cognitive impairment and dementia. <em>Cochrane Database of Systematic Reviews, 2</em>(2), CD013661.",
+   "doi": "10.1002/14651858.CD013661.pub2"
+  },
+  "tiemtad2026": {
+   "short": "Tiemtad et al., 2026",
+   "year": 2026,
+   "type": "Netzwerk-Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41678913",
+   "apa": "Tiemtad, P., Ingkaninan, K., Temkitthawon, P., Thimkorn, P., Rattanachaisit, N., Teaktong, T. &amp; Dhippayom, T. (2026). Comparative effects of Bacopa monnieri and Ginkgo biloba on cognitive functions: A systematic review and network meta-analysis. <em>Phytomedicine, 153</em>, 157915.",
+   "doi": "10.1016/j.phymed.2026.157915"
+  }
+ }
+}

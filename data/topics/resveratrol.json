@@ -1,0 +1,249 @@
+{
+ "id": "resveratrol",
+ "title": "Resveratrol",
+ "stand": "2026-12-08",
+ "lead": "Resveratrol aus Rotwein und Trauben wird als „Longevity“-Supplement beworben. Was zeigen Studien am Menschen?",
+ "kurz": "Resveratrol senkt Entzündungsmarker und BMI höchstens leicht, verbessert das Gedächtnis nicht und kann Anpassungen an Ausdauertraining bremsen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Training",
+   "value": "nicht zusammen mit Ausdauertraining",
+   "text": "Resveratrol hemmte die Kapillarneubildung durch Training.",
+   "cite": "Gliemann et al. 2014"
+  },
+  {
+   "label": "Longevity",
+   "value": "kein Nutzen belegt",
+   "text": "Keine Studie am Menschen belegt ein längeres Leben.",
+   "cite": "Molani-Gol &amp; Rafraf 2024"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kleine Effekte auf Entzündung und BMI",
+   "ev": "moderat",
+   "p": "Umbrella Review; ältere Metaanalyse ohne Effekt auf CRP.",
+   "s": [
+    "molanigol2024",
+    "sahebkar2015"
+   ]
+  },
+  {
+   "t": "Kein Effekt aufs Gedächtnis",
+   "ev": "niedrig",
+   "p": "Metaanalyse mit 225 Personen.",
+   "s": [
+    "farzaei2018"
+   ]
+  },
+  {
+   "t": "Kann Trainingsanpassung bremsen",
+   "ev": "niedrig",
+   "p": "Weniger Kapillarneubildung im Muskel.",
+   "s": [
+    "gliemann2014"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gesundheit",
+   "name": "Entzündung, Gewicht und Herz",
+   "q": "Was bewirkt Resveratrol im Körper?",
+   "ev": "moderat",
+   "key": [
+    "Umbrella Review mit 19 Metaanalysen (81 RCTs, 4 088 Personen): leicht geringerer BMI (ES −0,12) und Taillenumfang, niedrigeres CRP und TNF-α (Molani-Gol &amp; Rafraf, 2024).",
+    "Ältere Metaanalyse mit 10 RCTs: kein Effekt auf CRP, Cholesterin, Triglyzeride oder Blutzucker (Sahebkar et al., 2015)."
+   ],
+   "critic": "Die Analysen widersprechen sich teilweise (CRP). Das neuere Umbrella Review fasst mehr Studien zusammen; die Effekte sind aber klein. Für das „Anti-Aging“-Versprechen gibt es keine Belege am Menschen.",
+   "s": [
+    "molanigol2024",
+    "sahebkar2015"
+   ]
+  },
+  {
+   "id": "training",
+   "name": "Gehirn und Training",
+   "q": "Hilft Resveratrol Gehirn oder Training?",
+   "ev": "niedrig",
+   "key": [
+    "Metaanalyse mit 225 Personen: kein Effekt auf Gedächtnis und Lernen, möglicherweise etwas bessere Stimmung (Farzaei et al., 2018).",
+    "RCT bei älteren Männern über 8 Wochen: Resveratrol hemmte die trainingsbedingte Kapillarneubildung im Muskel (Gliemann et al., 2014)."
+   ],
+   "critic": "Der Trainingsbefund ist eine Warnung: Hochdosierte Antioxidantien können Anpassungen an Ausdauertraining dämpfen. Die Studie ist klein.",
+   "s": [
+    "farzaei2018",
+    "gliemann2014"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2014,
+   "t": "Bremst Trainingsanpassung",
+   "p": "RCT bei Älteren.",
+   "tag": "contra",
+   "s": "gliemann2014"
+  },
+  {
+   "y": 2015,
+   "t": "Kein Effekt auf CRP und Blutfette",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "sahebkar2015"
+  },
+  {
+   "y": 2018,
+   "t": "Kein Effekt aufs Gedächtnis",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "farzaei2018"
+  },
+  {
+   "y": 2024,
+   "t": "Kleine Effekte auf BMI und Entzündung",
+   "p": "Umbrella Review.",
+   "tag": "rel",
+   "s": "molanigol2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 348 Einträgen, 46 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 4 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdaueranpassung",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Kapillarneubildung durch Training",
+     "g": "D",
+     "d": "ab",
+     "m": 1,
+     "b": "schaden",
+     "k": 1,
+     "p": null,
+     "s": [
+      "gliemann2014"
+     ],
+     "t": "Gehemmt bei älteren Männern.",
+     "v": "training",
+     "pop": "aelter"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Entzündung",
+   "kat": "entzuendung",
+   "items": [
+    {
+     "n": "CRP",
+     "g": "A",
+     "d": null,
+     "m": null,
+     "b": "nutzen",
+     "k": 81,
+     "p": 4088,
+     "s": [
+      "molanigol2024",
+      "sahebkar2015"
+     ],
+     "t": "Umbrella Review: ES −0,39; ältere Metaanalyse ohne Effekt.",
+     "v": "gesundheit",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Körper",
+   "kat": "koerper",
+   "items": [
+    {
+     "n": "BMI",
+     "g": "A",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 81,
+     "p": 4088,
+     "s": [
+      "molanigol2024"
+     ],
+     "t": "ES −0,12 [−0,19; −0,05].",
+     "v": "gesundheit",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Gedächtnis",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": 225,
+     "s": [
+      "farzaei2018"
+     ],
+     "t": "Effekte um null.",
+     "v": "training",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "molanigol2024": {
+   "short": "Molani-Gol & Rafraf, 2024",
+   "year": 2024,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "38374352",
+   "apa": "Molani-Gol, R. &amp; Rafraf, M. (2024). Effects of resveratrol on the anthropometric indices and inflammatory markers: An umbrella meta-analysis. <em>European Journal of Nutrition, 63</em>(4), 1023–1040.",
+   "doi": "10.1007/s00394-024-03335-9"
+  },
+  "sahebkar2015": {
+   "short": "Sahebkar et al., 2015",
+   "year": 2015,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "25885871",
+   "apa": "Sahebkar, A., Serban, C., Ursoniu, S., Wong, N. D., Muntner, P., Graham, I. M., Mikhailidis, D. P., Rizzo, M., Rysz, J., Sperling, L. S., Lip, G. Y., Banach, M. &amp; Lipid and Blood Pressure Meta-analysis Collaboration Group (2015). Lack of efficacy of resveratrol on C-reactive protein and selected cardiovascular risk factors – Results from a systematic review and meta-analysis of randomized controlled trials. <em>International Journal of Cardiology, 189</em>, 47–55.",
+   "doi": "10.1016/j.ijcard.2015.04.008"
+  },
+  "farzaei2018": {
+   "short": "Farzaei et al., 2018",
+   "year": 2018,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "28844841",
+   "apa": "Farzaei, M. H., Rahimi, R., Nikfar, S. &amp; Abdollahi, M. (2018). Effect of resveratrol on cognitive and memory performance and mood: A meta-analysis of 225 patients. <em>Pharmacological Research, 128</em>, 338–344.",
+   "doi": "10.1016/j.phrs.2017.08.009"
+  },
+  "gliemann2014": {
+   "short": "Gliemann et al., 2014",
+   "year": 2014,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "25128170",
+   "apa": "Gliemann, L., Olesen, J., Biensø, R. S., Schmidt, J. F., Akerstrom, T., Nyberg, M., Lindqvist, A., Bangsbo, J. &amp; Hellsten, Y. (2014). Resveratrol modulates the angiogenic response to exercise training in skeletal muscles of aged men. <em>American Journal of Physiology: Heart and Circulatory Physiology, 307</em>(8), H1111–9.",
+   "doi": "10.1152/ajpheart.00168.2014"
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "id": "schwarzkuemmel",
+ "title": "Schwarzkümmel (Nigella sativa)",
+ "stand": "2026-12-08",
+ "lead": "Schwarzkümmelöl gilt in sozialen Medien als Allheilmittel. Was zeigen Metaanalysen, und wie gut sind sie?",
+ "kurz": "Schwarzkümmel senkte in Metaanalysen Gewicht und Blutdruck leicht, doch die zugrunde liegenden Studien sind überwiegend von sehr niedriger Qualität.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene; viele Studien an Menschen mit Übergewicht oder Bluthochdruck.",
+ "rx": [
+  {
+   "label": "Erwartung",
+   "value": "höchstens kleine Effekte",
+   "text": "Gewicht etwa −2 kg, Blutdruck etwa −3 mmHg in schwachen Studien.",
+   "cite": "Namazi et al. 2018; Kavyani et al. 2023"
+  },
+  {
+   "label": "Qualität",
+   "value": "skeptisch bleiben",
+   "text": "88 von 110 Ergebnissen mit sehr niedriger Evidenzqualität.",
+   "cite": "Li et al. 2023"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Leicht weniger Gewicht und Blutdruck",
+   "ev": "niedrig",
+   "p": "−2,11 kg, −3,06/−2,69 mmHg.",
+   "s": [
+    "namazi2018",
+    "kavyani2023"
+   ]
+  },
+  {
+   "t": "Studienqualität sehr niedrig",
+   "ev": "moderat",
+   "p": "Übersicht über 20 Metaanalysen.",
+   "s": [
+    "li2023n"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gesundheit",
+   "name": "Gewicht, Blutdruck und Qualität der Studien",
+   "q": "Was bringt Schwarzkümmel?",
+   "ev": "niedrig",
+   "key": [
+    "11 Studien: Schwarzkümmel senkte Gewicht (−2,11 kg), BMI und Taillenumfang (−3,52 cm); hohe Heterogenität beim Gewicht (Namazi et al., 2018).",
+    "Metaanalyse: Blutdruck −3,06/−2,69 mmHg, bei sehr hoher Heterogenität (I² 85–97 %) (Kavyani et al., 2023).",
+    "Übersicht über 20 Metaanalysen: methodische Qualität überwiegend „kritisch niedrig“; von 110 Ergebnissen hatten nur 5 moderate, 88 sehr niedrige Evidenzqualität (Li et al., 2023)."
+   ],
+   "critic": "Die Einzel-Metaanalysen sind positiv, die Übersicht zur Qualität zeigt aber, dass diese Ergebnisse auf schwachen Studien beruhen. Wahrscheinlichste Lesart: mögliche kleine Effekte, nicht verlässlich belegt.",
+   "s": [
+    "namazi2018",
+    "kavyani2023",
+    "li2023n"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2018,
+   "t": "Gewicht leicht gesenkt",
+   "p": "11 Studien.",
+   "tag": "neu",
+   "s": "namazi2018"
+  },
+  {
+   "y": 2023,
+   "t": "Blutdruck leicht gesenkt",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "kavyani2023"
+  },
+  {
+   "y": 2023,
+   "t": "Qualität der Belege sehr niedrig",
+   "p": "Übersicht über 20 Metaanalysen.",
+   "tag": "rel",
+   "s": "li2023n"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 222 Einträgen, 33 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Körper",
+   "kat": "koerper",
+   "items": [
+    {
+     "n": "Körpergewicht",
+     "g": "C",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 11,
+     "p": null,
+     "s": [
+      "namazi2018",
+      "li2023n"
+     ],
+     "t": "−2,11 kg; sehr niedrige Evidenzqualität.",
+     "v": "gesundheit",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Blutdruck",
+     "g": "C",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "kavyani2023",
+      "li2023n"
+     ],
+     "t": "−3,06/−2,69 mmHg, I² bis 97 %.",
+     "v": "gesundheit",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "li2023n": {
+   "short": "Li et al., 2023",
+   "year": 2023,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "37057067",
+   "apa": "Li, Z., Wang, Y., Xu, Q., Ma, J., Li, X., Yan, J., Tian, Y., Wen, Y. &amp; Chen, T. (2023). Nigella sativa and health outcomes: An overview of systematic reviews and meta-analyses. <em>Frontiers in Nutrition, 10</em>, 1107750.",
+   "doi": "10.3389/fnut.2023.1107750"
+  },
+  "namazi2018": {
+   "short": "Namazi et al., 2018",
+   "year": 2018,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "29559374",
+   "apa": "Namazi, N., Larijani, B., Ayati, M. H. &amp; Abdollahi, M. (2018). The effects of Nigella sativa L. on obesity: A systematic review and meta-analysis. <em>Journal of Ethnopharmacology, 219</em>, 173–181.",
+   "doi": "10.1016/j.jep.2018.03.001"
+  },
+  "kavyani2023": {
+   "short": "Kavyani et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "37341696",
+   "apa": "Kavyani, Z., Musazadeh, V., Safaei, E., Mohammadi Asmaroud, M., Khashakichafi, F., Ahrabi, S. S. &amp; Dehghan, P. (2023). Antihypertensive effects of Nigella sativa supplementation: An updated systematic review and meta-analysis of randomized controlled trials. <em>Phytotherapy Research, 37</em>(8), 3224–3238.",
+   "doi": "10.1002/ptr.7891"
+  }
+ }
+}

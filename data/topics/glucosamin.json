@@ -1,0 +1,145 @@
+{
+ "id": "glucosamin",
+ "title": "Glucosamin und Chondroitin",
+ "stand": "2026-12-08",
+ "lead": "Glucosamin und Chondroitin werden als Gelenkschutz für Sportler vermarktet. Was zeigen Metaanalysen?",
+ "kurz": "Chondroitin lindert Arthroseschmerzen leicht, Glucosamin kaum, und die populäre Kombination wirkt nicht besser als Placebo; für gesunde Sportler fehlen Belege.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Die Studien betreffen Menschen mit Kniearthrose, nicht gesunde Sportler.",
+ "rx": [
+  {
+   "label": "Gesunde Sportler",
+   "value": "kein Nutzen belegt",
+   "text": "Es gibt keine Studien zur Vorbeugung.",
+   "cite": "Zhu et al. 2018"
+  },
+  {
+   "label": "Arthrose",
+   "value": "am ehesten Chondroitin",
+   "text": "Kombination war Placebo nicht überlegen; Rücksprache mit Ärztin oder Arzt.",
+   "cite": "Zhu et al. 2018; Rabade et al. 2024"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Chondroitin lindert Arthroseschmerzen",
+   "ev": "moderat",
+   "p": "In zwei Metaanalysen besser als Placebo.",
+   "s": [
+    "zhu2018",
+    "rabade2024"
+   ]
+  },
+  {
+   "t": "Kombination wirkt nicht",
+   "ev": "moderat",
+   "p": "Glucosamin plus Chondroitin nicht besser als Placebo.",
+   "s": [
+    "zhu2018",
+    "rabade2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gelenke",
+   "name": "Gelenkschmerzen und Arthrose",
+   "q": "Helfen Glucosamin und Chondroitin den Gelenken?",
+   "ev": "moderat",
+   "key": [
+    "30 Studien bei Arthrose: Chondroitin linderte Schmerzen und verbesserte die Funktion; Glucosamin verbesserte nur die Steifigkeit; die Kombination war Placebo nicht überlegen; Nebenwirkungen nicht häufiger als mit Placebo (Zhu et al., 2018).",
+    "25 RCTs: Chondroitinsulfat senkte Schmerzen und verbesserte die Funktion; Glucosaminsulfat verlangsamte die Gelenkspaltverengung; die Kombination wirkte weder auf Schmerz noch auf Funktion (Rabade et al., 2024)."
+   ],
+   "critic": "Beide Metaanalysen kommen zum gleichen Ergebnis: Chondroitin wirkt am ehesten, die beliebte Kombination nicht. Alle Studien betreffen Menschen mit Arthrose; für gesunde Sportler zur Vorbeugung gibt es keine Belege.",
+   "s": [
+    "zhu2018",
+    "rabade2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2018,
+   "t": "Kombination nicht besser als Placebo",
+   "p": "30 Studien.",
+   "tag": "neu",
+   "s": "zhu2018"
+  },
+  {
+   "y": 2024,
+   "t": "Bestätigung",
+   "p": "25 RCTs.",
+   "tag": "conf",
+   "s": "rabade2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 835 Einträgen, 40 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gelenke (Arthrose)",
+   "kat": "entzuendung",
+   "items": [
+    {
+     "n": "Schmerzen (Chondroitin)",
+     "g": "A",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 13,
+     "p": null,
+     "s": [
+      "zhu2018",
+      "rabade2024"
+     ],
+     "t": "Weniger Schmerzen, bessere Funktion.",
+     "v": "gelenke",
+     "pop": "alle"
+    },
+    {
+     "n": "Schmerzen (Kombination)",
+     "g": "A",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 3,
+     "p": null,
+     "s": [
+      "zhu2018",
+      "rabade2024"
+     ],
+     "t": "Nicht besser als Placebo.",
+     "v": "gelenke",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "zhu2018": {
+   "short": "Zhu et al., 2018",
+   "year": 2018,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "29980200",
+   "apa": "Zhu, X., Sang, L., Wu, D., Rong, J. &amp; Jiang, L. (2018). Effectiveness and safety of glucosamine and chondroitin for the treatment of osteoarthritis: A meta-analysis of randomized controlled trials. <em>Journal of Orthopaedic Surgery and Research, 13</em>(1), 170.",
+   "doi": "10.1186/s13018-018-0871-5"
+  },
+  "rabade2024": {
+   "short": "Rabade et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38581640",
+   "apa": "Rabade, A., Viswanatha, G. L., Nandakumar, K. &amp; Kishore, A. (2024). Evaluation of efficacy and safety of glucosamine sulfate, chondroitin sulfate, and their combination regimen in the management of knee osteoarthritis: A systematic review and meta-analysis. <em>Inflammopharmacology, 32</em>(3), 1759–1775.",
+   "doi": "10.1007/s10787-024-01460-9"
+  }
+ }
+}

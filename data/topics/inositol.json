@@ -1,0 +1,149 @@
+{
+ "id": "inositol",
+ "title": "Inositol (Myo-Inositol)",
+ "stand": "2026-12-08",
+ "lead": "Myo-Inositol wird auf Social Media vor allem bei PCOS und für den Blutzucker empfohlen. Was zeigen Metaanalysen und die Leitlinie?",
+ "kurz": "Inositol verbesserte bei PCOS in einer Metaanalyse Zyklus und Hormonwerte, die Analyse für die internationale Leitlinie bewertet die Evidenz aber als begrenzt und unsicher.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Die Studien betreffen Frauen mit PCOS, nicht gesunde Sportlerinnen.",
+ "rx": [
+  {
+   "label": "PCOS",
+   "value": "nur in Absprache mit der Ärztin oder dem Arzt",
+   "text": "Die Leitlinie empfiehlt eine gemeinsame Entscheidung wegen unsicherer Evidenz.",
+   "cite": "Fitz et al. 2024"
+  },
+  {
+   "label": "Gesunde",
+   "value": "kein Nutzen belegt",
+   "text": "Es gibt keine Studien zu Leistung oder Training.",
+   "cite": "Greff et al. 2023"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "PCOS: Hinweise auf Nutzen",
+   "ev": "niedrig",
+   "p": "Regelmäßigerer Zyklus, niedrigere Hormon- und Zuckerwerte in 26 RCTs.",
+   "s": [
+    "greff2023"
+   ]
+  },
+  {
+   "t": "Leitlinie bleibt vorsichtig",
+   "ev": "niedrig",
+   "p": "Evidenz begrenzt und nicht eindeutig.",
+   "s": [
+    "fitz2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "pcos",
+   "name": "PCOS (Polyzystisches Ovarialsyndrom)",
+   "q": "Hilft Inositol bei PCOS?",
+   "ev": "niedrig",
+   "key": [
+    "26 RCTs mit 1 691 Frauen: Inositol erhöhte die Chance auf einen regelmäßigen Zyklus (1,79-fach) und senkte BMI, Testosteron, Blutzucker und Insulin stärker als Placebo; gegenüber Metformin nicht unterlegen (Greff et al., 2023).",
+    "Systematischer Review für die internationale PCOS-Leitlinie 2023: Die Evidenz für Inositol ist begrenzt und nicht eindeutig; Entscheidung gemeinsam mit der Patientin nach individuellen Präferenzen (Fitz et al., 2024)."
+   ],
+   "critic": "Die beiden Analysen kommen zu unterschiedlichen Urteilen. Die Leitlinien-Analyse bewertet die Studienqualität strenger; ihre vorsichtige Einschätzung ist daher maßgeblich.",
+   "s": [
+    "greff2023",
+    "fitz2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2023,
+   "t": "PCOS: wirksam und sicher",
+   "p": "26 RCTs.",
+   "tag": "neu",
+   "s": "greff2023"
+  },
+  {
+   "y": 2024,
+   "t": "Leitlinie: Evidenz unsicher",
+   "p": "Systematischer Review.",
+   "tag": "rel",
+   "s": "fitz2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 481 Einträgen, 43 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Hormone (PCOS)",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Regelmäßiger Zyklus",
+     "g": "B",
+     "d": "auf",
+     "m": null,
+     "b": "nutzen",
+     "k": 26,
+     "p": 1691,
+     "s": [
+      "greff2023",
+      "fitz2024"
+     ],
+     "t": "1,79-fache Chance; Leitlinie: Evidenz unsicher.",
+     "v": "pcos",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Stoffwechsel (PCOS)",
+   "kat": "stoffwechsel",
+   "items": [
+    {
+     "n": "Blutzucker und Insulin",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 26,
+     "p": 1691,
+     "s": [
+      "greff2023"
+     ],
+     "t": "Glukose −3,14 mg/dl, Insulin deutlich gesenkt.",
+     "v": "pcos",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "greff2023": {
+   "short": "Greff et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "36703143",
+   "apa": "Greff, D., Juhász, A. E., Váncsa, S., Váradi, A., Sipos, Z., Szinte, J., Park, S., Hegyi, P., Nyirády, P., Ács, N., Várbíró, S. &amp; Horváth, E. M. (2023). Inositol is an effective and safe treatment in polycystic ovary syndrome: A systematic review and meta-analysis of randomized controlled trials. <em>Reproductive Biology and Endocrinology, 21</em>(1), 10.",
+   "doi": "10.1186/s12958-023-01055-z"
+  },
+  "fitz2024": {
+   "short": "Fitz et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38163998",
+   "apa": "Fitz, V., Graca, S., Mahalingaiah, S., Liu, J., Lai, L., Butt, A., Armour, M., Rao, V., Naidoo, D., Maunder, A., Yang, G., Vaddiparthi, V., Witchel, S. F., Pena, A., Spritzer, P. M., Li, R., Tay, C., Mousa, A., Teede, H. &amp; Ee, C. (2024). Inositol for polycystic ovary syndrome: A systematic review and meta-analysis to inform the 2023 update of the international evidence-based PCOS guidelines. <em>The Journal of Clinical Endocrinology &amp; Metabolism, 109</em>(6), 1630–1655.",
+   "doi": "10.1210/clinem/dgad762"
+  }
+ }
+}

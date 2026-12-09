@@ -1,0 +1,349 @@
+{
+ "id": "ketone",
+ "title": "Ketone (Ketonester und Ketonsalze)",
+ "stand": "2026-12-08",
+ "lead": "Ketonester-Drinks sind im Radsport und auf Social Media populär. Was bringen sie für Leistung und Erholung? Zusammengefasst aus Metaanalysen randomisierter Studien.",
+ "kurz": "Ketonester und Ketonsalze erhöhen den Ketonspiegel zuverlässig, verbessern die Ausdauerleistung in zwei Metaanalysen aber nicht; auch für die Erholung fehlt ein klarer Nutzen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für trainierende Erwachsene. Die Studien sind klein und betreffen überwiegend Männer.",
+ "rx": [
+  {
+   "label": "Leistung",
+   "value": "kein Nutzen zu erwarten",
+   "text": "Zwei Metaanalysen fanden keinen Vorteil im Zeitfahren oder bei der Ausdauerzeit. Kohlenhydrate bleiben der belegte Treibstoff, siehe <a href=\"#kohlenhydrate\">Kohlenhydrate</a>.",
+   "cite": "Valenzuela et al. 2020; Brooks et al. 2022"
+  },
+  {
+   "label": "Höhe",
+   "value": "nicht verwenden",
+   "text": "Im Sauerstoffmangel verschlechterte ein Ketonester die Leistung.",
+   "cite": "Stalmans et al. 2025"
+  },
+  {
+   "label": "Verträglichkeit",
+   "value": "vorher testen",
+   "text": "Magen-Darm-Beschwerden sind häufig; nie erstmals im Wettkampf ausprobieren.",
+   "cite": "Bolyard et al. 2023"
+  }
+ ],
+ "note": "<b>Einordnung:</b> Ketonester sind teuer. Nach heutiger Studienlage verschiebt sich der Stoffwechsel, ohne dass die Leistung profitiert.",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Keine bessere Ausdauerleistung",
+   "ev": "moderat",
+   "p": "Zwei Metaanalysen: Effekt um null (g = −0,05 und 0,14, jeweils nicht signifikant).",
+   "s": [
+    "valenzuela2020",
+    "brooks2022"
+   ]
+  },
+  {
+   "t": "Blutzucker sinkt, Ketone steigen",
+   "ev": "moderat",
+   "p": "+1,98 mmol/l β-Hydroxybutyrat, −0,47 mmol/l Glukose.",
+   "s": [
+    "falkenhain2022"
+   ]
+  },
+  {
+   "t": "Kaum Nutzen für die Erholung",
+   "ev": "niedrig",
+   "p": "Körperliche Erholung und Kreatinkinase unverändert.",
+   "s": [
+    "bomans2026"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "leistung",
+   "name": "Ausdauerleistung",
+   "q": "Machen Ketonester oder Ketonsalze schneller?",
+   "ev": "moderat",
+   "key": [
+    "13 RCTs: kein Effekt auf die Leistung insgesamt (Hedges g = −0,05 [−0,30; 0,20]), weder im Zeitfahren noch getrennt für Ketonester oder Ketonsalze, obwohl der Ketonspiegel im Blut in allen Studien stieg (Valenzuela et al., 2020).",
+    "Zweite Metaanalyse nur zu Ketonmonoestern und Vorstufen: kein Effekt auf die Ausdauerleistung (g = 0,14 [−0,20; 0,47]), weder bei Zeit bis zur Erschöpfung noch im Zeitfahren (Brooks et al., 2022).",
+    "Die viel zitierte Ausgangsstudie an 39 Spitzenathleten zeigte, dass Ketose den Brennstoffmix im Muskel verschiebt (weniger Glykolyse und Laktat, mehr Fettverbrennung) (Cox et al., 2016).",
+    "In Höhe (Sauerstoffmangel) verschlechterte ein Ketonester die Leistung sogar (Stalmans et al., 2025)."
+   ],
+   "critic": "Die frühe, sehr bekannte Studie von Cox et al. (2016) hat den Hype ausgelöst; zwei spätere Metaanalysen fanden keinen Leistungsvorteil. Nach der Evidenzhierarchie gilt: Die Metaanalysen sind maßgeblich. Die Studien sind klein, aber die Ergebnisse liegen eng um null.",
+   "figs": [
+    {
+     "id": "ket-perf",
+     "title": "Ketone und Ausdauerleistung",
+     "cap": "Effektgröße (Hedges g) mit 95-%-KI. Werte über 0 bedeuten bessere Leistung.",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Leistung insgesamt",
+       "sub": "Valenzuela et al., 2020",
+       "es": -0.05,
+       "lo": -0.3,
+       "hi": 0.2
+      },
+      {
+       "l": "Zeitfahren",
+       "sub": "Valenzuela et al., 2020",
+       "es": -0.04,
+       "lo": -0.35,
+       "hi": 0.28
+      },
+      {
+       "l": "Ausdauer (Monoester)",
+       "sub": "Brooks et al., 2022",
+       "es": 0.136,
+       "lo": -0.195,
+       "hi": 0.467
+      }
+     ],
+     "opts": {
+      "min": -0.6,
+      "max": 0.6,
+      "ticks": [
+       -0.6,
+       -0.4,
+       -0.2,
+       0,
+       0.2,
+       0.4,
+       0.6
+      ],
+      "ref": 0,
+      "leftLab": "schlechter",
+      "rightLab": "besser"
+     }
+    }
+   ],
+   "s": [
+    "valenzuela2020",
+    "brooks2022",
+    "cox2016",
+    "stalmans2025"
+   ]
+  },
+  {
+   "id": "erholung",
+   "name": "Erholung und Stoffwechsel",
+   "q": "Helfen Ketone bei der Erholung?",
+   "ev": "niedrig",
+   "key": [
+    "Metaanalyse zur Erholung nach Belastung: keine einheitliche Verbesserung der körperlichen Erholung, Kreatinkinase unverändert, bei der geistigen Erholung nur vereinzelte Vorteile (Reaktionszeit); die Studien betrafen fast nur aktive Männer (Bomans et al., 2026).",
+    "Akut stiegen β-Hydroxybutyrat (+1,98 mmol/l) und der Blutzucker sank (−0,47 mmol/l) gegenüber Placebo; Monoester wirkten stärker als Salze (Falkenhain et al., 2022).",
+    "Verträglichkeit: Magen-Darm-Beschwerden und Nachgeschmack waren die häufigsten Nebenwirkungen (Bolyard et al., 2023)."
+   ],
+   "critic": "Der Blutzucker sinkt zuverlässig, ein Nutzen für Training oder Erholung folgt daraus nicht. Langzeitdaten fehlen weitgehend.",
+   "s": [
+    "bomans2026",
+    "falkenhain2022",
+    "bolyard2023"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2016,
+   "t": "Ketose verändert den Brennstoffmix",
+   "p": "Auslöser des Hypes, 39 Athleten.",
+   "tag": "neu",
+   "s": "cox2016"
+  },
+  {
+   "y": 2020,
+   "t": "Metaanalyse: kein Leistungseffekt",
+   "p": "13 RCTs.",
+   "tag": "contra",
+   "s": "valenzuela2020"
+  },
+  {
+   "y": 2022,
+   "t": "Monoester ebenfalls ohne Effekt",
+   "p": "Zweite Metaanalyse.",
+   "tag": "conf",
+   "s": "brooks2022"
+  },
+  {
+   "y": 2022,
+   "t": "Blutzucker sinkt akut",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "falkenhain2022"
+  },
+  {
+   "y": 2023,
+   "t": "Verträglichkeit",
+   "p": "Magen-Darm-Beschwerden häufig.",
+   "tag": "neu",
+   "s": "bolyard2023"
+  },
+  {
+   "y": 2025,
+   "t": "In Höhe schlechtere Leistung",
+   "p": "RCT.",
+   "tag": "contra",
+   "s": "stalmans2025"
+  },
+  {
+   "y": 2026,
+   "t": "Erholung kaum verbessert",
+   "p": "Metaanalyse.",
+   "tag": "conf",
+   "s": "bomans2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 318 Einträgen, 44 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 7 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Ausdauerleistung",
+     "g": "A",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 13,
+     "p": null,
+     "s": [
+      "valenzuela2020",
+      "brooks2022"
+     ],
+     "t": "g = −0,05 [−0,30; 0,20]; zweite Metaanalyse g = 0,14, nicht signifikant.",
+     "v": "leistung",
+     "pop": "alle"
+    },
+    {
+     "n": "Leistung in Höhe",
+     "g": "D",
+     "d": "ab",
+     "m": 1,
+     "b": "schaden",
+     "k": 1,
+     "p": null,
+     "s": [
+      "stalmans2025"
+     ],
+     "t": "Schlechtere Leistung bei Sauerstoffmangel.",
+     "v": "leistung",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Leistung",
+   "ziel": "Erholung",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Körperliche Erholung",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "bomans2026"
+     ],
+     "t": "Keine einheitliche Verbesserung, Kreatinkinase unverändert.",
+     "v": "erholung",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Stoffwechsel",
+   "kat": "stoffwechsel",
+   "items": [
+    {
+     "n": "Blutzucker (akut)",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "falkenhain2022"
+     ],
+     "t": "−0,47 mmol/l gegenüber Placebo; Bedeutung für Gesunde unklar.",
+     "v": "erholung",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "valenzuela2020": {
+   "short": "Valenzuela et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32045881",
+   "apa": "Valenzuela, P. L., Morales, J. S., Castillo-García, A. &amp; Lucia, A. (2020). Acute ketone supplementation and exercise performance: A systematic review and meta-analysis of randomized controlled trials. <em>International Journal of Sports Physiology and Performance, 15</em>(3), 298–308.",
+   "doi": "10.1123/ijspp.2019-0918"
+  },
+  "brooks2022": {
+   "short": "Brooks et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "35042186",
+   "apa": "Brooks, E., Lamothe, G., Nagpal, T. S., Imbeault, P., Adamo, K., Kara, J. &amp; Doucet, É. (2022). Acute ingestion of ketone monoesters and precursors do not enhance endurance exercise performance: A systematic review and meta-analysis. <em>International Journal of Sport Nutrition and Exercise Metabolism, 32</em>(3), 214–225.",
+   "doi": "10.1123/ijsnem.2021-0280"
+  },
+  "bomans2026": {
+   "short": "Bomans et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42958814",
+   "apa": "Bomans, S., Jimenez Garcia, B., Leemans, L., Mohib, O., El M'Rabet, I., De Waele, E., Janssens, P. &amp; Beckwée, D. (2026). Effects of exogenous ketones on post-exercise recovery: A systematic review and meta-analysis. <em>Journal of Sports Sciences, 44</em>(24), 3425–3449.",
+   "doi": "10.1080/02640414.2026.2750608"
+  },
+  "falkenhain2022": {
+   "short": "Falkenhain et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "35380602",
+   "apa": "Falkenhain, K., Daraei, A., Forbes, S. C. &amp; Little, J. P. (2022). Effects of exogenous ketone supplementation on blood glucose: A systematic review and meta-analysis. <em>Advances in Nutrition, 13</em>(5), 1697–1714.",
+   "doi": "10.1093/advances/nmac036"
+  },
+  "cox2016": {
+   "short": "Cox et al., 2016",
+   "year": 2016,
+   "type": "Einzelstudie (mehrere Crossover-Versuche)",
+   "basis": "Abstract",
+   "pmid": "27475046",
+   "apa": "Cox, P. J., Kirk, T., Ashmore, T., Willerton, K., Evans, R., Smith, A., Murray, A. J., Stubbs, B., West, J., McLure, S. W., King, M. T., Dodd, M. S., Holloway, C., Neubauer, S., Drawer, S., Veech, R. L., Griffin, J. L. &amp; Clarke, K. (2016). Nutritional ketosis alters fuel preference and thereby endurance performance in athletes. <em>Cell Metabolism, 24</em>(2), 256–68.",
+   "doi": "10.1016/j.cmet.2016.07.010"
+  },
+  "bolyard2023": {
+   "short": "Bolyard et al., 2023",
+   "year": 2023,
+   "type": "Einzelstudie (Verträglichkeit)",
+   "basis": "Abstract",
+   "pmid": "38068734",
+   "apa": "Bolyard, M. L., Graziano, C. M., Fontaine, K. R., Sayer, R. D., Fisher, G. &amp; Plaisance, E. P. (2023). Tolerability and acceptability of an exogenous ketone monoester and ketone monoester/salt formulation in humans. <em>Nutrients, 15</em>(23), 4876.",
+   "doi": "10.3390/nu15234876"
+  },
+  "stalmans2025": {
+   "short": "Stalmans et al., 2025",
+   "year": 2025,
+   "type": "RCT (Crossover)",
+   "basis": "Abstract",
+   "pmid": "40315254",
+   "apa": "Stalmans, M., Tominec, D., Lauriks, W., Robberechts, R., Ramaekers, M., Debevec, T. &amp; Poffé, C. (2025). Ketone ester ingestion impairs exercise performance without impacting cognitive function or circulating EPO during acute hypoxic exposure. <em>Journal of Applied Physiology, 138</em>(6), 1309–1320.",
+   "doi": "10.1152/japplphysiol.00097.2025"
+  }
+ }
+}

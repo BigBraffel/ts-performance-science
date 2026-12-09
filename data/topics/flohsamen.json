@@ -1,0 +1,254 @@
+{
+ "id": "flohsamen",
+ "title": "Flohsamenschalen (Psyllium)",
+ "stand": "2026-12-08",
+ "lead": "Flohsamenschalen werden auf Social Media als „natürliches Ozempic“ beworben. Was zeigen Metaanalysen zu Gewicht, Cholesterin und Blutzucker?",
+ "kurz": "Flohsamenschalen senken LDL-Cholesterin zuverlässig und bei Diabetes auch den Blutzucker, beim Gewicht zeigen sie dagegen keinen Effekt.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene; Blutzuckerdaten auch von Menschen mit Typ-2-Diabetes.",
+ "rx": [
+  {
+   "label": "Dosis",
+   "value": "etwa 10 g pro Tag mit viel Wasser",
+   "text": "In den Cholesterin-Studien im Median etwa 10 g.",
+   "cite": "Jovanovski et al. 2018"
+  },
+  {
+   "label": "Zeitpunkt",
+   "value": "vor den Mahlzeiten",
+   "text": "So wirkten sie in den Diabetes-Studien auf den Blutzucker.",
+   "cite": "Gibb et al. 2015"
+  },
+  {
+   "label": "Gewicht",
+   "value": "kein Abnehmmittel",
+   "text": "Kein signifikanter Effekt.",
+   "cite": "Darooghegi Mofrad et al. 2020"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "LDL-Cholesterin sinkt",
+   "ev": "hoch",
+   "p": "−0,33 mmol/l in 28 RCTs.",
+   "s": [
+    "jovanovski2018"
+   ]
+  },
+  {
+   "t": "Blutzucker sinkt bei Diabetes",
+   "ev": "moderat",
+   "p": "Bei normalem Blutzucker kein Effekt.",
+   "s": [
+    "gibb2015"
+   ]
+  },
+  {
+   "t": "Kein Abnehmeffekt",
+   "ev": "moderat",
+   "p": "−0,28 kg, nicht signifikant.",
+   "s": [
+    "darooghegi2020"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "cholesterin",
+   "name": "Cholesterin und Blutzucker",
+   "q": "Senken Flohsamenschalen Cholesterin und Blutzucker?",
+   "ev": "hoch",
+   "key": [
+    "28 RCTs mit 1 924 Personen: etwa 10 g Flohsamen pro Tag senkten LDL-Cholesterin um 0,33 mmol/l, Nicht-HDL-Cholesterin und Apolipoprotein B (Jovanovski et al., 2018).",
+    "35 RCTs: Bei Typ-2-Diabetes sanken Nüchternblutzucker und HbA1c deutlich, wenn Flohsamen vor den Mahlzeiten genommen wurden; bei Gesunden mit normalem Blutzucker sank er nicht (Gibb et al., 2015)."
+   ],
+   "critic": "Gut belegt und einheitlich. Der Blutzuckereffekt hängt vom Ausgangswert ab.",
+   "figs": [
+    {
+     "id": "floh-lipid",
+     "title": "Flohsamen: Blutfette",
+     "cap": "Mittlere Differenz mit 95-%-KI (Jovanovski et al., 2018; 28 RCTs). Negative Werte bedeuten eine Senkung.",
+     "type": "forest",
+     "data": [
+      {
+       "l": "LDL-Cholesterin (mmol/l)",
+       "sub": "Jovanovski et al., 2018",
+       "es": -0.33,
+       "lo": -0.38,
+       "hi": -0.27
+      },
+      {
+       "l": "Nicht-HDL-Cholesterin (mmol/l)",
+       "sub": "Jovanovski et al., 2018",
+       "es": -0.39,
+       "lo": -0.5,
+       "hi": -0.27
+      }
+     ],
+     "opts": {
+      "min": -0.6,
+      "max": 0.1,
+      "ticks": [
+       -0.6,
+       -0.5,
+       -0.4,
+       -0.3,
+       -0.2,
+       -0.1,
+       0,
+       0.1
+      ],
+      "ref": 0,
+      "leftLab": "Senkung",
+      "rightLab": "Anstieg"
+     }
+    }
+   ],
+   "s": [
+    "jovanovski2018",
+    "gibb2015"
+   ]
+  },
+  {
+   "id": "gewicht",
+   "name": "Gewicht",
+   "q": "Macht Flohsamen schlank?",
+   "ev": "moderat",
+   "key": [
+    "Metaanalyse: kein signifikanter Effekt auf Körpergewicht (−0,28 kg), BMI oder Taillenumfang (Darooghegi Mofrad et al., 2020)."
+   ],
+   "critic": "Der Abnehm-Hype hält der Studienlage nicht stand.",
+   "s": [
+    "darooghegi2020"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2015,
+   "t": "Blutzucker je nach Ausgangswert",
+   "p": "35 RCTs.",
+   "tag": "neu",
+   "s": "gibb2015"
+  },
+  {
+   "y": 2018,
+   "t": "LDL-Cholesterin gesenkt",
+   "p": "28 RCTs.",
+   "tag": "neu",
+   "s": "jovanovski2018"
+  },
+  {
+   "y": 2020,
+   "t": "Kein Effekt aufs Gewicht",
+   "p": "Metaanalyse.",
+   "tag": "contra",
+   "s": "darooghegi2020"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 190 Einträgen, 23 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "LDL-Cholesterin",
+     "g": "A",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 28,
+     "p": 1924,
+     "s": [
+      "jovanovski2018"
+     ],
+     "t": "−0,33 mmol/l [−0,38; −0,27].",
+     "v": "cholesterin",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Stoffwechsel",
+   "kat": "stoffwechsel",
+   "items": [
+    {
+     "n": "Blutzucker (Typ-2-Diabetes)",
+     "g": "B",
+     "d": "ab",
+     "m": 3,
+     "b": "nutzen",
+     "k": 35,
+     "p": null,
+     "s": [
+      "gibb2015"
+     ],
+     "t": "Nüchternblutzucker −37 mg/dl, HbA1c −0,97 %; bei Gesunden kein Effekt.",
+     "v": "cholesterin",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Körper",
+   "kat": "koerper",
+   "items": [
+    {
+     "n": "Körpergewicht",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "darooghegi2020"
+     ],
+     "t": "−0,28 kg, nicht signifikant.",
+     "v": "gewicht",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "jovanovski2018": {
+   "short": "Jovanovski et al., 2018",
+   "year": 2018,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "30239559",
+   "apa": "Jovanovski, E., Yashpal, S., Komishon, A., Zurbau, A., Blanco Mejia, S., Ho, H. V. T., Li, D., Sievenpiper, J., Duvnjak, L. &amp; Vuksan, V. (2018). Effect of psyllium (Plantago ovata) fiber on LDL cholesterol and alternative lipid targets, non-HDL cholesterol and apolipoprotein B: A systematic review and meta-analysis of randomized controlled trials. <em>The American Journal of Clinical Nutrition, 108</em>(5), 922–932.",
+   "doi": "10.1093/ajcn/nqy115"
+  },
+  "gibb2015": {
+   "short": "Gibb et al., 2015",
+   "year": 2015,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "26561625",
+   "apa": "Gibb, R. D., McRorie, J. W., Russell, D. A., Hasselblad, V. &amp; D'Alessio, D. A. (2015). Psyllium fiber improves glycemic control proportional to loss of glycemic control: A meta-analysis of data in euglycemic subjects, patients at risk of type 2 diabetes mellitus, and patients being treated for type 2 diabetes mellitus. <em>The American Journal of Clinical Nutrition, 102</em>(6), 1604–14.",
+   "doi": "10.3945/ajcn.115.106989"
+  },
+  "darooghegi2020": {
+   "short": "Darooghegi Mofrad et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "30880409",
+   "apa": "Darooghegi Mofrad, M., Mozaffari, H., Mousavi, S. M., Sheikhi, A. &amp; Milajerdi, A. (2020). The effects of psyllium supplementation on body weight, body mass index and waist circumference in adults: A systematic review and dose-response meta-analysis of randomized controlled trials. <em>Critical Reviews in Food Science and Nutrition, 60</em>(5), 859–872.",
+   "doi": "10.1080/10408398.2018.1553140"
+  }
+ }
+}

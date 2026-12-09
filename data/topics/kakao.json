@@ -1,0 +1,332 @@
+{
+ "id": "kakao",
+ "title": "Kakaoflavanole (Kakao und dunkle Schokolade)",
+ "stand": "2026-12-08",
+ "lead": "Kakao und dunkle Schokolade gelten als „Superfood“. Was zeigen RCTs und die große COSMOS-Studie für Sport, Herz und Gehirn?",
+ "kurz": "Kakao senkt LDL-Cholesterin, Blutzucker und Blutdruck leicht; in der großen COSMOS-Studie verringerte Kakaoextrakt Herz-Kreislauf-Ereignisse aber nicht signifikant, und für die Leistung gibt es keinen Nutzen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene. Die COSMOS-Daten stammen von Älteren.",
+ "rx": [
+  {
+   "label": "Form",
+   "value": "Kakaopulver oder Extrakt statt viel Schokolade",
+   "text": "Die Effekte gehen auf Flavanole zurück; Schokolade bringt Zucker und Fett mit.",
+   "cite": "Arisi et al. 2024"
+  },
+  {
+   "label": "Leistung",
+   "value": "kein Nutzen",
+   "text": "Bei Sportlern keine Leistungssteigerung.",
+   "cite": "Decroix et al. 2018"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Blutfette, Blutzucker und Blutdruck leicht gesenkt",
+   "ev": "hoch",
+   "p": "LDL −9,47 mg/dl, Blutdruck −2,52/−1,58 mmHg in 31 RCTs.",
+   "s": [
+    "arisi2024"
+   ]
+  },
+  {
+   "t": "Kein sicherer Schutz vor Herzinfarkt",
+   "ev": "hoch",
+   "p": "COSMOS: HR 0,90, nicht signifikant; weniger Herz-Kreislauf-Todesfälle als Nebenergebnis.",
+   "s": [
+    "sesso2022"
+   ]
+  },
+  {
+   "t": "Keine Leistungssteigerung",
+   "ev": "niedrig",
+   "p": "Systematischer Review bei Sportlern.",
+   "s": [
+    "decroix2018"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "sport",
+   "name": "Sport",
+   "q": "Verbessern Kakaoflavanole die Leistung?",
+   "ev": "niedrig",
+   "key": [
+    "Systematischer Review: Kakaoflavanole verringerten belastungsbedingten oxidativen Stress und veränderten den Fett- und Kohlenhydratstoffwechsel, hatten bei Sportlern aber keine leistungssteigernde Wirkung (Decroix et al., 2018)."
+   ],
+   "critic": "Wenige kleine Studien; Blutmarker verändern sich, die Leistung nicht.",
+   "s": [
+    "decroix2018"
+   ]
+  },
+  {
+   "id": "herz",
+   "name": "Herz, Stoffwechsel und Gehirn",
+   "q": "Ist Kakao gut für Herz und Gehirn?",
+   "ev": "hoch",
+   "key": [
+    "31 RCTs mit 1 986 Personen: Kakao senkte Gesamt- und LDL-Cholesterin (−9,47 mg/dl), Nüchternblutzucker und Blutdruck (−2,52/−1,58 mmHg), aber nicht Gewicht, Taillenumfang oder HbA1c (Arisi et al., 2024).",
+    "COSMOS-Studie mit über 21 000 Älteren über 3,6 Jahre: Kakaoextrakt verringerte Herz-Kreislauf-Ereignisse insgesamt nicht signifikant (HR 0,90 [0,78; 1,02]), wohl aber Todesfälle durch Herz-Kreislauf-Erkrankungen (HR 0,73 [0,54; 0,98]) (Sesso et al., 2022).",
+    "COSMOS: kein Effekt auf die geistige Leistungsfähigkeit von Älteren (Baker et al., 2023); bei jungen Erwachsenen deuten kleine Studien auf bessere kognitive Leistung (Martín et al., 2020)."
+   ],
+   "critic": "Die große COSMOS-Studie verfehlte ihr Hauptziel; der Rückgang der Herz-Kreislauf-Todesfälle ist ein Nebenergebnis. Die Kakao-Metaanalyse fasst sehr verschiedene Produkte (Schokolade, Getränke, Extrakt) zusammen. Schokolade bringt außerdem Zucker und Fett mit.",
+   "figs": [
+    {
+     "id": "kakao-cosmos",
+     "title": "COSMOS: Kakaoextrakt und Herz-Kreislauf",
+     "cap": "Hazard Ratio mit 95-%-KI gegenüber Placebo (Sesso et al., 2022). Werte unter 1 bedeuten ein geringeres Risiko.",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Herz-Kreislauf-Ereignisse (Hauptziel)",
+       "sub": "Sesso et al., 2022",
+       "es": 0.9,
+       "lo": 0.78,
+       "hi": 1.02
+      },
+      {
+       "l": "Herz-Kreislauf-Tod",
+       "sub": "Sesso et al., 2022",
+       "es": 0.73,
+       "lo": 0.54,
+       "hi": 0.98
+      },
+      {
+       "l": "Herzinfarkt",
+       "sub": "Sesso et al., 2022",
+       "es": 0.87,
+       "lo": 0.66,
+       "hi": 1.16
+      },
+      {
+       "l": "Schlaganfall",
+       "sub": "Sesso et al., 2022",
+       "es": 0.91,
+       "lo": 0.7,
+       "hi": 1.17
+      },
+      {
+       "l": "Gesamtsterblichkeit",
+       "sub": "Sesso et al., 2022",
+       "es": 0.89,
+       "lo": 0.77,
+       "hi": 1.03
+      }
+     ],
+     "opts": {
+      "min": 0.4,
+      "max": 1.4,
+      "ticks": [
+       0.4,
+       0.6,
+       0.8,
+       1,
+       1.2,
+       1.4
+      ],
+      "ref": 1,
+      "leftLab": "geringeres Risiko",
+      "rightLab": "höheres Risiko"
+     }
+    }
+   ],
+   "s": [
+    "arisi2024",
+    "sesso2022",
+    "baker2023",
+    "martin2020"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2018,
+   "t": "Kein Leistungseffekt bei Sportlern",
+   "p": "Review.",
+   "tag": "neu",
+   "s": "decroix2018"
+  },
+  {
+   "y": 2020,
+   "t": "Kognition bei jungen Erwachsenen",
+   "p": "Review.",
+   "tag": "neu",
+   "s": "martin2020"
+  },
+  {
+   "y": 2022,
+   "t": "COSMOS: Hauptziel verfehlt",
+   "p": "Über 21 000 Ältere.",
+   "tag": "contra",
+   "s": "sesso2022"
+  },
+  {
+   "y": 2023,
+   "t": "COSMOS: kein Effekt auf Kognition",
+   "p": "RCT.",
+   "tag": "contra",
+   "s": "baker2023"
+  },
+  {
+   "y": 2024,
+   "t": "Risikofaktoren leicht verbessert",
+   "p": "31 RCTs.",
+   "tag": "conf",
+   "s": "arisi2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 389 Einträgen, 74 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Leistung",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Ausdauerleistung",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "decroix2018"
+     ],
+     "t": "Keine leistungssteigernde Wirkung bei Sportlern.",
+     "v": "sport",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "LDL-Cholesterin",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 31,
+     "p": 1986,
+     "s": [
+      "arisi2024"
+     ],
+     "t": "−9,47 mg/dl [−13,75; −5,20].",
+     "v": "herz",
+     "pop": "alle"
+    },
+    {
+     "n": "Blutdruck",
+     "g": "B",
+     "d": "ab",
+     "m": 1,
+     "b": "nutzen",
+     "k": 31,
+     "p": 1986,
+     "s": [
+      "arisi2024"
+     ],
+     "t": "−2,52/−1,58 mmHg.",
+     "v": "herz",
+     "pop": "alle"
+    },
+    {
+     "n": "Herz-Kreislauf-Ereignisse",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 1,
+     "p": null,
+     "s": [
+      "sesso2022"
+     ],
+     "t": "HR 0,90 [0,78; 1,02], nicht signifikant.",
+     "v": "herz",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Kognition (Ältere)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 1,
+     "p": 2262,
+     "s": [
+      "baker2023"
+     ],
+     "t": "Kein Effekt in COSMOS.",
+     "v": "herz",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "decroix2018": {
+   "short": "Decroix et al., 2018",
+   "year": 2018,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "29299877",
+   "apa": "Decroix, L., Soares, D. D., Meeusen, R., Heyman, E. &amp; Tonoli, C. (2018). Cocoa flavanol supplementation and exercise: A systematic review. <em>Sports Medicine, 48</em>(4), 867–892.",
+   "doi": "10.1007/s40279-017-0849-1"
+  },
+  "arisi2024": {
+   "short": "Arisi et al., 2024",
+   "year": 2024,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38931273",
+   "apa": "Arisi, T. O. P., da Silva, D. S., Stein, E., Weschenfelder, C., de Oliveira, P. C., Marcadenti, A., Lehnen, A. M. &amp; Waclawovsky, G. (2024). Effects of cocoa consumption on cardiometabolic risk markers: Meta-analysis of randomized controlled trials. <em>Nutrients, 16</em>(12), 1919.",
+   "doi": "10.3390/nu16121919"
+  },
+  "sesso2022": {
+   "short": "Sesso et al., 2022",
+   "year": 2022,
+   "type": "RCT (COSMOS)",
+   "basis": "Abstract",
+   "pmid": "35294962",
+   "apa": "Sesso, H. D., Manson, J. E., Aragaki, A. K., Rist, P. M., Johnson, L. G., Friedenberg, G., Copeland, T., Clar, A., Mora, S., Moorthy, M. V., Sarkissian, A., Carrick, W. R., Anderson, G. L. &amp; COSMOS Research Group (2022). Effect of cocoa flavanol supplementation for the prevention of cardiovascular disease events: The COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial. <em>The American Journal of Clinical Nutrition, 115</em>(6), 1490–1500.",
+   "doi": "10.1093/ajcn/nqac055"
+  },
+  "baker2023": {
+   "short": "Baker et al., 2023",
+   "year": 2023,
+   "type": "RCT (COSMOS)",
+   "basis": "Abstract",
+   "pmid": "36102337",
+   "apa": "Baker, L. D., Manson, J. E., Rapp, S. R., Sesso, H. D., Gaussoin, S. A., Shumaker, S. A. &amp; Espeland, M. A. (2023). Effects of cocoa extract and a multivitamin on cognitive function: A randomized clinical trial. <em>Alzheimer's &amp; Dementia, 19</em>(4), 1308–1319.",
+   "doi": "10.1002/alz.12767"
+  },
+  "martin2020": {
+   "short": "Martín et al., 2020",
+   "year": 2020,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "33265948",
+   "apa": "Martín, M. A., Goya, L. &amp; de Pascual-Teresa, S. (2020). Effect of cocoa and cocoa products on cognitive performance in young adults. <em>Nutrients, 12</em>(12), 3691.",
+   "doi": "10.3390/nu12123691"
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "id": "bacopa",
+ "title": "Bacopa (Brahmi)",
+ "stand": "2026-12-08",
+ "lead": "Bacopa monnieri ist ein ayurvedisches Kraut, das als Nootropikum für Gedächtnis und Konzentration beworben wird.",
+ "kurz": "Bacopa verbesserte in zwei Metaanalysen Aufmerksamkeit und Gedächtnis; die Effekte sind real, aber wohl kleiner, als die Zahlen vermuten lassen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene; viele Studien an Älteren.",
+ "rx": [
+  {
+   "label": "Dosis",
+   "value": "etwa 300–600 mg Extrakt pro Tag über Wochen",
+   "text": "Höhere Dosen wirkten in der Netzwerk-Metaanalyse stärker; Effekte zeigen sich erst nach mehreren Wochen.",
+   "cite": "Tiemtad et al. 2026"
+  },
+  {
+   "label": "Erwartung",
+   "value": "leichte Verbesserung",
+   "text": "Schnellere Reaktion und Aufmerksamkeit, kein „Gehirn-Turbo“.",
+   "cite": "Kongkeaw et al. 2014"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Aufmerksamkeit und Gedächtnis besser",
+   "ev": "moderat",
+   "p": "Zwei Metaanalysen, beide positiv.",
+   "s": [
+    "kongkeaw2014",
+    "tiemtad2026"
+   ]
+  },
+  {
+   "t": "Effektgröße wohl überschätzt",
+   "ev": "niedrig",
+   "p": "SMD um 2 spricht für kleine, heterogene Studien.",
+   "s": [
+    "tiemtad2026"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "gedaechtnis",
+   "name": "Gedächtnis und Aufmerksamkeit",
+   "q": "Verbessert Bacopa das Gedächtnis?",
+   "ev": "moderat",
+   "key": [
+    "9 RCTs mit 518 Personen: Bacopa verkürzte die Zeit im Trail-B-Test (−17,9 ms) und die Wahlreaktionszeit; vor allem die Aufmerksamkeitsgeschwindigkeit verbesserte sich (Kongkeaw et al., 2014).",
+    "Netzwerk-Metaanalyse mit 29 RCTs (2 107 Personen): Hoch dosiertes Bacopa (ab 600 mg/Tag) verbesserte das Arbeitsgedächtnis deutlich stärker als Placebo und Ginkgo (SMD etwa 2,0) (Tiemtad et al., 2026)."
+   ],
+   "critic": "Die Richtung ist in beiden Analysen positiv. Die Effektgröße von etwa 2 Standardabweichungen in der Netzwerk-Metaanalyse ist für ein Pflanzenpräparat ungewöhnlich groß und spricht eher für kleine, heterogene Studien als für einen tatsächlich so starken Effekt. Wirkungen zeigen sich erst nach Wochen.",
+   "s": [
+    "kongkeaw2014",
+    "tiemtad2026"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2014,
+   "t": "Schnellere Aufmerksamkeit",
+   "p": "9 RCTs.",
+   "tag": "neu",
+   "s": "kongkeaw2014"
+  },
+  {
+   "y": 2026,
+   "t": "Hohe Dosis stärker als Ginkgo",
+   "p": "Netzwerk-Metaanalyse, 29 RCTs.",
+   "tag": "conf",
+   "s": "tiemtad2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 265 Einträgen, 42 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 2 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Aufmerksamkeit",
+     "g": "A",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 9,
+     "p": 518,
+     "s": [
+      "kongkeaw2014"
+     ],
+     "t": "Trail-B −17,9 ms, Wahlreaktion schneller.",
+     "v": "gedaechtnis",
+     "pop": "alle"
+    },
+    {
+     "n": "Arbeitsgedächtnis",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 29,
+     "p": 2107,
+     "s": [
+      "tiemtad2026"
+     ],
+     "t": "Hohe Dosis SMD etwa 2,0 gegenüber Placebo; wahrscheinlich überschätzt.",
+     "v": "gedaechtnis",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "kongkeaw2014": {
+   "short": "Kongkeaw et al., 2014",
+   "year": 2014,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "24252493",
+   "apa": "Kongkeaw, C., Dilokthornsakul, P., Thanarangsarit, P., Limpeanchob, N. &amp; Norman Scholfield, C. (2014). Meta-analysis of randomized controlled trials on cognitive effects of Bacopa monnieri extract. <em>Journal of Ethnopharmacology, 151</em>(1), 528–35.",
+   "doi": "10.1016/j.jep.2013.11.008"
+  },
+  "tiemtad2026": {
+   "short": "Tiemtad et al., 2026",
+   "year": 2026,
+   "type": "Netzwerk-Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41678913",
+   "apa": "Tiemtad, P., Ingkaninan, K., Temkitthawon, P., Thimkorn, P., Rattanachaisit, N., Teaktong, T. &amp; Dhippayom, T. (2026). Comparative effects of Bacopa monnieri and Ginkgo biloba on cognitive functions: A systematic review and network meta-analysis. <em>Phytomedicine, 153</em>, 157915.",
+   "doi": "10.1016/j.phymed.2026.157915"
+  }
+ }
+}

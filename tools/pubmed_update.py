@@ -36,7 +36,7 @@ REVTI = re.compile(r'(meta-analy|meta-regress|systematic review|umbrella review|
 FLAGPT = {'Retracted Publication', 'Retraction of Publication', 'Published Erratum', 'Expression of Concern', 'Corrected and Republished Article'}
 
 def call(fn, **p):
-    args = ['curl', '-sS', '-m', '120', EU + fn]
+    args = ['curl', '-sS', '-G', '-m', '120', EU + fn]  # GET statt POST (manche Proxys erlauben nur GET)
     for k, v in p.items(): args += ['--data-urlencode', f'{k}={v}']
     for attempt in range(5):
         out = subprocess.run(args, capture_output=True, text=True).stdout

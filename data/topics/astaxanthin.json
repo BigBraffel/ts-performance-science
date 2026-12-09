@@ -1,0 +1,192 @@
+{
+ "id": "astaxanthin",
+ "title": "Astaxanthin",
+ "stand": "2026-12-08",
+ "lead": "Astaxanthin, ein rotes Carotinoid aus Algen, wird als „stärkstes Antioxidans“ für Sportler und Haut beworben.",
+ "kurz": "Astaxanthin senkt einzelne Stressmarker und verbessert Hautfeuchtigkeit und -elastizität leicht; ein Nutzen für Leistung oder Erholung ist nicht belegt.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene.",
+ "rx": [
+  {
+   "label": "Leistung",
+   "value": "kein Nutzen belegt",
+   "text": "Nur ein Blutmarker von vielen verbesserte sich.",
+   "cite": "You et al. 2026"
+  },
+  {
+   "label": "Haut",
+   "value": "leichte Verbesserung möglich",
+   "text": "Feuchtigkeit und Elastizität, nicht Falten.",
+   "cite": "Zhou et al. 2021"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Leistung und Erholung nicht verbessert",
+   "ev": "niedrig",
+   "p": "Nur AOPP gesenkt, CK und IL-6 unverändert.",
+   "s": [
+    "you2026"
+   ]
+  },
+  {
+   "t": "Haut etwas feuchter und elastischer",
+   "ev": "niedrig",
+   "p": "SMD 0,53 bzw. 0,77.",
+   "s": [
+    "zhou2021"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "sport",
+   "name": "Oxidativer Stress im Sport",
+   "q": "Schützt Astaxanthin vor Belastungsstress?",
+   "ev": "niedrig",
+   "key": [
+    "7 RCTs mit 188 Personen (4–28 mg/Tag): Astaxanthin senkte einen Marker für Proteinoxidation (AOPP, SMD −1,06), aber nicht MDA, SOD, Kreatinkinase oder IL-6; Leistungsvorteile sind nicht belegt (You et al., 2026).",
+    "Metaanalyse über verschiedene Gruppen: leichte Senkung von oxidativem Stress und einzelnen Entzündungsmarkern, vor allem bei Typ-2-Diabetes; CRP und TNF-α unverändert (Ma et al., 2022)."
+   ],
+   "critic": "Ein einzelner verbesserter Blutmarker reicht nicht für einen Nutzen in Training oder Gesundheit.",
+   "s": [
+    "you2026",
+    "ma2022"
+   ]
+  },
+  {
+   "id": "haut",
+   "name": "Haut",
+   "q": "Verbessert Astaxanthin die Haut?",
+   "ev": "niedrig",
+   "key": [
+    "Metaanalyse: Astaxanthin verbesserte Hautfeuchtigkeit (SMD 0,53) und Elastizität (SMD 0,77), verringerte die Faltentiefe aber nicht signifikant (Zhou et al., 2021)."
+   ],
+   "critic": "Kleine Studien mit mittlerer bis hoher Heterogenität; teils Herstellerstudien.",
+   "s": [
+    "zhou2021"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2021,
+   "t": "Haut",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "zhou2021"
+  },
+  {
+   "y": 2022,
+   "t": "Leicht weniger oxidativer Stress",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "ma2022"
+  },
+  {
+   "y": 2026,
+   "t": "Sport: nur ein Marker verbessert",
+   "p": "7 RCTs.",
+   "tag": "neu",
+   "s": "you2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 190 Einträgen, 28 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Erholung",
+   "kat": "regeneration",
+   "items": [
+    {
+     "n": "Muskelschaden (CK) und Entzündung (IL-6)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 7,
+     "p": 188,
+     "s": [
+      "you2026"
+     ],
+     "t": "Keine signifikanten Änderungen.",
+     "v": "sport",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Haut",
+   "kat": "haut",
+   "items": [
+    {
+     "n": "Hautelastizität",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "zhou2021"
+     ],
+     "t": "SMD 0,77 [0,19; 1,35].",
+     "v": "haut",
+     "pop": "alle"
+    },
+    {
+     "n": "Faltentiefe",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": null,
+     "p": null,
+     "s": [
+      "zhou2021"
+     ],
+     "t": "SMD −0,26, nicht signifikant.",
+     "v": "haut",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "you2026": {
+   "short": "You et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41710469",
+   "apa": "You, T., Peng, K., Zhao, K., Liu, S., Sun, F., Yu, B., Dou, Y., Tang, J., Jiang, W. &amp; Liu, C. (2026). Effects of astaxanthin supplementation on exercise-induced oxidative stress: A systematic review and meta-analysis of randomized controlled trials. <em>3 Biotech, 16</em>(3), 98.",
+   "doi": "10.1007/s13205-026-04730-1"
+  },
+  "ma2022": {
+   "short": "Ma et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "35091276",
+   "apa": "Ma, B., Lu, J., Kang, T., Zhu, M., Xiong, K. &amp; Wang, J. (2022). Astaxanthin supplementation mildly reduced oxidative stress and inflammation biomarkers: A systematic review and meta-analysis of randomized controlled trials. <em>Nutrition Research, 99</em>, 40–50.",
+   "doi": "10.1016/j.nutres.2021.09.005"
+  },
+  "zhou2021": {
+   "short": "Zhou et al., 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "34578794",
+   "apa": "Zhou, X., Cao, Q., Orfila, C., Zhao, J. &amp; Zhang, L. (2021). Systematic review and meta-analysis on the effects of astaxanthin on human skin ageing. <em>Nutrients, 13</em>(9), 2917.",
+   "doi": "10.3390/nu13092917"
+  }
+ }
+}

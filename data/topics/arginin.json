@@ -1,0 +1,299 @@
+{
+ "id": "arginin",
+ "title": "L-Arginin",
+ "stand": "2026-12-08",
+ "lead": "Arginin ist in vielen „Pump“- und Pre-Workout-Produkten enthalten. Was bringt es für Leistung, Blutdruck und Erektionsfunktion?",
+ "kurz": "Arginin senkt den Blutdruck in mehreren Metaanalysen um einige mmHg; für die Leistung sind die Effekte uneinheitlich, Citrullin und Nitrat gelten als wirksamere Alternativen.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde, trainierende Erwachsene. Die Blutdruck- und Erektionsdaten stammen teils von Menschen mit erhöhtem Blutdruck oder Erektionsstörung.",
+ "rx": [
+  {
+   "label": "Leistung",
+   "value": "eher Citrullin oder Nitrat",
+   "text": "Der Leistungseffekt von Arginin ist uneinheitlich; Nitrat ist besser belegt.",
+   "cite": "Viribay et al. 2020; d’Unienville et al. 2021"
+  },
+  {
+   "label": "Blutdruck",
+   "value": "etwa 4–9 g/Tag",
+   "text": "In diesem Bereich sank der Blutdruck; bei Bluthochdruck ärztliche Behandlung nicht ersetzen.",
+   "cite": "Shiraseb et al. 2022"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Blutdruck sinkt um einige mmHg",
+   "ev": "moderat",
+   "p": "−6,40/−2,64 mmHg in 22 RCTs, auch in 24-Stunden-Messungen.",
+   "s": [
+    "shiraseb2022",
+    "shi2026"
+   ]
+  },
+  {
+   "t": "Leistungseffekt uneinheitlich",
+   "ev": "niedrig",
+   "p": "Aerob SMD 0,84 bei sehr hoher Heterogenität; anaerob klein.",
+   "s": [
+    "viribay2020"
+   ]
+  },
+  {
+   "t": "Erektionsfunktion besser",
+   "ev": "niedrig",
+   "p": "OR 3,37 in 10 RCTs.",
+   "s": [
+    "rhim2019"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "leistung",
+   "name": "Leistung",
+   "q": "Verbessert Arginin die Leistung?",
+   "ev": "niedrig",
+   "key": [
+    "15 Studien: Arginin verbesserte aerobe (SMD 0,84 [0,12; 1,56]; sehr hohe Heterogenität, I² = 89 %) und anaerobe Tests (SMD 0,24 [0,05; 0,43]) (Viribay et al., 2020).",
+    "Große Metaanalyse zu Lebensmitteln mit Nitrat, Polyphenolen, Arginin und Citrullin: Nitrat und Polyphenole verbesserten die Ausdauer leicht, Citrullin-reiche Lebensmittel nicht (d’Unienville et al., 2021)."
+   ],
+   "critic": "Der große aerobe Effekt beruht auf sehr uneinheitlichen Studien; der anaerobe Effekt ist klein. Arginin wird im Darm und in der Leber stark abgebaut, weshalb Citrullin oder Nitrat als die wirksameren Vorstufen gelten (siehe <a href=\"#citrullin\">Citrullin</a>, <a href=\"#nitrat\">Nitrat</a>).",
+   "figs": [
+    {
+     "id": "arg-perf",
+     "title": "Arginin und Leistung",
+     "cap": "Standardisierte Mittelwertdifferenz mit 95-%-KI (Viribay et al., 2020). Werte über 0 bedeuten bessere Leistung.",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Aerobe Tests",
+       "sub": "Viribay et al., 2020",
+       "es": 0.84,
+       "lo": 0.12,
+       "hi": 1.56
+      },
+      {
+       "l": "Anaerobe Tests",
+       "sub": "Viribay et al., 2020",
+       "es": 0.24,
+       "lo": 0.05,
+       "hi": 0.43
+      }
+     ],
+     "opts": {
+      "min": -0.5,
+      "max": 2,
+      "ticks": [
+       -0.5,
+       0,
+       0.5,
+       1,
+       1.5,
+       2
+      ],
+      "ref": 0,
+      "leftLab": "schlechter",
+      "rightLab": "besser"
+     }
+    }
+   ],
+   "s": [
+    "viribay2020",
+    "dunienville2021"
+   ]
+  },
+  {
+   "id": "herz",
+   "name": "Blutdruck und Erektionsfunktion",
+   "q": "Senkt Arginin den Blutdruck?",
+   "ev": "moderat",
+   "key": [
+    "22 RCTs: systolischer Blutdruck −6,40 mmHg [−8,74; −4,05], diastolischer −2,64 mmHg; wirksam ab etwa 4 g/Tag, nicht mehr bei über 9 g/Tag (Shiraseb et al., 2022).",
+    "5 RCTs mit 24-Stunden-Messung (202 Personen): −4,23/−3,04 mmHg (Shi et al., 2026).",
+    "10 RCTs mit 540 Männern mit Erektionsstörung: 1,5–5 g Arginin verbesserten die Erektionsfunktion gegenüber Placebo (OR 3,37) (Rhim et al., 2019)."
+   ],
+   "critic": "Die Blutdruckeffekte sind über mehrere Metaanalysen einheitlich, die Studien aber eher klein und kurz. Die Erektionsdaten stammen von Männern mit leichter bis mittlerer Störung.",
+   "s": [
+    "shiraseb2022",
+    "shi2026",
+    "rhim2019"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2019,
+   "t": "Erektionsfunktion verbessert",
+   "p": "10 RCTs.",
+   "tag": "neu",
+   "s": "rhim2019"
+  },
+  {
+   "y": 2020,
+   "t": "Leistung: uneinheitlich",
+   "p": "15 Studien.",
+   "tag": "neu",
+   "s": "viribay2020"
+  },
+  {
+   "y": 2021,
+   "t": "Nitrat und Polyphenole besser belegt",
+   "p": "118 Studien.",
+   "tag": "rel",
+   "s": "dunienville2021"
+  },
+  {
+   "y": 2022,
+   "t": "Blutdruck gesenkt",
+   "p": "22 RCTs.",
+   "tag": "neu",
+   "s": "shiraseb2022"
+  },
+  {
+   "y": 2026,
+   "t": "Auch in 24-Stunden-Messung",
+   "p": "5 RCTs.",
+   "tag": "conf",
+   "s": "shi2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 388 Einträgen, 60 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 5 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Ausdauer und Schnellkraft",
+   "kat": "ausdauer",
+   "items": [
+    {
+     "n": "Aerobe Leistung",
+     "g": "B",
+     "d": "auf",
+     "m": null,
+     "b": "nutzen",
+     "k": 15,
+     "p": null,
+     "s": [
+      "viribay2020"
+     ],
+     "t": "SMD 0,84 [0,12; 1,56], I² = 89 %.",
+     "v": "leistung",
+     "pop": "alle"
+    },
+    {
+     "n": "Anaerobe Leistung",
+     "g": "B",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 15,
+     "p": null,
+     "s": [
+      "viribay2020"
+     ],
+     "t": "SMD 0,24 [0,05; 0,43].",
+     "v": "leistung",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Herz-Kreislauf",
+   "kat": "herz",
+   "items": [
+    {
+     "n": "Blutdruck",
+     "g": "A",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 22,
+     "p": null,
+     "s": [
+      "shiraseb2022",
+      "shi2026"
+     ],
+     "t": "−6,40/−2,64 mmHg; 24-Stunden-Werte −4,23/−3,04 mmHg.",
+     "v": "herz",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Sexualfunktion",
+   "kat": "hormone",
+   "items": [
+    {
+     "n": "Erektionsfunktion",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 10,
+     "p": 540,
+     "s": [
+      "rhim2019"
+     ],
+     "t": "OR 3,37 [1,29; 8,77] bei leichter bis mittlerer Störung.",
+     "v": "herz",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "viribay2020": {
+   "short": "Viribay et al., 2020",
+   "year": 2020,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "32370176",
+   "apa": "Viribay, A., Burgos, J., Fernández-Landa, J., Seco-Calvo, J. &amp; Mielgo-Ayuso, J. (2020). Effects of arginine supplementation on athletic performance based on energy metabolism: A systematic review and meta-analysis. <em>Nutrients, 12</em>(5), 1300.",
+   "doi": "10.3390/nu12051300"
+  },
+  "dunienville2021": {
+   "short": "d'Unienville et al., 2021",
+   "year": 2021,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "34965876",
+   "apa": "d'Unienville, N. M. A., Blake, H. T., Coates, A. M., Hill, A. M., Nelson, M. J. &amp; Buckley, J. D. (2021). Effect of food sources of nitrate, polyphenols, L-arginine and L-citrulline on endurance exercise performance: A systematic review and meta-analysis of randomised controlled trials. <em>Journal of the International Society of Sports Nutrition, 18</em>(1), 76.",
+   "doi": "10.1186/s12970-021-00472-y"
+  },
+  "shiraseb2022": {
+   "short": "Shiraseb et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "34967840",
+   "apa": "Shiraseb, F., Asbaghi, O., Bagheri, R., Wong, A., Figueroa, A. &amp; Mirzaei, K. (2022). Effect of l-arginine supplementation on blood pressure in adults: A systematic review and dose-response meta-analysis of randomized clinical trials. <em>Advances in Nutrition, 13</em>(4), 1226–1242.",
+   "doi": "10.1093/advances/nmab155"
+  },
+  "shi2026": {
+   "short": "Shi et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42520885",
+   "apa": "Shi, Y., Liu, Y., Zhou, Z., Xu, S. &amp; Luo, P. (2026). Reassessment of the effect of oral l-arginine on blood pressure: A systematic review and meta-analysis based on ambulatory blood pressure monitoring. <em>Nitric Oxide, 164</em>, 60–68.",
+   "doi": "10.1016/j.niox.2026.07.004"
+  },
+  "rhim2019": {
+   "short": "Rhim et al., 2019",
+   "year": 2019,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "30770070",
+   "apa": "Rhim, H. C., Kim, M. S., Park, Y. J., Choi, W. S., Park, H. K., Kim, H. G., Kim, A. &amp; Paick, S. H. (2019). The potential role of arginine supplements on erectile dysfunction: A systemic review and meta-analysis. <em>The Journal of Sexual Medicine, 16</em>(2), 223–234.",
+   "doi": "10.1016/j.jsxm.2018.12.002"
+  }
+ }
+}

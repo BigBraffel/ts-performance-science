@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "hinweis": "Abgleich der Einstufung auf dieser Seite mit dem IOC-Konsensus (2018) und dem ABCD-System des Australian Institute of Sport (Version 5). Beide bewerten vor allem den Nutzen für die sportliche Leistung.",
  "sources": {
   "maughan2018": {
@@ -768,6 +768,268 @@
     "art": "keine",
     "angaben": [],
     "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "ketone": {
+   "ais": "B",
+   "ioc": false,
+   "abgleich": "teilweise",
+   "t": "Das AIS führt Ketonpräparate in Gruppe B (nur unter Betreuung). Die Metaanalysen hier zeigen keinen Leistungsvorteil – das AIS-Faktenblatt selbst nennt ebenfalls fehlende Belege aus Metaanalysen.",
+   "ais_text": "Gruppe B: erste Hinweise, weitere Forschung nötig",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "glycerin": {
+   "ais": "A",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Deckt sich: Glycerin speichert zuverlässig mehr Wasser; das AIS empfiehlt es für bestimmte Situationen wie lange Belastungen in der Hitze.",
+   "ais_text": "Gruppe A: starke Evidenz für den Einsatz in bestimmten Situationen (Hydration)",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "arginin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS führen Arginin als belegtes Leistungs-Supplement; auch hier ist der Leistungseffekt uneinheitlich.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "tyrosin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS führen Tyrosin als belegtes Leistungs-Supplement; auch hier kein Nutzen für die körperliche Leistung.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "quercetin": {
+   "ais": "B",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Deckt sich: kleiner Ausdauereffekt, weitere Forschung nötig.",
+   "ais_text": "Gruppe B: erste Hinweise, weitere Forschung nötig (als Lebensmittel-Polyphenol)",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "granatapfel": {
+   "ais": "B",
+   "ioc": false,
+   "abgleich": "passt",
+   "t": "Deckt sich: Hinweise auf weniger Muskelkater, aber kein gesicherter Leistungsnutzen.",
+   "ais_text": "Gruppe B: erste Hinweise, weitere Forschung nötig (als Frucht-Polyphenol)",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "kakao": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Kakaoflavanole; auch hier kein Leistungsnutzen.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "ingwer": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Ingwer.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "glucosamin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS führen Glucosamin oder Chondroitin als belegtes Supplement für Sportler.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "bor": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Bor namentlich. Das AIS führt „Testosteron-Booster“ als Klasse in Gruppe D (Verbot oder hohes Verunreinigungsrisiko).",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "alphagpc": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Alpha-GPC.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "einzeln",
+    "angaben": [
+     "Für Alpha-GPC selbst keine; für Cholin sind Angaben zu Fettstoffwechsel, Homocysteinstoffwechsel und Leberfunktion zugelassen."
+    ],
+    "t": ""
+   }
+  },
+  "bacopa": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Bacopa; beide befassen sich nicht mit Kognition ohne Leistungsbezug.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "ginkgo": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Ginkgo.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "ginseng": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS führen Ginseng als belegtes Leistungs-Supplement; auch hier ist die Datenlage dünn.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "resveratrol": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS führen Resveratrol als belegtes Supplement.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "astaxanthin": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS führen Astaxanthin als belegtes Supplement; auch hier kein Leistungsnutzen.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "safran": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Safran; beide befassen sich nicht mit Stimmung oder Schlaf ohne Leistungsbezug.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
+   }
+  },
+  "inositol": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Inositol.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "flohsamen": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Flohsamenschalen; beide befassen sich nicht mit Cholesterin ohne Leistungsbezug.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "keine",
+    "angaben": [],
+    "t": "Keine zugelassene Gesundheitsangabe in der EU-Liste."
+   }
+  },
+  "schwarzkuemmel": {
+   "ais": null,
+   "ioc": false,
+   "abgleich": "keine",
+   "t": "Weder IOC noch AIS bewerten Schwarzkümmel.",
+   "ais_text": "Nicht eingestuft",
+   "ioc_text": "Im IOC-Konsensus nicht unter den Leistungs-Supplementen mit guter Evidenz genannt.",
+   "eu": {
+    "art": "pflanzlich",
+    "angaben": [],
+    "t": "Für pflanzliche Stoffe ist die Bewertung von Gesundheitsangaben in der EU seit 2010 ausgesetzt („on hold“); es gibt daher keine zugelassene Angabe, aber auch keine abschließende Ablehnung."
    }
   }
  },

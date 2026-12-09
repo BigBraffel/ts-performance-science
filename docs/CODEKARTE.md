@@ -7,15 +7,15 @@ Ladereihenfolge: js/frueh.js → js/grundlagen.js → js/themen.js → js/seiten
 Läuft vor dem Rendern: gespeichertes Farbschema setzen und – nur auf GitHub Pages – eine Content-Security-Policy aktivieren.
 
 
-## js/grundlagen.js (130 Zeilen)
+## js/grundlagen.js (150 Zeilen)
 Konfiguration (Navigation, Themenliste), Hilfsfunktionen und globaler Zustand
 
 - `NAV` – Z. 3 – ===== Themenverzeichnis: neue Themen hier eintragen (Datei data/topics/<id>.json, Register data/screening/<id>
-- `TOOLS` – Z. 111 – Werkzeuge: als kompakte Leiste unter der Suche
-- `AVAILABLE` – Z. 113
-- `PAGES` – Z. 115
-- `SUPPS` – Z. 116
-- `TAGS` – Z. 120
+- `TOOLS` – Z. 131 – Werkzeuge: als kompakte Leiste unter der Suche
+- `AVAILABLE` – Z. 133
+- `PAGES` – Z. 135
+- `SUPPS` – Z. 136
+- `TAGS` – Z. 140
 
 ## js/themen.js (352 Zeilen)
 Navigation, Laden und Darstellung eines Themas inkl. Wirkungsübersicht und Zielgruppen

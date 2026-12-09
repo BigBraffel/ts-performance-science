@@ -1,0 +1,194 @@
+{
+ "id": "safran",
+ "title": "Safran",
+ "stand": "2026-12-08",
+ "lead": "Safran-Extrakt wird für Stimmung, Schlaf und Appetitkontrolle beworben. Was zeigen Metaanalysen?",
+ "kurz": "Safran verbesserte in Metaanalysen Selbstauskünfte zu Stimmung, Angst und Schlaf mit moderater Evidenz; die Studien sind aber klein und sehr uneinheitlich.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde Erwachsene; viele Studien betreffen Menschen mit leichter Depression.",
+ "rx": [
+  {
+   "label": "Dosis",
+   "value": "etwa 100 mg Extrakt pro Tag",
+   "text": "Diese Dosis schlug die Schlaf-Metaanalyse vor.",
+   "cite": "Lian et al. 2022"
+  },
+  {
+   "label": "Depression",
+   "value": "kein Ersatz für Behandlung",
+   "text": "Bei anhaltender Niedergeschlagenheit ärztliche oder psychotherapeutische Hilfe suchen.",
+   "cite": "Mahmoudi et al. 2026"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Stimmung und Angst besser (Selbstauskunft)",
+   "ev": "moderat",
+   "p": "BDI −4,39, BAI −5,06; Fremdbeurteilung ohne Effekt.",
+   "s": [
+    "mahmoudi2026",
+    "shafiee2025"
+   ]
+  },
+  {
+   "t": "Schlafqualität besser",
+   "ev": "moderat",
+   "p": "PSQI −2,14.",
+   "s": [
+    "lian2022"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "stimmung",
+   "name": "Stimmung und Angst",
+   "q": "Hilft Safran bei gedrückter Stimmung?",
+   "ev": "moderat",
+   "key": [
+    "34 RCTs mit 1 769 Personen: Safran senkte Depressionswerte im BDI (−4,39 Punkte) und Angstwerte im BAI (−5,06 Punkte), nicht aber in den Fremdbeurteilungs-Skalen HDRS und HARS; Evidenz nach GRADE moderat (Mahmoudi et al., 2026).",
+    "Im Vergleich mit Antidepressiva (SSRI) war Safran bei leichter bis mittlerer Depression ähnlich wirksam und hatte weniger Nebenwirkungen (Shafiee et al., 2025)."
+   ],
+   "critic": "Die Studien sind klein und sehr heterogen (I² über 90 %); in den Fremdbeurteilungs-Skalen zeigte sich kein Effekt. Bei Depression ersetzt Safran keine Behandlung.",
+   "s": [
+    "mahmoudi2026",
+    "shafiee2025"
+   ]
+  },
+  {
+   "id": "schlaf",
+   "name": "Schlaf",
+   "q": "Verbessert Safran den Schlaf?",
+   "ev": "moderat",
+   "key": [
+    "Metaanalyse: Safran verbesserte die Schlafqualität (PSQI −2,14 Punkte) und den Schlaflosigkeitsindex (−2,63) ohne schwere Nebenwirkungen; 100 mg/Tag wurden als Dosis vorgeschlagen (Lian et al., 2022)."
+   ],
+   "critic": "Kleine Studien; Schlaf wurde überwiegend per Fragebogen erfasst.",
+   "s": [
+    "lian2022"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 2022,
+   "t": "Besserer Schlaf",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "lian2022"
+  },
+  {
+   "y": 2025,
+   "t": "Ähnlich wie SSRI bei leichter Depression",
+   "p": "Metaanalyse.",
+   "tag": "neu",
+   "s": "shafiee2025"
+  },
+  {
+   "y": 2026,
+   "t": "Stimmung und Angst, GRADE moderat",
+   "p": "34 RCTs.",
+   "tag": "conf",
+   "s": "mahmoudi2026"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 122 Einträgen, 15 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Psyche",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Depressive Symptome (Selbstauskunft)",
+     "g": "A",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 14,
+     "p": 817,
+     "s": [
+      "mahmoudi2026",
+      "shafiee2025"
+     ],
+     "t": "BDI −4,39 [−6,64; −2,15].",
+     "v": "stimmung",
+     "pop": "alle"
+    },
+    {
+     "n": "Angst (Selbstauskunft)",
+     "g": "B",
+     "d": "ab",
+     "m": 2,
+     "b": "nutzen",
+     "k": 6,
+     "p": 339,
+     "s": [
+      "mahmoudi2026"
+     ],
+     "t": "BAI −5,06 [−8,44; −1,68].",
+     "v": "stimmung",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Schlaf",
+   "kat": "psyche",
+   "items": [
+    {
+     "n": "Schlafqualität",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": null,
+     "p": null,
+     "s": [
+      "lian2022"
+     ],
+     "t": "PSQI −2,14 [−2,86; −1,42].",
+     "v": "schlaf",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "mahmoudi2026": {
+   "short": "Mahmoudi et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "41693488",
+   "apa": "Mahmoudi, R., Mohammadi-Sartang, M., Servatyari, K. &amp; Rafieipour, N. (2026). Effect of saffron on depression, anxiety and mood disorder: A GRADE assessed systematic review and meta-analysis of 34 randomized controlled trials. <em>Nutritional Neuroscience, 29</em>(7), 816–837.",
+   "doi": "10.1080/1028415X.2025.2602153"
+  },
+  "shafiee2025": {
+   "short": "Shafiee et al., 2025",
+   "year": 2025,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "38913392",
+   "apa": "Shafiee, A., Jafarabady, K., Seighali, N., Mohammadi, I., Rajai Firouz Abadi, S., Abhari, F. S. &amp; Bakhtiyari, M. (2025). Effect of saffron versus selective serotonin reuptake inhibitors (SSRIs) in treatment of depression and anxiety: A meta-analysis of randomized controlled trials. <em>Nutrition Reviews, 83</em>(3), e751–e761.",
+   "doi": "10.1093/nutrit/nuae076"
+  },
+  "lian2022": {
+   "short": "Lian et al., 2022",
+   "year": 2022,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "35325766",
+   "apa": "Lian, J., Zhong, Y., Li, H., Yang, S., Wang, J., Li, X., Zhou, X. &amp; Chen, G. (2022). Effects of saffron supplementation on improving sleep quality: A meta-analysis of randomized controlled trials. <em>Sleep Medicine, 92</em>, 24–33.",
+   "doi": "10.1016/j.sleep.2022.03.001"
+  }
+ }
+}

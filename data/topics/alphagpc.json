@@ -1,0 +1,197 @@
+{
+ "id": "alphagpc",
+ "title": "Alpha-GPC (Cholin)",
+ "stand": "2026-12-08",
+ "lead": "Alpha-GPC ist ein Cholin-Präparat, das in Pre-Workouts und Nootropika steckt. Was zeigen Studien zu Kraft und Konzentration?",
+ "kurz": "Alpha-GPC zeigt in wenigen kleinen Studien gemischte Effekte auf Kraft und Aufmerksamkeit; ein verlässlicher Nutzen ist nicht belegt.",
+ "rxtitle": "Ableitungen für Ernährung und Training",
+ "rxlead": "Für gesunde, trainierende Erwachsene.",
+ "rx": [
+  {
+   "label": "Leistung",
+   "value": "kein verlässlicher Nutzen",
+   "text": "Nur Einzelstudien mit gemischten Ergebnissen.",
+   "cite": "Bellar et al. 2015; Marcus et al. 2017"
+  },
+  {
+   "label": "Kopf",
+   "value": "höchstens Versuch",
+   "text": "Ein Test von drei verbesserte sich.",
+   "cite": "Kerksick 2024"
+  }
+ ],
+ "note": "",
+ "varstitle": "Wirkungen im Detail",
+ "takeaways": [
+  {
+   "t": "Kraft: gemischte Ergebnisse",
+   "ev": "niedrig",
+   "p": "In einer Studie mehr Beinkraft, in einer anderen nicht.",
+   "s": [
+    "bellar2015",
+    "marcus2017"
+   ]
+  },
+  {
+   "t": "Aufmerksamkeit leicht besser",
+   "ev": "niedrig",
+   "p": "Ein von drei Tests in einer Studie.",
+   "s": [
+    "kerksick2024"
+   ]
+  }
+ ],
+ "vars": [
+  {
+   "id": "kraft",
+   "name": "Kraft und Schnellkraft",
+   "q": "Macht Alpha-GPC stärker?",
+   "ev": "niedrig",
+   "key": [
+    "6 Tage Alpha-GPC: stärkerer Anstieg der Kraft im isometrischen Mittelzug (+98,8 N gegenüber −39,0 N mit Placebo); im Oberkörper kein signifikanter Unterschied (Bellar et al., 2015).",
+    "Zwei Dosen (250 und 500 mg): kein Unterschied bei isometrischer Kraft; nur bei der Sprunggeschwindigkeit und -leistung Vorteile mit 250 mg (Marcus et al., 2017).",
+    "Alpha-GPC verstärkte die Wachstumshormon-Antwort auf ein stimulierendes Hormon, besonders bei Älteren (Ceda et al., 1992)."
+   ],
+   "critic": "Nur wenige sehr kleine Studien, teils mit gemischten Ergebnissen. Die Wachstumshormon-Studie misst eine künstliche Stimulation, keinen Trainingseffekt.",
+   "s": [
+    "bellar2015",
+    "marcus2017",
+    "ceda1992"
+   ]
+  },
+  {
+   "id": "kognition",
+   "name": "Konzentration",
+   "q": "Verbessert Alpha-GPC die Konzentration?",
+   "ev": "niedrig",
+   "key": [
+    "RCT mit gesunden Männern: Nach einer Dosis verbesserten sich die Werte im Stroop-Test (Aufmerksamkeit) gegenüber Placebo (d = 0,48–0,61), nicht aber im Flanker- oder N-Back-Test (Kerksick, 2024)."
+   ],
+   "critic": "Eine einzelne Studie mit gemischten Ergebnissen über drei Tests.",
+   "s": [
+    "kerksick2024"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": 1992,
+   "t": "Wachstumshormon-Antwort verstärkt",
+   "p": "Stimulationstest.",
+   "tag": "neu",
+   "s": "ceda1992"
+  },
+  {
+   "y": 2015,
+   "t": "Mehr Beinkraft nach 6 Tagen",
+   "p": "RCT.",
+   "tag": "neu",
+   "s": "bellar2015"
+  },
+  {
+   "y": 2017,
+   "t": "Kein Kraftvorteil",
+   "p": "RCT mit zwei Dosen.",
+   "tag": "contra",
+   "s": "marcus2017"
+  },
+  {
+   "y": 2024,
+   "t": "Aufmerksamkeit leicht besser",
+   "p": "RCT.",
+   "tag": "neu",
+   "s": "kerksick2024"
+  }
+ ],
+ "changelog": [
+  {
+   "d": "08.12.2026",
+   "t": "Erstfassung: PubMed-Sichtung von 896 Einträgen, 56 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 4 Quellen aufgenommen."
+  }
+ ],
+ "matrix": [
+  {
+   "bereich": "Leistung",
+   "ziel": "Kraft",
+   "kat": "kraft",
+   "items": [
+    {
+     "n": "Maximalkraft",
+     "g": "D",
+     "d": null,
+     "m": null,
+     "b": "neutral",
+     "k": 2,
+     "p": null,
+     "s": [
+      "bellar2015",
+      "marcus2017"
+     ],
+     "t": "Eine Studie positiv (Unterkörper), eine ohne Effekt.",
+     "v": "kraft",
+     "pop": "alle"
+    }
+   ]
+  },
+  {
+   "bereich": "Gesundheit",
+   "ziel": "Gehirn",
+   "kat": "gehirn",
+   "items": [
+    {
+     "n": "Aufmerksamkeit (akut)",
+     "g": "D",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 1,
+     "p": null,
+     "s": [
+      "kerksick2024"
+     ],
+     "t": "Stroop-Test besser (d = 0,48–0,61), andere Tests nicht.",
+     "v": "kognition",
+     "pop": "alle"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "kerksick2024": {
+   "short": "Kerksick, 2024",
+   "year": 2024,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "39683633",
+   "apa": "Kerksick, C. M. (2024). Acute alpha-glycerylphosphorylcholine supplementation enhances cognitive performance in healthy men. <em>Nutrients, 16</em>(23), 4240.",
+   "doi": "10.3390/nu16234240"
+  },
+  "bellar2015": {
+   "short": "Bellar et al., 2015",
+   "year": 2015,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "26582972",
+   "apa": "Bellar, D., LeBlanc, N. R. &amp; Campbell, B. (2015). The effect of 6 days of alpha glycerylphosphorylcholine on isometric strength. <em>Journal of the International Society of Sports Nutrition, 12</em>, 42.",
+   "doi": "10.1186/s12970-015-0103-x"
+  },
+  "marcus2017": {
+   "short": "Marcus et al., 2017",
+   "year": 2017,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "29042830",
+   "apa": "Marcus, L., Soileau, J., Judge, L. W. &amp; Bellar, D. (2017). Evaluation of the effects of two doses of alpha glycerylphosphorylcholine on physical and psychomotor performance. <em>Journal of the International Society of Sports Nutrition, 14</em>, 39.",
+   "doi": "10.1186/s12970-017-0196-5"
+  },
+  "ceda1992": {
+   "short": "Ceda et al., 1992",
+   "year": 1992,
+   "type": "Einzelstudie",
+   "basis": "Abstract",
+   "pmid": "1577400",
+   "apa": "Ceda, G. P., Ceresini, G., Denti, L., Marzani, G., Piovani, E., Banchini, A., Tarditi, E. &amp; Valenti, G. (1992). Alpha-glycerylphosphorylcholine administration increases the GH responses to GHRH of young and elderly subjects. <em>Hormone and Metabolic Research, 24</em>(3), 119–21.",
+   "doi": "10.1055/s-2007-1003272"
+  }
+ }
+}
