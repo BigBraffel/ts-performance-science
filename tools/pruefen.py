@@ -127,6 +127,12 @@ for c in sorted(set(re.findall(r'\.([a-zA-Z][\w-]*)', re.sub(r'\d+\.\d+|url\([^)
     if not DYN.match(c) and not re.search(r'(?<![\w-])' + re.escape(c) + r'(?![\w-])', rest + daten):
         fehler.append(f'css/style.css: Klasse ".{c}" wird nirgends verwendet')
 
+# Offline-Cache: jede js/*.js-Datei muss in sw.js (SHELL) und in js/app.js (speichernAlles) stehen, sonst fehlt sie offline
+sw = open(os.path.join(ROOT, 'sw.js')).read(); app = open(os.path.join(ROOT, 'js', 'app.js')).read()
+for f in sorted(os.listdir(os.path.join(ROOT, 'js'))):
+    for name, txt in (('sw.js', sw), ('js/app.js', app)):
+        if f.endswith('.js') and f'"js/{f}"' not in txt: fehler.append(f'{name}: js/{f} fehlt in der Offline-Dateiliste')
+
 if fehler:
     print('\n'.join(fehler)); sys.exit(1)
 print('Alle Daten formal in Ordnung.')

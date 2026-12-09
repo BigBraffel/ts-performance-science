@@ -131,6 +131,10 @@ Jede Wirkung in `matrix` hat `pop` (Zielgruppe der Studien: `alle`, `einsteiger`
 ## Code sauber halten
 Aufbau: `index.html` ist nur das Gerüst; Gestaltung in `css/style.css`, Programmcode in `js/` (`grundlagen` → `themen` → `seiten` → `werkzeuge` → `diagramme` → `app`, in dieser Reihenfolge geladen; `app.js` startet die Seite und bleibt die letzte). Neue Dateien in `index.html`, `sw.js` und der Liste in `js/app.js` (`speichernAlles`) eintragen und `CACHE` in `sw.js` hochzählen.
 Graphify: Das Repository ist bei Graphify indexiert (Codegraph aus Funktionen, Aufrufen und Abhängigkeiten). Vor dem Löschen oder Umbauen einer Funktion mit `graphify_callers` bzw. `graphify_impact` prüfen, wer sie nutzt; der Graph beschreibt den Stand des angegebenen Commits, bei neueren Änderungen die Datei selbst lesen. Ist Graphify nicht verfügbar, genügt `tools/pruefen.py` plus Textsuche.
+
+Codekarte: `docs/CODEKARTE.md` listet alle Funktionen und Konstanten aus `js/*.js` mit Zeilennummer und Kurzkommentar. Zuerst dort nachsehen und dann gezielt die betroffenen Zeilen lesen, statt ganze Dateien zu öffnen (spart Kontext). Nach Änderungen an `js/*.js` mit `python3 tools/codekarte.py` neu erzeugen. Neue JS-Dateien müssen in `sw.js` (SHELL) und `js/app.js` stehen; `pruefen.py` meldet fehlende Einträge.
+
+Sicherheit: Kein Inline-JavaScript und keine `onclick`-Attribute (die Content-Security-Policy in `js/frueh.js` blockiert sie auf GitHub Pages); Ereignisse per `addEventListener` mit `data-*`-Attributen. Texte aus URL oder Eingaben immer mit `esc()` ausgeben. Externe Links mit `rel="noopener"`.
 `tools/pruefen.py` meldet ungenutzte Funktionen, Konstanten (in `js/*.js`) und CSS-Klassen (in `css/style.css`) mit Dateiname. Ungenutzten Code löschen, nicht auskommentieren; doppelte Regeln zusammenführen. Bei neuen Funktionen bestehende Hilfsfunktionen wiederverwenden.
 
 ## Ablauf je Thema
