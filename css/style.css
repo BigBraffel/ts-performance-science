@@ -670,3 +670,4 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .tr-kopf h2 { margin: 0; }
 .tr-satz.plan { grid-template-columns: 40px 1fr 1fr 30px; }
 @media (max-width: 1099px) { .tr-woche { grid-template-columns: 1fr; } .tr-tag { min-height: 0; } .tr-tag .tr-plan { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; } .tr-tag .tr-plan .cap { flex: 1 1 100%; order: 2; } .tr-tag .tr-plan .tr-knoepfe { order: 3; } }
+.tr-offen { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 12px; border-left: 4px solid var(--accent); }

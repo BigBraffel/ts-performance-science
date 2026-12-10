@@ -149,10 +149,10 @@ function trVerlaufHTML() {
   }).join("")}</div>`;
 }
 const TR_PAUSE_TXT = { kraft: "Vorgabe 180 s: für Trainierte werden über 2 min empfohlen, Untrainierten reichen 60–120 s (Grgic et al., 2018b).", hypertrophie: "Vorgabe 90 s: über 60 s kleiner Vorteil, über 90 s hinaus kein weiterer (Singer et al., 2024).", kraftausdauer: "Vorgabe 60 s, frei gewählt – für Kraftausdauer gibt es keine eigene Pausenauswertung auf dieser Seite." };
-let trSel = null;
+let trSel = null, trPlanAnsicht = false; /* trPlanAnsicht: Wochenplan zeigen, obwohl eine Einheit offen ist */
 function renderTraining() {
   page("Trainingstagebuch");
-  const e = trAktuell(), pe = TR.planEdit && trPlan().eintraege[TR.planEdit];
+  const offen = trAktuell(), e = trPlanAnsicht || TR.planEdit ? null : offen, pe = TR.planEdit && trPlan().eintraege[TR.planEdit];
   let inhalt;
   if (e) inhalt = `<div class="tr-knoepfe tr-zurueck"><button type="button" class="btn-line" data-tr="zurueck">← Wochenplan</button><span class="cap">Die Einheit bleibt offen, bis du sie abschließt.</span></div>
       <div class="card tr-kopf"><h2>${esc(trName(e))}</h2><div class="tr-felder"><label>Datum<input type="date" id="tr-datum" value="${e.datum}"></label>${trZielHTML(e)}
@@ -166,7 +166,7 @@ function renderTraining() {
         <p class="cap">Hier richtest du die Einheit nur ein – Übungen, Ziel-Wiederholungen und -Gewichte. Abgehakt und getimt wird erst beim Training.</p></div>
       <div id="tr-hinweise">${trHinweiseHTML(pe, true)}</div>${trEinheitHTML(pe, true)}
       <div class="tr-knoepfe"><button type="button" class="btn-primary" data-tr="p-fertig">Plan speichern</button></div>`;
-  else inhalt = `${trPlanHTML()}
+  else inhalt = `${offen ? `<div class="card tr-offen" role="status"><span><b>Offene Einheit:</b> ${esc(trName(offen))} · ${trDatum(offen.datum)}</span><button type="button" class="btn-primary" data-tr="weiter">Fortsetzen →</button></div>` : ""}${trPlanHTML()}
       <div class="card tr-start"><h3>Ohne Plan trainieren</h3><div class="tr-knoepfe">${Object.entries(TR_KACHELN).map(([k, [, , n]]) => `<button type="button" class="btn-line" data-tr="frei" data-k="${k}">${n}</button>`).join("")}</div></div>
       ${trWocheHTML()}${trVerlaufHTML()}
       <h2>Sichern</h2><div class="card tr-knoepfe"><button type="button" class="btn-line" data-tr="export">Daten exportieren (JSON)</button>
@@ -177,6 +177,7 @@ function renderTraining() {
 const trNeuZeichnen = () => { const y = scrollY; renderTraining(); scrollTo({ top: y, behavior: "instant" }); };
 /* Einheit aus Planvorlage oder Kachel anlegen */
 function trStarten(vorlage, datum) {
+  trPlanAnsicht = false;
   const n = { id: trId(), datum: datum || heute(), art: vorlage.art, ziel: vorlage.ziel || "kraft", name: vorlage.name || "", planId: vorlage.id || null,
     uebungen: (vorlage.uebungen || []).map(u => ({ ue: u.ue, saetze: u.saetze.map(s => ({ typ: s.typ, wdh: s.wdh ?? null, kg: s.kg ?? null, ok: false })) })), lauf: { ...(vorlage.lauf || {}) } };
   TR.einheiten.push(n); TR.offen = n.id; TR.planEdit = null;
@@ -253,7 +254,7 @@ document.addEventListener("click", (ev) => {
 
 /* ----- Bedienung ----- */
 /* Das gerade bearbeitete Objekt: offene Einheit oder Planvorlage */
-const trZiel = () => trAktuell() || (TR.planEdit && trPlan().eintraege[TR.planEdit]) || null;
+const trZiel = () => (TR.planEdit && trPlan().eintraege[TR.planEdit]) || trAktuell() || null;
 document.addEventListener("click", (ev) => {
   const kb = ev.target.closest("[data-kachel]");
   if (kb && ev.detail === 0) { trSel = trSel === kb.dataset.kachel ? null : kb.dataset.kachel; return trNeuZeichnen(); } /* Tastatur */
@@ -263,17 +264,18 @@ document.addEventListener("click", (ev) => {
   const a = b.dataset.tr, e = trZiel(), uEl = b.closest("[data-u]"), sEl = b.closest("[data-s]"), u = e && uEl ? e.uebungen[+uEl.dataset.u] : null;
   const pEl = b.closest("[data-p]"), p = trPlan();
   if (a === "hier") { trEinplanen(trSel, +b.closest("[data-tag]").dataset.tag); trSel = null; }
-  else if (a === "p-edit") { TR.planEdit = pEl.dataset.p; TR.offen = null; trSpeichern(); renderTraining(); return scrollTo(0, 0); }
+  else if (a === "p-edit") { trPlanAnsicht = true; TR.planEdit = pEl.dataset.p; trSpeichern(); renderTraining(); return scrollTo(0, 0); }
   else if (a === "p-weg") { const id = pEl.dataset.p; p.tage[+pEl.dataset.von] = p.tage[+pEl.dataset.von].filter(x => x !== id); if (!p.tage.flat().includes(id)) delete p.eintraege[id]; }
   else if (a === "p-start") {
     const v = p.eintraege[pEl.dataset.p], done = TR.einheiten.find(x => x.planId === v.id && x.datum === b.dataset.datum);
-    if (done) TR.offen = done.id; else trStarten(v, b.dataset.datum);
+    if (done) { TR.offen = done.id; trPlanAnsicht = false; } else trStarten(v, b.dataset.datum);
     trSpeichern(); renderTraining(); return scrollTo(0, 0);
   }
-  else if (a === "p-fertig" || a === "zurueck") { TR.planEdit = null; if (a === "zurueck") { trSpeichern(); renderTraining(); return scrollTo(0, 0); } }
+  else if (a === "p-fertig") TR.planEdit = null;
+  else if (a === "zurueck" || a === "weiter") { TR.planEdit = null; trPlanAnsicht = a === "zurueck"; trSpeichern(); renderTraining(); return scrollTo(0, 0); }
   else if (a === "frei") { const [art, ziel] = TR_KACHELN[b.dataset.k]; trStarten({ art, ziel }); trSpeichern(); renderTraining(); return scrollTo(0, 0); }
   else if (a === "w-vor" || a === "w-zurueck" || a === "w-heute") TR.wocheOffset = a === "w-heute" ? 0 : (TR.wocheOffset || 0) + (a === "w-vor" ? 1 : -1);
-  else if (a === "fertig") { TR.offen = null; trTimerStopp(); if ("Notification" in window && Notification.permission === "default") Notification.requestPermission().catch(() => {}); }
+  else if (a === "fertig") { TR.offen = null; trPlanAnsicht = false; trTimerStopp(); if ("Notification" in window && Notification.permission === "default") Notification.requestPermission().catch(() => {}); }
   else if (a === "auf" || a === "arbeit") {
     const vor = [...u.saetze].reverse().find(s => s.typ === a);
     u.saetze.push({ typ: a, wdh: vor ? vor.wdh : null, kg: vor ? vor.kg : null, ok: false });
@@ -288,7 +290,7 @@ document.addEventListener("click", (ev) => {
     const n = $("tr-eig-n").value.trim(); if (!n) return;
     const id = "eigen-" + trId(); TR.eigene[id] = { n, g: [$("tr-eig-g").value], kg: $("tr-eig-kg").checked, s: false };
     e.uebungen.push({ ue: id, saetze: [] });
-  } else if (a === "oeffnen") { TR.offen = b.closest("[data-e]").dataset.e; TR.planEdit = null; trSpeichern(); renderTraining(); return scrollTo(0, 0); }
+  } else if (a === "oeffnen") { trPlanAnsicht = false; TR.offen = b.closest("[data-e]").dataset.e; TR.planEdit = null; trSpeichern(); renderTraining(); return scrollTo(0, 0); }
   else if (a === "loeschen") {
     const id = b.closest("[data-e]").dataset.e, x = TR.einheiten.find(y => y.id === id);
     if (!x._weg) { TR.einheiten.forEach(y => delete y._weg); x._weg = true; return trNeuZeichnen(); }
@@ -326,5 +328,5 @@ document.addEventListener("change", async (ev) => {
     s[t.dataset.f] = t.value === "" ? null : +t.value;
   }
   trSpeichern();
-  const h = $("tr-hinweise"); if (h) h.innerHTML = trHinweiseHTML(e, !trAktuell());
+  const h = $("tr-hinweise"); if (h) h.innerHTML = trHinweiseHTML(e, !!TR.planEdit);
 });
