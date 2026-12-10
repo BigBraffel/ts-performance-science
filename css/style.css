@@ -671,3 +671,14 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .tr-satz.plan { grid-template-columns: 40px 1fr 1fr 30px; }
 @media (max-width: 1099px) { .tr-woche { grid-template-columns: 1fr; } .tr-tag { min-height: 0; } .tr-tag .tr-plan { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; } .tr-tag .tr-plan .cap { flex: 1 1 100%; order: 2; } .tr-tag .tr-plan .tr-knoepfe { order: 3; } }
 .tr-offen { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 12px; border-left: 4px solid var(--accent); }
+.tr-titel { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.tr-titel h2 { margin: 0; }
+.tr-menu { margin-left: auto; position: relative; }
+.tr-menu > summary { list-style: none; cursor: pointer; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 10px; border: 1px solid var(--line); font-size: 1.4rem; line-height: 1; }
+.tr-menu > summary::-webkit-details-marker { display: none; }
+.tr-menu > summary:focus-visible { outline: 2px solid var(--accent); }
+.tr-menu-l { position: absolute; right: 0; top: 46px; z-index: 20; min-width: 240px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,.18); padding: 6px; display: flex; flex-direction: column; }
+.tr-menu-l button { all: unset; cursor: pointer; padding: 11px 12px; border-radius: 8px; font-size: .95rem; color: var(--ink); }
+.tr-menu-l button:hover, .tr-menu-l button:focus-visible { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.tr-menu-l .primaer { color: var(--accent); font-weight: 700; }
+.tr-menu-l .gefahr { color: var(--e4); }

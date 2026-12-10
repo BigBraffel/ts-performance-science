@@ -16,6 +16,8 @@ const TR_PAUSE = { kraft: 180, hypertrophie: 90, kraftausdauer: 60, auf: 60 };
 
 function trLaden() { try { return Object.assign({ einheiten: [], offen: null, pause: { ...TR_PAUSE }, eigene: {} }, JSON.parse(localStorage.getItem(TR_KEY) || "{}")); } catch (e) { return { einheiten: [], offen: null, pause: { ...TR_PAUSE }, eigene: {} }; } }
 let TR = trLaden();
+/* Status je Einheit: „laufend“ (höchstens eine, TR.offen) oder „fertig“; ältere Einträge ohne Status gelten als fertig */
+TR.einheiten.forEach(e => { if (!e.status) e.status = e.id === TR.offen ? "laufend" : "fertig"; });
 function trSpeichern() { try { localStorage.setItem(TR_KEY, JSON.stringify(TR)); } catch (e) {} }
 const trUe = (id) => TR_U[id] || TR.eigene[id] || { n: id, g: [], kg: false, s: false };
 const trId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
@@ -25,7 +27,7 @@ function trWoche(iso) { /* ISO-Kalenderwoche als Schlüssel „2026-W50“ */
   const d = new Date(iso + "T12:00:00"); d.setDate(d.getDate() + 3 - ((d.getDay() + 6) % 7));
   const j = new Date(d.getFullYear(), 0, 4); return `${d.getFullYear()}-W${String(1 + Math.round(((d - j) / 864e5 - 3 + ((j.getDay() + 6) % 7)) / 7)).padStart(2, "0")}`;
 }
-const trAktuell = () => TR.einheiten.find(e => e.id === TR.offen);
+const trAktuell = () => TR.einheiten.find(e => e.id === TR.offen && e.status === "laufend");
 
 /* ----- Wochenplan: Kacheln per Ziehen (oder Antippen) auf Wochentage legen; der Plan wiederholt sich jede Woche ----- */
 const TR_TAGE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"];
@@ -40,11 +42,12 @@ function trEinplanen(kachel, tag) {
   p.eintraege[id] = { id, art, ziel: ziel || "kraft", name: "", uebungen: [], lauf: {} }; p.tage[tag].push(id);
 }
 function trVerschieben(id, von, nach) { const p = trPlan(); p.tage[von] = p.tage[von].filter(x => x !== id); p.tage[nach].push(id); }
-/* Für Hinweise: alle Einheiten einer Liste mit Ziel Maximalkraft → Arbeitssätze je Muskelgruppe */
-function trGruppenSaetze(liste) {
+/* Arbeitssätze je Muskelgruppe für Einheiten mit Ziel Maximalkraft. Abgeschlossene Einheiten zählen nur abgehakte Sätze,
+   Planvorlagen und die laufende Einheit alle eingetragenen (für Hinweise beim Planen); nurOk zählt überall nur abgehakte. */
+function trGruppenSaetze(liste, nurOk) {
   const n = {};
   liste.filter(e => e.art === "kraft" && e.ziel === "kraft").forEach(e => e.uebungen.forEach(u => {
-    const k = u.saetze.filter(s => s.typ === "arbeit").length; trUe(u.ue).g.forEach(g => { n[g] = (n[g] || 0) + k; });
+    const k = u.saetze.filter(s => s.typ === "arbeit" && (s.ok || (!nurOk && e.status !== "fertig"))).length; trUe(u.ue).g.forEach(g => { n[g] = (n[g] || 0) + k; });
   }));
   return n;
 }
@@ -114,7 +117,7 @@ const trKurz = (x) => x.art === "lauf" ? [x.lauf.km ? `${trNum(+x.lauf.km)} km` 
 function trPlanHTML() {
   const p = trPlan(), mo = trMontag(TR.wocheOffset || 0), heuteIso = heute();
   return `<div class="tr-planbereich"><h2>Wochenplan</h2>
-    <p class="cap">Ziehe eine Kachel auf einen Tag – oder tippe sie an und dann auf „Hier einplanen“. Mit „Bearbeiten“ legst du Übungen und Ziel-Sätze fest; „Starten“ übernimmt alles ins Tagebuch. Der Plan gilt für jede Woche.</p>
+    <p class="cap">Ziehe eine Kachel auf einen Tag – oder tippe sie an und dann auf „Hier einplanen“. Mit „Öffnen“ legst du Übungen und Ziel-Sätze fest; gestartet wird das Training erst über das Menü ⋯ in der geöffneten Einheit. Der Plan gilt für jede Woche.</p>
     <div class="tr-kacheln" role="group" aria-label="Kacheln">${Object.entries(TR_KACHELN).map(([k, [, , n]]) => `<button type="button" class="tr-kachel k-${k}" data-kachel="${k}" aria-pressed="${trSel === k}">${n}</button>`).join("")}</div>
     <div class="tr-wnav"><button type="button" class="btn-line" data-tr="w-zurueck" aria-label="Vorherige Woche">←</button><b>KW ${trWoche(trIso(mo)).slice(-2)} · ${mo.toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit" })} – ${new Date(mo.getTime() + 6 * 864e5).toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit" })}</b><button type="button" class="btn-line" data-tr="w-vor" aria-label="Nächste Woche">→</button>${TR.wocheOffset ? `<button type="button" class="tr-x" data-tr="w-heute">Diese Woche</button>` : ""}</div>
     <div class="tr-woche">${TR_TAGE.map((tag, i) => {
@@ -124,18 +127,18 @@ function trPlanHTML() {
           return `<div class="tr-plan k-${x.art === "lauf" ? "lauf" : x.ziel}${done ? " done" : ""}" data-p="${x.id}" data-von="${i}">
             <div class="tr-plan-kopf"><span class="tr-griff" data-griff title="Ziehen zum Verschieben" aria-hidden="true">⠿</span><b>${esc(trName(x))}</b>${done ? `<span class="tr-ok-mini" title="Erledigt">✓</span>` : ""}</div>
             <span class="cap">${trKurz(x)}</span>
-            <div class="tr-knoepfe"><button type="button" class="tr-mini" data-tr="p-edit">Bearbeiten</button><button type="button" class="tr-mini primaer" data-tr="p-start" data-datum="${iso}">${done ? "Öffnen" : "Starten"}</button><button type="button" class="tr-x" data-tr="p-weg" title="Aus diesem Tag entfernen">×</button></div></div>`; }).join("")}
-        ${log.filter(e => !e.planId || !p.tage[i].includes(e.planId)).map(e => `<div class="tr-plan frei k-${e.art === "lauf" ? "lauf" : e.ziel}" data-e="${e.id}"><b>${esc(trName(e))}</b><span class="cap">ohne Plan · ${trKurz(e)}</span><div class="tr-knoepfe"><button type="button" class="tr-mini" data-tr="oeffnen">Öffnen</button></div></div>`).join("")}
+            <div class="tr-knoepfe"><button type="button" class="tr-mini${done ? "" : " primaer"}" data-tr="p-edit" data-datum="${iso}">Öffnen</button>${done ? `<button type="button" class="tr-mini primaer" data-tr="ansehen" data-id="${done.id}">${done.status === "laufend" ? "Läuft – fortsetzen" : "Ergebnis"}</button>` : ""}<button type="button" class="tr-x" data-tr="p-weg" title="Aus diesem Tag entfernen">×</button></div></div>`; }).join("")}
+        ${log.filter(e => !e.planId || !p.tage[i].includes(e.planId)).map(e => `<div class="tr-plan frei k-${e.art === "lauf" ? "lauf" : e.ziel}" data-e="${e.id}"><b>${esc(trName(e))}</b><span class="cap">ohne Plan · ${trKurz(e)}</span><div class="tr-knoepfe"><button type="button" class="tr-mini" data-tr="ansehen" data-id="${e.id}">${e.status === "laufend" ? "Fortsetzen" : "Ergebnis"}</button></div></div>`).join("")}
         <button type="button" class="tr-hier"${trSel ? "" : " hidden"} data-tr="hier">+ Hier einplanen</button></div>`; }).join("")}</div></div>`;
 }
 function trWocheHTML() {
   const w = trWoche(heute()), zeilen = [], liste = trWochenListe(w);
-  for (const z of Object.keys(TR_ZIELE)) { const n = trGruppenSaetze(liste.filter(e => e.ziel === z).map(e => ({ ...e, ziel: "kraft" })));
+  for (const z of Object.keys(TR_ZIELE)) { const n = trGruppenSaetze(liste.filter(e => e.ziel === z).map(e => ({ ...e, ziel: "kraft" })), true);
     if (Object.keys(n).length) zeilen.push(`<tr><th>${TR_ZIELE[z]}</th><td>${Object.entries(n).map(([g, k]) => `${TR_GRUPPEN[g]} <b class="num">${k}</b>${z === "kraft" && k > 5 ? " ⚠" : ""}`).join(" · ")}</td></tr>`); }
   const km = liste.filter(e => e.art === "lauf").reduce((a, e) => a + (+e.lauf.km || 0), 0);
   if (km) zeilen.push(`<tr><th>Laufen</th><td><b class="num">${trNum(km)}</b> km</td></tr>`);
   return `<h2>Diese Woche trainiert</h2><div class="card">${zeilen.length ? `<table class="tr-tab">${zeilen.join("")}</table>` : `<p class="cap">Noch keine Sätze oder Läufe in dieser Woche.</p>`}
-    <p class="cap">Gezählt werden eingetragene Arbeitssätze je Hauptmuskelgruppe der Übung. Orientierung aus den Studien: Kraft profitiert kaum über etwa 5 Wochensätze pro Muskelgruppe hinaus (<a href="#maximalkraft" data-goto="var-volumen">Maximalkraft</a>); für Muskelaufbau sind ≥ 10 Wochensätze förderlich, der Zusatznutzen wird aber kleiner (<a href="#hypertrophie" data-goto="var-volumen">Hypertrophie</a>). Olympische Hebungen zählen nicht mit.</p></div>`;
+    <p class="cap">Gezählt werden abgehakte Arbeitssätze je Hauptmuskelgruppe der Übung. Orientierung aus den Studien: Kraft profitiert kaum über etwa 5 Wochensätze pro Muskelgruppe hinaus (<a href="#maximalkraft" data-goto="var-volumen">Maximalkraft</a>); für Muskelaufbau sind ≥ 10 Wochensätze förderlich, der Zusatznutzen wird aber kleiner (<a href="#hypertrophie" data-goto="var-volumen">Hypertrophie</a>). Olympische Hebungen zählen nicht mit.</p></div>`;
 }
 function trVerlaufHTML() {
   const ein = [...TR.einheiten].sort((a, b) => b.datum.localeCompare(a.datum) || b.id.localeCompare(a.id)).slice(0, 60);
@@ -145,34 +148,63 @@ function trVerlaufHTML() {
     const info = e.art === "lauf" ? `${trNum(+e.lauf.km || 0)} km${e.lauf.min ? ` in ${trNum(+e.lauf.min)} min` : ""}${e.lauf.zone ? ` · Zone ${e.lauf.zone}` : ""}`
       : `${e.uebungen.map(u => esc(trUe(u.ue).n)).join(", ") || "keine Übungen"} · ${all.length} Arbeitssätze${ok < all.length ? `, ${ok} abgehakt` : ""}`;
     return `<div class="card tr-zeile" data-e="${e.id}"><div><b>${trDatum(e.datum)} · ${esc(trName(e))}</b><span class="cap">${info}</span></div>
-      <div class="tr-knoepfe"><button type="button" class="btn-line" data-tr="oeffnen">${e.id === TR.offen ? "Offen" : "Öffnen"}</button><button type="button" class="tr-x" data-tr="loeschen">${e._weg ? "Wirklich löschen?" : "Löschen"}</button></div></div>`;
+      <div class="tr-knoepfe"><button type="button" class="btn-line" data-tr="ansehen" data-id="${e.id}">${e.status === "laufend" ? "Läuft – fortsetzen" : "Ansehen"}</button><button type="button" class="tr-x" data-tr="loeschen">${e._weg ? "Wirklich löschen?" : "Löschen"}</button></div></div>`;
   }).join("")}</div>`;
 }
 const TR_PAUSE_TXT = { kraft: "Vorgabe 180 s: für Trainierte werden über 2 min empfohlen, Untrainierten reichen 60–120 s (Grgic et al., 2018b).", hypertrophie: "Vorgabe 90 s: über 60 s kleiner Vorteil, über 90 s hinaus kein weiterer (Singer et al., 2024).", kraftausdauer: "Vorgabe 60 s, frei gewählt – für Kraftausdauer gibt es keine eigene Pausenauswertung auf dieser Seite." };
-let trSel = null, trPlanAnsicht = false; /* trPlanAnsicht: Wochenplan zeigen, obwohl eine Einheit offen ist */
+let trSel = null, trPlanAnsicht = false, trAnsehen = null, trEditDatum = null, trMeldung = "", trVerwerfen = false;
+/* trPlanAnsicht: Wochenplan zeigen, obwohl eine Einheit läuft; trAnsehen: abgeschlossene Einheit ansehen/korrigieren */
+const trMenue = (items) => `<details class="tr-menu"><summary aria-label="Weitere Aktionen" title="Weitere Aktionen">⋯</summary><div class="tr-menu-l" role="menu">${items.filter(Boolean).map(([a, t, x]) => `<button type="button" role="menuitem" data-tr="${a}"${x ? ` class="${x}"` : ""}>${t}</button>`).join("")}</div></details>`;
+function trSitzungHTML(e) {
+  const lauf = e.status === "laufend", offenAndere = trAktuell() && trAktuell().id !== e.id;
+  const offeneSaetze = e.art === "kraft" ? e.uebungen.reduce((a, u) => a + u.saetze.filter(s => !s.ok).length, 0) : 0;
+  const menue = lauf ? trMenue([["fertig", "✓ Einheit beenden"], ["zurueck", "Zum Wochenplan (läuft weiter)"], ["verwerfen", trVerwerfen ? "Wirklich verwerfen? Nochmal tippen" : "Einheit verwerfen", "gefahr"]])
+    : trMenue([["schliessen", "Schließen"], !offenAndere && ["wiederaufnehmen", "Wieder aufnehmen"], ["verwerfen", trVerwerfen ? "Wirklich löschen? Nochmal tippen" : "Einheit löschen", "gefahr"]]);
+  return `<div class="tr-knoepfe tr-zurueck"><button type="button" class="btn-line" data-tr="${lauf ? "zurueck" : "schliessen"}">← Wochenplan</button>${lauf ? `<span class="cap">Läuft – beenden über ⋯</span>` : ""}</div>
+    <div class="card tr-kopf"><div class="tr-titel"><h2>${esc(trName(e))}</h2><span class="pill ${lauf ? "oa" : "neutral"}">${lauf ? "läuft" : "abgeschlossen"}</span>${menue}</div>
+      <div class="tr-felder"><label>Datum<input type="date" id="tr-datum" value="${e.datum}"></label>${trZielHTML(e)}
+      ${e.art === "kraft" && lauf ? `<label>Pause (s)<input type="number" inputmode="numeric" min="0" step="15" id="tr-pause" value="${TR.pause[e.ziel]}"></label>` : ""}</div>
+      ${e.art === "kraft" && lauf ? `<p class="cap">${TR_PAUSE_TXT[e.ziel]} Aufwärmsätze: 60 s. Satz mit ✓ abhaken startet die Pause. Beim Beenden zählen nur abgehakte Sätze${offeneSaetze ? ` – ${offeneSaetze} noch nicht abgehakte werden dann verworfen` : ""}.</p>` : ""}
+      ${!lauf ? `<p class="cap">Abgeschlossene Einheit: Du kannst Werte korrigieren; es zählen nur abgehakte Sätze.</p>` : ""}</div>
+    ${lauf ? `<div id="tr-hinweise">${trHinweiseHTML(e)}</div>` : ""}${trEinheitHTML(e)}
+    <div class="tr-knoepfe">${lauf ? `<button type="button" class="btn-primary" data-tr="fertig">Einheit beenden</button>` : `<button type="button" class="btn-line" data-tr="schliessen">Schließen</button>`}</div>`;
+}
+function trVorlageHTML(pe) {
+  const tage = TR_TAGE.filter((t, i) => trPlan().tage[i].includes(pe.id)), datum = trEditDatum || heute(), laeuft = trAktuell();
+  return `<div class="tr-knoepfe tr-zurueck"><button type="button" class="btn-line" data-tr="p-fertig">← Wochenplan</button></div>
+    <div class="card tr-kopf"><div class="tr-titel"><span class="label">Planvorlage · ${tage.join(", ") || "keinem Tag zugeordnet"}</span>
+      ${trMenue([laeuft ? ["weiter", `Läuft bereits: ${esc(trName(laeuft))} – fortsetzen`] : ["p-start", `▶ Training starten (${trDatum(datum)})`, "primaer"], ["p-loeschen", trVerwerfen ? "Wirklich aus dem Plan löschen? Nochmal tippen" : "Aus dem Plan löschen", "gefahr"]])}</div>
+      <div class="tr-felder"><label>Name<input type="text" id="tr-p-name" maxlength="60" value="${esc(pe.name)}" placeholder="${esc(trName({ ...pe, name: "" }))}"></label>${trZielHTML(pe)}</div>
+      <p class="cap">Hier richtest du die Einheit ein – Übungen, Ziel-Wiederholungen und -Gewichte. Es wird nichts gezählt, bis du über ⋯ „Training starten“ wählst.</p></div>
+    <div id="tr-hinweise">${trHinweiseHTML(pe, true)}</div>${trEinheitHTML(pe, true)}
+    <div class="tr-knoepfe"><button type="button" class="btn-primary" data-tr="p-fertig">Plan speichern</button></div>`;
+}
 function renderTraining() {
   page("Trainingstagebuch");
-  const offen = trAktuell(), e = trPlanAnsicht || TR.planEdit ? null : offen, pe = TR.planEdit && trPlan().eintraege[TR.planEdit];
-  let inhalt;
-  if (e) inhalt = `<div class="tr-knoepfe tr-zurueck"><button type="button" class="btn-line" data-tr="zurueck">← Wochenplan</button><span class="cap">Die Einheit bleibt offen, bis du sie abschließt.</span></div>
-      <div class="card tr-kopf"><h2>${esc(trName(e))}</h2><div class="tr-felder"><label>Datum<input type="date" id="tr-datum" value="${e.datum}"></label>${trZielHTML(e)}
-        ${e.art === "kraft" ? `<label>Pause (s)<input type="number" inputmode="numeric" min="0" step="15" id="tr-pause" value="${TR.pause[e.ziel]}"></label>` : ""}</div>
-        ${e.art === "kraft" ? `<p class="cap">${TR_PAUSE_TXT[e.ziel]} Aufwärmsätze: 60 s. Satz mit ✓ abhaken startet die Pause.</p>` : ""}</div>
-      <div id="tr-hinweise">${trHinweiseHTML(e)}</div>${trEinheitHTML(e)}
-      <div class="tr-knoepfe"><button type="button" class="btn-primary" data-tr="fertig">Einheit abschließen</button></div>`;
-  else if (pe) inhalt = `<div class="tr-knoepfe tr-zurueck"><button type="button" class="btn-line" data-tr="p-fertig">← Fertig, zurück zum Plan</button></div>
-      <div class="card tr-kopf"><span class="label">Planvorlage · ${TR_TAGE.filter((t, i) => trPlan().tage[i].includes(pe.id)).join(", ") || "keinem Tag zugeordnet"}</span>
-        <div class="tr-felder"><label>Name<input type="text" id="tr-p-name" maxlength="60" value="${esc(pe.name)}" placeholder="${esc(trName({ ...pe, name: "" }))}"></label>${trZielHTML(pe)}</div>
-        <p class="cap">Hier richtest du die Einheit nur ein – Übungen, Ziel-Wiederholungen und -Gewichte. Abgehakt und getimt wird erst beim Training.</p></div>
-      <div id="tr-hinweise">${trHinweiseHTML(pe, true)}</div>${trEinheitHTML(pe, true)}
-      <div class="tr-knoepfe"><button type="button" class="btn-primary" data-tr="p-fertig">Plan speichern</button></div>`;
-  else inhalt = `${offen ? `<div class="card tr-offen" role="status"><span><b>Offene Einheit:</b> ${esc(trName(offen))} · ${trDatum(offen.datum)}</span><button type="button" class="btn-primary" data-tr="weiter">Fortsetzen →</button></div>` : ""}${trPlanHTML()}
-      <div class="card tr-start"><h3>Ohne Plan trainieren</h3><div class="tr-knoepfe">${Object.entries(TR_KACHELN).map(([k, [, , n]]) => `<button type="button" class="btn-line" data-tr="frei" data-k="${k}">${n}</button>`).join("")}</div></div>
+  const offen = trAktuell(), pe = TR.planEdit && trPlan().eintraege[TR.planEdit];
+  const sitzung = pe ? null : TR.einheiten.find(x => x.id === trAnsehen) || (trPlanAnsicht ? null : offen);
+  const inhalt = pe ? trVorlageHTML(pe) : sitzung ? trSitzungHTML(sitzung) : `${trMeldung ? `<div class="card tr-offen" role="status"><span>${trMeldung}</span></div>` : ""}
+      ${offen ? `<div class="card tr-offen" role="status"><span><b>Läuft:</b> ${esc(trName(offen))} · ${trDatum(offen.datum)}</span><button type="button" class="btn-primary" data-tr="weiter">Fortsetzen →</button></div>` : ""}${trPlanHTML()}
+      <div class="card tr-start"><h3>Ohne Plan trainieren</h3>${offen ? `<p class="cap">Erst die laufende Einheit beenden.</p>` : `<div class="tr-knoepfe">${Object.entries(TR_KACHELN).map(([k, [, , n]]) => `<button type="button" class="btn-line" data-tr="frei" data-k="${k}">${n}</button>`).join("")}</div>`}</div>
       ${trWocheHTML()}${trVerlaufHTML()}
       <h2>Sichern</h2><div class="card tr-knoepfe"><button type="button" class="btn-line" data-tr="export">Daten exportieren (JSON)</button>
         <label class="btn-line tr-import">Daten importieren<input type="file" accept="application/json,.json" id="tr-import" hidden></label></div>
       <p class="cap">Plan und Tagebuch liegen nur im Browser dieses Geräts. Beim Löschen der Websitedaten gehen sie verloren – exportiere sie ab und zu.</p>`;
-  $("main").innerHTML = `<section class="tr"><h1>Trainingstagebuch</h1>${e || pe ? "" : `<p class="lead">Plane deine Woche mit Kacheln, richte jede Einheit vorab ein und trage beim Training nur noch ein und hake ab. Hinweise erscheinen, wenn du mehr Sätze planst, als die Studien für dein Ziel als sinnvoll belegen.</p>`}${inhalt}</section>`;
+  trMeldung = "";
+  $("main").innerHTML = `<section class="tr"><h1>Trainingstagebuch</h1>${sitzung || pe ? "" : `<p class="lead">Plane deine Woche mit Kacheln, richte jede Einheit vorab ein und trage beim Training nur noch ein und hake ab. Hinweise erscheinen, wenn du mehr Sätze planst, als die Studien für dein Ziel als sinnvoll belegen.</p>`}${inhalt}</section>`;
+}
+/* Beenden: nur abgehakte Sätze bleiben; ohne einen einzigen abgehakten Satz wird die Krafteinheit nicht gespeichert */
+function trBeenden(e) {
+  trTimerStopp();
+  if (e.art === "kraft") {
+    const vorher = e.uebungen.reduce((a, u) => a + u.saetze.length, 0);
+    e.uebungen.forEach(u => { u.saetze = u.saetze.filter(x => x.ok); });
+    e.uebungen = e.uebungen.filter(u => u.saetze.length);
+    const n = e.uebungen.reduce((a, u) => a + u.saetze.length, 0), weg = vorher - n;
+    if (!n) { TR.einheiten = TR.einheiten.filter(x => x.id !== e.id); trMeldung = "Einheit beendet – kein Satz war abgehakt, daher wurde nichts gespeichert."; }
+    else trMeldung = `Einheit beendet: ${n} abgehakte Sätze gespeichert${weg ? `, ${weg} nicht abgehakte verworfen` : ""}.`;
+  } else trMeldung = "Lauf gespeichert.";
+  e.status = "fertig"; TR.offen = null; trPlanAnsicht = false; trAnsehen = null;
 }
 const trNeuZeichnen = () => { const y = scrollY; renderTraining(); scrollTo({ top: y, behavior: "instant" }); };
 /* Einheit aus Planvorlage oder Kachel anlegen */
@@ -180,7 +212,7 @@ function trStarten(vorlage, datum) {
   trPlanAnsicht = false;
   const n = { id: trId(), datum: datum || heute(), art: vorlage.art, ziel: vorlage.ziel || "kraft", name: vorlage.name || "", planId: vorlage.id || null,
     uebungen: (vorlage.uebungen || []).map(u => ({ ue: u.ue, saetze: u.saetze.map(s => ({ typ: s.typ, wdh: s.wdh ?? null, kg: s.kg ?? null, ok: false })) })), lauf: { ...(vorlage.lauf || {}) } };
-  TR.einheiten.push(n); TR.offen = n.id; TR.planEdit = null;
+  n.status = "laufend"; TR.einheiten.push(n); TR.offen = n.id; TR.planEdit = null; trAnsehen = null;
 }
 
 /* ----- Ziehen und Ablegen (Zeiger-Ereignisse, funktioniert auch mit dem Finger) ----- */
@@ -254,7 +286,7 @@ document.addEventListener("click", (ev) => {
 
 /* ----- Bedienung ----- */
 /* Das gerade bearbeitete Objekt: offene Einheit oder Planvorlage */
-const trZiel = () => (TR.planEdit && trPlan().eintraege[TR.planEdit]) || trAktuell() || null;
+const trZiel = () => (TR.planEdit && trPlan().eintraege[TR.planEdit]) || TR.einheiten.find(x => x.id === trAnsehen) || trAktuell() || null;
 document.addEventListener("click", (ev) => {
   const kb = ev.target.closest("[data-kachel]");
   if (kb && ev.detail === 0) { trSel = trSel === kb.dataset.kachel ? null : kb.dataset.kachel; return trNeuZeichnen(); } /* Tastatur */
@@ -264,25 +296,32 @@ document.addEventListener("click", (ev) => {
   const a = b.dataset.tr, e = trZiel(), uEl = b.closest("[data-u]"), sEl = b.closest("[data-s]"), u = e && uEl ? e.uebungen[+uEl.dataset.u] : null;
   const pEl = b.closest("[data-p]"), p = trPlan();
   if (a === "hier") { trEinplanen(trSel, +b.closest("[data-tag]").dataset.tag); trSel = null; }
-  else if (a === "p-edit") { trPlanAnsicht = true; TR.planEdit = pEl.dataset.p; trSpeichern(); renderTraining(); return scrollTo(0, 0); }
+  else if (a === "p-edit") { trPlanAnsicht = true; trAnsehen = null; trEditDatum = b.dataset.datum || null; TR.planEdit = pEl.dataset.p; trSpeichern(); renderTraining(); return scrollTo(0, 0); }
   else if (a === "p-weg") { const id = pEl.dataset.p; p.tage[+pEl.dataset.von] = p.tage[+pEl.dataset.von].filter(x => x !== id); if (!p.tage.flat().includes(id)) delete p.eintraege[id]; }
-  else if (a === "p-start") {
-    const v = p.eintraege[pEl.dataset.p], done = TR.einheiten.find(x => x.planId === v.id && x.datum === b.dataset.datum);
-    if (done) { TR.offen = done.id; trPlanAnsicht = false; } else trStarten(v, b.dataset.datum);
-    trSpeichern(); renderTraining(); return scrollTo(0, 0);
+  else if (a === "p-start") { if (trAktuell()) return; trStarten(p.eintraege[TR.planEdit], trEditDatum || heute()); trSpeichern(); renderTraining(); return scrollTo(0, 0); }
+  else if (a === "p-loeschen") {
+    if (!trVerwerfen) { trVerwerfen = true; trNeuZeichnen(); const m = document.querySelector(".tr-menu"); if (m) m.open = true; return; }
+    const id = TR.planEdit; p.tage = p.tage.map(t => t.filter(x => x !== id)); delete p.eintraege[id]; TR.planEdit = null;
+  }
+  else if (a === "ansehen") { const x = TR.einheiten.find(y => y.id === b.dataset.id); if (!x) return; TR.planEdit = null; if (x.status === "laufend") { trAnsehen = null; trPlanAnsicht = false; } else trAnsehen = x.id; trSpeichern(); renderTraining(); return scrollTo(0, 0); }
+  else if (a === "schliessen") { trAnsehen = null; trPlanAnsicht = true; trSpeichern(); renderTraining(); return scrollTo(0, 0); }
+  else if (a === "wiederaufnehmen") { if (trAktuell()) return; e.status = "laufend"; TR.offen = e.id; trAnsehen = null; trPlanAnsicht = false; }
+  else if (a === "verwerfen") {
+    if (!trVerwerfen) { trVerwerfen = true; trNeuZeichnen(); const m = document.querySelector(".tr-menu"); if (m) m.open = true; return; }
+    TR.einheiten = TR.einheiten.filter(x => x.id !== e.id); if (TR.offen === e.id) { TR.offen = null; trTimerStopp(); } trAnsehen = null; trPlanAnsicht = false; trMeldung = "Einheit verworfen.";
   }
   else if (a === "p-fertig") TR.planEdit = null;
   else if (a === "zurueck" || a === "weiter") { TR.planEdit = null; trPlanAnsicht = a === "zurueck"; trSpeichern(); renderTraining(); return scrollTo(0, 0); }
-  else if (a === "frei") { const [art, ziel] = TR_KACHELN[b.dataset.k]; trStarten({ art, ziel }); trSpeichern(); renderTraining(); return scrollTo(0, 0); }
+  else if (a === "frei") { if (trAktuell()) return; const [art, ziel] = TR_KACHELN[b.dataset.k]; trStarten({ art, ziel }); trSpeichern(); renderTraining(); return scrollTo(0, 0); }
   else if (a === "w-vor" || a === "w-zurueck" || a === "w-heute") TR.wocheOffset = a === "w-heute" ? 0 : (TR.wocheOffset || 0) + (a === "w-vor" ? 1 : -1);
-  else if (a === "fertig") { TR.offen = null; trPlanAnsicht = false; trTimerStopp(); if ("Notification" in window && Notification.permission === "default") Notification.requestPermission().catch(() => {}); }
+  else if (a === "fertig") { trBeenden(e); if ("Notification" in window && Notification.permission === "default") Notification.requestPermission().catch(() => {}); }
   else if (a === "auf" || a === "arbeit") {
     const vor = [...u.saetze].reverse().find(s => s.typ === a);
     u.saetze.push({ typ: a, wdh: vor ? vor.wdh : null, kg: vor ? vor.kg : null, ok: false });
   } else if (a === "typ") { const s = u.saetze[+sEl.dataset.s]; s.typ = s.typ === "auf" ? "arbeit" : "auf"; }
   else if (a === "ok") {
     const s = u.saetze[+sEl.dataset.s]; s.ok = !s.ok;
-    if (s.ok) trTimerStart(s.typ === "auf" ? TR.pause.auf : TR.pause[e.ziel]);
+    if (s.ok && e.status === "laufend") trTimerStart(s.typ === "auf" ? TR.pause.auf : TR.pause[e.ziel]);
   } else if (a === "satz-weg") u.saetze.splice(+sEl.dataset.s, 1);
   else if (a === "ue-weg") e.uebungen.splice(+uEl.dataset.u, 1);
   else if (a === "hoch") { const i = +uEl.dataset.u; [e.uebungen[i - 1], e.uebungen[i]] = [e.uebungen[i], e.uebungen[i - 1]]; }
@@ -290,16 +329,16 @@ document.addEventListener("click", (ev) => {
     const n = $("tr-eig-n").value.trim(); if (!n) return;
     const id = "eigen-" + trId(); TR.eigene[id] = { n, g: [$("tr-eig-g").value], kg: $("tr-eig-kg").checked, s: false };
     e.uebungen.push({ ue: id, saetze: [] });
-  } else if (a === "oeffnen") { trPlanAnsicht = false; TR.offen = b.closest("[data-e]").dataset.e; TR.planEdit = null; trSpeichern(); renderTraining(); return scrollTo(0, 0); }
-  else if (a === "loeschen") {
+  } else if (a === "loeschen") {
     const id = b.closest("[data-e]").dataset.e, x = TR.einheiten.find(y => y.id === id);
     if (!x._weg) { TR.einheiten.forEach(y => delete y._weg); x._weg = true; return trNeuZeichnen(); }
-    TR.einheiten = TR.einheiten.filter(y => y.id !== id); if (TR.offen === id) TR.offen = null;
+    TR.einheiten = TR.einheiten.filter(y => y.id !== id); if (TR.offen === id) { TR.offen = null; trTimerStopp(); } if (trAnsehen === id) trAnsehen = null;
   } else if (a === "export") {
     const el = document.createElement("a"); el.href = URL.createObjectURL(new Blob([JSON.stringify(TR, null, 1)], { type: "application/json" }));
     el.download = `trainingstagebuch-${heute()}.json`; document.body.appendChild(el); el.click(); setTimeout(() => { URL.revokeObjectURL(el.href); el.remove(); }, 1000); return;
   } else return;
   if (a !== "loeschen") TR.einheiten.forEach(y => delete y._weg);
+  trVerwerfen = false;
   trSpeichern(); trNeuZeichnen();
 });
 document.addEventListener("change", async (ev) => {
@@ -322,7 +361,7 @@ document.addEventListener("change", async (ev) => {
   if (t.id === "tr-datum" && t.value) e.datum = t.value;
   if (t.id === "tr-p-name") e.name = t.value.trim();
   if (t.id === "tr-pause") TR.pause[e.ziel] = Math.max(0, +t.value || 0);
-  if (t.dataset.l) { e.lauf[t.dataset.l] = t.value === "" ? null : t.dataset.l === "notiz" ? t.value : +t.value; trSpeichern(); return trNeuZeichnen(); }
+  if (t.dataset.l) { e.lauf = e.lauf || {}; e.lauf[t.dataset.l] = t.value === "" ? null : t.dataset.l === "notiz" ? t.value : +t.value; trSpeichern(); return trNeuZeichnen(); }
   if (t.dataset.f) {
     const u = e.uebungen[+t.closest("[data-u]").dataset.u], s = u.saetze[+t.closest("[data-s]").dataset.s];
     s[t.dataset.f] = t.value === "" ? null : +t.value;
@@ -330,3 +369,5 @@ document.addEventListener("change", async (ev) => {
   trSpeichern();
   const h = $("tr-hinweise"); if (h) h.innerHTML = trHinweiseHTML(e, !!TR.planEdit);
 });
+/* Menü ⋯ schließt beim Tippen außerhalb */
+document.addEventListener("click", (ev) => { document.querySelectorAll(".tr-menu[open]").forEach(m => { if (!m.contains(ev.target)) m.open = false; }); });
