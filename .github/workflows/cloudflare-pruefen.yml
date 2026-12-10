@@ -1,0 +1,26 @@
+# Prüft nur, ob die Cloudflare-Secrets vorhanden und gültig sind. Gibt keine Werte aus.
+name: Cloudflare-Zugang prüfen
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/cloudflare-pruefen.yml"]
+permissions:
+  contents: read
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Secret CLOUDFLARE_API_TOKEN vorhanden
+        env: { T: "${{ secrets.CLOUDFLARE_API_TOKEN }}" }
+        run: test -n "$T"
+      - name: Secret CLOUDFLARE_ACCOUNT_ID vorhanden
+        env: { A: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}" }
+        run: test -n "$A"
+      - name: Token gültig und Konto erreichbar
+        env:
+          T: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          A: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+        run: |
+          ok=$(curl -s -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/accounts/$A/workers/scripts" | python3 -c "import sys,json; print(json.load(sys.stdin).get('success'))")
+          echo "Zugriff auf Workers: $ok"
+          test "$ok" = "True"
