@@ -139,6 +139,11 @@ Jede Wirkung in `matrix` hat `pop` (Zielgruppe der Studien: `alle`, `einsteiger`
 - „Im Detail“-Abschnitte starten in der App und am Handy geschlossen.
 - Das Trainingstagebuch (`js/training.js`) nutzt dieselben Grenzen für seine Hinweise (Kraft: > 5 Wochensätze pro Muskelgruppe; Hypertrophie: > 6 Sätze pro Übung und Einheit; Pausenvorgaben 180 s / 90 s). Ändert sich die Studienlage dazu, Texte und Grenzwerte dort mit anpassen.
 
+## Online-Sicherung und Push (Sync-Server)
+- `worker/index.js` ist ein Cloudflare Worker (kostenloser Tarif) unter `https://ts-sync.ts-performance.workers.dev`; veröffentlicht wird er automatisch über `.github/workflows/cloudflare-deploy.yml` bei Änderungen in `worker/` (Secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`; nie ausgeben). Die Adresse steht in `data/sync.json`, die CSP in `js/frueh.js` erlaubt nur diesen Host.
+- `js/sync.js`: Daten werden im Browser mit dem Passwort des Nutzers verschlüsselt (PBKDF2 + AES-GCM); der Server speichert nur den verschlüsselten Block, Push-Uhrzeiten und Wochentage. Bei Aktualisierungsläufen nichts daran ändern, außer ein [Bug]-Issue betrifft es.
+- Kostenloser Tarif: höchstens 1000 Schreibvorgänge pro Tag in KV; deshalb wird gebündelt (20 s) hochgeladen und das Push-Abo nur bei Änderungen gesendet.
+
 ## Code sauber halten
 Aufbau: `index.html` ist nur das Gerüst; Gestaltung in `css/style.css`, Programmcode in `js/` (`grundlagen` → `themen` → `seiten` → `werkzeuge` → `diagramme` → `app`, in dieser Reihenfolge geladen; `app.js` startet die Seite und bleibt die letzte). Neue Dateien in `index.html`, `sw.js` und der Liste in `js/app.js` (`speichernAlles`) eintragen und `CACHE` in `sw.js` hochzählen.
 Graphify: Das Repository ist bei Graphify indexiert (Codegraph aus Funktionen, Aufrufen und Abhängigkeiten). Vor dem Löschen oder Umbauen einer Funktion mit `graphify_callers` bzw. `graphify_impact` prüfen, wer sie nutzt; der Graph beschreibt den Stand des angegebenen Commits, bei neueren Änderungen die Datei selbst lesen. Ist Graphify nicht verfügbar, genügt `tools/pruefen.py` plus Textsuche.
