@@ -4,7 +4,7 @@
   "letzte_abfrage_edat": "2026/12/04",
   "query": "(curcumin[MeSH Terms] OR curcumin*[tiab] OR curcuminoid*[tiab] OR turmeric[tiab] OR \"Curcuma longa\"[tiab]) AND (supplement*[tiab] OR oral*[tiab] OR randomi*[tiab] OR trial*[tiab] OR formulation*[tiab]) AND (exercise[tiab] OR athlet*[tiab] OR sport*[tiab] OR \"muscle damage\"[tiab] OR soreness[tiab] OR \"creatine kinase\"[tiab] OR \"C-reactive protein\"[tiab] OR \"inflammatory markers\"[tiab] OR interleukin*[tiab] OR \"joint pain\"[tiab] OR osteoarthritis[tiab] OR \"physical performance\"[tiab] OR bioavailab*[tiab] OR hepatotox*[tiab] OR \"liver injury\"[tiab] OR recovery[tiab]) AND humans[MeSH Terms] AND english[lang]",
   "profil": "ernaehrung",
-  "gesamt": 1587,
+  "gesamt": 1592,
   "hinweis": "Erstsichtung: Übersichtsarbeiten manuell nach Titel (bei Aufnahme nach Abstract) geprüft; übrige Einträge regelbasiert nach Titel klassifiziert."
  },
  "codes": {
@@ -1608,7 +1608,9 @@
   "41029009": "P",
   "38857152": "A",
   "38220376": "A",
-  "40579315": "A"
+  "40579315": "A",
+  "42859601": "X",
+  "42761264": "X"
  },
  "d": {
   "23922235": {

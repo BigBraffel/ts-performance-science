@@ -1,7 +1,7 @@
 {
  "id": "vitamin-d-k2",
  "title": "Vitamin D3 und K2",
- "stand": "2026-12-04",
+ "stand": "2026-12-10",
  "lead": "Wie häufig ist ein Vitamin-D-Mangel bei Sportlern, verbessert Vitamin D Kraft und Leistung, schützt es vor Infekten und Knochenbrüchen, und was ist zu Vitamin K2 belegt? Zusammengefasst aus Metaanalysen.",
  "kurz": "Vitamin-D-Mangel ist bei Sportlern häufig, ein Leistungseffekt ist aber nicht gesichert, und ohne Mangel schützt Vitamin D die Knochen nicht.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -132,7 +132,8 @@
     "13 Studien mit 532 Sportlern: 3 000–5 000 IE/Tag hoben unzureichende Spiegel auch im Winter in den ausreichenden Bereich, die körperliche Leistung verbesserte sich aber nicht signifikant (Farrokhyar et al., 2017).",
     "5 Studien mit 163 Sportlern: Spiegel erreichten den ausreichenden Bereich, Kraft (Bankdrücken-1RM, Quadrizeps) verbesserte sich nicht signifikant; die gepoolte Effektstärke war fehlerhaft berechnet und wurde später korrigiert (Han et al., 2019; Trexler, 2024).",
     "Individualdaten aus 4 Studien (n = 260; 2 800–7 000 IE/Tag, 3–9 Monate): kein Effekt auf Kraft, Funktion, Körperzusammensetzung oder Lebensqualität, auch nicht bei unzureichenden Spiegeln; bei Nicht-Adipösen teils ungünstige Effekte auf die Kraft (Bislev et al., 2022).",
-    "28 Studien mit 1 675 Erwachsenen: Vitamin D zusätzlich zum Training hob den Spiegel (+34,11 nmol/l), verbesserte aber Körperzusammensetzung und Beinpresskraft nicht; Kniestrecker (+4,36 kg) und Griffkraft (vor allem Ältere, hohe Dosen) leicht verbessert (Kazeminasab et al., 2026)."
+    "28 Studien mit 1 675 Erwachsenen: Vitamin D zusätzlich zum Training hob den Spiegel (+34,11 nmol/l), verbesserte aber Körperzusammensetzung und Beinpresskraft nicht; Kniestrecker (+4,36 kg) und Griffkraft (vor allem Ältere, hohe Dosen) leicht verbessert (Kazeminasab et al., 2026).",
+    "54 RCTs (10 107 Teilnehmende), Dosen von ≤ 500 bis > 2000 IE/Tag mit oder ohne Calcium: keine Dosis verbesserte Muskelmasse, Beinkraft oder körperliche Funktion; nur > 2000 IE plus Calcium erhöhte die Griffkraft minimal (+1,36 kg), unterhalb der klinisch bedeutsamen Schwelle und nicht robust (Yu et al., 2026)."
    ],
    "critic": "Ein gutes Beispiel für kritische Bewertung: Ältere positive Befunde stammen überwiegend aus älteren Populationen mit Mangel (Beaudart et al., 2014) oder aus einer kleinen Analyse mit 310 jungen Erwachsenen (Tomlinson et al., 2015). Neuere Analysen speziell bei Sportlern (Farrokhyar et al., 2017; Zhang et al., 2019; Gu et al., 2026), eine Individualdaten-Metaanalyse (Bislev et al., 2022) und eine große Analyse zur Kombination mit Training (Kazeminasab et al., 2026) finden keinen gesicherten Effekt. Einzelne positive Befunde (z. B. Unterkörperkraft) halten einer methodisch korrekten Reanalyse nicht stand (Trexler, 2024). Wahrscheinlichste Lesart: bei ausreichend versorgten jungen Sportlern kein Leistungseffekt; ein kleiner Nutzen ist allenfalls bei Älteren mit ausgeprägtem Mangel plausibel.",
    "figs": [
@@ -268,7 +269,8 @@
     "farrokhyar2017",
     "han2019",
     "bislev2022",
-    "kazeminasab2026"
+    "kazeminasab2026",
+    "yu2026"
    ]
   },
   {
@@ -551,6 +553,10 @@
  ],
  "changelog": [
   {
+   "d": "10.12.2026",
+   "t": "Netzwerk-Metaanalyse nach Dosisstufen ergänzt: kein Nutzen für Muskelmasse, Kraft oder Funktion."
+  },
+  {
    "d": "04.12.2026",
    "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 3 weitere Wirkung(en) aus 3 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
   },
@@ -799,6 +805,14 @@
    "pmid": "37560437",
    "apa": "EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA). (2023). Scientific opinion on the tolerable upper intake level for vitamin D, including the derivation of a conversion factor for calcidiol monohydrate. <em>EFSA Journal, 21</em>(8), Artikel e08145.",
    "doi": "10.2903/j.efsa.2023.8145"
+  },
+  "yu2026": {
+   "short": "Yu et al., 2026",
+   "year": 2026,
+   "type": "Netzwerk-Metaanalyse",
+   "basis": "Abstract",
+   "apa": "Yu, W., Jin, K., Zhang, Y., Wang, H. &amp; Cai, J. (2026). Comparative efficacy of dose-stratified vitamin D interventions with or without calcium on muscle mass, muscle strength, and physical performance: A systematic review and Bayesian network meta-analysis of randomized controlled trials. <em>Frontiers in Nutrition, 13</em>, Artikel 1986255.",
+   "doi": "10.3389/fnut.2026.1986255"
   }
  },
  "matrix": [
@@ -922,6 +936,21 @@
       "bislev2021"
      ],
      "t": "Test um 0,15 s langsamer absolviert (19 Studien, n = 5223), praktisch bedeutungslos.",
+     "v": "leistung",
+     "pop": "alle"
+    },
+    {
+     "n": "Muskelmasse, Kraft und Funktion (alle Dosen)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 54,
+     "p": 10107,
+     "s": [
+      "yu2026"
+     ],
+     "t": "Keine Dosisstufe wirksam; Griffkraft +1,36 kg nur bei > 2000 IE plus Calcium, unter der klinischen Schwelle (Yu et al., 2026).",
      "v": "leistung",
      "pop": "alle"
     }

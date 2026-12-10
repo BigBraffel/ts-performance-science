@@ -295,7 +295,6 @@ async function renderZiel() {
   $("main").innerHTML = `<section>
     <h1>Mein Ziel</h1>
     <p class="lead">Ziel wählen: Die Seite stellt zusammen, welche Themen dafür wichtig sind und welche Supplemente laut Studienlage etwas bringen – oder nachweislich nicht. Erst Training und Ernährung, dann Supplemente.</p>
-    ${zgButtons("ziel-zg")}
     <div class="filters" role="group" aria-label="Ziel" id="goal-btns">${GOALS.map(x => `<button type="button" data-f="${x.id}" aria-pressed="${x.id === g.id}">${x.title}</button>`).join("")}</div>
     <h2>1. Training und Ernährung</h2>
     <div class="goal-grid">${tp.map(t => { const k = (t.takeaways || [])[0]; return `<a class="card goal-card" href="#${t.id}"><span class="area">${naviOf(t.id)}</span><h3>${t.title}</h3>${k ? `<p>${strip(k.t)}${k.p ? ": " + strip(k.p) : ""}</p>` : ""}<span class="go">Zum Thema →</span></a>`; }).join("")}</div>

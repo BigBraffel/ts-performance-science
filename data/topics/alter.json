@@ -1,7 +1,7 @@
 {
  "id": "alter",
  "title": "Training im Alter",
- "stand": "2026-11-21",
+ "stand": "2026-12-10",
  "def": {
   "t": "Altern geht auch ohne chronische Erkrankung mit einem Verlust an Muskelmasse, Kraft und körperlicher Funktion einher; das senkt die Belastbarkeit und macht anfälliger für schwerwiegende Ereignisse. Training im Alter soll diesem Verlust entgegenwirken, vor allem durch Krafttraining. Multikomponententraining kombiniert mehrere Trainingsformen, typischerweise Ausdauer, Kraft und Gleichgewicht.",
   "s": [
@@ -110,7 +110,8 @@
     "47 Studien mit 1 079 Personen: Die Kraft stieg um 9,8 bis 31,6 kg bzw. 24–33 % je nach Übung; höhere Intensität ging mit größeren Zuwächsen einher (Peterson et al., 2010).",
     "49 Studien mit 1 328 Personen: Die fettfreie Masse nahm im Mittel um 1,1 kg [0,9; 1,2] zu; mehr Volumen brachte mehr, mit steigendem Alter fiel der Zuwachs geringer aus; hohe Heterogenität (I² 84 %) (Peterson et al., 2011).",
     "22 Studien mit sehr alten Menschen: Krafttraining steigerte die Kraft (ES 0,97 [0,50; 1,44]), auch bei über 80-Jährigen (ES 1,28 [0,28; 2,29]), und die Muskelgröße (ES 0,30 [0,10; 0,50]); die Griffkraft änderte sich nicht gesichert (Grgic et al., 2020).",
-    "28 Studien: Krafttraining vergrößerte Beinmuskulatur (SMD 0,34 [0,16; 0,52]) und Faserquerschnitt (SMD 0,54 [0,24; 0,84]); die mit DXA gemessene Beinmagermasse änderte sich nicht gesichert (de Santana et al., 2024)."
+    "28 Studien: Krafttraining vergrößerte Beinmuskulatur (SMD 0,34 [0,16; 0,52]) und Faserquerschnitt (SMD 0,54 [0,24; 0,84]); die mit DXA gemessene Beinmagermasse änderte sich nicht gesichert (de Santana et al., 2024).",
+    "Ältere Erwachsene, 11 RCTs: Kreatin plus Krafttraining steigerte die Kraft stärker als Krafttraining allein (g = 0,31 [0,18; 0,45]; moderate Vertrauenswürdigkeit); Muskelmasse (g = 0,35 [−0,09; 0,78]) und körperliche Funktion (g = 0,47 [−0,08; 1,03]) nicht signifikant. Dosis, Ladephase und Dauer veränderten den Effekt nicht (Yao et al., 2026)."
    ],
    "critic": "Die Kraftwirkung ist über viele Analysen konsistent und groß. Der Muskelzuwachs ist kleiner und hängt von der Messmethode ab: Bildgebung des Muskels zeigt ihn, die Magermasse per DXA oft nicht (de Santana et al., 2024). Ein großer Teil des Kraftgewinns beruht vermutlich auf neuronaler Anpassung (siehe <a href=\"#maximalkraft\">Maximalkrafttraining</a>). Die Studien sind meist kurz und klein, die Heterogenität ist hoch; die Richtung des Effekts ist aber nicht strittig.",
    "figs": [
@@ -183,7 +184,8 @@
     "peterson2010",
     "peterson2011",
     "grgic2020",
-    "desantana2024"
+    "desantana2024",
+    "yao2026"
    ]
   },
   {
@@ -674,6 +676,10 @@
  ],
  "changelog": [
   {
+   "d": "10.12.2026",
+   "t": "Metaanalyse zu Kreatin plus Krafttraining bei Älteren ergänzt (Yao et al., 2026)."
+  },
+  {
    "d": "21.11.2026",
    "t": "Erstfassung: PubMed-Sichtung von 4 103 Einträgen, 511 Übersichtsarbeiten nach Titel geprüft, 29 Quellen aufgenommen."
   }
@@ -952,6 +958,15 @@
    "pmid": "41678236",
    "apa": "Yuan, J., Li, F., Shi, S. &amp; Wu, Z. (2026). The relative effects of different exercise modes on physical and metabolic health in older adults: A network meta-analysis. <em>The Journals of Gerontology. Series A, Biological Sciences and Medical Sciences, 81</em>(4), Artikel glag030.",
    "doi": "10.1093/gerona/glag030"
+  },
+  "yao2026": {
+   "short": "Yao et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42712402",
+   "apa": "Yao, L., Yang, D. &amp; Gao, J. (2026). Effects of resistance training combined with creatine supplementation on muscle strength, physical function, and muscle mass in older adults: A systematic review and three-level meta-analysis. <em>Frontiers in Nutrition, 13</em>, 1919884.",
+   "doi": "10.3389/fnut.2026.1919884"
   }
  },
  "kern": [

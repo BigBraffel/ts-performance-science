@@ -1,7 +1,7 @@
 {
  "id": "ashwagandha",
  "title": "Ashwagandha",
- "stand": "2026-11-23",
+ "stand": "2026-12-10",
  "lead": "Senkt Ashwagandha Stress und Cortisol, verbessert es Schlaf, Kraft und Ausdauer, und wie sicher ist die Pflanze für Leber und Schilddrüse? Zusammengefasst aus Metaanalysen, systematischen Reviews und Sicherheitsübersichten.",
  "kurz": "Ashwagandha senkt Cortisol und verbessert den Schlaf etwas; der Leistungsvorteil ist klein und unsicher, und seltene Leberschäden sind beschrieben.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -104,7 +104,8 @@
     "7 Studien zu Cortisol und 6 zu Stress (n = 488): Cortisol −1,16 µg/dl [−1,64; −0,69], aber kein Effekt auf den empfundenen Stress (SMD −0,355 [−1,188; 0,47]); kein Publikationsbias (Albalawi, 2025).",
     "23 Studien mit 1706 Personen: Cortisol SMD −1,18 (p &lt; 0,04), Serotonin +31,75 ng/ml (Fornalik et al., 2026). Systematischer Review mit 9 Studien über 30 bis 112 Tage: Cortisol sank, ohne relevante Nebenwirkungen; Auswirkungen auf die Nebennierenfunktion wurden nicht untersucht (Della Porta et al., 2023).",
     "22 Studien: Stress, Depression und Angst verbessert, mit Dosis-Wirkungs-Beziehung für Stress (Alsanie et al., 2026). Bei Menschen mit Angststörungen oder Schlaflosigkeit (5 Studien, n = 254): Hamilton-Angstskala −5,96 [−10,34; −1,59], I² = 98 % (Fatima et al., 2024).",
-    "Erster systematischer Review (5 Studien): alle fanden stärkere Verbesserungen als Placebo, bei möglicher Verzerrung (Pratte et al., 2014)."
+    "Erster systematischer Review (5 Studien): alle fanden stärkere Verbesserungen als Placebo, bei möglicher Verzerrung (Pratte et al., 2014).",
+    "Dosis-Wirkungs-Metaanalyse, 13 RCTs: Je 100 mg/Tag sank das morgendliche Serum-Cortisol um 0,42 µg/dL, je 10 mg Withanolide um 0,52 µg/dL (beide p < 0,001); für TSH und Speichel-Cortisol nur explorative, schwächere Zusammenhänge (Rajaie et al., 2026)."
    ],
    "critic": "Die Cortisolsenkung ist über mehrere Metaanalysen am einheitlichsten. Beim empfundenen Stress widersprechen sich die Analysen: Akhgarjand et al. (2022) fanden einen großen Effekt, Albalawi (2025) keinen. Die sehr großen Effektstärken (SMD um −1,5) bei extremer Heterogenität (I² bis 98 %) und niedriger Evidenzsicherheit sprechen dafür, dass kleine, teils verzerrte Studien den gepoolten Effekt aufblähen. Die im Abstract von Alsanie et al. (2026) genannten SMD um −6 sind unplausibel und werden hier nicht verwendet. Wahrscheinlich gibt es einen echten, aber kleineren Effekt auf Stress als gepoolt angegeben.",
    "figs": [
@@ -167,7 +168,8 @@
     "fatima2024",
     "albalawi2025",
     "fornalik2026",
-    "alsanie2026"
+    "alsanie2026",
+    "rajaie2026"
    ]
   },
   {
@@ -486,6 +488,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Dosis-Wirkungs-Metaanalyse zu Cortisol und Schilddrüsenwerten ergänzt (Rajaie et al., 2026)."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert (Zielgruppe der Studien je Befund ergänzt)."
@@ -1027,6 +1033,15 @@
    "apa": "Li, L., Zhang, X., Hao, J., Tian, X., Zhu, Y., Yang, Y., Qiu, B. &amp; Wen, J. (2026b). Evaluating the safety of ashwagandha as a food additive: A focus on reproductive, thyroid, and immune system effects. <em>Phytotherapy Research, 40</em>(8), 4862–4879.",
    "doi": "10.1002/ptr.70157",
    "pmcid": "PMC13436226"
+  },
+  "rajaie2026": {
+   "short": "Rajaie et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "43127897",
+   "apa": "Rajaie, S. H., Mohseni-Takalloo, S., Sangsefidi, Z. S., Nimrouzi, M. &amp; Hashempur, M. H. (2026). A GRADE-Assessed dose-response meta-analysis on the effects of ashwagandha and withanolides on thyroid hormones, morning serum cortisol, and morning salivary cortisol levels. <em>Journal of Dietary Supplements, None</em>, 1–25.",
+   "doi": "10.1080/19390211.2026.2768187"
   }
  },
  "dosis": [

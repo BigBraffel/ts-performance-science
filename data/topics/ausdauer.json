@@ -1,7 +1,7 @@
 {
  "id": "ausdauer",
  "title": "Ausdauertraining",
- "stand": "2026-11-20",
+ "stand": "2026-12-10",
  "intro": "<h3>Das 5-Zonen-Modell auf dieser Seite</h3>\n<p>Die Zonen sind an den beiden individuellen Schwellen verankert, weil sie physiologische Bereiche abgrenzen: die erste Laktat- bzw. Ventilationsschwelle (LT1/VT1) trennt den moderaten vom schweren Bereich, die zweite Schwelle bzw. die kritische Leistung (LT2/CP) den schweren vom sehr schweren Bereich. Für die erste Grenze gibt es gute Belege; die zweite lässt sich am verlässlichsten über die kritische Leistung bzw. Geschwindigkeit bestimmen (Jamnick et al., 2020). Feste Prozentwerte der maximalen Herzfrequenz geben die Schwellen nur ungenau wieder; die Zonen sollten daher per Test bestimmt werden.</p>\n<div class=\"zone-scale\">\n<div><b>Zone 1</b>Regeneration<span class=\"cite\">deutlich unter LT1</span></div>\n<div><b>Zone 2</b>Grundlage<span class=\"cite\">bis LT1/VT1</span></div>\n<div><b>Zone 3</b>Tempo<span class=\"cite\">zwischen LT1 und LT2</span></div>\n<div><b>Zone 4</b>Schwelle<span class=\"cite\">um LT2 / kritische Leistung</span></div>\n<div><b>Zone 5</b>VO₂max<span class=\"cite\">über LT2 bis maximal</span></div></div>\n<p class=\"cite\">In Studien zur Intensitätsverteilung werden Zone 1–2 meist als „niedrig“, Zone 3 als „Schwelle/mittel“ und Zone 4–5 als „hoch“ zusammengefasst. Polarisiert = viel niedrig, wenig mittel, etwas hoch; pyramidal = viel niedrig, weniger mittel, noch weniger hoch.</p>",
  "lead": "Was bewirkt Training in den einzelnen Intensitätszonen, und wie sollte die Intensität über die Woche verteilt werden? Zusammengefasst aus Metaanalysen, Netzwerk-Metaanalysen und einem Umbrella Review. Zielgrößen sind vor allem die maximale Sauerstoffaufnahme (VO₂max), die Schwellen und Zeitfahrleistungen.",
  "kurz": "Lockeres Training wirkt deutlich, Intervalle steigern die VO₂max zusätzlich, und die genaue Intensitätsverteilung ist zweitrangig.",
@@ -296,7 +296,8 @@
     "Bei Frauen verbesserten moderates bis kräftiges Dauertraining und HIIT die VO₂max gleich stark (Differenz −0,42 ml/kg/min [−1,43; 0,60]); lange Intervalle wirkten besser als kurze, mehr Einheiten brachten mehr (Lindner et al., 2023).",
     "Umbrella Review (16 Reviews, 393 Studien): Sprintintervalle verbessern die Fitness gegenüber keinem Training (SMD 0,59 [0,43; 0,74]), aber nicht stärker als moderates Dauertraining (SMD 0,07 [−0,03; 0,16]); 9 von 16 Reviews hatten niedrige oder kritisch niedrige Qualität (Liang et al., 2026).",
     "HIIT gegenüber Sprintintervallen bei Trainierten: kein Gesamtunterschied im Zeitfahren (0,9 %) und in der VO₂max; lange HIIT-Intervalle (≥ 4 min) verbesserten das Zeitfahren aber um 2 % mehr als Sprints, HIIT die maximale aerobe Leistung stärker (ES 0,70) (Rosenblat et al., 2020).",
-    "32 Studien: Nur HIIT steigerte die Herzleistung (Schlagvolumen +14,1 %, Herzzeitvolumen +12,6 %); Sprintintervalle wirkten eher peripher (Kapillardichte +13,8 % bei Aktiven). Beide erhöhten die Citratsynthase-Aktivität (Rosenblat et al., 2022)."
+    "32 Studien: Nur HIIT steigerte die Herzleistung (Schlagvolumen +14,1 %, Herzzeitvolumen +12,6 %); Sprintintervalle wirkten eher peripher (Kapillardichte +13,8 % bei Aktiven). Beide erhöhten die Citratsynthase-Aktivität (Rosenblat et al., 2022).",
+    "Trainierte Sportler, 61 Studien: Als Ergänzung zum normalen Training steigerten HIIT und Sprintintervalle die VO2max am beständigsten, ebenso Blutflussrestriktion, Hypoxietraining und Kleinfeldspiele; Alter, Ausgangs-VO2max und Dauer änderten den Effekt nicht; niedrige Vertrauenswürdigkeit (Li et al., 2026)."
    ],
    "critic": "Dass Intervalle die VO₂max wirksam steigern, ist über viele Metaanalysen und Gruppen gesichert, bei Frauen und Männern gleich (Lock et al., 2024) und auch bei trainierten Mannschaftssportlern (Zeng et al., 2026). Strittig ist die Überlegenheit gegenüber Dauertraining: Bi et al. (2026; 115 Studien) finden einen Vorteil, der mit dem Trainingsstand wächst; das Umbrella Review von Liang et al. (2026) findet für Sprintintervalle keinen Vorteil gegenüber Dauertraining, und bei Frauen waren HIIT und Dauertraining gleichwertig (Lindner et al., 2023). Wahrscheinlich gilt: Ein Vorteil besteht vor allem für längere HIIT-Intervalle (bei Rosenblat et al., 2020: ab 4 min) und bei Trainierten; kurze Sprintintervalle sind vor allem zeiteffizient, aber nicht wirksamer. Das passt zu den Mechanismen: Nur HIIT verbesserte die Herzleistung (Rosenblat et al., 2022). Viele Übersichtsarbeiten haben mäßige bis sehr geringe methodische Qualität. Programme unter vier Wochen sind zu kurz.",
    "figs": [
@@ -390,7 +391,8 @@
     "lindner2023",
     "liang2026",
     "rosenblat2020",
-    "rosenblat2022"
+    "rosenblat2022",
+    "li2026"
    ]
   },
   {
@@ -765,6 +767,10 @@
  ],
  "changelog": [
   {
+   "d": "10.12.2026",
+   "t": "Netzwerk-Metaanalyse zu ergänzendem Training für die VO2max trainierter Sportler ergänzt."
+  },
+  {
    "d": "20.11.2026",
    "t": "PubMed: 1 neuer Eintrag gesichtet (regelbasiert), 0 aufgenommen. Markierte Quelle aktualisiert: Autoren der Netzwerk-Metaanalyse zur Intensitätsverteilung nun in PubMed erfasst (Li et al., 2026), Zitat vervollständigt."
   },
@@ -981,7 +987,7 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "36361141",
-   "apa": "Westmacott, A., Sanal-Hayes, N. E. M., McLaughlin, M., Mair, J. L. &amp; Hayes, L. D. (2022). High-Intensity interval training (HIIT) in hypoxia improves maximal aerobic capacity more than HIIT in normoxia: A systematic review, meta-analysis, and meta-regression. <em>International Journal of Environmental Research and Public Health, 19</em>(21), Artikel 14261.",
+   "apa": "Westmacott, A., Sanal-Hayes, N. E. M., McLaughlin, M., Mair, J. L. &amp; Hayes, L. D. (2022). High-intensity interval training (HIIT) in hypoxia improves maximal aerobic capacity more than HIIT in normoxia: A systematic review, meta-analysis, and meta-regression. <em>International Journal of Environmental Research and Public Health, 19</em>(21), Artikel 14261.",
    "doi": "10.3390/ijerph192114261",
    "pmcid": "PMC9658399"
   },
@@ -1001,9 +1007,18 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "33143175",
-   "apa": "Granero-Gallegos, A., González-Quílez, A., Plews, D. &amp; Carrasco-Poyatos, M. (2020). HRV-Based training for improving VO2max in endurance athletes. A systematic review with meta-analysis. <em>International Journal of Environmental Research and Public Health, 17</em>(21), Artikel 7999.",
+   "apa": "Granero-Gallegos, A., González-Quílez, A., Plews, D. &amp; Carrasco-Poyatos, M. (2020). HRV-based training for improving VO2max in endurance athletes. A systematic review with meta-analysis. <em>International Journal of Environmental Research and Public Health, 17</em>(21), Artikel 7999.",
    "doi": "10.3390/ijerph17217999",
    "pmcid": "PMC7663087"
+  },
+  "li2026": {
+   "short": "Li et al., 2026",
+   "year": 2026,
+   "type": "Netzwerk-Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42597392",
+   "apa": "Li, D., Zhou, F., Li, X., Shibo, K., Wang, J., Feng, X. &amp; Wu, J. (2026). Comparative and dose-response effects of supplementary exercise training on VO2max in trained athletes: A systematic review and Bayesian network meta-analysis. <em>Frontiers in Physiology, 17</em>, 1906583.",
+   "doi": "10.3389/fphys.2026.1906583"
   }
  },
  "kern": [

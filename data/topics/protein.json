@@ -1,7 +1,7 @@
 {
  "id": "protein",
  "title": "Protein",
- "stand": "2026-12-04",
+ "stand": "2026-12-10",
  "lead": "Wie viel Protein braucht man für Muskelaufbau und Kraft, spielt der Zeitpunkt eine Rolle, sind pflanzliche Quellen gleichwertig, und ist eine hohe Zufuhr gesundheitlich unbedenklich? Zusammengefasst aus Metaanalysen, Dosis-Wirkungs-Analysen und einem Positionspapier.",
  "kurz": "Protein verstärkt die Trainingswirkung auf Kraft und Muskelmasse, etwa 1,6 g pro kg Körpergewicht reichen den meisten, und der Zeitpunkt ist nachrangig.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -116,7 +116,8 @@
     "49 Studien: zusätzliches Protein während Krafttrainings erhöhte das 1RM um 2,49 kg [0,64; 4,33] und die fettfreie Masse um 0,30 kg [0,09; 0,52]; über einer Gesamtzufuhr von 1,62 g/kg/Tag kein weiterer Zuwachs an fettfreier Masse. Bei Trainierten wirkte es stärker, mit zunehmendem Alter schwächer (Morton et al., 2018).",
     "105 Studien: je 0,1 g/kg/Tag mehr Protein 0,39 kg mehr fettfreie Masse unterhalb von 1,3 g/kg/Tag, oberhalb nur noch 0,12 kg (Tagawa et al., 2020).",
     "Mehr Protein brachte kleine zusätzliche Gewinne an fettfreier Masse und Beinkraft, beim Bankdrücken SMD 0,18 [0,03; 0,33] (Nunes et al., 2022).",
-    "Expertenworkshop mit über 20 Fachleuten: Für viele verbreitete Annahmen zu „optimaler“ Zufuhr, Schwellen pro Mahlzeit, Bedarf beim Abnehmen und Obergrenzen reicht die Evidenz nach Qualität, Umfang (Stichprobe, Dauer) oder Aussagekraft (Surrogatmarker) noch nicht aus (Kanter et al., 2026)."
+    "Expertenworkshop mit über 20 Fachleuten: Für viele verbreitete Annahmen zu „optimaler“ Zufuhr, Schwellen pro Mahlzeit, Bedarf beim Abnehmen und Obergrenzen reicht die Evidenz nach Qualität, Umfang (Stichprobe, Dauer) oder Aussagekraft (Surrogatmarker) noch nicht aus (Kanter et al., 2026).",
+    "Preprint, 95 Studien (4931 Teilnehmende), Dosis-Wirkung ohne festgelegten Knickpunkt: mehr Protein ging vor allem mit Krafttraining mit leicht besseren Ergebnissen einher, aber kein Vergleich zweier Zufuhrmengen zeigte einen klar bedeutsamen Unterschied; ± 0,2–0,5 g/kg/Tag waren praktisch gleichwertig, ein klares Optimum war nicht erkennbar; niedrige Vertrauenswürdigkeit (Steele et al., 2026)."
    ],
    "critic": "Die Analysen stimmen überein: deutlicher Nutzen bis etwa 1,3–1,6 g/kg, danach kleiner Zusatznutzen. Die Schwelle ist ein Mittelwert mit breitem Intervall; für manche (z. B. im Kaloriendefizit oder bei sehr hohem Trainingsumfang) kann mehr sinnvoll sein. Fettfreie Masse ist ein ungenaues Maß für Muskulatur. Ein Expertenworkshop betont, dass viele verbreitete Annahmen (feste Schwellen pro Mahlzeit, Obergrenzen) auf kurzen, kleinen Studien oder Surrogatmarkern beruhen (Kanter et al., 2026). Die Richtgröße von etwa 1,6 g/kg bleibt die am besten gestützte Zahl, sollte aber nicht als exakte Grenze gelesen werden.",
    "figs": [
@@ -194,7 +195,8 @@
     "morton2018",
     "tagawa2020",
     "nunes2022",
-    "kanter2026"
+    "kanter2026",
+    "steele2026"
    ]
   },
   {
@@ -341,7 +343,8 @@
     "150 Studien: Milchprotein (Molke, Casein) erhöhte die fettfreie Masse (+0,67 kg [0,40; 0,94]) und die magere Körpermasse (+0,41 kg [0,19; 0,62]) und senkte Fettmasse (−0,66 kg [−0,91; −0,41]), Körperfettanteil (−0,66 % [−1,03; −0,28]) und Taillenumfang (−0,69 cm [−1,16; −0,22]); kein deutlicher Effekt auf Muskelmasse und Körpergewicht; Effekte dosisabhängig (Mohammadi et al., 2025).",
     "35 Studien mit 1 902 Erwachsenen: Molkenprotein erhöhte die magere Körpermasse gegenüber Kontrollen (WMD 0,74 [0,07; 1,41]) und senkte den BMI; am größten war der Nutzen zusammen mit Krafttraining und verringerter Kalorienzufuhr (Sepandi et al., 2022).",
     "12 Studien mit 261 jungen Erwachsenen (18–30 Jahre) im Krafttraining: weder Molke noch Soja erhöhten die magere Körpermasse signifikant; Molke verbesserte Bankdrücken (MD 8,87 [5,95; 11,79]) und Kniebeuge (MD 9,60 [5,61; 13,60]) (Davis et al., 2026).",
-    "ISSN-Positionspapier: Essenzielle Aminosäuren (EAA) stimulieren die Muskelproteinsynthese in Ruhe schon ab 1,5–3,0 g, mit Plateau bei etwa 15–18 g; freie EAA stimulieren sie stärker als die gleiche Menge intaktes Protein; im Kaloriendefizit steigt der EAA-Bedarf (Ferrando et al., 2023)."
+    "ISSN-Positionspapier: Essenzielle Aminosäuren (EAA) stimulieren die Muskelproteinsynthese in Ruhe schon ab 1,5–3,0 g, mit Plateau bei etwa 15–18 g; freie EAA stimulieren sie stärker als die gleiche Menge intaktes Protein; im Kaloriendefizit steigt der EAA-Bedarf (Ferrando et al., 2023).",
+    "36 RCTs (1552 Teilnehmende) mit Krafttraining: Whey brachte am meisten fettfreie Masse (+1,24 kg [0,61; 1,87] gegenüber Placebo), gefolgt von Milch und Casein; ein Plateau zeigte sich bei etwa 30–35 g/Tag (explorativ) (Li et al., 2026)."
    ],
    "critic": "Die großen Analysen (150 bzw. 35 Studien) zeigen kleine, konsistente Verbesserungen der Körperzusammensetzung von unter 1 kg fettfreier Masse. Die kleine Analyse an jungen Erwachsenen (Davis et al., 2026; 261 Personen) fand keinen Massezuwachs, aber Kraftgewinne; bei so wenigen Teilnehmenden ist das eher eine Frage der Teststärke als ein echter Widerspruch. Wahrscheinlich ist der Massezuwachs klein, aber real. Mehrere Autorinnen und Autoren haben Verbindungen zur Supplementindustrie. Präparate wirken vermutlich vor allem, weil sie die Tagesmenge erhöhen; ein Vorteil gegenüber Lebensmitteln mit gleicher Proteinmenge ist nicht gezeigt. Die EAA-Aussagen beruhen überwiegend auf akuten Syntheseraten, nicht auf Langzeitzuwachs.",
    "figs": [
@@ -393,7 +396,8 @@
     "mohammadi2025",
     "sepandi2022",
     "davis2026",
-    "ferrando2023"
+    "ferrando2023",
+    "li2026"
    ]
   },
   {
@@ -677,9 +681,20 @@
    "p": "Nur ohne Energieabgleich signifikant.",
    "tag": "neu",
    "s": "zhao2026"
+  },
+  {
+   "y": 2026,
+   "t": "Kein festes Optimum",
+   "p": "Neue Dosis-Wirkungs-Analyse (Preprint) findet keinen klaren Knickpunkt: Mehr Protein hilft leicht, ein bestimmtes Optimum lässt sich nicht festmachen. Relativiert die feste Grenze von 1,62 g/kg.",
+   "tag": "rel",
+   "s": "steele2026"
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Relativiert: Dosis-Wirkungs-Analyse (Steele et al., 2026, Preprint) findet keinen klaren Knickpunkt bei 1,62 g/kg; Netzwerk-Metaanalyse zu Whey, Milch und Casein ergänzt."
+  },
   {
    "d": "04.12.2026",
    "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 8 weitere Wirkung(en) aus 7 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
@@ -971,6 +986,23 @@
    "pmid": "29072167",
    "apa": "Mollahosseini, M., Shab-Bidar, S., Rahimi, M. H. &amp; Djafarian, K. (2017). Effect of whey protein supplementation on long and short term appetite: A meta-analysis of randomized controlled trials. <em>Clinical Nutrition ESPEN, 20</em>, 34–40.",
    "doi": "10.1016/j.clnesp.2017.04.002"
+  },
+  "li2026": {
+   "short": "Li et al., 2026",
+   "year": 2026,
+   "type": "Netzwerk-Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42625626",
+   "apa": "Li, Y., Qin, G., Wang, Z. &amp; Zhang, J. (2026). Dose-structure-population interactions of protein supplementation combined with resistance training on body composition: A Bayesian network meta-analysis with dose-response modeling. <em>Frontiers in Nutrition, 13</em>, 1860234.",
+   "doi": "10.3389/fnut.2026.1860234"
+  },
+  "steele2026": {
+   "short": "Steele et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse (Preprint)",
+   "basis": "Abstract",
+   "apa": "Steele, J., Nunes, E., Moore, M., Lees, M. J., Roxburgh, L., Viloria Medina, A. &amp; Phillips, S. M. (2026). <em>Protein intake and changes in whole-body lean/fat-free mass, measures of muscle size or mass, strength, and physical function in healthy adults: An updated systematic review and Bayesian model averaged dose-response meta-analysis</em> [Preprint]. SportRxiv.",
+   "doi": "10.51224/sportrxiv.1166"
   }
  },
  "matrix": [
@@ -1428,7 +1460,7 @@
      ]
     }
    ],
-   "hinweis": "Das Plateau ist ein Mittelwert über viele Studien; im Kaloriendefizit liegt der Bedarf höher (siehe Energiebilanz). Höhere Mengen schadeten gesunden Nieren nicht, kosten aber Geld und Platz im Speiseplan."
+   "hinweis": "Das Plateau ist ein Mittelwert über viele Studien; im Kaloriendefizit liegt der Bedarf höher (siehe Energiebilanz). Höhere Mengen schadeten gesunden Nieren nicht, kosten aber Geld und Platz im Speiseplan. Eine neuere Dosis-Wirkungs-Analyse ohne festen Knickpunkt fand kein klares Optimum; ± 0,2–0,5 g/kg/Tag waren praktisch gleichwertig (Steele et al., 2026, Preprint)."
   }
  ]
 }

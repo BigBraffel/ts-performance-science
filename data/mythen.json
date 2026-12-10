@@ -29,12 +29,13 @@
   {
    "m": "Dehnen schützt vor Verletzungen und Muskelkater.",
    "v": "falsch",
-   "t": "Dehnen senkte die Gesamtverletzungsrate nicht signifikant und Muskelkater nur um wenige Punkte auf einer 100-Punkte-Skala. Krafttraining senkte Sportverletzungen dagegen auf etwa ein Drittel.",
+   "t": "Dehnen senkte die Gesamtverletzungsrate nicht signifikant und Muskelkater nur um wenige Punkte auf einer 100-Punkte-Skala. Krafttraining senkte Sportverletzungen dagegen auf etwa ein Drittel. Die bisher größte Metaanalyse mit über 9000 Teilnehmenden fand ebenfalls keinen Schutz (OR 0,95).",
    "topic": "dehnen",
    "s": [
     "herbert2011",
     "lauersen2014",
-    "warneke2025"
+    "warneke2025",
+    "afonso2026"
    ],
    "ev": "hoch"
   },
@@ -75,11 +76,12 @@
   {
    "m": "Mehr Protein bringt immer mehr Muskeln.",
    "v": "stark übertrieben",
-   "t": "Oberhalb von etwa 1,6 g pro kg Körpergewicht und Tag flacht der Zusatznutzen deutlich ab.",
+   "t": "Oberhalb von etwa 1,6 g pro kg Körpergewicht und Tag flacht der Zusatznutzen deutlich ab. Eine neuere Dosis-Wirkungs-Analyse (Preprint) fand zwar einen leichten Zusammenhang „mehr hilft etwas“, aber keinen Vergleich zweier Mengen mit klar bedeutsamem Unterschied.",
    "topic": "protein",
    "s": [
     "morton2018",
-    "tagawa2020"
+    "tagawa2020",
+    "steele2026"
    ],
    "ev": "hoch"
   },

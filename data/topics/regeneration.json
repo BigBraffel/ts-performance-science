@@ -1,7 +1,7 @@
 {
  "id": "regeneration",
  "title": "Regeneration nach Krafttraining",
- "stand": "2026-11-16",
+ "stand": "2026-12-10",
  "lead": "Was beschleunigt die Erholung nach einer schweren Krafteinheit, und was kann den Trainingseffekt sogar schmälern? Zusammengefasst aus Metaanalysen zu Belastungsgestaltung, Schlaf, Kälte, Massage, Kompression, Faszienrolle, Vibration, Protein und Nahrungsergänzung. Gemessen werden Kraftwiederherstellung, Muskelkater (DOMS) und Schädigungsmarker wie Kreatinkinase (CK).",
  "kurz": "Die wirksamste Regeneration ist, weniger Ermüdung zu erzeugen, und Schlafverlust kostet Leistung; Kälte, Kompression und Massage helfen vor allem dem Empfinden.",
  "rxlead": "Für Krafttrainierende. Die meisten Methoden verbessern vor allem das Empfinden (Muskelkater, Erschöpfung); auf die Kraftwiederherstellung wirken nur wenige deutlich. Erholung beginnt bei der Belastungsgestaltung selbst.",
@@ -241,7 +241,10 @@
     "Kaltwasser verbesserte nach Krafttraining die Erholung der Sprintleistung und senkte Schädigungsmarker (Choo et al., 2022).",
     "Netzwerk-Metaanalyse mit 57 Studien: Kryotherapie wirkte am besten gegen Muskelkater und für die Sprungkraft, Wechselbäder am besten für die CK (Chen et al., 2024).",
     "52 Studien, akut: Kaltwasser verbesserte gegenüber passiver Erholung nach 24 h die Schnellkraft nach exzentrischer (SMD 0,34 [0,06; 0,62]) und nach hochintensiver Belastung (SMD 0,22 [0,004; 0,43]), linderte dort Muskelkater (SMD −0,89 [−1,48; −0,29]) und verbesserte das Erholungsgefühl (SMD 0,66 [0,29; 1,03]); auf die Wiederherstellung der Kraft wirkte es nicht. Kürzere und kältere Anwendungen wirkten am besten (Moore et al., 2022).",
-    "Regelmäßiges Kaltwasser (≤ 15 °C) begleitend zum Krafttraining verringerte die Zuwächse bei Maximalkraft und Kraftausdauer (SMD −0,60 [−0,87; −0,33]) und bei ballistischer Leistung (SMD −0,61 [−1,11; −0,11]); auf Ausdaueranpassungen hatte es keinen Einfluss (Malta et al., 2021)."
+    "Regelmäßiges Kaltwasser (≤ 15 °C) begleitend zum Krafttraining verringerte die Zuwächse bei Maximalkraft und Kraftausdauer (SMD −0,60 [−0,87; −0,33]) und bei ballistischer Leistung (SMD −0,61 [−1,11; −0,11]); auf Ausdaueranpassungen hatte es keinen Einfluss (Malta et al., 2021).",
+    "Umbrella Review, 15 Metaanalysen (161 Studien): Am wirksamsten waren 10–15 min bei 10–15 bzw. 5–10 °C. Kältebäder verbesserten Schnellkraft und Sprung nach 24–48 h, senkten Muskelkater bis 96 h und CK nach 24–72 h, verbesserten aber nicht die Kraft und schwächten Kraft- und Muskelzuwachs bei regelmäßiger Anwendung (Berjisian et al., 2026).",
+    "Überlappungsbereinigtes Umbrella Review, 14 Übersichtsarbeiten: Nur beim Muskelkater ein beständiger Nutzen (SMD −1,04 bis −0,37), der aber großteils auf denselben Primärstudien beruht; Leistung und Blutwerte uneinheitlich (Liang et al., 2026).",
+    "22 RCTs: Kältebäder halfen der Maximalkraft-Erholung nicht (g = 0,08); die Sprungleistung war direkt danach schlechter (g = −0,68) und nach 24–48 h wieder gleich; Muskelkater geringer (g = −0,58) (Zhu et al., 2026)."
    ],
    "critic": "Akute Erholung und langfristige Anpassung zeigen in verschiedene Richtungen, und das ist inzwischen von mehreren Analysen gestützt: Akut verbessert Kaltwasser vor allem Empfinden und Schnellkraft, kaum die Kraft (Moore et al., 2022); regelmäßig nach Krafttraining angewendet, schwächt es den Kraftzuwachs (Malta et al., 2021; Grgic, 2023). Die Analyse von Malta et al. beruht nur auf 8 Arbeiten, passt aber in der Richtung zu Grgic. Wahrscheinlich: Kälte ist sinnvoll, wenn kurzfristig wieder Leistung gebraucht wird (Wettkampf, zwei Einheiten pro Tag), aber nicht als Routine nach jeder Krafteinheit, wenn Kraft- oder Muskelzuwachs das Ziel ist. Ausdauertraining wird nicht beeinträchtigt.",
    "figs": [
@@ -351,7 +354,10 @@
     "choo2022",
     "chen2024",
     "moore2022",
-    "malta2021"
+    "malta2021",
+    "berjisian2026",
+    "liang2026",
+    "zhu2026"
    ]
   },
   {
@@ -710,6 +716,10 @@
  ],
  "changelog": [
   {
+   "d": "10.12.2026",
+   "t": "Zwei Umbrella Reviews und eine Metaanalyse zu Kältebädern ergänzt: Muskelkater und Schnellkraft profitieren, Kraftaufbau eher nicht."
+  },
+  {
    "d": "20.11.2026",
    "t": "Definition am Seitenanfang ergänzt (Kellmann et al., 2018)."
   },
@@ -929,7 +939,7 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "30908366",
-   "apa": "Morawetz, D., Blank, C., Koller, A., Arvandi, M., Siebert, U. &amp; Schobersberger, W. (2020). Sex-Related differences after a single bout of maximal eccentric exercise in response to acute effects: A systematic review and meta-analysis. <em>Journal of Strength and Conditioning Research, 34</em>(9), 2697–2707.",
+   "apa": "Morawetz, D., Blank, C., Koller, A., Arvandi, M., Siebert, U. &amp; Schobersberger, W. (2020). Sex-related differences after a single bout of maximal eccentric exercise in response to acute effects: A systematic review and meta-analysis. <em>Journal of Strength and Conditioning Research, 34</em>(9), 2697–2707.",
    "doi": "10.1519/JSC.0000000000002867"
   },
   "kellmann2018": {
@@ -940,6 +950,33 @@
    "pmid": "29345524",
    "apa": "Kellmann, M., Bertollo, M., Bosquet, L., Brink, M., Coutts, A. J., Duffield, R., Erlacher, D., Halson, S. L., Hecksteden, A., Heidari, J., Kallus, K. W., Meeusen, R., Mujika, I., Robazza, C., Skorski, S., Venter, R. &amp; Beckmann, J. (2018). Recovery and performance in sport: Consensus statement. <em>International Journal of Sports Physiology and Performance, 13</em>(2), 240–245.",
    "doi": "10.1123/ijspp.2017-0759"
+  },
+  "berjisian2026": {
+   "short": "Berjisian et al., 2026",
+   "year": 2026,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "42816732",
+   "apa": "Berjisian, E., Miraftabi, H., Ihsan, M., Homer, K. A., Kendall, K., Roberts, L. &amp; Abbiss, C. (2026). Strategic application of post-exercise cold-water immersion to enhance performance recovery and adaptation: An umbrella review of 15 published systematic reviews with meta-analysis. <em>Sports Medicine – Open, 12</em>(1), 145.",
+   "doi": "10.1186/s40798-026-01116-8"
+  },
+  "liang2026": {
+   "short": "Liang et al., 2026",
+   "year": 2026,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "42909756",
+   "apa": "Liang, W., Ma, X., Sun, G., Liu, C. &amp; Yan, X. (2026). Cold-water immersion for post-exercise recovery: An overlap-aware umbrella review. <em>Sports Medicine – Open, 12</em>(1), 159.",
+   "doi": "10.1186/s40798-026-01132-8"
+  },
+  "zhu2026": {
+   "short": "Zhu et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42473449",
+   "apa": "Zhu, Y., Yang, L., Liu, T., Yao, F., Wang, Q. &amp; Yi, Z. (2026). Temporal dynamics of muscle strength recovery following acute cold-water immersion: A systematic review and meta-analysis. <em>PeerJ, 14</em>, e21537.",
+   "doi": "10.7717/peerj.21537"
   }
  },
  "def": {

@@ -1,7 +1,7 @@
 {
  "id": "fluessigkeit",
  "title": "Flüssigkeit und Elektrolyte",
- "stand": "2026-11-23",
+ "stand": "2026-12-10",
  "lead": "Ab wie viel Flüssigkeitsverlust leidet die Leistung, soll man nach Durst oder nach Plan trinken, und wann werden Natrium und Elektrolyte wichtig? Zusammengefasst aus Metaanalysen, systematischen Reviews und Positionspapieren (ACSM, NATA, SDA).",
  "kurz": "Dehydrierung kostet Kraft und Kraftausdauer, nach Durst zu trinken reicht meist, und die 2-%-Regel gilt nicht für jede Belastung.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -335,7 +335,8 @@
     "ACSM-Positionspapier: Ziel ist, einen Wasserverlust über 2 % des Körpergewichts zu vermeiden; wegen großer individueller Unterschiede bei Schweißrate und Elektrolytgehalt werden individuelle Trinkpläne empfohlen, die Schweißrate lässt sich über Wiegen vor und nach der Belastung bestimmen (American College of Sports Medicine et al., 2007).",
     "NATA-Positionspapier: ausreichend, aber nicht übermäßig trinken; Schweißraten messen und auf die Risiken von Unter- und Überwässerung hinweisen (McDermott et al., 2017).",
     "28 Studien: Hypotone Kohlenhydrat-Elektrolyt-Getränke hielten das Plasmavolumen während der Belastung am besten, besser als isotone Getränke und wahrscheinlich besser als Wasser (Rowlands et al., 2022).",
-    "10 Studien: Hyperhydrierung vor der Belastung (Natrium oder Glycerin) verbesserte die Zeit bis zur Erschöpfung (g 0,31 [0,13; 0,50]) und das Zeitfahren (g 0,25 [0,002; 0,51]) (McCubbin &amp; Irwin, 2024)."
+    "10 Studien: Hyperhydrierung vor der Belastung (Natrium oder Glycerin) verbesserte die Zeit bis zur Erschöpfung (g 0,31 [0,13; 0,50]) und das Zeitfahren (g 0,25 [0,002; 0,51]) (McCubbin &amp; Irwin, 2024).",
+    "24 Studien: Trinken während der Belastung verbesserte Zeitfahren nicht klar (−0,1 % [−3,6; 3,5]), senkte aber Körpertemperatur (−0,38 °C) und Puls (−6,8 Schläge/min); geplantes Trinken war nicht besser als Trinken nach Durst (0,7 % [−4,4; 6,2]) (Zhang et al., 2026)."
    ],
    "critic": "Der Wechsel in den Empfehlungen ist gut sichtbar: Das ACSM-Positionspapier von 2007 zielt auf höchstens 2 % Verlust, neuere Metaanalysen zeigen, dass Trinken nach Durst in Belastungen bis 2 Stunden ausreicht. Beides lässt sich vereinbaren: Durst genügt meist; bei langen Belastungen in Hitze, hoher Schweißrate oder wenig Trinkgelegenheiten hilft ein individueller Plan. Die Durst-Studien sind klein (82 Teilnehmende) und decken Ultra-Belastungen nicht ab.",
    "figs": [],
@@ -344,7 +345,8 @@
     "acsm2007",
     "mcdermott2017",
     "rowlands2022",
-    "mccubbin2024"
+    "mccubbin2024",
+    "zhang2026"
    ]
   },
   {
@@ -607,6 +609,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Metaanalyse zu Trinkstrategien während Ausdauerbelastung ergänzt: nach Durst trinken genügt meist."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -1169,6 +1175,15 @@
    "pmid": "31891914",
    "apa": "McCubbin, A. J., Allanson, B. A., Caldwell Odgers, J. N., Cort, M. M., Costa, R. J. S., Cox, G. R., Crawshay, S. T., Desbrow, B., Freney, E. G., Gaskell, S. K., Hughes, D., Irwin, C., Jay, O., Lalor, B. J., Ross, M. L. R., Shaw, G., Périard, J. D. &amp; Burke, L. M. (2020). Sports dietitians australia position statement: Nutrition for exercise in hot environments. <em>International Journal of Sport Nutrition and Exercise Metabolism, 30</em>(1), 83–98.",
    "doi": "10.1123/ijsnem.2019-0300"
+  },
+  "zhang2026": {
+   "short": "Zhang et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "43010950",
+   "apa": "Zhang, X., Wang, L. &amp; Liu, Z. (2026). Effects of during-exercise oral hydration strategies on endurance performance and thermophysiological strain: A systematic review with meta-analysis. <em>Frontiers in Nutrition, 13</em>, 1968824.",
+   "doi": "10.3389/fnut.2026.1968824"
   }
  }
 }

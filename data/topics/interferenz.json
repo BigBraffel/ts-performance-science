@@ -1,7 +1,7 @@
 {
  "id": "interferenz",
  "title": "Kraft- und Ausdauertraining kombiniert",
- "stand": "2026-11-21",
+ "stand": "2026-12-10",
  "lead": "Bremst Ausdauertraining den Kraft- und Muskelaufbau, wenn beides im selben Programm trainiert wird (Interferenzeffekt)? Zusammengefasst aus Metaanalysen zu Maximalkraft, Muskelwachstum, Schnellkraft und Ausdauer sowie zu Reihenfolge, Abstand, Ausdauerform, Trainingszustand, Geschlecht und Alter.",
  "kurz": "Zusätzliches Ausdauertraining schadet Maximalkraft und Muskelmasse im Mittel kaum, am ehesten der Schnellkraft; die Ausdauer profitiert.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -510,7 +510,8 @@
     "Abgeschwächter Kraftzuwachs im Unterkörper bei Männern, nicht bei Frauen; kein Unterschied nach Trainingszustand für Kraft (Huiberts et al., 2024).",
     "Kein Einfluss von Trainingszustand (untrainiert vs. aktiv) und Alter (unter vs. über 40 Jahre) (Schumann et al., 2022).",
     "49 Studien mit 2 587 Personen über 50 Jahre: kein Nachteil von kombiniertem Training gegenüber reinem Kraft- oder Ausdauertraining (Bein SMD 0,07; Oberkörper SMD −0,07 gegenüber Krafttraining) (Khalafi et al., 2022).",
-    "15 Studien mit 566 gesunden 50- bis 73-Jährigen: kombiniertes Training verbesserte Kraft (SMD 0,74), Schnellkraft (SMD 0,50) und Ausdauer (SMD 0,48); Ältere über 65 Jahre und Frauen mit größeren Kraftzuwächsen (Markov et al., 2023)."
+    "15 Studien mit 566 gesunden 50- bis 73-Jährigen: kombiniertes Training verbesserte Kraft (SMD 0,74), Schnellkraft (SMD 0,50) und Ausdauer (SMD 0,48); Ältere über 65 Jahre und Frauen mit größeren Kraftzuwächsen (Markov et al., 2023).",
+    "Frauen, 10 RCTs (450 Teilnehmerinnen): Kombiniertes Training änderte Ausdauerleistung (g = −0,03), VO2max und Laufökonomie gegenüber reinem Ausdauertraining nicht, steigerte aber die Beinkraft (g = 1,87 [0,65; 3,08]); gegenüber reinem Krafttraining kein klarer Kraftunterschied (g = −0,16) (Guo et al., 2026)."
    ],
    "critic": "Zum Trainingszustand widersprechen sich zwei Metaanalysen: Petré et al. (2021) finden den Nachteil nur bei Trainierten, Huiberts et al. (2024) mit mehr Studien keinen Unterschied nach Trainingszustand, dafür nach Geschlecht. Beide stützen aber, dass Untrainierte und Ältere kaum betroffen sind. Für Ältere ist kombiniertes Training nach zwei Metaanalysen uneingeschränkt sinnvoll. Für Frauen fehlen direkte Vergleiche: Ein systematischer Review mit 14 Studien fand keine, die den Interferenzeffekt bei Frauen gezielt untersucht hat; kombiniertes Training verbesserte bei ihnen aber Kraft und Ausdauer (Mikkonen et al., 2024).",
    "figs": [
@@ -556,7 +557,8 @@
     "schumann2022",
     "khalafi2022",
     "markov2023",
-    "mikkonen2024"
+    "mikkonen2024",
+    "guo2026"
    ]
   }
  ],
@@ -731,6 +733,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Metaanalyse zum kombinierten Training bei Frauen ergänzt."
+  },
   {
    "d": "21.11.2026",
    "t": "Erstfassung: PubMed-Sichtung von 2 303 Einträgen, 198 Übersichtsarbeiten nach Titel geprüft, 24 Quellen aufgenommen."
@@ -973,6 +979,14 @@
    "apa": "Llanos-Lagos, C., Ramirez-Campillo, R. &amp; Sáez de Villarreal, E. (2026). Heavy strength training effects on physiological determinants of endurance cyclist performance: A systematic review with meta-analysis. <em>European Journal of Applied Physiology, 126</em>(1), 193–222.",
    "doi": "10.1007/s00421-025-05883-2",
    "pmcid": "PMC12881108"
+  },
+  "guo2026": {
+   "short": "Guo et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "apa": "Guo, L., Wang, R. &amp; Gu, J. (2026). Effects of concurrent strength and endurance training on endurance performance, maximal aerobic capacity, running economy, and maximal lower-body strength in women: A systematic review and meta-analysis of randomised controlled trials. <em>Life, 16</em>(12), Artikel 2054.",
+   "doi": "10.3390/life16122054"
   }
  },
  "kern": [

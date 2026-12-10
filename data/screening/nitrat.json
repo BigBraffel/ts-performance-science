@@ -4,7 +4,7 @@
   "letzte_abfrage_edat": "2026/12/04",
   "query": "(nitrates[MeSH Terms] OR nitrate*[tiab] OR \"beetroot\"[tiab] OR \"beet root\"[tiab] OR \"Beta vulgaris\"[MeSH Terms]) AND (supplement*[tiab] OR juice[tiab] OR ingest*[tiab] OR dietary[tiab] OR intake[tiab]) AND (exercise[tiab] OR athlet*[tiab] OR performance[tiab] OR endurance[tiab] OR \"oxygen uptake\"[tiab] OR \"oxygen cost\"[tiab] OR strength[tiab] OR muscle[tiab] OR sport*[tiab] OR \"blood pressure\"[tiab] OR hypertension[tiab] OR \"endothelial function\"[tiab]) AND humans[MeSH Terms] AND english[lang]",
   "profil": "ernaehrung",
-  "gesamt": 1237,
+  "gesamt": 1239,
   "hinweis": "Erstsichtung: Übersichtsarbeiten manuell nach Titel (bei Aufnahme nach Abstract) geprüft; übrige Einträge regelbasiert nach Titel klassifiziert."
  },
  "codes": {
@@ -1256,7 +1256,8 @@
   "43092933": "X",
   "43059093": "A",
   "43056250": "X",
-  "32625505": "A"
+  "32625505": "A",
+  "43157291": "A"
  },
  "d": {
   "23580439": {
@@ -1432,6 +1433,12 @@
    "y": "2017",
    "j": "EFSA journal. European Food Safety Authority",
    "n": ""
+  },
+  "43157291": {
+   "t": "Effects of beetroot-derived nitrate on resistance exercise performance: a three-level meta-analysis and exploratory load-response analysis.",
+   "y": "2026",
+   "j": "Front Nutr",
+   "n": "Radar 10.12.2026"
   }
  }
 }

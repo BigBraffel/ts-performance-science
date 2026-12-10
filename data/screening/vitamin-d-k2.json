@@ -4,7 +4,7 @@
   "letzte_abfrage_edat": "2026/12/04",
   "query": "(\"vitamin d\"[MeSH Terms] OR \"vitamin d\"[tiab] OR cholecalciferol[tiab] OR \"vitamin d3\"[tiab] OR \"vitamin k2\"[tiab] OR menaquinone*[tiab]) AND (supplement*[tiab]) AND (exercise[tiab] OR athlet*[tiab] OR \"muscle strength\"[tiab] OR \"physical performance\"[tiab] OR \"muscle mass\"[tiab] OR \"respiratory infection*\"[tiab] OR \"stress fracture*\"[tiab]) AND humans[MeSH Terms] AND english[lang]",
   "profil": "ernaehrung",
-  "gesamt": 1593,
+  "gesamt": 1598,
   "hinweis": "Erstsichtung: Übersichtsarbeiten manuell nach Titel (bei Aufnahme nach Abstract) geprüft; übrige Einträge regelbasiert nach Titel klassifiziert."
  },
  "codes": {
@@ -1615,7 +1615,8 @@
   "42451097": "A",
   "42343002": "A",
   "40685646": "A",
-  "37560437": "A"
+  "37560437": "A",
+  "42325513": "X"
  },
  "d": {
   "25277808": {

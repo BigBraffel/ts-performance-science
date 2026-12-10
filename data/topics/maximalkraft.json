@@ -867,7 +867,8 @@
    "key": [
     "Auch mit kurzen Pausen (< 60 s) sind deutliche Kraftzuwächse möglich; für Untrainierte reichen 60–120 s (Grgic et al., 2018b).",
     "Für Trainierte werden längere Pausen (> 2 min) empfohlen, um den Kraftzuwachs zu maximieren (Grgic et al., 2018b).",
-    "Eine Metaanalyse bei Männern mit über einem Jahr Trainingserfahrung fand gepoolt einen Kraftvorteil für Pausen über 60 s (SMD 0,74 [0,29; 1,19]) (Davidson &amp; Barillas, 2025, Preprint)."
+    "Eine Metaanalyse bei Männern mit über einem Jahr Trainingserfahrung fand gepoolt einen Kraftvorteil für Pausen über 60 s (SMD 0,74 [0,29; 1,19]) (Davidson &amp; Barillas, 2025, Preprint).",
+    "21 RCTs (10 in Metaanalysen): Bei gleicher Trainingsvorgabe kein klarer Unterschied zwischen längeren und kürzeren Satzpausen für das 1RM (Oberkörper g = 0,12 [−0,60; 0,85]; Unterkörper g = 0,23 [−0,36; 0,81]); die Intervalle lassen Vorteile in beide Richtungen zu (Men et al., 2026)."
    ],
    "critic": "Schwächste Evidenz auf dieser Seite. Die Metaanalyse ist ein nicht begutachteter Preprint mit nur drei Studien im Kraft-Vergleich, die sich teils widersprechen (eine Studie begünstigt kurze Pausen), und mit Unstimmigkeiten im Text. Der gepoolte Effekt passt aber zur Empfehlung des älteren Reviews. Längere Pausen erlauben mehr Last und Wiederholungen pro Satz, wirken also wahrscheinlich über das Volumen.",
    "figs": [
@@ -971,7 +972,8 @@
    ],
    "s": [
     "grgic2018r",
-    "davidson2025"
+    "davidson2025",
+    "men2026"
    ]
   },
   {
@@ -1117,7 +1119,8 @@
     "Bilaterales Training steigerte die beidbeinige Kraft stärker (ES 0,56 [0,16; 0,96]), einbeiniges die einbeinige; Hypertrophie gleich (Kassiano et al., 2025).",
     "Maschinen und freie Gewichte: Wer Kraft steigern will, sollte so trainieren, wie die Kraft getestet bzw. gebraucht wird; für allgemeine Kraft und Muskelmasse ist die Wahl frei (Heidel et al., 2022).",
     "Variabler Widerstand: Vorteil bei Untrainierten unter 80 % 1RM, kein Unterschied bei Lasten ≥ 80 % 1RM (ES −0,04 [−0,89; 0,81]) (Lin et al., 2022).",
-    "17 Studien: variabler und klassischer Widerstand gleich wirksam für Maximalkraft im Unter- (SMD −0,10) und Oberkörper (SMD −0,17) (Andersen et al., 2022)."
+    "17 Studien: variabler und klassischer Widerstand gleich wirksam für Maximalkraft im Unter- (SMD −0,10) und Oberkörper (SMD −0,17) (Andersen et al., 2022).",
+    "24 RCTs: Einseitiges Training steigerte die einseitige Kraft (g = 0,42 [0,23; 0,60]) und Sprungleistung stärker, beidseitiges Training die beidseitige Kraft (g = −0,28 [−0,54; −0,02]) – Kraft ist bewegungsspezifisch (Xin et al., 2026)."
    ],
    "critic": "Spezifität ist der rote Faden: Kraft steigt am stärksten in der trainierten Bewegung und Kontraktionsform. Bei variablem Widerstand (Bänder, Ketten) fand eine ältere Metaanalyse einen Vorteil (Soria-Gila et al., 2015); sie wurde inzwischen zurückgezogen. Die neuere Analyse findet einen Vorteil nur bei Untrainierten unter 80 % 1RM. Wahrscheinlich ist variabler Widerstand eine Option, aber kein Muss.",
    "figs": [
@@ -1161,7 +1164,8 @@
     "kassiano2025",
     "heidel2022",
     "lin2022",
-    "andersen2022"
+    "andersen2022",
+    "xin2026"
    ]
   },
   {
@@ -1174,7 +1178,8 @@
     "Geschwindigkeits- vs. prozentbasiertes Training: kein Unterschied im Kniebeuge-1RM (MD 3,03 kg [−3,55; 9,61]), Sprung, Sprint und Richtungswechsel (Liao et al., 2021).",
     "Geschwindigkeitsbasiertes Training war bei der Maximalkraft möglicherweise wirksamer als prozentbasiertes (Zhang et al., 2022).",
     "Keine Belege für unterschiedliche Effekte von geschwindigkeitsbasiertem und klassischem Training auf Kraft, Schnellkraft oder Sprint; geringe Evidenzqualität (Orange et al., 2022).",
-    "Bei geschwindigkeitsbasiertem Training waren lineare, undulierende und konstante Programmierung wirksam; ein Wechsel des Modells etwa alle 9 Wochen könnte Stagnation vorbeugen (Zhang et al., 2023)."
+    "Bei geschwindigkeitsbasiertem Training waren lineare, undulierende und konstante Programmierung wirksam; ein Wechsel des Modells etwa alle 9 Wochen könnte Stagnation vorbeugen (Zhang et al., 2023).",
+    "27 RCTs (694 Teilnehmende): Für das Kniebeuge-1RM waren variabler Widerstand (SMD 0,62), autoregulierte Progression (APRE; 0,59) und geschwindigkeitsbasiertes Training (0,41) dem prozentbasierten Training überlegen, RPE-gesteuertes Training nicht (0,12; n. s.) (Bao et al., 2026)."
    ],
    "critic": "Geschwindigkeitsbasiertes Training ist eine gleichwertige Methode, aber nach den neueren Analysen kein klarer Vorteil; die ältere positive Analyse hatte weniger Studien. Die Wahl kann sich nach Ausstattung und Ziel richten.",
    "figs": [],
@@ -1183,7 +1188,8 @@
     "liao2021",
     "zhang2022",
     "orange2022",
-    "zhang2023"
+    "zhang2023",
+    "bao2026"
    ]
   },
   {
@@ -1979,6 +1985,32 @@
    "pmid": "26838985",
    "apa": "Suchomel, T. J., Nimphius, S. &amp; Stone, M. H. (2016). The importance of muscular strength in athletic performance. <em>Sports Medicine, 46</em>(10), 1419–1449.",
    "doi": "10.1007/s40279-016-0486-0"
+  },
+  "xin2026": {
+   "short": "Xin et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42458613",
+   "apa": "Xin, X., Liu, Q., Guo, Y., Wang, P., Li, X., Hu, Z., Wu, B., Liu, Q., Qi, Z., Chen, J., Kong, Z., Che, L. &amp; Xie, J. (2026). Comparative effects of unilateral versus bilateral training on performance adaptations: A systematic review and multilevel meta-analysis. <em>BMC Sports Science, Medicine and Rehabilitation, 18</em>(1), 475.",
+   "doi": "10.1186/s13102-026-01834-2"
+  },
+  "men2026": {
+   "short": "Men et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "apa": "Men, M., Wang, D., Tian, S. &amp; Xiong, Z. (2026). Longer versus shorter interset rest for strength adaptation during resistance training: A systematic review and meta-analysis of randomized trials. <em>Frontiers in Physiology, 17</em>, Artikel 2032957.",
+   "doi": "10.3389/fphys.2026.2032957"
+  },
+  "bao2026": {
+   "short": "Bao et al., 2026",
+   "year": 2026,
+   "type": "Netzwerk-Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42454076",
+   "apa": "Bao, J., Liu, X., Huang, Y., Liu, X. &amp; Wang, Z. (2026). Relative effectiveness of different resistance training modalities on lower-body strength and explosive power: A systematic review and network meta-analysis. <em>Frontiers in Physiology, 17</em>, 1823323.",
+   "doi": "10.3389/fphys.2026.1823323"
   }
  },
  "timeline": [
@@ -2495,6 +2527,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Ergänzt: Metaanalysen zu Satzpausen (Men et al., 2026), einseitigem vs. beidseitigem Training und zur Laststeuerung (Netzwerk-Metaanalyse)."
+  },
   {
    "d": "10.12.2026",
    "t": "Erratum zu Davies et al. (2016) eingearbeitet: statt eines Vorteils ohne Versagen (ES 0,34) kein Unterschied (ES 0,05; p = 0,73). Abbildung und Einordnung angepasst."

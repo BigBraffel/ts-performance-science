@@ -1,7 +1,7 @@
 {
  "id": "kollagen",
  "title": "Kollagen",
- "stand": "2026-11-23",
+ "stand": "2026-12-10",
  "lead": "Hilft Kollagen gegen Gelenkschmerzen, stärkt es Sehnen, Knochen und Haut, und bringt es zusammen mit Training mehr Muskeln oder Kraft? Zusammengefasst aus Metaanalysen, systematischen Reviews und einem Umbrella Review.",
  "kurz": "Kollagen lindert Gelenkschmerzen bei Arthrose und bringt mit Training etwas mehr fettfreie Masse; Sehnen-, Haut- und Knochenwirkungen sind unsicher.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -271,7 +271,8 @@
     "23 Studien mit 1474 Personen: insgesamt bessere Hautfeuchtigkeit, Elastizität und Falten; in Studien ohne Herstellerfinanzierung und in hochwertigen Studien jedoch kein Effekt. Fazit der Autoren: kein klinischer Beleg (Myung &amp; Park, 2025).",
     "26 Studien mit 1721 Personen: Feuchtigkeit und Elastizität verbessert; mehrere Verzerrungen festgestellt (Pu et al., 2023). 19 Studien mit 1125 Personen, 95 % Frauen: bessere Feuchtigkeit, Elastizität und Falten (de Miranda et al., 2021).",
     "10 Studien mit 646 Personen: Feuchtigkeit SMD 1,25 [0,77; 1,74], Elastizität SMD 0,61 [0,21; 1,02]; übliche Dosis 4 g, Median 3,5 g pro Tag; Publikationsbias nicht prüfbar (Danessa et al., 2025).",
-    "25 Studien: Verbesserungen bei Feuchtigkeit (10 von 15), Elastizität (10 von 13) und Falten (9 von 10); die Mehrheit mit hohem Verzerrungsrisiko (Bassila et al., 2026). Frühere Übersicht: vielversprechend, keine Nebenwirkungen berichtet (Choi et al., 2019)."
+    "25 Studien: Verbesserungen bei Feuchtigkeit (10 von 15), Elastizität (10 von 13) und Falten (9 von 10); die Mehrheit mit hohem Verzerrungsrisiko (Bassila et al., 2026). Frühere Übersicht: vielversprechend, keine Nebenwirkungen berichtet (Choi et al., 2019).",
+    "35 RCTs (2534 Teilnehmende): Kollagen verbesserte gemessene Hautfeuchtigkeit (SMD 0,44 [0,15; 0,73]), Elastizität (SMD 0,62; ab 12 Wochen) und Barrierefunktion; scheinbare Effekte auf Falten und Rauheit beruhten auf Ausreißern (Batool et al., 2026)."
    ],
    "critic": "Die gepoolten Effekte sind groß, aber die Metaanalyse von Myung und Park (2025) zeigt, dass sie aus herstellerfinanzierten und methodisch schwächeren Studien stammen. Das spricht für Verzerrung durch Finanzierung und Studienqualität. Die neuere Analyse mit Untergruppen nach Finanzierung ist hier aussagekräftiger als die rein gepoolten Ergebnisse; ein Nutzen ist daher nicht belegt.",
    "figs": [
@@ -319,7 +320,8 @@
     "pu2023",
     "myung2025",
     "danessa2025",
-    "bassila2026"
+    "bassila2026",
+    "batool2026"
    ]
   },
   {
@@ -488,6 +490,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Einstufung geändert: Hautfeuchtigkeit von „uneinheitlich“ auf kleinen Nutzen (neue Metaanalyse mit 35 RCTs); Falten weiterhin ohne belastbaren Effekt."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert (Zielgruppe der Studien je Befund ergänzt)."
@@ -669,7 +675,7 @@
      "n": "Hautfeuchtigkeit",
      "g": "C",
      "d": "auf",
-     "m": null,
+     "m": 2,
      "b": "nutzen",
      "k": 26,
      "p": 1721,
@@ -677,9 +683,10 @@
       "pu2023",
       "danessa2025",
       "myung2025",
-      "demiranda2021"
+      "demiranda2021",
+      "batool2026"
      ],
-     "t": "Gepoolt verbessert (SMD 1,25 in 10 Studien), in unabhängig finanzierten und hochwertigen Studien kein Effekt.",
+     "t": "Gepoolt verbessert (SMD 1,25 in 10 Studien), in unabhängig finanzierten und hochwertigen Studien kein Effekt. Neuere Metaanalyse mit 35 RCTs: SMD 0,44 [0,15; 0,73] (Batool et al., 2026).",
      "v": "haut",
      "pop": "alle"
     },
@@ -695,9 +702,10 @@
       "pu2023",
       "danessa2025",
       "myung2025",
-      "bassila2026"
+      "bassila2026",
+      "batool2026"
      ],
-     "t": "Elastizität gepoolt SMD 0,61; ohne Herstellerfinanzierung kein Effekt auf Elastizität und Falten.",
+     "t": "Elastizität gepoolt SMD 0,61; ohne Herstellerfinanzierung kein Effekt auf Elastizität und Falten. Neuere Metaanalyse: Elastizität SMD 0,62 ab 12 Wochen, Falten kein belastbarer Effekt (Batool et al., 2026).",
      "v": "haut",
      "pop": "alle"
     }
@@ -973,6 +981,15 @@
    "pmid": "41917715",
    "apa": "Kuhlman, N. M., Jagim, A. R., Blesso, C., Jones, M. T., Chun, O., Puglisi, M. &amp; Fields, J. B. (2026). The role of collagen supplementation in bone metabolism and structure: A scoping review. <em>Clinical Journal of Sport Medicine, 36</em>(6), 664–674.",
    "doi": "10.1097/JSM.0000000000001442"
+  },
+  "batool2026": {
+   "short": "Batool et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "43047141",
+   "apa": "Batool, A., Abbas, M. S., Farooq, R., Akbar, M. A., Ahmed, A., Kanwal, W., Ali, H., Ahmad, A., Junaid, M., Hanif, M. S., de Deus Nunes Junior, E. B. &amp; Aminpoor, H. (2026). Oral collagen peptides and skin rejuvenation: A systematic review and an updated meta-analysis of randomized controlled trials. <em>Journal of cosmetic dermatology, 25</em>(7), e71041.",
+   "doi": "10.1111/jocd.71041"
   }
  }
 }

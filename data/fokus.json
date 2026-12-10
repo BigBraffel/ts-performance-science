@@ -2,6 +2,41 @@
  "hinweis": "Bei jeder Aktualisierung wird eine wichtige neue Arbeit ausführlicher besprochen: Was wurde untersucht, wie belastbar ist es, was folgt daraus? Grundlage ist der Abstract, sofern nicht anders angegeben.",
  "items": [
   {
+   "datum": "2026-12-10",
+   "thema": "dehnen",
+   "titel": "Schützt Dehnen vor Verletzungen? Die bisher größte Metaanalyse sagt nein",
+   "quelle": {
+    "short": "Afonso et al., 2026",
+    "year": 2026,
+    "type": "Metaanalyse",
+    "basis": "Abstract",
+    "pmid": "43066902",
+    "apa": "Afonso, J., Martins, R., Thapa, R. K., Lohmann, L. H., Andrade, R., Behm, D. G., Tilp, M., Blazevich, A. J., Warneke, K., Pizzari, T., Pizarro, A. &amp; Ramirez-Campillo, R. (2026). How effective is stretching for injury prevention? A large-scale systematic review with meta-analysis. <em>Sports Medicine, None</em>, 10.1007/s40279–026–02559–5.",
+    "doi": "10.1007/s40279-026-02559-5"
+   },
+   "frage": "Senkt regelmäßiges Dehnen das Risiko für Sportverletzungen – im Vergleich zu keinem Programm oder zu anderen Maßnahmen?",
+   "methode": [
+    "Systematische Suche mit über 300 000 gesichteten Einträgen; 19 Studien eingeschlossen, 15 davon in Metaanalysen.",
+    "Über 9000 Teilnehmende (mehr als 80 % Männer, 14–59 Jahre), Programme von 4–24 Wochen, meist statisches Dehnen.",
+    "Vergleich mit passiven Kontrollen und mit aktiven Alternativen; Vertrauenswürdigkeit nach GRADE."
+   ],
+   "ergebnis": [
+    "Kein Schutzeffekt gegenüber allen Vergleichen (OR 0,95 [0,83; 1,08]), passiven Kontrollen (OR 0,92 [0,81; 1,05]) oder aktiven Alternativen (OR 1,19 [0,85; 1,67]).",
+    "Auch getrennt für Muskel-, Sehnen- und Bandverletzungen sowie in 19 Sensitivitätsanalysen kein Effekt."
+   ],
+   "staerken": [
+    "Bisher größte Datenbasis zu dieser Frage.",
+    "Ergebnis in vielen Sensitivitäts- und Untergruppenanalysen stabil.",
+    "Bestätigt ältere, kleinere Analysen (z. B. Herbert & Gabriel, 2002)."
+   ],
+   "schwaechen": [
+    "Hohes Verzerrungsrisiko bei etwa 90 % der randomisierten Studien; Vertrauenswürdigkeit überwiegend sehr niedrig.",
+    "Überwiegend Männer und meist statisches Dehnen; für Frauen und andere Dehnformen wenig Daten.",
+    "Die Hälfte der Studien hatte nur passive Kontrollen."
+   ],
+   "praxis": "Dehnen ist sinnvoll, wenn du beweglicher werden willst – als Verletzungsschutz taugt es nicht. Dafür sind Kraft- und neuromuskuläre Programme (z. B. Nordic Hamstring Curls, Aufwärmprogramme wie FIFA 11+) besser belegt."
+  },
+  {
    "datum": "2026-12-04",
    "thema": "kreatin",
    "titel": "Kreatin: Was 45 Übersichtsarbeiten zusammen aussagen – und warum das weniger ist, als es klingt",

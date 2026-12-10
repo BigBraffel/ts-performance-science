@@ -4,7 +4,7 @@
   "letzte_abfrage_edat": "2026/12/04",
   "query": "(\"calcium supplement*\"[tiab] OR \"calcium supplementation\"[tiab] OR \"supplemental calcium\"[tiab] OR \"calcium and vitamin D\"[tiab] OR \"calcium plus vitamin D\"[tiab] OR \"calcium with vitamin D\"[tiab] OR (\"calcium, dietary\"[MeSH Terms] AND \"dietary supplements\"[MeSH Terms])) AND (exercise[tiab] OR athlet*[tiab] OR sport*[tiab] OR military[tiab] OR recruit*[tiab] OR \"bone mineral density\"[tiab] OR fracture*[tiab] OR cardiovascular[tiab] OR \"myocardial infarction\"[tiab] OR \"kidney stone*\"[tiab] OR nephrolithiasis[tiab] OR \"blood pressure\"[tiab] OR mortality[tiab] OR \"body weight\"[tiab] OR \"muscle\"[tiab]) AND humans[MeSH Terms] AND english[lang]",
   "profil": "ernaehrung",
-  "gesamt": 4016,
+  "gesamt": 4019,
   "hinweis": "Erstsichtung: Übersichtsarbeiten manuell nach Titel (bei Aufnahme nach Abstract) geprüft; übrige Einträge regelbasiert nach Titel klassifiziert."
  },
  "codes": {
@@ -4036,7 +4036,8 @@
   "42875377": "P",
   "42593257": "P",
   "38698349": "A",
-  "42016128": "A"
+  "42016128": "A",
+  "42815577": "X"
  },
  "d": {
   "12202470": {

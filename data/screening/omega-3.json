@@ -4,7 +4,7 @@
   "letzte_abfrage_edat": "2026/12/04",
   "query": "(\"fatty acids, omega-3\"[MeSH Terms] OR omega-3[tiab] OR \"n-3 polyunsaturated\"[tiab] OR \"fish oil\"[tiab] OR eicosapentaenoic[tiab] OR docosahexaenoic[tiab]) AND (exercise[tiab] OR athlet*[tiab] OR \"muscle strength\"[tiab] OR \"muscle mass\"[tiab] OR \"resistance training\"[tiab] OR soreness[tiab] OR \"muscle damage\"[tiab] OR recovery[tiab] OR \"physical performance\"[tiab]) AND humans[MeSH Terms] AND english[lang]",
   "profil": "ernaehrung",
-  "gesamt": 1447,
+  "gesamt": 1453,
   "hinweis": "Erstsichtung: Übersichtsarbeiten manuell nach Titel (bei Aufnahme nach Abstract) geprüft; übrige Einträge regelbasiert nach Titel klassifiziert."
  },
  "codes": {
@@ -1470,7 +1470,8 @@
   "40836005": "A",
   "38890670": "A",
   "37859571": "A",
-  "42016086": "A"
+  "42016086": "A",
+  "42392582": "X"
  },
  "d": {
   "39810703": {

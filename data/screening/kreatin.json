@@ -4,7 +4,7 @@
   "letzte_abfrage_edat": "2026/12/04",
   "query": "(creatine[MeSH Terms] OR creatine[tiab]) AND (supplement*[tiab] OR loading[tiab] OR monohydrate[tiab]) AND humans[MeSH Terms] AND english[lang]",
   "profil": "ernaehrung",
-  "gesamt": 2704,
+  "gesamt": 2707,
   "hinweis": "Erstsichtung: Übersichtsarbeiten manuell nach Titel (bei Aufnahme nach Abstract) geprüft; übrige Einträge regelbasiert nach Titel klassifiziert."
  },
  "codes": {
@@ -2722,7 +2722,10 @@
   "43092893": "A",
   "43092857": "X",
   "43014553": "X",
-  "42958814": "X"
+  "42958814": "X",
+  "42712402": "A",
+  "42761190": "A",
+  "42325513": "X"
  },
  "d": {
   "28615996": {
@@ -2886,6 +2889,18 @@
    "y": "2021",
    "j": "Journal of food biochemistry",
    "n": ""
+  },
+  "42712402": {
+   "t": "Effects of resistance training combined with creatine supplementation on muscle strength, physical function, and muscle mass in older adults: a systematic review and three-level meta-analysis.",
+   "y": "2026",
+   "j": "Front Nutr",
+   "n": "Radar 10.12.2026"
+  },
+  "42761190": {
+   "t": "Effects of creatine supplementation on exercise performance, physiological outcomes, and body composition in females engaged in exercise or training: a systematic review and multilevel meta-analysis.",
+   "y": "2026",
+   "j": "Front Nutr",
+   "n": "Radar 10.12.2026"
   }
  }
 }

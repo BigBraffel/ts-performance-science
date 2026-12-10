@@ -1,7 +1,7 @@
 {
  "id": "verletzungspraevention",
  "title": "Verletzungsprävention",
- "stand": "2026-11-20",
+ "stand": "2026-12-10",
  "lead": "Welche Trainingsmaßnahmen senken das Verletzungsrisiko gesunder Sportler wirklich: Krafttraining, neuromuskuläre Programme, Nordic Hamstrings, Gleichgewichtstraining oder Belastungssteuerung? Zusammengefasst aus Metaanalysen und Umbrella Reviews; Rehabilitation nach Verletzungen ist nicht Thema dieser Seite.",
  "kurz": "Krafttraining und neuromuskuläre Programme senken Sportverletzungen am stärksten und halbieren etwa die Kreuzbandrisse, wenn man sie regelmäßig durchführt.",
  "def": {
@@ -532,12 +532,14 @@
    "q": "Hilft Dehnen gegen Verletzungen?",
    "ev": "hoch",
    "key": [
-    "Dehnen senkte das Verletzungsrisiko nicht (RR 0,963 [0,846; 1,095]), im Gegensatz zu Kraft- und propriozeptivem Training (Lauersen et al., 2014)."
+    "Dehnen senkte das Verletzungsrisiko nicht (RR 0,963 [0,846; 1,095]), im Gegensatz zu Kraft- und propriozeptivem Training (Lauersen et al., 2014).",
+    "Große Metaanalyse, 19 Studien mit über 9000 Teilnehmenden (15 gepoolt): Dehnen senkte das Verletzungsrisiko nicht (OR 0,95 [0,83; 1,08]), weder gegenüber passiven noch aktiven Kontrollen, auch nicht für Muskel-, Sehnen- oder Bandverletzungen; sehr niedrige Vertrauenswürdigkeit (Afonso et al., 2026)."
    ],
    "critic": "Kurz zusammengefasst; weitere Metaanalysen und die Frage nach Muskelzerrungen auf der Seite <a href=\"#dehnen\">Dehnen und Beweglichkeit</a>.",
    "figs": [],
    "s": [
-    "lauersen2014"
+    "lauersen2014",
+    "afonso2026"
    ]
   }
  ],
@@ -723,9 +725,20 @@
    "p": "Kleiner bis moderater Zusammenhang, kein alleiniges Steuerungsmodell.",
    "tag": "rel",
    "s": "ding2026"
+  },
+  {
+   "y": 2026,
+   "t": "Dehnen schützt nicht vor Verletzungen",
+   "p": "Größte Metaanalyse bisher (über 9000 Teilnehmende): kein Schutz vor Verletzungen durch Dehnen.",
+   "tag": "conf",
+   "s": "afonso2026"
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Große Metaanalyse zum Dehnen als Verletzungsprävention ergänzt (Afonso et al., 2026): kein Schutzeffekt."
+  },
   {
    "d": "20.11.2026",
    "t": "Erstfassung: PubMed-Sichtung von 3 921 Einträgen, 592 Übersichtsarbeiten nach Titel geprüft, 26 Quellen aufgenommen."
@@ -849,7 +862,7 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "35384731",
-   "apa": "Rudisill, S. S., Varady, N. H., Kucharik, M. P., Eberlin, C. T. &amp; Martin, S. D. (2023). Evidence-Based hamstring injury prevention and risk factor management: A systematic review and meta-analysis of randomized controlled trials. <em>The American Journal of Sports Medicine, 51</em>(7), 1927–1942.",
+   "apa": "Rudisill, S. S., Varady, N. H., Kucharik, M. P., Eberlin, C. T. &amp; Martin, S. D. (2023). Evidence-based hamstring injury prevention and risk factor management: A systematic review and meta-analysis of randomized controlled trials. <em>The American Journal of Sports Medicine, 51</em>(7), 1927–1942.",
    "doi": "10.1177/03635465221083998"
   },
   "webster2018": {
@@ -971,6 +984,15 @@
    "apa": "Ding, L., Weldon, A., Xu, J., Malone, S., Sampaio, J., Zhang, Z., Zhou, Z., Liu, X., Han, S., Xu, K., Wang, Y. &amp; Yuan, P. (2026). Acute:chronic workload ratio and load management for team sports: A multilevel meta-analysis. <em>Frontiers in Public Health, 14</em>, Artikel 1896651.",
    "doi": "10.3389/fpubh.2026.1896651",
    "pmcid": "PMC13520966"
+  },
+  "afonso2026": {
+   "short": "Afonso et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "43066902",
+   "apa": "Afonso, J., Martins, R., Thapa, R. K., Lohmann, L. H., Andrade, R., Behm, D. G., Tilp, M., Blazevich, A. J., Warneke, K., Pizzari, T., Pizarro, A. &amp; Ramirez-Campillo, R. (2026). How effective is stretching for injury prevention? A large-scale systematic review with meta-analysis. <em>Sports Medicine, None</em>, 10.1007/s40279–026–02559–5.",
+   "doi": "10.1007/s40279-026-02559-5"
   }
  },
  "kern": [

@@ -1,7 +1,7 @@
 {
  "id": "koffein",
  "title": "Koffein",
- "stand": "2026-12-04",
+ "stand": "2026-12-10",
  "lead": "Wie stark verbessert Koffein Ausdauer, Kraft und Sprintleistung, welche Dosis ist sinnvoll, und welchen Preis zahlt man bei Schlaf, Nebenwirkungen und Blutdruck? Zusammengefasst aus Umbrella Reviews, Metaanalysen und ISSN-Positionspapieren.",
  "kurz": "Koffein verbessert vor allem die Ausdauer und etwas Kraft und Schnellkraft, schon mit 3 mg/kg; der Preis sind kürzerer Schlaf und dosisabhängige Nebenwirkungen.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -106,7 +106,8 @@
     "Laufen (21 Studien, 254 Personen): Zeit bis zur Erschöpfung verlängert (g = 0,392 [0,214; 0,571]), Zeitfahrdauer leicht verkürzt (g = −0,101 [−0,190; −0,012]); Effekt bei Freizeit- und trainierten Läufern (Wang et al., 2022).",
     "Netzwerk-Metaanalyse (48 Studien, 612 Personen): Niedrig dosierte Kapseln (≤ 3 mg/kg) verkürzten die Zeitfahrdauer am stärksten (SMD −0,34 [−0,62; −0,06]), gefolgt von moderat dosierten Kapseln (−0,31) und Kaugummi (−0,30) (Xue et al., 2025).",
     "Dosis-Wirkungs-Analyse (48 Studien, 689 Personen): niedrige Dosen SMD −0,27 [−0,44; −0,11], moderate Dosen (4–6 mg/kg) SMD −0,52 [−0,77; −0,28]; ähnliche Wirkung bei Trainierten und Hochtrainierten (Martins et al., 2026).",
-    "Umbrella Review (21 Metaanalysen): Der Effekt ist bei aeroben Belastungen im Allgemeinen größer als bei anaeroben; Evidenzqualität überwiegend moderat (Grgic et al., 2020)."
+    "Umbrella Review (21 Metaanalysen): Der Effekt ist bei aeroben Belastungen im Allgemeinen größer als bei anaeroben; Evidenzqualität überwiegend moderat (Grgic et al., 2020).",
+    "Radfahr-Zeitfahren, 23 Studien: Koffein verkürzte die Zeit (SMD −0,32 [−0,49; −0,16]) bei kurzen (≤ 10 min) wie langen (≥ 20 min) Zeitfahren und steigerte die mittlere Leistung (SMD 0,20) (Wang et al., 2026)."
    ],
    "critic": "Der Ausdauereffekt ist der am besten gesicherte Koffeinbefund: Analysen aus drei Jahrzehnten kommen zum selben Ergebnis. Ob niedrige oder moderate Dosen besser wirken, beantworten die beiden neuesten Analysen unterschiedlich (Xue et al., 2025: niedrige Kapseldosis an erster Stelle; Martins et al., 2026: moderate Dosis konsistenter). Beide nutzen weitgehend dieselben 48 Studien; die Konfidenzintervalle überlappen stark. Wahrscheinlich ist der Unterschied zwischen 3 und 6 mg/kg klein. Die Studien sind meist klein, überwiegend mit Männern und im Labor; einzelne Personen reagieren gar nicht oder negativ.",
    "figs": [
@@ -181,7 +182,8 @@
     "wang2022",
     "xue2025",
     "martins2026",
-    "grgic2020"
+    "grgic2020",
+    "wang2026"
    ]
   },
   {
@@ -194,7 +196,8 @@
     "Maximalkraft SMD 0,20 [0,03; 0,36], Leistung (Power) SMD 0,17 [0,00; 0,34]; signifikant für den Oberkörper, nicht für den Unterkörper (Grgic et al., 2018).",
     "Schon 0,9–2 mg/kg (12 Studien) steigerten Kraft (d = 0,17 [0,03; 0,31]), Kraftausdauer (d = 0,21 [0,07; 0,35]) und Bewegungsgeschwindigkeit (d = 0,56 [0,12; 1,01]) (Grgic, 2022).",
     "Kraftanstiegsrate (11 Studien): g = 0,37 [0,21; 0,52]; bei 6–10 mg/kg größer als bei 3–5 mg/kg; im Sprungtest nicht signifikant (Grgic &amp; Mikulic, 2022).",
-    "Metaanalyse von 9 Metaanalysen: Maximalkraft SMD 0,18 [0,14; 0,21], Kraftausdauer SMD 0,30 [0,21; 0,38] (Bilondi et al., 2024)."
+    "Metaanalyse von 9 Metaanalysen: Maximalkraft SMD 0,18 [0,14; 0,21], Kraftausdauer SMD 0,30 [0,21; 0,38] (Bilondi et al., 2024).",
+    "Frauen, 24 Studien: kleiner Nutzen für Maximalkraft (g = 0,17 [0,06; 0,29]) und größerer, aber unsicherer für Kraftausdauer (g = 0,54 [0,06; 1,02]); niedrige Vertrauenswürdigkeit (Liang et al., 2026)."
    ],
    "critic": "2010 hielt die ISSN die Datenlage zur Kraft noch für uneinheitlich (Goldstein et al., 2010); seit 2018 zeigen mehrere Metaanalysen übereinstimmend einen kleinen, aber verlässlichen Effekt, den das Positionspapier von 2021 übernommen hat. Der Effekt ist kleiner als bei Ausdauer. Ob er für den Unterkörper gilt, ist uneinheitlich (Warren et al., 2010: vor allem Kniestrecker; Grgic et al., 2018: nur Oberkörper signifikant). Die Autoren haben auf eine unzureichende Kontrolle der Verblindung hingewiesen. Viele Analysen stammen aus derselben Arbeitsgruppe.",
    "figs": [
@@ -270,7 +273,8 @@
     "grgic2022",
     "grgicmikulic2022",
     "bilondi2024",
-    "goldstein2010"
+    "goldstein2010",
+    "liang2026"
    ]
   },
   {
@@ -353,7 +357,8 @@
     "ISSN 2021: 3–6 mg/kg wirken zuverlässig, die minimal wirksame Dosis liegt möglicherweise bei 2 mg/kg; üblich ist die Einnahme 60 Minuten vorher; wirksam bei Trainierten und Untrainierten (Guest et al., 2021).",
     "ISSN 2023 zu Kaffee: Zwei bis vier Tassen (Koffeinäquivalent 3–6 mg/kg) 60 Minuten vor dem Training gelten als sinnvoll; Gewöhnung spielt nur eine geringe Rolle (Lowery et al., 2023).",
     "60 Studien: Gesamteffekt SMD 0,25 [0,20; 0,30], unabhängig vom Gewohnheitskonsum; wirksam unter 3 mg/kg (SMD 0,26) und bei 3–6 mg/kg (SMD 0,26), nicht signifikant über 6 mg/kg (SMD 0,11 [−0,07; 0,30]); auch der Koffeinverzicht vor dem Test änderte nichts (Carvalho et al., 2022).",
-    "Ein als Koffein ausgegebenes Placebo verbesserte die Leistung (d = 0,49 [0,28; 0,69]; 17 Studien), bei niedriger Evidenzqualität (Hurst et al., 2026)."
+    "Ein als Koffein ausgegebenes Placebo verbesserte die Leistung (d = 0,49 [0,28; 0,69]; 17 Studien), bei niedriger Evidenzqualität (Hurst et al., 2026).",
+    "Koffein-Kaugummi, 25 Studien (390 Teilnehmende): kleiner Nutzen (SMD 0,20 [0,12; 0,28]) vor allem für Ausdauer, bei 10 min Kauen, Trainierten und geringem Gewohnheitskonsum; nicht für Kraft (Miraftabi et al., 2026)."
    ],
    "critic": "Die Dosisempfehlung hat sich über die Positionspapiere nach unten verschoben: von 3–6 mg/kg zu möglicherweise 2 mg/kg und darunter. Die frühere Aussage, Kaffee wirke schwächer als reines Koffein, wird 2023 relativiert, beruht aber auf wenigen kaffeespezifischen Studien. Dass Gewohnheitskonsum die Wirkung nicht abschwächt, stützt sich auf 60 Studien und ist damit gut belegt; die Angaben zur Gewohnheitszufuhr beruhen jedoch auf Selbstauskunft. Der deutliche Placeboeffekt zeigt, dass Erwartung einen Teil der Wirkung ausmacht; in placebokontrollierten Studien ist er aber bereits herausgerechnet. Mehrere Positionspapier-Autoren haben selbst die zugrunde liegenden Metaanalysen verfasst.",
    "figs": [
@@ -406,7 +411,8 @@
     "guest2021",
     "lowery2023",
     "carvalho2022",
-    "hurst2026"
+    "hurst2026",
+    "miraftabi2026"
    ]
   },
   {
@@ -478,7 +484,8 @@
     "24 Studien: Koffein verkürzte die Gesamtschlafzeit um 45 Minuten, senkte die Schlafeffizienz um 7 %, verlängerte die Einschlafzeit um 9 Minuten und verringerte den Tiefschlaf um 11,4 Minuten (Gardiner et al., 2023).",
     "Sportler mit Koffein vor Training am späten Nachmittag oder Abend (10 Studien, 128 Personen): Schlafeffizienz −4,87 % [−7,45; −2,29], Gesamtschlafzeit −32,47 Minuten (nicht signifikant); subjektiv deutlich schlechterer Schlaf (Kocak et al., 2025).",
     "25 Studien: Nebenwirkungen bei niedrigen Dosen in 6–34 %, bei hohen Dosen in 8–83 % der Fälle; Herzklopfen und Einschlafprobleme am häufigsten (de Souza et al., 2022).",
-    "38 Studien, Sportler: mehr Kopfschmerz, Magenbeschwerden, Herzrasen (mehr als vierfache Chance), Schlaflosigkeit, Harndrang, Angst und Nervosität; Herzrasen, Kopfschmerz, Magenbeschwerden und Angst nahmen mit der Dosis zu (Negaresh et al., 2026)."
+    "38 Studien, Sportler: mehr Kopfschmerz, Magenbeschwerden, Herzrasen (mehr als vierfache Chance), Schlaflosigkeit, Harndrang, Angst und Nervosität; Herzrasen, Kopfschmerz, Magenbeschwerden und Angst nahmen mit der Dosis zu (Negaresh et al., 2026).",
+    "Erholung nach Belastung, 17 Studien: kein Effekt auf empfundene oder körperliche Erholung, kleiner Nutzen für die Leistung in der Erholungsphase (g = −0,21), aber schlechtere Schlaferholung (g = 0,75; 4 Studien) (Zhang et al., 2026)."
    ],
    "critic": "Schlafstörung und Unruhe sind die verlässlichsten Nachteile und dosisabhängig. Bei Sportlern war der objektive Schlafverlust in der kleinen Analyse nicht robust, die subjektive Beeinträchtigung aber deutlich. Die allgemeine Schlafanalyse ist größer und spricht für einen echten Effekt. Nebenwirkungen werden in Leistungsstudien meist nur nebenbei erfasst und sind daher eher unterschätzt.",
    "figs": [
@@ -525,7 +532,8 @@
     "gardiner2023",
     "kocak2025",
     "desouza2022",
-    "negaresh2026"
+    "negaresh2026",
+    "zhang2026"
    ]
   },
   {
@@ -624,7 +632,9 @@
     "Aufmerksamkeit (31 Studien, n = 1455): Koffein verbesserte Genauigkeit (g = 0,27) und Reaktionszeit (g = 0,28); ab 200 mg stärker, die Genauigkeit sinkt bei sehr hohen Dosen wieder (Kløve &amp; Petersen, 2025).",
     "Schlaf (22 Crossover-Studien, n = 956, Polysomnografie): Koffein verkürzte die Gesamtschlafzeit um 34,67 min, senkte die Schlafeffizienz um 4,74 % und den Tiefschlafanteil um 1,01 % und verlängerte die Einschlafzeit um 8,35 min (Chang et al., 2025).",
     "Fettstoffwechsel: kleiner Anstieg der Fettverbrennung (ES 0,39 [0,30; 0,47]), in Ruhe und bei Belastung (Conger et al., 2023).",
-    "Nach Schlafmangel: Koffein verbesserte Aufmerksamkeit (Reaktionszeit g = 0,86), exekutive Funktionen (g = 0,35) und Fahrleistung deutlich (Irwin et al., 2020)."
+    "Nach Schlafmangel: Koffein verbesserte Aufmerksamkeit (Reaktionszeit g = 0,86), exekutive Funktionen (g = 0,35) und Fahrleistung deutlich (Irwin et al., 2020).",
+    "Frauen, 20 Studien: Koffein verbesserte die Leistung (g = 0,37 [0,24; 0,50]) in allen Zyklusphasen und mit oder ohne Pille, ohne klaren Unterschied zwischen ihnen (Zhu et al., 2026).",
+    "Sportler, 24 Studien: kürzere Reaktionszeit (SMD −0,62 [−0,94; −0,30]), Genauigkeit unverändert; sehr niedrige Vertrauenswürdigkeit, große Streuung (Yang et al., 2026)."
    ],
    "critic": "Die Schlafdaten stammen aus kontrollierten Laborstudien und zeigen klar, dass Koffein den Nachtschlaf verschlechtert – besonders bei Jüngeren und hohen Dosen. Die Wirkung auf die Fettverbrennung ist klein und bedeutet nicht automatisch Fettabbau.",
    "figs": [],
@@ -632,7 +642,9 @@
     "klove2025",
     "chang2025",
     "conger2023",
-    "irwin2020"
+    "irwin2020",
+    "zhu2026",
+    "yang2026"
    ]
   }
  ],
@@ -864,6 +876,10 @@
  ],
  "changelog": [
   {
+   "d": "10.12.2026",
+   "t": "Sechs neue Metaanalysen ergänzt (Zeitfahren, Frauen im Krafttraining, Zyklus und Pille, Kaugummi, Erholung und Schlaf, Reaktionszeit)."
+  },
+  {
    "d": "04.12.2026",
    "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 3 weitere Wirkung(en) aus 4 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
   },
@@ -894,7 +910,8 @@
       "martins2026",
       "xue2025",
       "southward2018",
-      "grgic2020"
+      "grgic2020",
+      "wang2026"
      ],
      "t": "SMD −0,27 bei niedriger und −0,52 bei moderater Dosis (48 Studien); Zeitfahrdauer im Mittel um 2,26 % verbessert (Southward et al., 2018; Werte nach der Korrektur der Autoren).",
      "v": "ausdauer",
@@ -1034,6 +1051,21 @@
      ],
      "t": "Neuere Analyse: Spitzenleistung gesteigert, vor allem ab 6 mg/kg; ältere Analyse (7 Studien): kein Effekt.",
      "v": "sprint",
+     "pop": "alle"
+    },
+    {
+     "n": "Maximalkraft bei Frauen",
+     "g": "C",
+     "d": "auf",
+     "m": 1,
+     "b": "nutzen",
+     "k": 23,
+     "p": null,
+     "s": [
+      "liang2026"
+     ],
+     "t": "g = 0,17 [0,06; 0,29]; niedrige Vertrauenswürdigkeit.",
+     "v": "kraft",
      "pop": "alle"
     }
    ]
@@ -1562,6 +1594,60 @@
    "pmid": "31837359",
    "apa": "Irwin, C., Khalesi, S., Desbrow, B. &amp; McCartney, D. (2020). Effects of acute caffeine consumption following sleep loss on cognitive, physical, occupational and driving performance: A systematic review and meta-analysis. <em>Neuroscience and Biobehavioral Reviews, 108</em>, 877–888.",
    "doi": "10.1016/j.neubiorev.2019.12.008"
+  },
+  "wang2026": {
+   "short": "Wang et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42445506",
+   "apa": "Wang, Z., Zhang, J. &amp; Cho, C. (2026). Acute caffeine supplementation and cycling time-trial performance across different task durations: A systematic review and meta-analysis. <em>Frontiers in Physiology, 17</em>, 1853564.",
+   "doi": "10.3389/fphys.2026.1853564"
+  },
+  "liang2026": {
+   "short": "Liang et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42591203",
+   "apa": "Liang, L., Chen, M. &amp; Qi, B. (2026). Acute caffeine supplementation and resistance exercise performance in female participants: A systematic review and three-level meta-analysis. <em>Frontiers in Physiology, 17</em>, 1892370.",
+   "doi": "10.3389/fphys.2026.1892370"
+  },
+  "zhu2026": {
+   "short": "Zhu et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42500255",
+   "apa": "Zhu, J., Zhang, Y., Li, M., Fan, X., Liu, P. &amp; Deng, H. (2026). Acute caffeine ingestion and exercise performance in women: A systematic review and meta-analysis of menstrual-cycle phase and hormonal contraceptive status. <em>Frontiers in Nutrition, 13</em>, 1876198.",
+   "doi": "10.3389/fnut.2026.1876198"
+  },
+  "miraftabi2026": {
+   "short": "Miraftabi et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42714767",
+   "apa": "Miraftabi, H., Berjisian, E., Pickering, C., Lopez-Samanes, A. &amp; Girard, O. (2026). Fast-acting caffeine strategy: A systematic review and meta-analysis of the ergogenic effects of caffeine chewing gum on physical performance. <em>Sports Medicine – Open, 12</em>(1), 133.",
+   "doi": "10.1186/s40798-026-01104-y"
+  },
+  "zhang2026": {
+   "short": "Zhang et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42823978",
+   "apa": "Zhang, J., Li, Y., Wei, B., Li, X., Xiao, Z., Wu, X., Ye, X. &amp; Zhang, S. (2026). Effects of caffeine supplementation on post-exercise recovery: A systematic review and three-level meta-analysis of perceptual, functional performance, physiological, and sleep outcomes. <em>Frontiers in Physiology, 17</em>, 1960237.",
+   "doi": "10.3389/fphys.2026.1960237"
+  },
+  "yang2026": {
+   "short": "Yang et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "43140073",
+   "apa": "Yang, L., Qin, Z., Wang, C., Liu, K. &amp; Yi, Z. (2026). Acute caffeine ingestion and reaction time-related cognitive performance in athletes: A systematic review and multilevel meta-analysis. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), 2770929.",
+   "doi": "10.1080/15502783.2026.2770929"
   }
  },
  "dosis": [

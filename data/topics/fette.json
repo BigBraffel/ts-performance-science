@@ -1,7 +1,7 @@
 {
  "id": "fette",
  "title": "Fette",
- "stand": "2026-11-23",
+ "stand": "2026-12-10",
  "lead": "Verbessert eine fettreiche oder ketogene Ernährung Ausdauer oder Kraft, senkt wenig Fett das Testosteron, und wie wirken gesättigte, ungesättigte und Transfette auf das Herz-Kreislauf-Risiko? Dazu: MCT-Öle. Zusammengefasst aus Metaanalysen, Cochrane-Reviews und Positionspapieren.",
  "kurz": "Ketogene Kost steigert die Fettverbrennung, aber nicht die Leistung; weniger gesättigte Fette senken Herz-Kreislauf-Ereignisse, Transfette sind klar ungünstig.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -545,12 +545,14 @@
    "ev": "moderat",
    "key": [
     "ISSN: Sportler haben möglicherweise ein höheres Risiko für einen niedrigen Omega-3-Status. EPA und DHA können die Ausdauerkapazität und die Herz-Kreislauf-Funktion bei aerober Belastung verbessern, mit Krafttraining abhängig von Dosis und Dauer die Kraft steigern und Muskelkater mindern; ein Hypertrophievorteil bei jungen Erwachsenen ist nicht belegt (Jäger et al., 2025).",
-    "Ausführlich mit Metaanalysen im Thema Omega-3."
+    "Ausführlich mit Metaanalysen im Thema Omega-3.",
+    "Umbrella Review, 33 Übersichtsarbeiten zu Saatenölen und Omega-6: Mehr Omega-6 in RCTs änderte weder Sterblichkeit (RR 1,00 [0,88; 1,12]) noch Herz-Kreislauf-Ereignisse (RR 0,97 [0,81; 1,15]); niedrige Vertrauenswürdigkeit (Clemente-Suárez et al., 2026)."
    ],
    "critic": "Hier nur das Positionspapier als Überblick; die kritische Einordnung der Einzelbefunde steht im Thema Omega-3.",
    "figs": [],
    "s": [
-    "jager2025"
+    "jager2025",
+    "clementesuarez2026"
    ]
   }
  ],
@@ -760,6 +762,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Umbrella Review zu Saatenölen und Omega-6 ergänzt: kein Hinweis auf Schaden."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert; zusammengehörige Befunde zusammengefasst."
@@ -1384,6 +1390,15 @@
    "apa": "Gayet-Boyer, C., Tenenhaus-Aziza, F., Torres-Gonzalez, M., Givens, D. I. &amp; Schweitzer, C. (2026). Trans fatty acids from dairy foods do not affect risk of cardiometabolic diseases: Systematic review and meta-analysis of evidence from randomized controlled trials and systematic review of prospective cohort studies. <em>Nutrition Research, 150</em>, 33–48.",
    "doi": "10.1016/j.nutres.2026.03.009",
    "flag": "Laut Affiliationen stammen mehrere Autorinnen und Autoren aus Organisationen der Milchwirtschaft (CNIEL, National Dairy Council)."
+  },
+  "clementesuarez2026": {
+   "short": "Clemente-Suárez et al., 2026",
+   "year": 2026,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "43092919",
+   "apa": "Clemente-Suárez, V. J., Yáñez-Sepúlveda, R., López-Gil, J. F., Martín-Rodríguez, A., Villanueva-Tobaldo, C. V. &amp; Tornero-Aguilera, J. F. (2026). Seed oils, dietary linoleic acid, and Omega-6 biomarkers in adult health: An umbrella review of systematic reviews and meta-analyses. <em>Nutrients, 18</em>(22), 3802.",
+   "doi": "10.3390/nu18223802"
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "id": "kreatin",
  "title": "Kreatin",
- "stand": "2026-12-04",
+ "stand": "2026-12-10",
  "lead": "Was bewirkt Kreatin bei Kraft, Muskelmasse, Ausdauer und Gehirnleistung, welche Dosis und Form sind sinnvoll, und ist es sicher? Zusammengefasst aus Metaanalysen und dem ISSN-Positionspapier.",
  "kurz": "Kreatin steigert mit Krafttraining Kraft und fettfreie Masse, hilft der Ausdauer nicht und ist für gesunde Menschen sicher.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -115,7 +115,9 @@
     "Kreatin steigerte die Kraft; in Subgruppen profitierten Untrainierte mehr als Trainierte, niedrige bis moderate Dosen wirkten besser als hohe, und hochintensives Training verstärkte den Effekt; Unterschied zwischen Jüngeren und Älteren unklar (Zhang et al., 2025).",
     "Netzwerk-Metaanalyse bei Trainierten (35 Studien, 1 211 Personen, mindestens 6 Monate Training): Kreatin war für Muskelkraft das wirksamste der verglichenen Supplemente (Protein, Kreatin, Omega-3; SMD 0,46 [0,29; 0,63]) (Z. Wang et al., 2026).",
     "Alterseffekt (ältere Frauen, 10 Studien mit 211 Personen): Kreatin plus Krafttraining steigerte die Oberkörperkraft; bei Studien ab 24 Wochen auch die Unterkörperkraft, keine Wirkung auf Muskelmasse (Dos Santos et al., 2021).",
-    "Umbrella Review (45 systematische Reviews mit Metaanalyse): günstige Effekte auf ausgewählte Maße von Kraft, Schnellkraft, fettfreier Masse und körperlicher Funktion, am beständigsten zusammen mit Krafttraining; keine Übersicht erreichte hohes Vertrauen nach AMSTAR-2, fast die Hälfte „kritisch niedrig“ (Almeida et al., 2026)."
+    "Umbrella Review (45 systematische Reviews mit Metaanalyse): günstige Effekte auf ausgewählte Maße von Kraft, Schnellkraft, fettfreier Masse und körperlicher Funktion, am beständigsten zusammen mit Krafttraining; keine Übersicht erreichte hohes Vertrauen nach AMSTAR-2, fast die Hälfte „kritisch niedrig“ (Almeida et al., 2026).",
+    "Ältere Erwachsene, 11 RCTs: Kreatin plus Krafttraining steigerte die Kraft stärker als Krafttraining allein (g = 0,31 [0,18; 0,45]; moderate Vertrauenswürdigkeit); Muskelmasse (g = 0,35 [−0,09; 0,78]) und körperliche Funktion (g = 0,47 [−0,08; 1,03]) nicht signifikant. Dosis, Ladephase und Dauer veränderten den Effekt nicht (Yao et al., 2026).",
+    "Frauen, 34 Studien (21 in der Analyse, 424 Teilnehmerinnen): kleiner Nutzen insgesamt (g = 0,23 [0,09; 0,37]), für Leistung (g = 0,30 [0,06; 0,54]) und Körperzusammensetzung (g = 0,24 [0,06; 0,43]); niedrige Vertrauenswürdigkeit (Lin et al., 2026)."
    ],
    "critic": "Sehr konsistent über viele Studien (53 bis 63 Studien je Analyse) und auch bei Trainierten (Netzwerk-Metaanalyse). Ob Trainingsstatus, Alter oder Dosis den Effekt verändern, ist uneinheitlich: Eine Analyse fand größere Effekte bei Untrainierten und Jüngeren (Zhang et al., 2025; H. Wang et al., 2026), andere fanden keine solchen Moderatoren (Lanhers et al., 2017; Desai et al., 2024). Da diese Subgruppenbefunde explorativ und ungleich verteilt sind, ist die robustere Aussage: Kreatin wirkt breit, die Unterschiede zwischen Gruppen sind unsicher. Bei Frauen beruhen die Daten auf wenigen, kleinen Studien; die Analysen bei älteren Frauen zeigen, dass Kreatin wirkt, wenn Dosis und Trainingsdauer (≥ 24 Wochen) ausreichen. Mehrere Autoren haben Verbindungen zu Kreatinherstellern. Das Umbrella Review von Almeida et al. (2026) bestätigt die Kraftwirkung, weist aber darauf hin, dass 395 Einzelstudien insgesamt 1001-mal in Übersichten eingingen: Übereinstimmende Metaanalysen sind daher keine unabhängigen Wiederholungen.",
    "figs": [
@@ -165,7 +167,9 @@
     "zhang2025",
     "wangz2026",
     "dossantos2021",
-    "almeida2026"
+    "almeida2026",
+    "yao2026",
+    "lin2026"
    ]
   },
   {
@@ -665,6 +669,10 @@
  ],
  "changelog": [
   {
+   "d": "10.12.2026",
+   "t": "Neue Metaanalysen: Kreatin bei Älteren mit Krafttraining (Yao et al., 2026) und bei Frauen (Lin et al., 2026) ergänzt."
+  },
+  {
    "d": "04.12.2026",
    "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 1 weitere Wirkung(en) aus 1 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
   },
@@ -885,7 +893,7 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "36041731",
-   "apa": "Glaister, M. &amp; Rhodes, L. (2022). Short-Term creatine supplementation and repeated sprint ability-a systematic review and meta-analysis. <em>International Journal of Sport Nutrition and Exercise Metabolism, 32</em>(6), 491–500.",
+   "apa": "Glaister, M. &amp; Rhodes, L. (2022). Short-term creatine supplementation and repeated sprint ability-a systematic review and meta-analysis. <em>International Journal of Sport Nutrition and Exercise Metabolism, 32</em>(6), 491–500.",
    "doi": "10.1123/ijsnem.2022-0072"
   },
   "mielgoayuso2019": {
@@ -924,7 +932,7 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "34199420",
-   "apa": "Forbes, S. C., Candow, D. G., Ostojic, S. M., Roberts, M. D. &amp; Chilibeck, P. D. (2021). Meta-Analysis examining the importance of creatine ingestion strategies on lean tissue mass and strength in older adults. <em>Nutrients, 13</em>(6), Artikel 1912.",
+   "apa": "Forbes, S. C., Candow, D. G., Ostojic, S. M., Roberts, M. D. &amp; Chilibeck, P. D. (2021). Meta-analysis examining the importance of creatine ingestion strategies on lean tissue mass and strength in older adults. <em>Nutrients, 13</em>(6), Artikel 1912.",
    "doi": "10.3390/nu13061912",
    "pmcid": "PMC8229907"
   },
@@ -956,6 +964,24 @@
    "pmid": "34472118",
    "apa": "Jiaming, Y. &amp; Rahimi, M. H. (2021). Creatine supplementation effect on recovery following exercise-induced muscle damage: A systematic review and meta-analysis of randomized controlled trials. <em>Journal of Food Biochemistry, 45</em>(10), Artikel e13916.",
    "doi": "10.1111/jfbc.13916"
+  },
+  "yao2026": {
+   "short": "Yao et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42712402",
+   "apa": "Yao, L., Yang, D. &amp; Gao, J. (2026). Effects of resistance training combined with creatine supplementation on muscle strength, physical function, and muscle mass in older adults: A systematic review and three-level meta-analysis. <em>Frontiers in Nutrition, 13</em>, 1919884.",
+   "doi": "10.3389/fnut.2026.1919884"
+  },
+  "lin2026": {
+   "short": "Lin et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42761190",
+   "apa": "Lin, Y., Zhu, W. &amp; Hong, B. (2026). Effects of creatine supplementation on exercise performance, physiological outcomes, and body composition in females engaged in exercise or training: A systematic review and multilevel meta-analysis. <em>Frontiers in Nutrition, 13</em>, 1921827.",
+   "doi": "10.3389/fnut.2026.1921827"
   }
  },
  "matrix": [
@@ -1046,6 +1072,37 @@
       "kazeminasab2025"
      ],
      "t": "Vertikalsprung +1,48 cm gegenüber Placebo.",
+     "v": "kraft",
+     "pop": "alle"
+    },
+    {
+     "n": "Ältere mit Krafttraining",
+     "g": "B",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 11,
+     "p": null,
+     "s": [
+      "yao2026"
+     ],
+     "t": "g = 0,31 [0,18; 0,45] für Kraft; Masse und Funktion nicht signifikant (Yao et al., 2026).",
+     "v": "kraft",
+     "pop": "aelter",
+     "w": "Maximalkraft"
+    },
+    {
+     "n": "Leistung bei Frauen",
+     "g": "C",
+     "d": "auf",
+     "m": 2,
+     "b": "nutzen",
+     "k": 21,
+     "p": 424,
+     "s": [
+      "lin2026"
+     ],
+     "t": "g = 0,30 [0,06; 0,54] für Kraft, Schnellkraft und hochintensive Leistung; niedrige Vertrauenswürdigkeit.",
      "v": "kraft",
      "pop": "alle"
     }

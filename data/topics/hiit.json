@@ -1,7 +1,7 @@
 {
  "id": "hiit",
  "title": "HIIT und Sprintintervalltraining",
- "stand": "2026-11-21",
+ "stand": "2026-12-10",
  "def": {
   "t": "Hochintensives Intervalltraining (HIIT) besteht aus wiederholten kurzen, sehr intensiven Belastungen, nahe maximal oder „all-out“ (etwa ≥ 90 % der VO₂max oder > 75 % der Maximalleistung), unterbrochen von Pausen oder lockerer Belastung. Eine einheitliche Definition gibt es nicht. Sprintintervalltraining (SIT) ist die Form mit supramaximaler Intensität, also mit Sprints oberhalb der Belastung, die der VO₂max entspricht.",
   "s": [
@@ -192,7 +192,8 @@
     "38 SIT-Gruppen aus 34 Studien: Ein typisches SIT-Programm steigerte die VO₂max um 7,8 %; je zwei zusätzliche Sprints pro Einheit sank der Zuwachs eher (−1,2 %) (Vollaard et al., 2017). Eine neue bayesianische Analyse bestätigt das (siehe <a href=\"#ausdauer\">Ausdauertraining</a>).",
     "21 Studien mit 849 Personen zu Kurz-HIIT (≤ 5 min harte Belastung in ≤ 15 min): Fitness stieg deutlich (SMD 1,19 [0,87; 1,50]), Blutdruck und Taillenumfang sanken. Kein Unterschied zu Dauertraining oder umfangreichem HIIT bei 14–47 % bzw. 45–94 % des Zeitaufwands. Höhere Intensität brachte mehr, mehr Wiederholungen und längere Einheiten nicht (Yin et al., 2024).",
     "32 Studien zu Kurz-HIIT: Die VO₂max stieg bei sitzenden Männern um 10,0 %, bei aktiven Männern um 6,2 %, bei sitzenden Frauen um 7,3 % und bei aktiven Frauen um 3,6 %; bei Sportlern war der Effekt unklar (2,7 %) (Weston et al., 2014).",
-    "Gegenüber Dauertraining brachten längere HIIT-Wiederholungen einen kleinen Zusatzvorteil (+2,2 ml/kg/min), ebenso längere Programme (+1,7 ml/kg/min) (Milanović et al., 2015)."
+    "Gegenüber Dauertraining brachten längere HIIT-Wiederholungen einen kleinen Zusatzvorteil (+2,2 ml/kg/min), ebenso längere Programme (+1,7 ml/kg/min) (Milanović et al., 2015).",
+    "239 HIIT-Protokolle aus 86 Studien: Lange Intervalle (≥ 2 min) brachten mehr Zeit nahe der VO2max als kurze (≤ 30 s) oder mittlere; wechselnde Intensität innerhalb der Intervalle steigerte sie weiter (SMD 0,80); aktive oder passive Pausen machten keinen Unterschied (Schoenmakers et al., 2026)."
    ],
    "critic": "Zwei Aussagen widersprechen sich nur scheinbar. Für die maximale VO₂max-Steigerung sind lange Intervalle und mehr Gesamtbelastung besser (Wen et al., 2019; Milanović et al., 2015). Für die Zeiteffizienz gilt: Schon sehr kurze Programme bringen einen großen Teil des Effekts, und bei Sprints ist „mehr“ nicht besser (Vollaard et al., 2017; Yin et al., 2024). Wahrscheinlich: Bei wenig Zeit genügen 2–3 kurze Einheiten pro Woche; wer die VO₂max ausreizen will, braucht Intervalle von mehreren Minuten. Die Moderatoranalysen beruhen auf Vergleichen zwischen Studien und sind daher nur Hinweise, keine Beweise.",
    "figs": [
@@ -242,7 +243,8 @@
     "vollaard2017",
     "yin2024",
     "weston2014",
-    "milanovic2015"
+    "milanovic2015",
+    "schoenmakers2026"
    ]
   },
   {
@@ -323,7 +325,8 @@
     "55 Studien mit Gesunden und Erkrankten im direkten Vergleich: HIIT war Dauertraining für VO₂max (d 0,40) und Gefäßfunktion (FMD, d 0,54) überlegen, Dauertraining für den Langzeitblutzucker HbA1c (d −0,27); bei Blutdruck, Blutfetten, Körperfett und Entzündungswerten kein Unterschied (Mattioni Maturana et al., 2021).",
     "65 Studien: Bei Übergewicht verbesserte HIIT VO₂max, Blutdruck, Ruhepuls und Körperfett, nicht aber Insulin, Blutfette oder Entzündungsmarker; bei Normalgewicht stieg nur die VO₂max (Batacan et al., 2017).",
     "50 Studien: HIIT senkte die Insulinresistenz gegenüber Kontrolle (SMD −0,49) und gegenüber Dauertraining (SMD −0,35), dazu HbA1c um 0,19 % und das Körpergewicht um 1,3 kg; am deutlichsten bei Diabetesrisiko (Jelleyman et al., 2015).",
-    "40 RCTs mit 1 460 Personen: SIT verbesserte Blutzucker-, Insulin- und Fettwerte gegenüber keinem Training und war dem Dauertraining insgesamt gleichwertig; Gewissheit niedrig bis sehr niedrig (Li et al., 2026)."
+    "40 RCTs mit 1 460 Personen: SIT verbesserte Blutzucker-, Insulin- und Fettwerte gegenüber keinem Training und war dem Dauertraining insgesamt gleichwertig; Gewissheit niedrig bis sehr niedrig (Li et al., 2026).",
+    "Umbrella Review, 54 Übersichtsarbeiten: HIIT senkte den Blutdruck (systolisch −5,43 bis −2,73 mmHg) und den Ruhepuls; gegenüber Dauertraining besser für Auswurfleistung des Herzens (+3,13 bis 3,24 %) und Gefäßfunktion, gleich für Blutdruck und Puls (Du et al., 2026)."
    ],
    "critic": "Gegenüber keinem Training ist der Nutzen gut belegt und deckt sich mit dem anderer Trainingsformen. Gegenüber Dauertraining sind die Unterschiede klein und uneinheitlich: Vorteile für Fitness und Gefäßfunktion, eher Nachteile für HbA1c (Mattioni Maturana et al., 2021), während Jelleyman et al. (2015) einen Vorteil für die Insulinresistenz fanden. Die Studien mischen Gesunde und Menschen mit Stoffwechselerkrankungen; bei Normalgewichtigen änderte sich außer der Fitness wenig (Batacan et al., 2017). Wahrscheinlichste Lesart: HIIT ist eine gleichwertige Alternative, keine überlegene Gesundheitsmaßnahme.",
    "figs": [
@@ -376,7 +379,8 @@
     "mattioni2021",
     "batacan2017",
     "jelleyman2015",
-    "li2026"
+    "li2026",
+    "du2026"
    ]
   },
   {
@@ -388,7 +392,8 @@
     "HIIT erreichte bei Übergewicht dieselbe Fettabnahme wie Dauertraining mit etwa 40 % weniger Trainingszeit (Wewege et al., 2017); Kurz-HIIT brauchte 14–47 % der Zeit von Dauertraining (Yin et al., 2024).",
     "Bei vergleichbarem Zeit- oder Energieaufwand lag Dauertraining für den Fettabbau tendenziell vorn (p = 0,09); HIIT ist also nicht zwangsläufig zeiteffizienter (Keating et al., 2017).",
     "55 Studien mit 1 318 zuvor inaktiven Personen: Die Abbruchrate lag bei 17,6 % [14,2; 21,5]. Längere Einheiten und mehr Zeitaufwand pro Woche gingen mit mehr Abbrüchen einher, die Intensität nicht (Reljic et al., 2019).",
-    "188 Studien mit 8 928 Personen: Die Teilnahme an angeleiteten Einheiten lag bei HIIT bei 89,4 %, bei Dauertraining bei 92,5 %, ohne Unterschied (g 0,015). Ohne Anleitung hielten 63 % (HIIT) bzw. 68,2 % (Dauertraining) durch (Santos et al., 2023)."
+    "188 Studien mit 8 928 Personen: Die Teilnahme an angeleiteten Einheiten lag bei HIIT bei 89,4 %, bei Dauertraining bei 92,5 %, ohne Unterschied (g 0,015). Ohne Anleitung hielten 63 % (HIIT) bzw. 68,2 % (Dauertraining) durch (Santos et al., 2023).",
+    "69 RCTs (2387 Teilnehmende): HIIT steigerte die VO2max stärker als moderates Dauertraining (d = 0,38 [0,27; 0,49]). 80 % des maximalen Effekts wurden mit etwa 11 min pro Einheit erreicht, Dauertraining brauchte dafür etwa 52 min; Herz-Kreislauf-Risikofaktoren verbesserten sich gleich (Mattioni Maturana et al., 2026)."
    ],
    "critic": "Zeiteffizienz gilt vor allem für die Fitness: Für die VO₂max bringen kurze Programme viel pro Minute. Für Fettabbau zählt eher der Energieverbrauch, und da ist HIIT bei gleichem Aufwand nicht besser (Keating et al., 2017). Die Annahme, Menschen würden HIIT wegen der Anstrengung nicht durchhalten, bestätigt sich in Studien nicht. Allerdings sind Studienteilnehmende motiviert und angeleitet; die Werte zur Teilnahme ohne Anleitung stammen aus sehr heterogenen Studien mit sehr niedriger Evidenzqualität.",
    "figs": [],
@@ -397,7 +402,8 @@
     "yin2024",
     "keating2017",
     "reljic2019",
-    "santos2023"
+    "santos2023",
+    "mattioni2026"
    ]
   },
   {
@@ -609,6 +615,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Drei neue Arbeiten ergänzt: Zeit nahe VO2max je Protokoll, Dosis-Wirkung der Einheitsdauer (80 % des Effekts nach etwa 11 min) und Umbrella Review zur Herz-Kreislauf-Gesundheit."
+  },
   {
    "d": "21.11.2026",
    "t": "Erstfassung: PubMed-Sichtung von 4 132 Einträgen, 499 Übersichtsarbeiten nach Titel geprüft, 27 Quellen aufgenommen."
@@ -865,6 +875,33 @@
    "pmid": "42820852",
    "apa": "Li, Y., Yin, M., Zheng, H., Tang, Z., Yan, H., Vollaard, N. B. J. &amp; Liu, Q. (2026). Effects of sprint interval training on markers of metabolic health: A three-level meta-analysis of randomised controlled trials. <em>Journal of Sports Sciences, 44</em>(22), 3108–3132.",
    "doi": "10.1080/02640414.2026.2735681"
+  },
+  "schoenmakers2026": {
+   "short": "Schoenmakers et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42237396",
+   "apa": "Schoenmakers, P., Murray, K., White, J., Matta, G. &amp; Bossi, A. H. (2026). Time spent at or near V̇O₂max during high-intensity interval training - a systematic review and meta-analysis. <em>BMC Sports Science, Medicine and Rehabilitation, 18</em>(1), 358.",
+   "doi": "10.1186/s13102-026-01766-x"
+  },
+  "mattioni2026": {
+   "short": "Mattioni Maturana et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42730846",
+   "apa": "Mattioni Maturana, F., Zadon, N. H. A., Cocks, M., Nieß, A. M., Thijssen, D. H. J. &amp; Dawson, E. A. (2026). Optimising exercise prescription: A meta-analysis examining the dose response of exercise duration on cardiorespiratory fitness following HIIT and MICT. <em>Sports Medicine, None</em>, 10.1007/s40279–026–02528–y.",
+   "doi": "10.1007/s40279-026-02528-y"
+  },
+  "du2026": {
+   "short": "Du et al., 2026",
+   "year": 2026,
+   "type": "Umbrella Review",
+   "basis": "Abstract",
+   "pmid": "42434039",
+   "apa": "Du, M., Qiu, B., Bai, Y., Zeng, X., Xu, K., Ma, E., Xia, L., Zhang, W. &amp; Yin, M. (2026). Effects of high-intensity interval training on cardiovascular health: An umbrella review of systematic reviews and meta-analyses. <em>Journal of exercise science and fitness, 24</em>(4), 200495.",
+   "doi": "10.1016/j.jesf.2026.200495"
   }
  },
  "kern": [

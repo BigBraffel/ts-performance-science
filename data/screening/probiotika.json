@@ -4,7 +4,7 @@
   "letzte_abfrage_edat": "2026/12/04",
   "query": "(probiotics[MeSH Terms] OR probiotic*[tiab]) AND (supplement*[tiab] OR meta-analysis[tiab] OR \"systematic review\"[tiab]) AND (exercise[tiab] OR athlet*[tiab] OR \"physical performance\"[tiab] OR sport*[tiab] OR \"body composition\"[tiab] OR \"fat mass\"[tiab] OR \"body weight\"[tiab] OR \"inflammatory markers\"[tiab] OR \"C-reactive protein\"[tiab] OR \"respiratory tract infection*\"[tiab] OR \"respiratory infection*\"[tiab] OR \"common cold\"[tiab] OR \"antibiotic-associated\"[tiab] OR \"gastrointestinal symptoms\"[tiab] OR \"adverse events\"[tiab]) AND humans[MeSH Terms] AND english[lang]",
   "profil": "ernaehrung",
-  "gesamt": 1649,
+  "gesamt": 1655,
   "hinweis": "Erstsichtung: Übersichtsarbeiten manuell nach Titel (bei Aufnahme nach Abstract) geprüft; übrige Einträge regelbasiert nach Titel klassifiziert."
  },
  "codes": {
@@ -1669,7 +1669,11 @@
   "42262444": "X",
   "42234392": "X",
   "39458560": "A",
-  "41174264": "A"
+  "41174264": "A",
+  "42795277": "X",
+  "42528893": "X",
+  "43010964": "X",
+  "42389694": "X"
  },
  "d": {
   "12052801": {

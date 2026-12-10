@@ -4,7 +4,7 @@
   "letzte_abfrage_edat": "2026/12/04",
   "query": "(\"Vitamin B 12\"[MeSH Terms] OR \"vitamin B12\"[tiab] OR \"vitamin B-12\"[tiab] OR cobalamin*[tiab] OR cyanocobalamin[tiab] OR methylcobalamin[tiab] OR \"B vitamin*\"[tiab] OR \"B-vitamin*\"[tiab] OR \"vitamin B complex\"[tiab] OR \"B-complex\"[tiab]) AND (supplement*[tiab] OR \"Dietary Supplements\"[MeSH Terms]) AND (exercise[tiab] OR athlet*[tiab] OR \"physical performance\"[tiab] OR fatigue[tiab] OR cogniti*[tiab] OR homocysteine[tiab] OR cardiovascular[tiab] OR stroke[tiab] OR fracture*[tiab] OR vegan*[tiab] OR vegetarian*[tiab] OR mortality[tiab] OR deficiency[tiab] OR safety[tiab]) AND humans[MeSH Terms] AND english[lang]",
   "profil": "ernaehrung",
-  "gesamt": 3266,
+  "gesamt": 3269,
   "hinweis": "Erstsichtung: Übersichtsarbeiten manuell nach Titel (bei Aufnahme nach Abstract) geprüft; übrige Einträge regelbasiert nach Titel klassifiziert."
  },
  "codes": {
@@ -3286,7 +3286,8 @@
   "41487001": "P",
   "43092876": "X",
   "34478339": "A",
-  "37207271": "A"
+  "37207271": "A",
+  "42231372": "X"
  },
  "d": {
   "9569395": {

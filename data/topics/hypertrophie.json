@@ -1,7 +1,7 @@
 {
  "id": "hypertrophie",
  "title": "Hypertrophie",
- "stand": "2026-12-04",
+ "stand": "2026-12-10",
  "lead": "Welche Trainingsgestaltung lässt die Muskulatur am stärksten wachsen? Zusammengefasst aus Metaanalysen, Netzwerk-Metaanalysen und dem ACSM-Positionspapier 2026. Gemessen wird Muskelwachstum über Muskeldicke, Querschnitt oder fettfreie Masse.",
  "kurz": "Für Muskelwachstum zählen vor allem das Volumen und Sätze nahe am Versagen; Last, Frequenz bei gleichem Volumen und Übungsform sind weitgehend egal.",
  "rxlead": "Für gesunde Erwachsene mit Trainingserfahrung. Die Werte sind Orientierungsbereiche; entscheidend sind ausreichendes Volumen, Anstrengung nahe am Versagen und Regelmäßigkeit.",
@@ -226,7 +226,8 @@
     "Muskelwachstum war über ein breites Lastspektrum gleich, wenn bis zum Versagen trainiert wurde; nur die Maximalkraft profitierte von schweren Lasten (Schoenfeld et al., 2017).",
     "Netzwerk-Metaanalyse mit 28 Studien: keine Unterschiede zwischen niedrigen (> 15 RM), mittleren (9–15 RM) und hohen Lasten (≤ 8 RM) beim Wachstum (Lopez et al., 2021).",
     "Größte Netzwerk-Metaanalyse (119 Studien zur Hypertrophie): alle Programme förderten Wachstum vergleichbar; bestplatziert war schwer, mehrere Sätze, 2× pro Woche (SMD 0,66 gegenüber Kontrolle) (Currier et al., 2023).",
-    "Auch bei gleicher Volumenlast (Sätze × Wiederholungen × Gewicht) war das Wachstum mit sehr leichten (< 30 % 1RM), leichten, mittleren und schweren Lasten (≥ 80 % 1RM) gleich; schwere Lasten brachten nur mehr Maximalkraft (Carvalho et al., 2022)."
+    "Auch bei gleicher Volumenlast (Sätze × Wiederholungen × Gewicht) war das Wachstum mit sehr leichten (< 30 % 1RM), leichten, mittleren und schweren Lasten (≥ 80 % 1RM) gleich; schwere Lasten brachten nur mehr Maximalkraft (Carvalho et al., 2022).",
+    "Metaregression zum Wachstum einzelner Fasertypen: Schätzwerte eher negativ bei 20–30 % 1RM und positiv bei 60–90 % 1RM, alle Intervalle schlossen aber null ein – vorläufig (Varovic et al., 2026)."
    ],
    "critic": "Sehr konsistent. Voraussetzung ist, dass leichte Sätze tatsächlich nahe ans Versagen gehen; leichte Lasten sind subjektiv anstrengender. Praktisch lässt sich die Last daher nach Übung, Gelenkbelastung und Vorliebe wählen.",
    "figs": [],
@@ -234,7 +235,8 @@
     "schoenfeld2017",
     "lopez2021",
     "currier2023",
-    "carvalho2022"
+    "carvalho2022",
+    "varovic2026"
    ]
   },
   {
@@ -320,13 +322,15 @@
    "ev": "hoch",
    "key": [
     "Bei gleichem Volumen kein Unterschied zwischen niedriger und hoher Frequenz, auch nicht bei Trainierten; ohne angeglichenes Volumen leichter Vorteil höherer Frequenz (Schoenfeld et al., 2019).",
-    "Für Hypertrophie ist ein Frequenzeffekt mit vernachlässigbaren Effekten vereinbar, im Gegensatz zur Kraft (Pelland et al., 2026)."
+    "Für Hypertrophie ist ein Frequenzeffekt mit vernachlässigbaren Effekten vereinbar, im Gegensatz zur Kraft (Pelland et al., 2026).",
+    "Preprint, 16 volumengleiche Studien (380 Teilnehmende): Ob ein Muskel bei gleichem Wochenvolumen 1-, 2- oder 3-mal pro Woche trainiert wird, machte für das Wachstum keinen messbaren Unterschied (g = −0,06 [−0,24; 0,13]; 1 vs. 3 Einheiten g = −0,23 [−0,57; 0,10]); niedrige Vertrauenswürdigkeit (Boutagy & McKean, 2026)."
    ],
    "critic": "Zwei unabhängige Analysen mit unterschiedlicher Methodik kommen zum selben Ergebnis. Höhere Frequenz ist ein Werkzeug, um mehr Volumen ohne zu lange Einheiten zu verteilen, aber kein eigener Wachstumsreiz.",
    "figs": [],
    "s": [
     "schoenfeld2019",
-    "pelland2026"
+    "pelland2026",
+    "boutagy2026"
    ]
   },
   {
@@ -627,7 +631,8 @@
    "ev": "moderat",
    "key": [
     "Maschinen und freie Gewichte führten zu gleichem Muskelwachstum (ES −0,01 [−0,53; 0,55]); Kraft stieg jeweils stärker in der trainierten Übungsform (Heidel et al., 2022).",
-    "9 Studien: kein Unterschied im Wachstum zwischen einseitigem und beidseitigem Training (ES −0,21 [−3,56; 3,13]); die Kraft stieg jeweils in der trainierten Form stärker (Kassiano et al., 2025)."
+    "9 Studien: kein Unterschied im Wachstum zwischen einseitigem und beidseitigem Training (ES −0,21 [−3,56; 3,13]); die Kraft stieg jeweils in der trainierten Form stärker (Kassiano et al., 2025).",
+    "24 RCTs: Einbeiniges und beidbeiniges bzw. einarmiges und beidarmiges Training führten zu gleichem Muskelwachstum (Xin et al., 2026)."
    ],
    "critic": "Zwei unabhängige Analysen zeigen: Für das Wachstum ist die Form der Übung zweitrangig, für die Kraft gilt das Spezifitätsprinzip. Die Datenbasis ist klein (9 Studien bei Kassiano et al., 2025), und das sehr breite Intervall dort zeigt große Unsicherheit. Praktisch lassen sich Übungen nach Vorliebe, Verfügbarkeit und Gelenkverträglichkeit wählen.",
    "figs": [
@@ -662,7 +667,8 @@
    ],
    "s": [
     "heidel2022",
-    "kassiano2025"
+    "kassiano2025",
+    "xin2026"
    ]
   },
   {
@@ -1022,6 +1028,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Ergänzt: volumengleiche Frequenz-Metaanalyse (Preprint), Fasertyp-Wachstum nach Last und einseitiges vs. beidseitiges Training."
+  },
   {
    "d": "04.12.2026",
    "t": "PubMed: 2 neue Einträge gesichtet, 1 aufgenommen. Neu: Systematischer Review zur Unterrepräsentation von Frauen in der Hypertrophieforschung (Dias et al., 2026) als Einschränkung im Abschnitt „Energiebilanz, Geschlecht, Tageszeit“."
@@ -1383,8 +1393,34 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "20300012",
-   "apa": "Krieger, J. W. (2010). Single vs. multiple sets of resistance exercise for muscle hypertrophy: a meta-analysis. <em>Journal of Strength and Conditioning Research, 24</em>(4), 1150–9.",
+   "apa": "Krieger, J. W. (2010). Single vs. multiple sets of resistance exercise for muscle hypertrophy: A meta-analysis. <em>Journal of Strength and Conditioning Research, 24</em>(4), 1150–9.",
    "doi": "10.1519/JSC.0b013e3181d4d436"
+  },
+  "boutagy2026": {
+   "short": "Boutagy & McKean, 2026",
+   "year": 2026,
+   "type": "Metaanalyse (Preprint)",
+   "basis": "Abstract",
+   "apa": "Boutagy, A. G. &amp; McKean, M. R. (2026). <em>Resistance training frequency and muscle hypertrophy: A systematic review and meta-analysis of volume-equated trials</em> [Preprint]. medRxiv.",
+   "doi": "10.64898/2026.10.07.26365015"
+  },
+  "varovic2026": {
+   "short": "Varovic et al., 2026",
+   "year": 2026,
+   "type": "Metaregression",
+   "basis": "Abstract",
+   "pmid": "42903128",
+   "apa": "Varovic, D., Larsen, S. &amp; Grgic, J. (2026). Heavy or light: Is muscle fiber growth load-specific? A systematic review and meta-regression. <em>Frontiers in Physiology, 17</em>, 1953601.",
+   "doi": "10.3389/fphys.2026.1953601"
+  },
+  "xin2026": {
+   "short": "Xin et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42458613",
+   "apa": "Xin, X., Liu, Q., Guo, Y., Wang, P., Li, X., Hu, Z., Wu, B., Liu, Q., Qi, Z., Chen, J., Kong, Z., Che, L. &amp; Xie, J. (2026). Comparative effects of unilateral versus bilateral training on performance adaptations: A systematic review and multilevel meta-analysis. <em>BMC Sports Science, Medicine and Rehabilitation, 18</em>(1), 475.",
+   "doi": "10.1186/s13102-026-01834-2"
   }
  },
  "def": {

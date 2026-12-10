@@ -1,7 +1,7 @@
 {
  "id": "nitrat",
  "title": "Nitrat (Rote-Bete-Saft)",
- "stand": "2026-12-04",
+ "stand": "2026-12-10",
  "lead": "Verbessert Nitrat aus Rote-Bete-Saft Ausdauer, Sauerstoffökonomie, Kraft und Blutdruck, und profitieren davon auch gut trainierte Sportler? Zusammengefasst aus Umbrella Reviews und Metaanalysen.",
  "kurz": "Nitrat verlängert die Zeit bis zur Erschöpfung vor allem bei weniger Trainierten und verbessert die Sauerstoffökonomie; bei gut Trainierten wirkt es oft nicht.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -376,7 +376,8 @@
     "Sprints (21 Studien, 401 Personen): kein Effekt auf Sprungkraft, Spitzen- oder Durchschnittsleistung und 10- bzw. 20-m-Sprint; Evidenzqualität niedrig bis sehr niedrig (Eroglu et al., 2026).",
     "Frauen: Power SMD 0,38 [0,06; 0,69], Kraft (0,10) und Sprint (0,14) nicht signifikant (Meng et al., 2025).",
     "Umbrella Review: Kraftausdauer SMD 0,48 [0,23; 0,74], Spitzenleistung SMD 0,25 [0,10; 0,39] (Poon et al., 2025).",
-    "Mannschaftssportler: kein konsistenter Vorteil bei Einzelsprints; schwache Hinweise bei wiederholten hochintensiven Belastungen (sehr niedrige Evidenzsicherheit) (Szymocha et al., 2026)."
+    "Mannschaftssportler: kein konsistenter Vorteil bei Einzelsprints; schwache Hinweise bei wiederholten hochintensiven Belastungen (sehr niedrige Evidenzsicherheit) (Szymocha et al., 2026).",
+    "Rote-Bete-Nitrat im Krafttraining, 21 Studien (271 Teilnehmende): mehr Wiederholungen bis zur Erschöpfung (g = 0,64 [0,37; 0,92]), aber kein klarer Nutzen für Maximalkraft (g = 0,07) oder Bewegungsgeschwindigkeit (Lin et al., 2026)."
    ],
    "critic": "Nitrat verbessert eher die Geschwindigkeit der Kraftentfaltung und die Kraftausdauer als die Maximalkraft. Bei Sprints widersprechen sich die Analysen teilweise: Alsharif et al. (2023) fanden kleine Vorteile, Eroglu et al. (2026) mit neueren Studien keine bei Sprintzeiten. Da beide nur niedrige Evidenzqualität erreichen, ist ein relevanter Sprintvorteil unwahrscheinlich. Die Analysen zum Krafttraining beruhen auf wenigen Studien mit Männern.",
    "figs": [
@@ -461,7 +462,8 @@
     "eroglu2026",
     "meng2025",
     "poon2025",
-    "szymocha2026"
+    "szymocha2026",
+    "lin2026"
    ]
   },
   {
@@ -808,6 +810,10 @@
  ],
  "changelog": [
   {
+   "d": "10.12.2026",
+   "t": "Metaanalyse zum Krafttraining ergänzt: mehr Wiederholungen, keine höhere Maximalkraft (Lin et al., 2026)."
+  },
+  {
    "d": "04.12.2026",
    "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 2 weitere Wirkung(en) aus 1 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
   },
@@ -1137,9 +1143,10 @@
      "k": 16,
      "p": null,
      "s": [
-      "evangelista2024"
+      "evangelista2024",
+      "lin2026"
      ],
-     "t": "SMD 0,31 [0,10; 0,51] bei gesunden Männern.",
+     "t": "SMD 0,31 [0,10; 0,51] bei gesunden Männern. Bestätigt: g = 0,64 [0,37; 0,92] (Lin et al., 2026).",
      "v": "weitere",
      "pop": "alle"
     },
@@ -1156,6 +1163,21 @@
      ],
      "t": "SMD 0,64; in Ruhe kein signifikanter Effekt.",
      "v": "weitere",
+     "pop": "alle"
+    },
+    {
+     "n": "Maximalkraft (Rote-Bete-Nitrat)",
+     "g": "B",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 21,
+     "p": 271,
+     "s": [
+      "lin2026"
+     ],
+     "t": "g = 0,07 [−0,02; 0,16], nicht signifikant.",
+     "v": "kraft",
      "pop": "alle"
     }
    ]
@@ -1518,6 +1540,15 @@
    "pmid": "32625505",
    "apa": "EFSA Panel on Food Additives and Nutrient Sources added to Food (ANS). (2017). Re-evaluation of sodium nitrate (E 251) and potassium nitrate (E 252) as food additives. <em>EFSA Journal, 15</em>(6), Artikel e04787.",
    "doi": "10.2903/j.efsa.2017.4787"
+  },
+  "lin2026": {
+   "short": "Lin et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "43157291",
+   "apa": "Lin, R., Wang, Y., Shuai, Z., Shang, Z., Zhou, K. &amp; Wu, W. (2026). Effects of beetroot-derived nitrate on resistance exercise performance: A three-level meta-analysis and exploratory load-response analysis. <em>Frontiers in Nutrition, 13</em>, 2024798.",
+   "doi": "10.3389/fnut.2026.2024798"
   }
  },
  "dosis": [

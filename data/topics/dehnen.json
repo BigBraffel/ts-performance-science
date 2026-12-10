@@ -1,7 +1,7 @@
 {
  "id": "dehnen",
  "title": "Dehnen und Beweglichkeit",
- "stand": "2026-11-20",
+ "stand": "2026-12-10",
  "lead": "Wie wird man am wirksamsten beweglicher, schadet Dehnen vor dem Training der Leistung, und schützt es vor Verletzungen oder Muskelkater? Zusammengefasst aus Metaanalysen und einem Expertenkonsens zu statischem, dynamischem und PNF-Dehnen.",
  "kurz": "Dehnen macht langfristig deutlich beweglicher, schon rund 10 Minuten pro Woche reichen, schützt aber weder vor Muskelkater noch allgemein vor Verletzungen.",
  "def": {
@@ -90,12 +90,13 @@
   {
    "t": "Kein Schutz vor Muskelkater oder Verletzungen allgemein",
    "ev": "hoch",
-   "p": "Dehnen senkte Muskelkater nur um wenige Punkte auf einer 100-Punkte-Skala und die Gesamtverletzungsrate nicht signifikant.",
+   "p": "Dehnen senkte Muskelkater nur um wenige Punkte auf einer 100-Punkte-Skala und die Gesamtverletzungsrate nicht signifikant. Die bisher größte Metaanalyse (über 9000 Teilnehmende) bestätigt das (OR 0,95 [0,83; 1,08]).",
    "s": [
     "herbert2011",
     "thacker2004",
     "lauersen2014",
-    "warneke2025"
+    "warneke2025",
+    "afonso2026"
    ]
   }
  ],
@@ -243,7 +244,8 @@
    "key": [
     "Der Zugewinn war bei 4 min Dehnen pro Einheit (akut) und 10 min pro Woche (langfristig) ausgeschöpft; Häufigkeit pro Woche und Programmdauer moderierten den Effekt nicht (Ingram et al., 2025a).",
     "Eine einzelne kurze Einheit (1,5 min) überschritt die kleinste sicher messbare Veränderung (12°) nicht; wiederholtes Dehnen über mindestens 1 Woche mit insgesamt 70 min übertraf sie eher. Die Dosis-Wirkungs-Kurven waren nicht linear (Mendez-Rebolledo et al., 2026).",
-    "Volumen, Intensität und Häufigkeit zeigten keinen signifikanten Einfluss auf den langfristigen Zugewinn (Konrad et al., 2024a); dagegen gingen mehr Wiederholungen und mehr Zeit unter Dehnung pro Einheit mit größeren Beweglichkeitsgewinnen einher (Arntz et al., 2023)."
+    "Volumen, Intensität und Häufigkeit zeigten keinen signifikanten Einfluss auf den langfristigen Zugewinn (Konrad et al., 2024a); dagegen gingen mehr Wiederholungen und mehr Zeit unter Dehnung pro Einheit mit größeren Beweglichkeitsgewinnen einher (Arntz et al., 2023).",
+    "Sportler mit hohem Beweglichkeitsbedarf, 23 Studien: Langes Dehnen (> 60 s) steigerte die Beweglichkeit vor/nach um 6,21 %, die Leistung sank vor/nach um 1,80 %, gegenüber Kontrolle aber nur trivial (−0,02 %); kurzes Dehnen (≤ 60 s) wirkte kaum. 15 von 23 Studien von niedriger Qualität (Belli et al., 2026)."
    ],
    "critic": "Die Analysen widersprechen sich nur scheinbar: Ein Mindestmaß an Gesamtzeit ist nötig, darüber flacht der Nutzen ab. Die größte und neueste Analyse (189 Studien; Ingram et al., 2025a) spricht für ein Plateau bei etwa 10 min pro Woche und Muskelgruppe. Die Studien dauerten meist nur wenige Wochen; ob mehr Volumen über Monate weiterhilft, etwa in Sportarten mit extremem Bewegungsumfang, ist kaum untersucht (Afonso et al., 2024).",
    "figs": [],
@@ -252,7 +254,8 @@
     "mendez2026",
     "konrad2024a",
     "arntz2023",
-    "afonso2024"
+    "afonso2024",
+    "belli2026"
    ]
   },
   {
@@ -334,7 +337,8 @@
     "106 Studien: statisches Dehnen unter 30 s pro Muskel änderte die Maximalleistung kaum (−1,1 %), 30–45 s ebenfalls nicht signifikant (−1,9 %); deutliche Einbußen traten erst ab 60 s auf (Kay &amp; Blazevich, 2012).",
     "104 Studien: Kraft sank um 5,4 % [−6,6; −4,2] (SMD −0,10), Leistung um 1,9 % (nicht signifikant), Explosivkraft um 2,0 %; Effekte am kleinsten bei höchstens 45 s Dehndauer und stärker bei isometrischen Tests (Simic et al., 2013).",
     "Statisches Dehnen senkte die Leistung um 3,7 %, PNF um 4,4 %, dynamisches Dehnen steigerte sie um 1,3 %; ab 60 s pro Muskel −4,6 %, darunter −1,1 %. Mit anschließenden dynamischen Aufwärmübungen war kein klarer Effekt erkennbar (Behm et al., 2016).",
-    "83 Studien (2 012 Teilnehmende) mit Kontrollbedingung: kleiner Kraftverlust (ES −0,21), groß ab 60 s pro Dehnung (ES −0,84); auf sportliche Leistungen insgesamt kein negativer Effekt, für Sprünge sogar ein kleiner positiver (ES 0,15) (Warneke &amp; Lohmann, 2024)."
+    "83 Studien (2 012 Teilnehmende) mit Kontrollbedingung: kleiner Kraftverlust (ES −0,21), groß ab 60 s pro Dehnung (ES −0,84); auf sportliche Leistungen insgesamt kein negativer Effekt, für Sprünge sogar ein kleiner positiver (ES 0,15) (Warneke &amp; Lohmann, 2024).",
+    "Dehnen des Gegenspielers vor der Übung, 9 Studien (302 Teilnehmende): keine bedeutsame Wirkung auf die Leistung des Agonisten (SMD 0,22 [−0,10; 0,56]) oder die Beweglichkeit (Konrad et al., 2026)."
    ],
    "critic": "Der Kraftverlust nach langem statischem Dehnen ist gut belegt, aber vor allem in Labortests isolierter Muskeln. Ältere Reviews leiteten daraus ab, statisches Dehnen vor dem Sport zu meiden. Die neuere Analyse mit kontrollierten Studien (Warneke &amp; Lohmann, 2024) findet für Sprung und Sprint keinen Nachteil; ältere Analysen enthielten viele Studien ohne Kontrollbedingung. Am wahrscheinlichsten: Kurze Dehnungen unter 60 s pro Muskel im Rahmen eines vollständigen Aufwärmens sind unbedenklich, lange Haltedauern direkt vor Maximalkraftleistungen ungünstig.",
    "figs": [
@@ -444,7 +448,8 @@
     "kay2012",
     "simic2013",
     "behm2016",
-    "warneke2024a"
+    "warneke2024a",
+    "konrad2026"
    ]
   },
   {
@@ -595,7 +600,8 @@
     "Dehnen war nicht mit weniger Verletzungen insgesamt verbunden (OR 0,93 [0,78; 1,11]) (Thacker et al., 2004).",
     "25 Studien (26 610 Teilnehmende): Dehnprogramme senkten das Verletzungsrisiko nicht (RR 0,96 [0,85; 1,10]), Krafttraining dagegen deutlich (Lauersen et al., 2014).",
     "Statisches Dehnen senkte die Gesamtverletzungsrate nicht; vorläufige Hinweise auf weniger Muskel-Sehnen-Verletzungen (Small et al., 2008). Auch Behm et al. (2016) fanden keinen klaren Effekt auf Gesamt- oder Überlastungsverletzungen.",
-    "Expertenkonsens: Dehnen ist keine umfassende Verletzungsprävention und verbessert die Erholung nach Belastung akut nicht (Warneke et al., 2025)."
+    "Expertenkonsens: Dehnen ist keine umfassende Verletzungsprävention und verbessert die Erholung nach Belastung akut nicht (Warneke et al., 2025).",
+    "Große Metaanalyse, 19 Studien mit über 9000 Teilnehmenden (15 gepoolt): Dehnen senkte das Verletzungsrisiko nicht (OR 0,95 [0,83; 1,08]), weder gegenüber passiven noch aktiven Kontrollen, auch nicht für Muskel-, Sehnen- oder Bandverletzungen; sehr niedrige Vertrauenswürdigkeit (Afonso et al., 2026)."
    ],
    "critic": "Die Befunde sind über mehr als 20 Jahre konsistent: kein relevanter Schutz vor Muskelkater oder Verletzungen insgesamt. Offen bleibt, ob Dehnen spezielle Muskelzerrungen reduziert (Small et al., 2008; Behm et al., 2016); diese Hinweise stammen aus wenigen Studien. Die großen Studien wurden oft mit Rekruten durchgeführt, Daten zu dynamischem Dehnen fehlen. Für Verletzungsvorbeugung sind Kraft- und neuromuskuläre Programme besser belegt (siehe <a href=\"#verletzungspraevention\">Verletzungsprävention</a>).",
    "figs": [
@@ -690,7 +696,8 @@
     "lauersen2014",
     "small2008",
     "behm2016",
-    "warneke2025"
+    "warneke2025",
+    "afonso2026"
    ]
   }
  ],
@@ -890,9 +897,24 @@
    "p": "Eine kurze Einheit reicht nicht, wiederholtes Dehnen über mindestens 1 Woche nötig.",
    "tag": "conf",
    "s": "mendez2026"
+  },
+  {
+   "y": 2026,
+   "t": "Dehnen schützt nicht vor Verletzungen",
+   "p": "Größte Metaanalyse bisher (über 9000 Teilnehmende): kein Schutz vor Verletzungen durch Dehnen.",
+   "tag": "conf",
+   "s": "afonso2026"
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Metaanalysen zur Dehndauer (Belli et al., 2026) und zum Dehnen des Gegenspielers ergänzt."
+  },
+  {
+   "d": "10.12.2026",
+   "t": "Große Metaanalyse zum Dehnen als Verletzungsprävention ergänzt (Afonso et al., 2026): kein Schutzeffekt."
+  },
   {
    "d": "20.11.2026",
    "t": "Erstfassung: PubMed-Sichtung von 2 746 Einträgen, 312 Übersichtsarbeiten nach Titel geprüft, 28 Quellen aufgenommen."
@@ -1165,6 +1187,33 @@
    "apa": "Afonso, J., Andrade, R., Rocha-Rodrigues, S., Nakamura, F. Y., Sarmento, H., Freitas, S. R., Silva, A. F., Laporta, L., Abarghoueinejad, M., Akyildiz, Z., Chen, R., Pizarro, A., Ramirez-Campillo, R. &amp; Clemente, F. M. (2024). What we do not know about stretching in healthy athletes: A scoping review with evidence gap map from 300 trials. <em>Sports Medicine, 54</em>(6), 1517–1551.",
    "doi": "10.1007/s40279-024-02002-7",
    "pmcid": "PMC11239752"
+  },
+  "belli2026": {
+   "short": "Belli et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42539555",
+   "apa": "Belli, I., Alghosi, M., Kalayeh, M. B., Abdollahzadeh, E., Heidari, F., Azar, R. A., Alimoradi, M., Iranmanesh, M., Hosseini, E. &amp; Konrad, A. (2026). How long should athletes with high range of motion demands stretch? Acute stretching durations for flexibility and performance: A systematic review. <em>Frontiers in Physiology, 17</em>, 1881773.",
+   "doi": "10.3389/fphys.2026.1881773"
+  },
+  "konrad2026": {
+   "short": "Konrad et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42426324",
+   "apa": "Konrad, A., Warneke, K., Siegel, S. D., Squires, M., Lawson, E., Gene-Morales, J. &amp; Behm, D. G. (2026). The impact of a single bout of antagonist stretching on agonist muscle performance and range of motion: A systematic review and meta-analysis. <em>Sports Medicine – Open, 12</em>(1), 93.",
+   "doi": "10.1186/s40798-026-01065-2"
+  },
+  "afonso2026": {
+   "short": "Afonso et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "43066902",
+   "apa": "Afonso, J., Martins, R., Thapa, R. K., Lohmann, L. H., Andrade, R., Behm, D. G., Tilp, M., Blazevich, A. J., Warneke, K., Pizzari, T., Pizarro, A. &amp; Ramirez-Campillo, R. (2026). How effective is stretching for injury prevention? A large-scale systematic review with meta-analysis. <em>Sports Medicine, None</em>, 10.1007/s40279–026–02559–5.",
+   "doi": "10.1007/s40279-026-02559-5"
   }
  },
  "trend": [

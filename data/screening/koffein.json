@@ -4,7 +4,7 @@
   "letzte_abfrage_edat": "2026/12/04",
   "query": "(caffeine[MeSH Terms] OR caffeine[tiab]) AND (supplement*[tiab] OR ingest*[tiab] OR intake[tiab] OR consumption[tiab] OR dose*[tiab]) AND (exercise[tiab] OR athlet*[tiab] OR \"physical performance\"[tiab] OR \"exercise performance\"[tiab] OR endurance[tiab] OR strength[tiab] OR sprint*[tiab] OR muscle[tiab] OR sport*[tiab] OR \"blood pressure\"[tiab] OR cardiovascular[tiab] OR sleep[tiab]) AND humans[MeSH Terms] AND english[lang]",
   "profil": "ernaehrung",
-  "gesamt": 3362,
+  "gesamt": 3374,
   "hinweis": "Erstsichtung: Übersichtsarbeiten manuell nach Titel (bei Aufnahme nach Abstract) geprüft; übrige Einträge regelbasiert nach Titel klassifiziert."
  },
  "codes": {
@@ -3381,7 +3381,18 @@
   "42518951": "P",
   "42132159": "S",
   "41868493": "P",
-  "40335666": "A"
+  "40335666": "A",
+  "42445506": "A",
+  "42591203": "A",
+  "42500255": "A",
+  "42714767": "A",
+  "42823978": "A",
+  "43140073": "A",
+  "42851351": "X",
+  "42490897": "X",
+  "42941259": "X",
+  "43101109": "X",
+  "42488219": "X"
  },
  "d": {
   "20205813": {
@@ -3575,6 +3586,42 @@
    "y": "2020",
    "j": "Neuroscience and biobehavioral reviews",
    "n": ""
+  },
+  "42445506": {
+   "t": "Acute caffeine supplementation and cycling time-trial performance across different task durations: a systematic review and meta-analysis.",
+   "y": "2026",
+   "j": "Front Physiol",
+   "n": "Radar 10.12.2026"
+  },
+  "42591203": {
+   "t": "Acute caffeine supplementation and resistance exercise performance in female participants: a systematic review and three-level meta-analysis.",
+   "y": "2026",
+   "j": "Front Physiol",
+   "n": "Radar 10.12.2026"
+  },
+  "42500255": {
+   "t": "Acute caffeine ingestion and exercise performance in women: a systematic review and meta-analysis of menstrual-cycle phase and hormonal contraceptive status.",
+   "y": "2026",
+   "j": "Front Nutr",
+   "n": "Radar 10.12.2026"
+  },
+  "42714767": {
+   "t": "Fast-Acting Caffeine Strategy: A Systematic Review and Meta-Analysis of the Ergogenic Effects of Caffeine Chewing Gum on Physical Performance.",
+   "y": "2026",
+   "j": "Sports Med Open",
+   "n": "Radar 10.12.2026"
+  },
+  "42823978": {
+   "t": "Effects of caffeine supplementation on post-exercise recovery: a systematic review and three-level meta-analysis of perceptual, functional performance, physiological, and sleep outcomes.",
+   "y": "2026",
+   "j": "Front Physiol",
+   "n": "Radar 10.12.2026"
+  },
+  "43140073": {
+   "t": "Acute caffeine ingestion and reaction time-related cognitive performance in athletes: a systematic review and multilevel meta-analysis.",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "n": "Radar 10.12.2026"
   }
  }
 }

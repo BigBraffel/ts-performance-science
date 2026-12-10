@@ -1,7 +1,7 @@
 {
  "id": "aufwaermen",
  "title": "Aufwärmen",
- "stand": "2026-11-20",
+ "stand": "2026-12-10",
  "lead": "Wie viel bringt Aufwärmen für Kraft, Sprint, Sprung und Ausdauer, und lohnt sich eine gezielte Aktivierung mit schweren Lasten (PAPE)? Zusammengefasst aus Metaanalysen und systematischen Reviews.",
  "kurz": "Aufwärmen verbessert die Leistung und senkt als strukturiertes Programm Verletzungen; nach gründlichem Aufwärmen bringt zusätzliche Aktivierung (PAPE) kaum noch etwas.",
  "def": {
@@ -104,7 +104,8 @@
     "33 Studien (n = 921): höhere Muskeltemperatur steigerte schnelle Kraftentfaltung und Leistung (willkürlich 3,7 % pro °C, ES 0,28 [0,14; 0,41]), nicht aber die Maximalkraft (ES 0,08 [−0,05; 0,22]). Aktives Aufwärmen war passivem nicht überlegen (Wilson et al., 2025).",
     "30 Studien im Teamsport: 5 min Laufen plus 7 min dynamische Übungen verbesserten Sprint (d 1,72), Sprung (d 0,61) und Richtungswechsel (d 1,40); bei über 15 min Wartezeit half ein kurzes erneutes explosives Aufwärmen, in der Pause erhielt Wärmekleidung Sprint- und Sprungleistung (Silva et al., 2018).",
     "20 Studien: erneutes Aufwärmen nach einer Pause verbesserte Gegenbewegungssprung, Sprint und Richtungswechsel gegenüber passiver Ruhe, nicht aber Maximalkraft oder wiederholte Sprints; die empfundene Anstrengung stieg (g 1,04) (Zhang et al., 2026).",
-    "Aktives Aufwärmen wirkt über Temperatur, Stoffwechsel, schnellere Sauerstoffaufnahme und nervale Effekte; viele Empfehlungen beruhen noch auf Erfahrung statt Studien (McGowan et al., 2015)."
+    "Aktives Aufwärmen wirkt über Temperatur, Stoffwechsel, schnellere Sauerstoffaufnahme und nervale Effekte; viele Empfehlungen beruhen noch auf Erfahrung statt Studien (McGowan et al., 2015).",
+    "Atemmuskel-Aufwärmen, 11 Crossover-Studien mit 139 Sportlern: kleiner Nutzen für die akute Leistung (g = 0,29 [0,12; 0,45]), niedrige Vertrauenswürdigkeit (Wang et al., 2026)."
    ],
    "critic": "Der Nutzen ist gut belegt, die Größe aber schwer zu beziffern: Die ältere Metaanalyse berichtet nur Anteile verbesserter Messgrößen, viele Studien sind klein, und die Teamsport-Werte stammen aus Einzelstudien (Silva et al., 2018). Am deutlichsten profitieren schnelle, explosive Leistungen; für die Maximalkraft spricht die neue Analyse gegen einen Temperatureffekt (Wilson et al., 2025). Für Ausdauerleistungen fehlen neuere Metaanalysen zum allgemeinen Aufwärmen.",
    "figs": [
@@ -202,7 +203,8 @@
     "wilson2025",
     "silva2018",
     "zhang2026",
-    "mcgowan2015"
+    "mcgowan2015",
+    "wang2026"
    ]
   },
   {
@@ -216,7 +218,9 @@
     "36 Studien: insgesamt keine Verbesserung der Sprunghöhe (ES 0,08 [−0,04; 0,21]); isometrische Aktivierung war nachteilig (ES −0,52) (Dobbs et al., 2019). Neuer: 25 Studien mit isometrischer Aktivierung fanden eine höhere Sprunghöhe gegenüber Kontrolle (ES 0,35), aber keinen Effekt auf Kraft (He et al., 2026).",
     "Auch Körpergewichtsübungen wirkten klein (19 Studien, 0,30 [0,14; 0,46]) (Brink et al., 2023); im Oberkörper verbesserte Bankdrücken ab 80 % 1RM den Bankwurf (ES 0,31) (Finlay et al., 2022).",
     "Bei Spitzensprintern veränderten Konditionierungsaktivitäten die Sprintleistung nicht (SMD 0,16 [−0,02; 0,33]) (Loturco et al., 2024).",
-    "PAPE trat auch ohne messbare PAP auf; die Mechanismen sind unklar (Zimmermann et al., 2020)."
+    "PAPE trat auch ohne messbare PAP auf; die Mechanismen sind unklar (Zimmermann et al., 2020).",
+    "Wettkampfsportler, 33 Studien (12 in Metaanalysen): Eine PAPE-Übung zusätzlich zum allgemeinen Aufwärmen verbesserte den Countermovement-Sprung um 2,41 cm [1,20; 3,61] (8 Studien); Richtungswechsel möglicherweise besser (SMD −0,75; nur 3 Studien), Sprint nicht signifikant (Zheng et al., 2026).",
+    "Variabler Widerstand (Ketten, Bänder) zum Auslösen von PAPE, 13 Studien: kleiner Effekt (g = 0,27), stärker bei mehreren Sätzen (g = 0,43) (Yan et al., 2026)."
    ],
    "critic": "Ältere Analysen fanden kleine bis moderate Effekte (Wilson et al., 2013; Seitz &amp; Haff, 2016), neuere mit strengerer Methodik kleinere (Dobbs et al., 2019; Xu et al., 2025). Wahrscheinlich ist ein Teil des früheren PAPE-Effekts einfach ein unvollständiges Aufwärmen in der Kontrollgruppe. Die Studien haben ein hohes Verzerrungsrisiko und eine geringe Evidenzsicherheit; die Vorhersageintervalle reichen ins Negative (Xu et al., 2025). Für Spitzensportler ist der Nutzen fraglich (Loturco et al., 2024), obwohl Trainingserfahrung in anderen Analysen den Effekt vergrößerte.",
    "figs": [
@@ -295,7 +299,9 @@
     "finlay2022",
     "loturco2024",
     "zimmermann2020",
-    "wilson2013"
+    "wilson2013",
+    "zheng2026",
+    "yan2026"
    ]
   },
   {
@@ -440,7 +446,8 @@
     "Frühe Übersicht, 5 RCTs: 3 Studien fanden weniger Verletzungen, 2 keinen Effekt; die Evidenz sprach insgesamt eher für einen Nutzen (Fradkin et al., 2006).",
     "Metaanalyse von 4 Metaanalysen (15 Studien): FIFA-Programme senkten Verletzungen insgesamt um 34 % (RR 0,66 [0,60; 0,73]) und an den Beinen um 29 % (RR 0,71 [0,63; 0,81]) (Al Attar &amp; Alshehri, 2019).",
     "5 RCTs (2 025 Spieler): bei regelmäßiger Durchführung von FIFA 11+ deutlich weniger Verletzungen (95-%-KI des Risikoverhältnisses 0,12–0,22), bei sehr hoher Heterogenität (I² 89 %) (Zarei et al., 2026).",
-    "FIFA 11+ senkte Beinverletzungen bei Männern; für Frauen fehlen ausreichende Belege (Althomali et al., 2025)."
+    "FIFA 11+ senkte Beinverletzungen bei Männern; für Frauen fehlen ausreichende Belege (Althomali et al., 2025).",
+    "Große Metaanalyse, 19 Studien mit über 9000 Teilnehmenden (15 gepoolt): Dehnen senkte das Verletzungsrisiko nicht (OR 0,95 [0,83; 1,08]), weder gegenüber passiven noch aktiven Kontrollen, auch nicht für Muskel-, Sehnen- oder Bandverletzungen; sehr niedrige Vertrauenswürdigkeit (Afonso et al., 2026)."
    ],
    "critic": "Die Belege für strukturierte neuromuskuläre Aufwärmprogramme im Fußball sind stark; die Wirkung hängt aber von der Regelmäßigkeit ab und die Heterogenität ist hoch. Zwei der vier Metaanalysen in der Übersicht hatten eine kritisch niedrige Qualität (Al Attar &amp; Alshehri, 2019). Ausführlich, auch zu anderen Sportarten, auf der Seite <a href=\"#verletzungspraevention\">Verletzungsprävention</a>.",
    "figs": [
@@ -485,7 +492,8 @@
     "fradkin2006",
     "alattar2019",
     "zarei2026",
-    "althomali2025"
+    "althomali2025",
+    "afonso2026"
    ]
   },
   {
@@ -659,9 +667,24 @@
    "p": "Höhere Sprunghöhe, kein Effekt auf Kraft.",
    "tag": "contra",
    "s": "he2026"
+  },
+  {
+   "y": 2026,
+   "t": "Dehnen schützt nicht vor Verletzungen",
+   "p": "Größte Metaanalyse bisher (über 9000 Teilnehmende): kein Schutz vor Verletzungen durch Dehnen.",
+   "tag": "conf",
+   "s": "afonso2026"
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Große Metaanalyse zum Dehnen als Verletzungsprävention ergänzt (Afonso et al., 2026): kein Schutzeffekt."
+  },
+  {
+   "d": "10.12.2026",
+   "t": "Drei neue Metaanalysen zu PAPE im Aufwärmen und zum Atemmuskel-Aufwärmen ergänzt."
+  },
   {
    "d": "20.11.2026",
    "t": "Erstfassung: PubMed-Sichtung von 2 752 Einträgen, 225 Übersichtsarbeiten nach Titel geprüft, 22 Quellen aufgenommen."
@@ -674,7 +697,7 @@
    "type": "Narrativer Review",
    "basis": "Abstract",
    "pmid": "26400696",
-   "apa": "McGowan, C. J., Pyne, D. B., Thompson, K. G. &amp; Rattray, B. (2015). Warm-Up strategies for sport and exercise: Mechanisms and applications. <em>Sports Medicine, 45</em>(11), 1523–1546.",
+   "apa": "McGowan, C. J., Pyne, D. B., Thompson, K. G. &amp; Rattray, B. (2015). Warm-up strategies for sport and exercise: Mechanisms and applications. <em>Sports Medicine, 45</em>(11), 1523–1546.",
    "doi": "10.1007/s40279-015-0376-x"
   },
   "zimmermann2020": {
@@ -803,7 +826,7 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "34826109",
-   "apa": "Finlay, M. J., Bridge, C. A., Greig, M. &amp; Page, R. M. (2022). Upper-Body post-activation performance enhancement for athletic performance: A systematic review with meta-analysis and recommendations for future research. <em>Sports Medicine, 52</em>(4), 847–871.",
+   "apa": "Finlay, M. J., Bridge, C. A., Greig, M. &amp; Page, R. M. (2022). Upper-body post-activation performance enhancement for athletic performance: A systematic review with meta-analysis and recommendations for future research. <em>Sports Medicine, 52</em>(4), 847–871.",
    "doi": "10.1007/s40279-021-01598-4",
    "pmcid": "PMC8938350"
   },
@@ -871,6 +894,42 @@
    "pmid": "39360984",
    "apa": "Althomali, O. W., Ibrahim, A. A., Algharbi, A. F., Alshammari, S. S., Alajlan, S. N., Albaqawi, J. A., Alshammari, A. F., Sheeha, B. B. &amp; Hussein, H. M. (2025). The FIFA 11+ injury prevention program reduces the incidence of lower extremity injuries in football players: A systematic review and meta-analysis. <em>The Journal of Sports Medicine and Physical Fitness, 65</em>(1), 117–124.",
    "doi": "10.23736/S0022-4707.24.15910-5"
+  },
+  "zheng2026": {
+   "short": "Zheng et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42226251",
+   "apa": "Zheng, Z., Gao, X. &amp; Song, Z. (2026). Effects of post-activation performance enhancement added to general warm-up on jump, sprint, and change-of-direction performance in competitive athletes: A systematic review and meta-analysis. <em>BMC Sports Science, Medicine and Rehabilitation, 18</em>(1), 346.",
+   "doi": "10.1186/s13102-026-01758-x"
+  },
+  "yan2026": {
+   "short": "Yan et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42307840",
+   "apa": "Yan, Z., Lin, S., Wu, J., Yi, X., Liu, J. &amp; Liu, R. (2026). The effect of variable resistance training on post-activation performance enhancement: A systematic review and three-level meta-analysis. <em>Sports Medicine – Open, 12</em>(1), 72.",
+   "doi": "10.1186/s40798-026-01028-7"
+  },
+  "wang2026": {
+   "short": "Wang et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42919301",
+   "apa": "Wang, Z., Liu, Y., Xia, W., Peng, Q., Li, Y. &amp; Nie, Z. (2026). Acute effects of inspiratory muscle warm-up on exercise performance in competitive athletes: A systematic review and meta-analysis. <em>BMC Sports Science, Medicine and Rehabilitation, 18</em>(1), 518.",
+   "doi": "10.1186/s13102-026-01902-7"
+  },
+  "afonso2026": {
+   "short": "Afonso et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "43066902",
+   "apa": "Afonso, J., Martins, R., Thapa, R. K., Lohmann, L. H., Andrade, R., Behm, D. G., Tilp, M., Blazevich, A. J., Warneke, K., Pizzari, T., Pizarro, A. &amp; Ramirez-Campillo, R. (2026). How effective is stretching for injury prevention? A large-scale systematic review with meta-analysis. <em>Sports Medicine, None</em>, 10.1007/s40279–026–02559–5.",
+   "doi": "10.1007/s40279-026-02559-5"
   }
  },
  "kern": [

@@ -4,7 +4,7 @@
   "letzte_abfrage_edat": "2026/12/04",
   "query": "(melatonin[MeSH Terms] OR melatonin[tiab]) AND (supplement*[tiab] OR exogenous[tiab] OR administ*[tiab] OR oral[tiab] OR dose*[tiab]) AND (exercise[tiab] OR athlet*[tiab] OR sport*[tiab] OR \"physical performance\"[tiab] OR \"jet lag\"[tiab] OR \"sleep onset\"[tiab] OR \"sleep quality\"[tiab] OR \"sleep latency\"[tiab] OR insomnia[tiab] OR \"oxidative stress\"[tiab] OR \"muscle damage\"[tiab] OR \"shift work\"[tiab] OR \"daytime sleepiness\"[tiab] OR \"adverse events\"[tiab]) AND humans[MeSH Terms] AND english[lang]",
   "profil": "ernaehrung",
-  "gesamt": 1493,
+  "gesamt": 1499,
   "hinweis": "Erstsichtung: Übersichtsarbeiten manuell nach Titel (bei Aufnahme nach Abstract) geprüft; übrige Einträge regelbasiert nach Titel klassifiziert."
  },
  "codes": {
@@ -1514,7 +1514,10 @@
   "42536921": "P",
   "30861561": "A",
   "33581247": "A",
-  "27897121": "A"
+  "27897121": "A",
+  "42310686": "X",
+  "42378431": "X",
+  "43075026": "X"
  },
  "d": {
   "36872593": {

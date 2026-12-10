@@ -1,7 +1,7 @@
 {
  "id": "zyklus",
  "title": "Training und Menstruationszyklus",
- "stand": "2026-11-20",
+ "stand": "2026-12-10",
  "lead": "Verändert der Menstruationszyklus Kraft und Ausdauer, lohnt sich ein Training, das sich nach den Zyklusphasen richtet, und wie wirkt die Pille? Zusammengefasst aus Metaanalysen, systematischen Reviews und randomisierten Trainingsstudien, mit besonderem Blick auf die Studienqualität.",
  "kurz": "Die Leistung schwankt im Zyklus kaum, zyklusbasiertes Training hat keinen gesicherten Vorteil, und die Pille beeinflusst die Trainingsanpassung nicht.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -102,7 +102,9 @@
     "19 Studien mit Bestimmung von Östradiol, Progesteron und LH: Maximal- und Explosivkraft weitgehend unverändert; frühe Follikelphase in einzelnen Studien ungünstig für VO<sub>2max</sub> und Spitzenleistung (Schlie et al., 2025).",
     "Spitzensportlerinnen, 5 Studien mit Hormonbestimmung: kein signifikanter Unterschied der VO<sub>2max</sub> zwischen früher Follikel- und mittlerer Lutealphase (Britton &amp; Duncan, 2026).",
     "Das subjektive Belastungsempfinden (RPE) bei Ausdauerbelastung änderte sich über den Zyklus nicht, 17 Studien (Prado et al., 2024).",
-    "Bei Spitzensportlerinnen sind Richtung und Größe der Zykluseffekte uneinheitlich (Meignié et al., 2021)."
+    "Bei Spitzensportlerinnen sind Richtung und Größe der Zykluseffekte uneinheitlich (Meignié et al., 2021).",
+    "Koffein wirkte bei Frauen leistungssteigernd (g = 0,37 [0,24; 0,50]), in allen Zyklusphasen und mit oder ohne hormonelle Verhütung (Zhu et al., 2026).",
+    "91 Studien (24 in der Metaanalyse): In der frühen Follikelphase waren VO2max (SMD −0,28 [−0,40; −0,15]) und Sprint (SMD 0,25 [0,02; 0,48]) etwas schlechter; Kraft, Sprung und anaerobe Leistung unterschieden sich nicht beständig; niedrige Vertrauenswürdigkeit (Silva et al., 2026)."
    ],
    "critic": "Die Metaanalysen widersprechen sich teilweise: Niering et al. finden für isometrische Kraft einen mittleren Effekt, Blagrove et al. und McNulty et al. nur triviale Effekte. Wahrscheinlicher zutreffend ist der kleine Effekt: Die Analysen von McNulty (78 Studien) und Blagrove (21 Studien, keine Heterogenität) sind größer, Niering stützt sich je Kraftform auf 3–7 Studien ohne berichtete Konfidenzintervalle. Die Analyse mit strenger Hormonbestimmung (Schlie et al.) bestätigt, dass die Kraft weitgehend unverändert bleibt. Ein leichter Nachteil um die Menstruation ist möglich, aber für die Trainingssteuerung meist bedeutungslos.",
    "figs": [
@@ -181,7 +183,9 @@
     "schlie2025",
     "britton2026",
     "prado2024",
-    "meignie2021"
+    "meignie2021",
+    "zhu2026",
+    "silva2026"
    ]
   },
   {
@@ -462,6 +466,10 @@
  ],
  "changelog": [
   {
+   "d": "10.12.2026",
+   "t": "Metaanalysen zu Leistung in den Zyklusphasen (Silva et al., 2026) und zu Koffein bei Frauen ergänzt."
+  },
+  {
    "d": "20.11.2026",
    "t": "Erstfassung: PubMed-Sichtung von 1299 Einträgen, 163 Übersichtsarbeiten nach Titel geprüft, ergänzt um eine Zusatzsuche nach Übersichtsarbeiten und Studien zum zyklusbasierten Training; 21 Quellen aufgenommen."
   }
@@ -547,7 +555,7 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "33201156",
-   "apa": "Romero-Parra, N., Cupeiro, R., Alfaro-Magallanes, V. M., Rael, B., Rubio-Arias, J. Á., Peinado, A. B., Benito, P. J. &amp; IronFEMME Study Group (2021). Exercise-Induced muscle damage during the menstrual cycle: A systematic review and meta-analysis. <em>Journal of Strength and Conditioning Research, 35</em>(2), 549–561.",
+   "apa": "Romero-Parra, N., Cupeiro, R., Alfaro-Magallanes, V. M., Rael, B., Rubio-Arias, J. Á., Peinado, A. B., Benito, P. J. &amp; IronFEMME Study Group (2021). Exercise-induced muscle damage during the menstrual cycle: A systematic review and meta-analysis. <em>Journal of Strength and Conditioning Research, 35</em>(2), 549–561.",
    "doi": "10.1519/JSC.0000000000003878",
    "flag": "Einheit der Mittelwertdifferenzen im Abstract nicht angegeben."
   },
@@ -677,6 +685,23 @@
    "apa": "D'Souza, A. C., Van Every, D. W., Bhinder, A., Elango, S., Lamont, G. A. C., Lees, M. J., Lim, C., McKendry, J., Newbold, J. P., Naphin, C., Rebalka, I. A., Roxburgh, L., Suthaharan, A., Wilson, B. K. &amp; Phillips, S. M. (2026). Menstrual cycle phase does not influence training-induced muscle hypertrophy or strength: A randomized controlled trial. <em>Medicine &amp; Science in Sports &amp; Exercise, 58</em>(10), 2255–2273.",
    "doi": "10.1249/MSS.0000000000004031",
    "pmcid": "PMC13561106"
+  },
+  "zhu2026": {
+   "short": "Zhu et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "42500255",
+   "apa": "Zhu, J., Zhang, Y., Li, M., Fan, X., Liu, P. &amp; Deng, H. (2026). Acute caffeine ingestion and exercise performance in women: A systematic review and meta-analysis of menstrual-cycle phase and hormonal contraceptive status. <em>Frontiers in Nutrition, 13</em>, 1876198.",
+   "doi": "10.3389/fnut.2026.1876198"
+  },
+  "silva2026": {
+   "short": "Silva et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "apa": "Silva, A. B. de A., Assis, G. G. de, Ribeiro, T. D., Peralta, M., Marques, A., Trybulski, R., Grzywacz, T., Sawicki, P. &amp; Gonçalves, C. (2026). Menstrual cycle and athletic performance: A systematic review and meta-analysis. <em>Human Movement, 27</em>(2), 11–32.",
+   "doi": "10.5114/hm/216984"
   }
  },
  "kern": [

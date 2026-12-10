@@ -4,7 +4,7 @@
   "letzte_abfrage_edat": "2026/12/04",
   "query": "(\"dietary proteins\"[MeSH Terms] OR \"protein supplementation\"[tiab] OR \"protein intake\"[tiab] OR \"whey protein\"[tiab] OR \"protein supplement\"[tiab]) AND (\"resistance training\"[MeSH Terms] OR \"resistance training\"[tiab] OR \"resistance exercise\"[tiab] OR \"strength training\"[tiab] OR \"muscle mass\"[tiab] OR \"lean body mass\"[tiab] OR \"muscle protein synthesis\"[tiab]) AND humans[MeSH Terms] AND english[lang]",
   "profil": "ernaehrung",
-  "gesamt": 2704,
+  "gesamt": 2714,
   "hinweis": "Erstsichtung: Übersichtsarbeiten manuell nach Titel (bei Aufnahme nach Abstract) geprüft; übrige Einträge regelbasiert nach Titel klassifiziert."
  },
  "codes": {
@@ -2728,7 +2728,11 @@
   "36083207": "A",
   "37126148": "A",
   "39647241": "A",
-  "29072167": "A"
+  "29072167": "A",
+  "42625626": "A",
+  "42389694": "X",
+  "42479595": "X",
+  "42847018": "V"
  },
  "d": {
   "28698222": {
@@ -2898,6 +2902,18 @@
    "y": "2017",
    "j": "Clinical nutrition ESPEN",
    "n": ""
+  },
+  "42625626": {
+   "t": "Dose-structure-population interactions of protein supplementation combined with resistance training on body composition: a Bayesian network meta-analysis with dose-response modeling.",
+   "y": "2026",
+   "j": "Front Nutr",
+   "n": "Radar 10.12.2026"
+  },
+  "42847018": {
+   "t": "Effects of time-restricted eating on body composition and performance in athletes: a systematic review and meta-analysis.",
+   "y": "2026",
+   "j": "Front Nutr",
+   "n": "Radar 10.12.2026"
   }
  }
 }
