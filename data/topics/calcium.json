@@ -1,7 +1,7 @@
 {
  "id": "calcium",
  "title": "Calcium",
- "stand": "2026-12-04",
+ "stand": "2026-12-10",
  "lead": "Stärkt zusätzliches Calcium die Knochen, schützt es vor Brüchen und Stressfrakturen, und wie steht es um Herz, Blutdruck und Nierensteine? Zusammengefasst aus Metaanalysen, Cochrane-Reviews und einem Umbrella Review.",
  "kurz": "Calcium erhöht die Knochendichte nur wenig, schützt kaum vor Knochenbrüchen und senkt den Blutdruck leicht; die Herz-Kreislauf-Signale sind widersprüchlich.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -185,7 +185,7 @@
     "Ab 50 Jahren, 17 Studien (n = 52 625): 12 % weniger Brüche (RR 0,88 [0,83; 0,95]); bei guter Einnahmetreue 24 %. Mit mindestens 1 200 mg Calcium (RR 0,80 statt 0,94) und mindestens 800 IE Vitamin D wirksamer (Tang et al., 2007).",
     "Hüftbrüche: In Kohorten kein Zusammenhang mit der Calciumzufuhr; in 4 RCTs mit Calcium allein mehr Hüftbrüche (RR 1,64 [1,02; 2,64]) (Bischoff-Ferrari et al., 2007).",
     "26 RCTs: Calcium-Supplemente senkten Brüche insgesamt (RR 0,89 [0,81; 0,96]; 20 Studien, n = 58 573), nicht aber Hüftbrüche (RR 0,95 [0,76; 1,18]). Hinweise auf Publikationsbias; in den 4 Studien mit geringstem Verzerrungsrisiko (n = 44 505) kein Effekt. Calcium aus der Nahrung war in Kohorten nicht mit dem Frakturrisiko verbunden (Bolland et al., 2015).",
-    "Calcium plus Vitamin D, 8 Studien (n = 30 970): Brüche −15 % (RR 0,85 [0,73; 0,98]), Hüftbrüche −30 % (RR 0,70 [0,56; 0,87]) (Weaver et al., 2016).",
+    "Calcium plus Vitamin D, 8 Studien (n = 30 970): Brüche −14 % (RR 0,86 [0,75; 0,98]), Hüftbrüche −39 % (RR 0,61 [0,46; 0,82]) (Weaver et al., 2016; Werte laut Erratum, ursprünglich RR 0,85 bzw. 0,70).",
     "Ältere Menschen zu Hause, 33 RCTs (n = 51 145): kein signifikanter Zusammenhang mit Hüftbrüchen, weder für Calcium (RR 1,53 [0,97; 2,42]) noch für Calcium plus Vitamin D (RR 1,09 [0,85; 1,39]) (Zhao et al., 2017).",
     "Calcium plus Vitamin D täglich, 6 RCTs (n = 49 282): Brüche −6 % (RR 0,94 [0,89; 0,99]), Hüftbrüche −16 % (RR 0,84 [0,72; 0,97]); Vitamin D allein ohne Effekt (Yao et al., 2019).",
     "69 Studien (n = 153 902): Calcium RR 0,91 [0,81; 1,01] (11 Studien, n = 9 067), Vitamin D RR 1,00 [0,95; 1,06], beides RR 0,91 [0,84; 0,99] (15 Studien, n = 51 126). Gemessen an klinisch bedeutsamen Schwellen wenig bis kein Nutzen (Massé et al., 2026)."
@@ -214,9 +214,9 @@
       },
       {
        "l": "Calcium plus Vitamin D",
-       "sub": "Weaver et al., 2016",
-       "es": 0.85,
-       "lo": 0.73,
+       "sub": "Weaver et al., 2016 (korrigiert)",
+       "es": 0.86,
+       "lo": 0.75,
        "hi": 0.98
       },
       {
@@ -292,10 +292,10 @@
       },
       {
        "l": "Calcium plus Vitamin D",
-       "sub": "Weaver et al., 2016",
-       "es": 0.7,
-       "lo": 0.56,
-       "hi": 0.87
+       "sub": "Weaver et al., 2016 (korrigiert)",
+       "es": 0.61,
+       "lo": 0.46,
+       "hi": 0.82
       },
       {
        "l": "Calcium plus Vitamin D täglich",
@@ -745,6 +745,10 @@
  ],
  "changelog": [
   {
+   "d": "10.12.2026",
+   "t": "Erratum zu Weaver et al. (2016) eingearbeitet: Brüche RR 0,86 [0,75; 0,98], Hüftbrüche RR 0,61 [0,46; 0,82]; Schlussfolgerung unverändert."
+  },
+  {
    "d": "04.12.2026",
    "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 2 weitere Wirkung(en) aus 2 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
   },
@@ -884,7 +888,7 @@
       "zhao2017",
       "masse2026"
      ],
-     "t": "RR 0,70 bzw. 0,84 in zwei Analysen, RR 1,09 ohne Effekt in einer dritten; aktuell wenig bis kein Nutzen.",
+     "t": "RR 0,61 (laut Erratum) bzw. 0,84 in zwei Analysen, RR 1,09 ohne Effekt in einer dritten; aktuell wenig bis kein Nutzen.",
      "v": "frakturen",
      "w": "Hüftbrüche",
      "pop": "alle"
@@ -1184,7 +1188,7 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "26510847",
-   "apa": "Weaver, C. M., Alexander, D. D., Boushey, C. J., Dawson-Hughes, B., Lappe, J. M., LeBoff, M. S., Liu, S., Looker, A. C., Wallace, T. C. &amp; Wang, D. D. (2016). Calcium plus vitamin D supplementation and risk of fractures: An updated meta-analysis from the National Osteoporosis Foundation. <em>Osteoporosis International, 27</em>(1), 367–376.",
+   "apa": "Weaver, C. M., Alexander, D. D., Boushey, C. J., Dawson-Hughes, B., Lappe, J. M., LeBoff, M. S., Liu, S., Looker, A. C., Wallace, T. C. &amp; Wang, D. D. (2016). Calcium plus vitamin D supplementation and risk of fractures: An updated meta-analysis from the National Osteoporosis Foundation. <em>Osteoporosis International, 27</em>(1), 367–376. (Korrektur veröffentlicht 2016, <em>Osteoporosis International, 27</em>(8), 2643–2646)",
    "doi": "10.1007/s00198-015-3386-5",
    "flag": "Im Auftrag der National Osteoporosis Foundation; nutzt Subgruppendaten der WHI-Studie.",
    "pmcid": "PMC4715837"

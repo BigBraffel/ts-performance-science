@@ -3,7 +3,7 @@
  "title": "Maximalkrafttraining",
  "lead": "Welche Trainingsgestaltung steigert das Einwiederholungsmaximum (1RM) am stärksten? Zusammengefasst aus Metaanalysen, systematischen Reviews und einem aktuellen Positionspapier. Die Bewertung folgt der Evidenzhierarchie: Übersichtsarbeiten über viele Studien wiegen mehr als Einzelbefunde, neuere Analysen mit mehr Daten mehr als ältere.",
  "kurz": "Für Maximalkraft wirken schwere Lasten am stärksten, mehr Volumen hilft mit abnehmendem Ertrag, und Training bis zum Muskelversagen ist nicht nötig.",
- "stand": "2026-11-21",
+ "stand": "2026-12-10",
  "rxlead": "Für gesunde Erwachsene mit Trainingserfahrung, abgeleitet aus den unten bewerteten Arbeiten. Die Werte sind Orientierungsbereiche, keine festen Regeln; das aktuelle ACSM-Positionspapier betont, dass Regelmäßigkeit wichtiger ist als die exakte Feinabstimmung.",
  "rx": [
   {
@@ -715,26 +715,26 @@
    "q": "Muss jeder Satz bis zum Versagen gehen?",
    "ev": "hoch",
    "key": [
-    "Training ohne Versagen brachte einen kleinen Vorteil (ES 0,34; p = 0,02), vor allem bei Mehrgelenksübungen und Trainierten (Davies et al., 2016; 8 Studien).",
+    "Kein Unterschied zwischen Training bis zum Versagen und ohne Versagen (ES 0,05; p = 0,73), auch nicht nach Übungsart oder Trainingsstatus (Davies et al., 2016; 8 Studien; Werte laut Erratum – die ursprünglich berichteten ES 0,34 zugunsten von Training ohne Versagen wurden zurückgenommen).",
     "Kein Unterschied insgesamt (ES −0,09 [−0,22; 0,05]); bei nicht angeglichenem Volumen war Training ohne Versagen überlegen (ES −0,32 [−0,57; −0,07]) (Grgic et al., 2022).",
     "Wie viel Geschwindigkeit im Satz verloren geht (ein Maß für die Nähe zum Versagen), beeinflusste den Kraftzuwachs nicht; höhere Geschwindigkeitsverluste förderten nur die Hypertrophie (Jukic et al., 2023).",
     "Als kontinuierliche Größe (Wiederholungen in Reserve) hatte die Nähe zum Versagen keinen relevanten Einfluss auf Kraft (Robinson et al., 2024).",
     "Positionspapier 2026: Training bis zur momentanen Ermüdung beeinflusste die Ergebnisse nicht durchgängig (Currier et al., 2026).",
     "Kein Unterschied insgesamt (SMD −0,20; p = 0,239); bei ungleichem Volumen Vorteil ohne Versagen (SMD −0,61; p = 0,025) (Vieira et al., 2021)."
    ],
-   "critic": "Fünf Übersichtsarbeiten mit unterschiedlichen Methoden kommen zum selben Ergebnis, daher Evidenz hoch. Die ältere Analyse fand sogar einen kleinen Vorteil ohne Versagen; neuere, größere Analysen zeigen eher keinen Unterschied. Beides spricht gegen Versagenstraining für Maximalkraft. Einschränkung: In vielen Studien musste die Nähe zum Versagen nachträglich geschätzt werden.",
+   "critic": "Fünf Übersichtsarbeiten mit unterschiedlichen Methoden kommen zum selben Ergebnis, daher Evidenz hoch. Die ältere Analyse meldete zunächst einen kleinen Vorteil ohne Versagen, korrigierte das aber per Erratum auf keinen Unterschied; neuere, größere Analysen zeigen ebenfalls keinen Unterschied, solange das Volumen angeglichen ist. Versagenstraining bringt für die Maximalkraft also keinen Vorteil. Einschränkung: In vielen Studien musste die Nähe zum Versagen nachträglich geschätzt werden.",
    "figs": [
     {
      "id": "fig-fail",
      "title": "Bis zum Versagen vs. ohne Versagen",
-     "cap": "Effektstärke mit 95-%-KI. Werte links von 0 begünstigen Training ohne Versagen. Für Davies et al. (2016) ist im Abstract kein Intervall angegeben.",
+     "cap": "Effektstärke mit 95-%-KI. Werte links von 0 begünstigen Training ohne Versagen. Davies et al. (2016): korrigierter Wert laut Erratum (ursprünglich −0,34), ohne Intervall.",
      "wide": true,
      "type": "forest",
      "data": [
       {
        "l": "Alle Studien",
-       "sub": "Davies et al., 2016",
-       "es": -0.34
+       "sub": "Davies et al., 2016 (korrigiert)",
+       "es": -0.05
       },
       {
        "l": "Alle Studien",
@@ -1311,7 +1311,7 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "26666744",
-   "apa": "Davies, T., Orr, R., Halaki, M. &amp; Hackett, D. (2016). Effect of training leading to repetition failure on muscular strength: A systematic review and meta-analysis. <em>Sports Medicine, 46</em>(4), 487–502.",
+   "apa": "Davies, T., Orr, R., Halaki, M. &amp; Hackett, D. (2016). Effect of training leading to repetition failure on muscular strength: A systematic review and meta-analysis. <em>Sports Medicine, 46</em>(4), 487–502. (Korrektur veröffentlicht 2016, <em>Sports Medicine, 46</em>(4), 605–610)",
    "doi": "10.1007/s40279-015-0451-3"
   },
   "davies2017": {
@@ -1367,7 +1367,7 @@
    "type": "Netzwerk-Metaanalyse",
    "basis": "Abstract",
    "pmid": "33433148",
-   "apa": "Lopez, P., Radaelli, R., Taaffe, D. R., Newton, R. U., Galvão, D. A., Trajano, G. S., Teodoro, J. L., Kraemer, W. J., Häkkinen, K. &amp; Pinto, R. S. (2021). Resistance training load effects on muscle hypertrophy and strength gain: Systematic review and network meta-analysis. <em>Medicine &amp; Science in Sports &amp; Exercise, 53</em>(6), 1206–1216.",
+   "apa": "Lopez, P., Radaelli, R., Taaffe, D. R., Newton, R. U., Galvão, D. A., Trajano, G. S., Teodoro, J. L., Kraemer, W. J., Häkkinen, K. &amp; Pinto, R. S. (2021). Resistance training load effects on muscle hypertrophy and strength gain: Systematic review and network meta-analysis. <em>Medicine &amp; Science in Sports &amp; Exercise, 53</em>(6), 1206–1216. (Korrektur veröffentlicht 2022, <em>Medicine and Science in Sports and Exercise, 54</em>(2), 370)",
    "doi": "10.1249/MSS.0000000000002585",
    "pmcid": "PMC8126497"
   },
@@ -2020,7 +2020,7 @@
   {
    "y": 2016,
    "t": "Muskelversagen: kein Vorteil",
-   "p": "8 Studien: Training ohne Versagen leicht überlegen, besonders bei Trainierten und Mehrgelenksübungen.",
+   "p": "8 Studien: kein Unterschied zwischen Versagen und ohne Versagen (laut Erratum; der zunächst berichtete kleine Vorteil ohne Versagen wurde zurückgenommen).",
    "tag": "neu",
    "s": "davies2016"
   },
@@ -2495,6 +2495,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Erratum zu Davies et al. (2016) eingearbeitet: statt eines Vorteils ohne Versagen (ES 0,34) kein Unterschied (ES 0,05; p = 0,73). Abbildung und Einordnung angepasst."
+  },
   {
    "d": "21.11.2026",
    "t": "Soria-Gila et al. (2015) wurde zurückgezogen: Befund zum variablen Widerstand entfernt, Einordnung angepasst."
