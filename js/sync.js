@@ -145,31 +145,31 @@ document.addEventListener("click", async (ev) => {
   const b = ev.target.closest("[data-sy]"); if (!b) return;
   const a = b.dataset.sy, s = syGet();
   if (a !== "abmelden") syAbmelden = false;
-  b.disabled = true;
+  b.disabled = true; if (["push", "test", "neu", "verbinden", "jetzt"].includes(a)) b.textContent = "Bitte warten …";
   try {
     if (a === "neu") {
       const p1 = $("sy-p1").value, p2 = $("sy-p2").value;
-      if (p1.length < 10) { syMeldung = "Das Passwort braucht mindestens 10 Zeichen."; return renderSync(); }
-      if (p1 !== p2) { syMeldung = "Die Passwörter stimmen nicht überein."; return renderSync(); }
+      if (p1.length < 10) { syMeldung = "Das Passwort braucht mindestens 10 Zeichen."; { await renderSync(); document.querySelector(".sy .tr-offen")?.scrollIntoView({ behavior: "smooth", block: "center" }); return; } }
+      if (p1 !== p2) { syMeldung = "Die Passwörter stimmen nicht überein."; { await renderSync(); document.querySelector(".sy .tr-offen")?.scrollIntoView({ behavior: "smooth", block: "center" }); return; } }
       const key = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(32)))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
       const k = await syAbleiten(p1, key); await syIdb("readwrite", (st) => st.put(k, "aes"));
       Object.assign(s, { key, lokal: Date.now() }); sySet(s); await sySwInfo(); await syAbgleich();
       syMeldung = "Sicherung eingerichtet. Notiere dir Passwort und Sync-Schlüssel an einem sicheren Ort.";
     } else if (a === "verbinden") {
       const key = $("sy-k").value.trim(), pass = $("sy-p3").value;
-      if (!/^[A-Za-z0-9_-]{32,64}$/.test(key)) { syMeldung = "Der Sync-Schlüssel hat nicht das richtige Format."; return renderSync(); }
+      if (!/^[A-Za-z0-9_-]{32,64}$/.test(key)) { syMeldung = "Der Sync-Schlüssel hat nicht das richtige Format."; { await renderSync(); document.querySelector(".sy .tr-offen")?.scrollIntoView({ behavior: "smooth", block: "center" }); return; } }
       const k = await syAbleiten(pass, key);
       Object.assign(s, { key }); sySet(s);
       const r = await syAnfrage("/daten");
-      if (!r) { s.key = ""; sySet(s); syMeldung = "Zu diesem Schlüssel gibt es keine Sicherung."; return renderSync(); }
-      let daten; try { daten = await syEntschluesseln(r.blob, k); } catch (e) { s.key = ""; sySet(s); syMeldung = "Passwort oder Sync-Schlüssel ist falsch."; return renderSync(); }
+      if (!r) { s.key = ""; sySet(s); syMeldung = "Zu diesem Schlüssel gibt es keine Sicherung."; { await renderSync(); document.querySelector(".sy .tr-offen")?.scrollIntoView({ behavior: "smooth", block: "center" }); return; } }
+      let daten; try { daten = await syEntschluesseln(r.blob, k); } catch (e) { s.key = ""; sySet(s); syMeldung = "Passwort oder Sync-Schlüssel ist falsch."; { await renderSync(); document.querySelector(".sy .tr-offen")?.scrollIntoView({ behavior: "smooth", block: "center" }); return; } }
       await syIdb("readwrite", (st) => st.put(k, "aes")); syAnwenden(daten);
       Object.assign(s, { lokal: r.stand, remote: r.stand, zuletzt: Date.now() }); sySet(s); await sySwInfo();
       syMeldung = "Verbunden – die Daten der Sicherung sind jetzt auf diesem Gerät.";
     } else if (a === "jetzt") { await syAbgleich(); syMeldung = syGet().fehler ? "Abgleich fehlgeschlagen." : "Abgeglichen."; }
     else if (a === "kopieren") { try { await navigator.clipboard.writeText(s.key); syMeldung = "Sync-Schlüssel kopiert."; } catch (e) { $("sy-zeige").select(); syMeldung = "Bitte den markierten Schlüssel manuell kopieren."; } }
     else if (a === "abmelden") {
-      if (!syAbmelden) { syAbmelden = true; return renderSync(); }
+      if (!syAbmelden) { syAbmelden = true; { await renderSync(); document.querySelector(".sy .tr-offen")?.scrollIntoView({ behavior: "smooth", block: "center" }); return; } }
       syAbmelden = false; if (s.push) { try { await syAnfrage("/push", { method: "DELETE" }); } catch (e) {} }
       await syIdb("readwrite", (st) => st.delete("aes")); sySet({}); try { await (await caches.open("fs-einstellungen")).delete("einstellungen/sync.json"); } catch (e) {}
       syMeldung = "Auf diesem Gerät abgemeldet.";
@@ -177,13 +177,19 @@ document.addEventListener("click", async (ev) => {
       if (s.push) { s.push = false; s.pushStand = ""; sySet(s); try { await syAnfrage("/push", { method: "DELETE" }); const sub = await syAbo(false); if (sub) await sub.unsubscribe(); } catch (e) {} syMeldung = "Push ausgeschaltet."; }
       else {
         const perm = await Notification.requestPermission();
-        if (perm !== "granted") { syMeldung = "Benachrichtigungen wurden nicht erlaubt. Du kannst sie in den Browser-Einstellungen für diese Seite freigeben."; return renderSync(); }
+        if (perm !== "granted") { syMeldung = "Benachrichtigungen wurden nicht erlaubt. Du kannst sie in den Browser-Einstellungen für diese Seite freigeben."; { await renderSync(); document.querySelector(".sy .tr-offen")?.scrollIntoView({ behavior: "smooth", block: "center" }); return; } }
         await syAbo(true); await sySwInfo(); s.push = true; s.pushStand = ""; sySet(s); await syPushAbgleich(true);
         syMeldung = "Push eingeschaltet.";
       }
     } else if (a === "test") { await syPushAbgleich(true); const r = await syAnfrage("/test", { method: "POST" }); syMeldung = r && r.ok ? "Test gesendet – die Benachrichtigung sollte gleich erscheinen." : `Test fehlgeschlagen${r && r.status ? ` (Push-Dienst antwortet ${r.status})` : ""}.`; }
-  } catch (e) { syMeldung = "Fehler: " + esc(String(e.message || e)); }
-  renderSync();
+  } catch (e) {
+    const n = (e && e.name) || "";
+    syMeldung = n === "NotAllowedError" || /permission denied/i.test(String(e.message)) ? "Benachrichtigungen sind für diese Seite blockiert. Erlaube sie in den Browser- bzw. Handy-Einstellungen und versuche es erneut."
+      : n === "AbortError" || /push service/i.test(String(e.message)) ? "Der Browser konnte sich nicht beim Push-Dienst anmelden. In Brave: Einstellungen → Datenschutz → „Google-Dienste für Push-Nachrichten verwenden“ einschalten. Im privaten Modus funktioniert Push nicht. Technische Meldung: " + esc(String(e.message || e))
+      : "Fehler: " + esc(`${n} ${e.message || e}`.trim());
+  }
+  await renderSync();
+  const m = document.querySelector(".sy .tr-offen"); if (m) m.scrollIntoView({ behavior: "smooth", block: "center" });
 });
 document.addEventListener("change", (ev) => {
   const t = ev.target, s = syGet();

@@ -604,9 +604,9 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .tr-ue-kopf { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .tr-ue h3 { margin: 0; font-size: 1.1rem; }
 .tr-saetze { display: flex; flex-direction: column; gap: 6px; }
-.tr-satz { display: grid; grid-template-columns: 40px 1fr 1fr 46px 30px; gap: 8px; align-items: end; padding: 6px; border-radius: 10px; }
+.tr-satz { display: grid; grid-template-columns: 32px 1.1fr 1.3fr 1fr 42px 22px; gap: 5px; align-items: end; padding: 6px; border-radius: 10px; }
 .tr-satz label span { font-size: .72rem; }
-.tr-satz input { width: 100%; box-sizing: border-box; }
+.tr-satz input { width: 100%; box-sizing: border-box; padding-left: 6px !important; padding-right: 4px !important; }
 .tr-satz.auf { background: var(--bg-2, rgba(127,127,127,.08)); }
 .tr-satz.ok { background: color-mix(in srgb, var(--e1) 22%, transparent); }
 .tr-typ { all: unset; box-sizing: border-box; height: 40px; display: grid; place-items: center; border-radius: 8px; border: 1px solid var(--line); font-weight: 700; cursor: pointer; font-variant-numeric: tabular-nums; }
@@ -668,7 +668,7 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .tr-geist { position: fixed; z-index: 1000; pointer-events: none; transform: translate(-50%, -50%) rotate(-3deg); opacity: .9; box-shadow: 0 8px 24px rgba(0,0,0,.25); max-width: 220px; }
 .tr-zurueck { margin-bottom: 12px; }
 .tr-kopf h2 { margin: 0; }
-.tr-satz.plan { grid-template-columns: 40px 1fr 1fr 30px; }
+.tr-satz.plan { grid-template-columns: 32px 1.1fr 1.3fr 1fr 22px; }
 @media (max-width: 1099px) { .tr-woche { grid-template-columns: 1fr; } .tr-tag { min-height: 0; } .tr-tag .tr-plan { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; } .tr-tag .tr-plan .cap { flex: 1 1 100%; order: 2; } .tr-tag .tr-plan .tr-knoepfe { order: 3; } }
 .tr-offen { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 12px; border-left: 4px solid var(--accent); }
 .tr-titel { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
@@ -689,3 +689,5 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 /* Online-Sicherung */
 .sy-fehler { color: var(--e4); }
 .sy input[type=text] { width: 100%; box-sizing: border-box; font-family: ui-monospace, monospace; font-size: .85rem; }
+.tr-satz input { -moz-appearance: textfield; appearance: textfield; text-align: center; }
+.tr-satz input::-webkit-inner-spin-button, .tr-satz input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }

@@ -133,7 +133,7 @@ function trLetztes(ue, ohne) {
   const e = TR.einheiten.filter(x => x.id !== ohne && x.art === "kraft" && x.uebungen.some(u => u.ue === ue)).sort((a, b) => b.datum.localeCompare(a.datum))[0];
   if (!e) return "";
   const s = e.uebungen.find(u => u.ue === ue).saetze.filter(x => x.typ === "arbeit" && x.ok), sec = trUe(ue).s, kg = trUe(ue).kg;
-  return s.length ? `Zuletzt ${trDatum(e.datum)}: ${s.map(x => `${x.wdh || "–"}${sec ? " s" : ""}${x.kg ? ` × ${kg && x.kg > 0 ? "+" : ""}${trNum(x.kg)} kg` : ""}`).join(", ")}` : "";
+  return s.length ? `Zuletzt ${trDatum(e.datum)}: ${s.map(x => `${x.wdh || "–"}${sec ? " s" : ""}${x.kg ? ` × ${kg && x.kg > 0 ? "+" : ""}${trNum(x.kg)} kg` : ""}${x.rpe ? ` @${trNum(x.rpe)}` : ""}`).join(", ")}` : "";
 }
 function trSatzHTML(u, s, i, plan) {
   const ue = trUe(u.ue), nr = u.saetze.slice(0, i + 1).filter(x => x.typ === s.typ).length;
@@ -141,6 +141,7 @@ function trSatzHTML(u, s, i, plan) {
     <button type="button" class="tr-typ" data-tr="typ" title="Aufwärm- oder Arbeitssatz (antippen zum Wechseln)">${s.typ === "auf" ? "A" : ""}${nr}</button>
     <label><span>${ue.s ? "Sek." : "Wdh."}</span><input type="number" inputmode="numeric" min="0" step="1" data-f="wdh" value="${s.wdh ?? ""}"></label>
     <label><span>${ue.kg ? "Zusatz kg" : "kg"}</span><input type="number" inputmode="decimal" step="0.5" data-f="kg" value="${s.kg ?? ""}" ${ue.kg ? "" : 'min="0"'}></label>
+    <label title="Anstrengung 1–10 (10 = keine Wiederholung mehr möglich)"><span>RPE</span><input type="number" inputmode="decimal" min="1" max="10" step="0.5" data-f="rpe" value="${s.rpe ?? ""}"></label>
     ${plan ? "" : `<button type="button" class="tr-ok" data-tr="ok" aria-pressed="${!!s.ok}" title="Satz abgeschlossen – startet die Pause">✓</button>`}
     <button type="button" class="tr-x" data-tr="satz-weg" title="Satz löschen">×</button></div>`;
 }
@@ -225,7 +226,7 @@ function trSitzungHTML(e) {
     <div class="card tr-kopf"><div class="tr-titel"><h2>${esc(trName(e))}</h2><span class="pill ${lauf ? "oa" : "neutral"}">${lauf ? "läuft" : "abgeschlossen"}</span>${menue}</div>
       <div class="tr-felder"><label>Datum<input type="date" id="tr-datum" value="${e.datum}"></label>${trZielHTML(e)}
       ${e.art === "kraft" && lauf ? `<label>Pause (s)<input type="number" inputmode="numeric" min="0" step="15" id="tr-pause" value="${TR.pause[e.ziel]}"></label>` : ""}</div>
-      ${e.art === "kraft" && lauf ? `<p class="cap">${TR_PAUSE_TXT[e.ziel]} Aufwärmsätze: 60 s. Satz mit ✓ abhaken startet die Pause. Beim Beenden zählen nur abgehakte Sätze${offeneSaetze ? ` – ${offeneSaetze} noch nicht abgehakte werden dann verworfen` : ""}.</p>` : ""}
+      ${e.art === "kraft" && lauf ? `<p class="cap">${TR_PAUSE_TXT[e.ziel]} Aufwärmsätze: 60 s. Satz mit ✓ abhaken startet die Pause. RPE = empfundene Anstrengung von 1–10 (10 = keine Wiederholung mehr möglich, 8 = noch etwa 2 im Tank). Beim Beenden zählen nur abgehakte Sätze${offeneSaetze ? ` – ${offeneSaetze} noch nicht abgehakte werden dann verworfen` : ""}.</p>` : ""}
       ${!lauf ? `<p class="cap">Abgeschlossene Einheit: Du kannst Werte korrigieren; es zählen nur abgehakte Sätze.</p>` : ""}</div>
     ${lauf ? `<div id="tr-hinweise">${trHinweiseHTML(e)}</div>` : ""}${trEinheitHTML(e)}
     <div class="tr-knoepfe">${lauf ? `<button type="button" class="btn-primary" data-tr="fertig">Einheit beenden</button>` : `<button type="button" class="btn-line" data-tr="schliessen">Schließen</button>`}</div>`;
@@ -272,7 +273,7 @@ const trNeuZeichnen = () => { const y = scrollY; renderTraining(); scrollTo({ to
 function trStarten(vorlage, datum) {
   trPlanAnsicht = false;
   const n = { id: trId(), datum: datum || heute(), art: vorlage.art, ziel: vorlage.ziel || "kraft", name: vorlage.name || "", planId: vorlage.id || null,
-    uebungen: (vorlage.uebungen || []).map(u => ({ ue: u.ue, saetze: u.saetze.map(s => ({ typ: s.typ, wdh: s.wdh ?? null, kg: s.kg ?? null, ok: false })) })), lauf: { ...(vorlage.lauf || {}) } };
+    uebungen: (vorlage.uebungen || []).map(u => ({ ue: u.ue, saetze: u.saetze.map(s => ({ typ: s.typ, wdh: s.wdh ?? null, kg: s.kg ?? null, rpe: s.rpe ?? null, ok: false })) })), lauf: { ...(vorlage.lauf || {}) } };
   n.status = "laufend"; TR.einheiten.push(n); TR.offen = n.id; TR.planEdit = null; trAnsehen = null;
 }
 
@@ -378,7 +379,7 @@ document.addEventListener("click", (ev) => {
   else if (a === "fertig") { trBeenden(e); if ("Notification" in window && Notification.permission === "default") Notification.requestPermission().catch(() => {}); }
   else if (a === "auf" || a === "arbeit") {
     const vor = [...u.saetze].reverse().find(s => s.typ === a);
-    u.saetze.push({ typ: a, wdh: vor ? vor.wdh : null, kg: vor ? vor.kg : null, ok: false });
+    u.saetze.push({ typ: a, wdh: vor ? vor.wdh : null, kg: vor ? vor.kg : null, rpe: vor ? vor.rpe ?? null : null, ok: false });
   } else if (a === "typ") { const s = u.saetze[+sEl.dataset.s]; s.typ = s.typ === "auf" ? "arbeit" : "auf"; }
   else if (a === "ok") {
     const s = u.saetze[+sEl.dataset.s]; s.ok = !s.ok;
@@ -426,7 +427,7 @@ document.addEventListener("change", async (ev) => {
   if (t.dataset.l) { e.lauf = e.lauf || {}; e.lauf[t.dataset.l] = t.value === "" ? null : t.dataset.l === "notiz" ? t.value : +t.value; trSpeichern(); return trNeuZeichnen(); }
   if (t.dataset.f) {
     const u = e.uebungen[+t.closest("[data-u]").dataset.u], s = u.saetze[+t.closest("[data-s]").dataset.s];
-    s[t.dataset.f] = t.value === "" ? null : +t.value;
+    s[t.dataset.f] = t.value === "" ? null : t.dataset.f === "rpe" ? Math.min(10, Math.max(1, +t.value)) : +t.value;
   }
   trSpeichern();
   const h = $("tr-hinweise"); if (h) h.innerHTML = trHinweiseHTML(e, !!TR.planEdit);
