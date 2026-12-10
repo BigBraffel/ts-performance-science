@@ -682,3 +682,7 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .tr-menu-l button:hover, .tr-menu-l button:focus-visible { background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .tr-menu-l .primaer { color: var(--accent); font-weight: 700; }
 .tr-menu-l .gefahr { color: var(--e4); }
+.tr-such-l { display: flex; flex-direction: column; gap: 4px; }
+.tr-treffer { all: unset; cursor: pointer; display: flex; flex-direction: column; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); }
+.tr-treffer small { color: var(--ink-3); font-size: .78rem; }
+.tr-treffer:hover, .tr-treffer:focus-visible { border-color: var(--accent); outline: none; }

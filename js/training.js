@@ -1,15 +1,74 @@
 /* Trainingstagebuch: Wochenplan mit Kacheln (Ziehen oder Antippen), vorab eingerichtete Einheiten, Einheiten mit Ziel (Kraft, Hypertrophie, Kraftausdauer) oder Lauf,
    Hinweise aus den Studien zu Satzzahlen. Alles bleibt auf diesem Gerät (localStorage „fs-training“). */
 const TR_KEY = "fs-training";
-const TR_GRUPPEN = { beine: "Beine (Quadrizeps)", hueft: "Gesäß und hintere Oberschenkel", brust: "Brust", ruecken: "Rücken", schulter: "Schultern", arme: "Arme", rumpf: "Rumpf" };
+const TR_GRUPPEN = { beine: "Beine (Quadrizeps)", hueft: "Gesäß und hintere Oberschenkel", adduktoren: "Adduktoren", waden: "Unterschenkel (Waden, Schienbein)", brust: "Brust", ruecken: "Rücken", schulter: "Schultern", arme: "Arme", rumpf: "Rumpf" };
 /* Übungsbibliothek: g = Hauptmuskelgruppen (zählen je Arbeitssatz voll), kg = Körpergewicht (Gewicht = Zusatzlast), s = Halteübung in Sekunden */
 const TR_UEBUNGEN = [
   ["Powerlifting", [["kniebeuge", "Kniebeuge", ["beine", "hueft"]], ["bankdruecken", "Bankdrücken", ["brust"]], ["kreuzheben", "Kreuzheben", ["hueft", "ruecken"]], ["sumo", "Sumo-Kreuzheben", ["hueft", "beine"]], ["pausenbank", "Bankdrücken mit Pause", ["brust"]]]],
   ["Gewichtheben", [["reissen", "Reißen", []], ["umsetzenstossen", "Umsetzen und Stoßen", []], ["umsetzen", "Umsetzen", []], ["stossen", "Stoßen", []], ["powerclean", "Power Clean", []], ["powersnatch", "Power Snatch", []], ["frontkniebeuge", "Frontkniebeuge", ["beine"]], ["ohkniebeuge", "Überkopfkniebeuge", ["beine"]], ["schwungdruecken", "Schwungdrücken (Push Press)", ["schulter"]]]],
   ["Weitere Grundübungen", [["schulterdruecken", "Schulterdrücken stehend", ["schulter"]], ["schraegbank", "Schrägbankdrücken", ["brust", "schulter"]], ["rudern", "Langhantelrudern", ["ruecken"]], ["rdl", "Rumänisches Kreuzheben", ["hueft"]], ["hipthrust", "Hip Thrust", ["hueft"]], ["ausfallschritte", "Ausfallschritte", ["beine", "hueft"]], ["bulgarisch", "Bulgarische Kniebeuge", ["beine", "hueft"]]]],
+  ["Beine: Geräte und Varianten", [
+    ["beinstrecker", "Beinstrecker (Leg Extension)", ["beine"]], ["hacksquat", "Hackenschmidt-Kniebeuge (Hack Squat)", ["beine"]], ["beinpresse45", "Beinpresse 45°", ["beine", "hueft"]],
+    ["beinpresseh", "Beinpresse horizontal", ["beine", "hueft"]], ["pendulum", "Pendulum Squat", ["beine"]], ["beltsquat", "Belt Squat", ["beine", "hueft"]],
+    ["smithsquat", "Kniebeuge an der Multipresse", ["beine", "hueft"]], ["safetybar", "Safety-Bar-Kniebeuge", ["beine", "hueft"]], ["boxsquat", "Box Squat", ["beine", "hueft"]],
+    ["zercher", "Zercher-Kniebeuge", ["beine", "hueft"]], ["goblet", "Goblet Squat", ["beine"]], ["sissy", "Sissy Squat", ["beine"]],
+    ["stepup", "Step-ups", ["beine", "hueft"]], ["ausfallrueck", "Ausfallschritte rückwärts", ["beine", "hueft"]], ["trapbar", "Trap-Bar-Kreuzheben", ["beine", "hueft"]],
+    ["beinbeugerl", "Beinbeuger liegend", ["hueft"]], ["beinbeugers", "Beinbeuger sitzend", ["hueft"]], ["ghr", "Glute-Ham Raise", ["hueft"]],
+    ["rdleinbein", "Einbeiniges Rumänisches Kreuzheben", ["hueft"]], ["goodmorning", "Good Mornings", ["hueft"]], ["hyperext", "Rückenstrecker / Hyperextensions", ["hueft"]],
+    ["reversehyper", "Reverse Hyper", ["hueft"]], ["pullthrough", "Kabelzug Pull-through", ["hueft"]], ["hipthrustm", "Hip-Thrust-Maschine", ["hueft"]],
+    ["kickback", "Gesäß-Kickback (Maschine/Kabel)", ["hueft"]], ["abduktoren", "Abduktorenmaschine", ["hueft"]], ["adduktorenm", "Adduktorenmaschine", ["adduktoren"]],
+    ["copenhagen", "Copenhagen Plank (Sekunden)", ["adduktoren"], 1, 1], ["wadenst", "Wadenheben stehend", ["waden"]], ["wadensi", "Wadenheben sitzend", ["waden"]],
+    ["wadenpresse", "Wadenheben an der Beinpresse", ["waden"]], ["tibialis", "Tibialis-Heben", ["waden"]]]],
   ["Körpergewicht", [["klimmzug", "Klimmzüge", ["ruecken", "arme"], 1], ["chinup", "Chin-ups (Untergriff)", ["ruecken", "arme"], 1], ["dips", "Dips", ["brust", "arme"], 1], ["liegestuetz", "Liegestütze", ["brust"], 1], ["muscleup", "Muscle-up", ["ruecken", "brust"], 1], ["hspu", "Handstand-Liegestütze", ["schulter"], 1], ["pistol", "Pistol Squat", ["beine"], 1], ["ringrudern", "Rudern am Ring / Australian Pull-up", ["ruecken"], 1], ["nordic", "Nordic Hamstring Curl", ["hueft"], 1], ["beinheben", "Hängendes Beinheben", ["rumpf"], 1], ["lsit", "L-Sit (Sekunden)", ["rumpf"], 1, 1], ["frontlever", "Front Lever (Sekunden)", ["ruecken", "rumpf"], 1, 1], ["planche", "Planche (Sekunden)", ["schulter"], 1, 1], ["handstand", "Handstand (Sekunden)", ["schulter"], 1, 1]]],
 ];
 const TR_U = {}; TR_UEBUNGEN.forEach(([, l]) => l.forEach(([id, n, g, kg, s]) => { TR_U[id] = { n, g, kg: !!kg, s: !!s }; }));
+/* Suchbegriffe je Übung (englische Namen, Abkürzungen, Umgangssprache); die Suche toleriert zusätzlich Tippfehler */
+const TR_ALIAS = {
+  kniebeuge: "squat back squat kniebeugen langhantel kniebeuge", bankdruecken: "bench press bankdrücken flachbank brustpresse", kreuzheben: "deadlift kreuzheben conventional",
+  sumo: "sumo deadlift", pausenbank: "paused bench pause bench", reissen: "snatch", umsetzenstossen: "clean and jerk c&j", umsetzen: "clean", stossen: "jerk split jerk",
+  powerclean: "power clean umsetzen", powersnatch: "power snatch reißen", frontkniebeuge: "front squat", ohkniebeuge: "overhead squat ohs", schwungdruecken: "push press",
+  schulterdruecken: "overhead press ohp military press schulterpresse", schraegbank: "incline bench schrägbank", rudern: "barbell row bent over row vorgebeugtes rudern",
+  rdl: "romanian deadlift rdl gestreckte beine stiff leg", hipthrust: "hip thrust glute bridge gesäß", ausfallschritte: "lunges walking lunges ausfallschritt", bulgarisch: "bulgarian split squat split squat bss",
+  klimmzug: "pull up pullup klimmzug obergriff", chinup: "chin up chinup untergriff", dips: "dip barren", liegestuetz: "push up pushup liegestütz", muscleup: "muscle up",
+  hspu: "handstand push up hspu", pistol: "pistol squat einbeinige kniebeuge", ringrudern: "inverted row australian pull up ring row", nordic: "nordic curl nordic hamstring",
+  beinheben: "hanging leg raise knee raise beinheben bauch", lsit: "l sit", frontlever: "front lever", planche: "planche", handstand: "handstand",
+  beinstrecker: "leg extension beinstrecker quadrizeps maschine", hacksquat: "hack squat hackenschmidt hackschmidt", beinpresse45: "leg press beinpresse 45", beinpresseh: "leg press horizontal sitzende beinpresse",
+  pendulum: "pendulum squat pendel", beltsquat: "belt squat gürtel kniebeuge", smithsquat: "smith machine squat multipresse smith", safetybar: "safety bar squat ssb",
+  boxsquat: "box squat kasten", zercher: "zercher squat", goblet: "goblet squat kurzhantel kniebeuge kettlebell", sissy: "sissy squat",
+  stepup: "step up aufsteigen", ausfallrueck: "reverse lunge ausfallschritt rückwärts", trapbar: "trap bar deadlift hex bar sechseckhantel",
+  beinbeugerl: "lying leg curl hamstring curl beinbeuger liegend", beinbeugers: "seated leg curl hamstring curl beinbeuger sitzend", ghr: "glute ham raise ghd",
+  rdleinbein: "single leg rdl einbeinig", goodmorning: "good morning", hyperext: "back extension hyperextension rückenstrecker 45 grad", reversehyper: "reverse hyper",
+  pullthrough: "cable pull through kabel", hipthrustm: "hip thrust machine glute drive", kickback: "glute kickback cable kickback gesäß",
+  abduktoren: "hip abduction abductor abduktoren außenseite", adduktorenm: "hip adduction adductor adduktoren innenseite", copenhagen: "copenhagen plank adduktoren",
+  wadenst: "standing calf raise waden wadenheben", wadensi: "seated calf raise waden sitzend", wadenpresse: "calf press leg press calf waden", tibialis: "tibialis raise schienbein"
+};
+const trNorm = (x) => String(x).toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, " ").trim();
+function trLev(a, b) { /* Editierdistanz, für kurze Wörter */
+  if (Math.abs(a.length - b.length) > 2) return 9;
+  let v = Array.from({ length: b.length + 1 }, (_, i) => i);
+  let u = null; /* mit Vertauschung benachbarter Buchstaben („hakc“ → „hack“) */
+  for (let i = 1; i <= a.length; i++) { const w = [i]; for (let j = 1; j <= b.length; j++) { w[j] = Math.min(v[j] + 1, w[j - 1] + 1, v[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    if (u && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) w[j] = Math.min(w[j], u[j - 2] + 1); } u = v; v = w; }
+  return v[b.length];
+}
+function trTokenScore(q, t) {
+  if (t === q) return 1;
+  if (t.startsWith(q) && q.length >= 2) return 0.9;
+  if (q.length >= 4 && t.includes(q)) return 0.8; /* „presse“ in „beinpresse“ */
+  if (q.length >= 4) { const d = trLev(q, t.slice(0, Math.max(q.length, Math.min(t.length, q.length + 1)))); if (d <= 1) return 0.75; if (d <= 2 && q.length >= 7) return 0.6; }
+  return 0;
+}
+function trSuche(q) {
+  const qt = trNorm(q).split(" ").filter(Boolean); if (!qt.length) return [];
+  const alle = { ...Object.fromEntries(Object.entries(TR_U).map(([id, u]) => [id, u])), ...TR.eigene };
+  return Object.entries(alle).map(([id, u]) => {
+    /* Gewichte: Name 1, Suchbegriffe 0,95, Muskelgruppe 0,7 – so steht „Wadenheben“ vor Übungen, die nur zur Gruppe „Waden“ gehören */
+    const toks = [[trNorm(u.n), 1], [trNorm(TR_ALIAS[id] || ""), 0.95], [trNorm((u.g || []).map(g => TR_GRUPPEN[g] || "").join(" ")), 0.7]].flatMap(([x, f]) => x.split(" ").filter(Boolean).map(t => [t, f]));
+    let sum = 0; for (const w of qt) { let best = 0; for (const [t, f] of toks) best = Math.max(best, trTokenScore(w, t) * f); sum += best; }
+    const satz = qt.join(" "), phrase = qt.length > 1 && ` ${trNorm(`${u.n} ${TR_ALIAS[id] || ""}`)} `.includes(` ${satz} `) ? 0.2 : 0;
+    return { id, n: u.n, sc: sum / qt.length + phrase };
+  }).filter(x => x.sc >= 0.55).sort((a, b) => b.sc - a.sc || a.n.localeCompare(b.n, "de")).slice(0, 10);
+}
 const TR_ZIELE = { kraft: "Maximalkraft", hypertrophie: "Hypertrophie", kraftausdauer: "Kraftausdauer" };
 /* Pausenvorgaben: Kraft > 2 min für Trainierte (Grgic et al., 2018b), Hypertrophie > 60–90 s (Singer et al., 2024); Kraftausdauer frei gewählt */
 const TR_PAUSE = { kraft: 180, hypertrophie: 90, kraftausdauer: 60, auf: 60 };
@@ -104,7 +163,9 @@ function trEinheitHTML(e, plan) {
       <div class="tr-saetze">${u.saetze.map((s, i) => trSatzHTML(u, s, i, plan)).join("")}</div>
       <div class="tr-knoepfe"><button type="button" class="btn-line" data-tr="auf">+ Aufwärmsatz</button><button type="button" class="btn-primary" data-tr="arbeit">+ Arbeitssatz</button></div>
     </article>`).join("")}</div>
-    <div class="card tr-add"><label>Übung hinzufügen<select id="tr-neu"><option value="">Übung wählen …</option>${TR_UEBUNGEN.map(([g, l]) => `<optgroup label="${g}">${l.map(([id, n]) => `<option value="${id}">${n}</option>`).join("")}</optgroup>`).join("")}
+    <div class="card tr-add"><label>Übung suchen<input type="search" id="tr-such" autocomplete="off" placeholder="z. B. Beinpresse, leg curl, Waden, hack" aria-controls="tr-such-l"></label>
+      <div class="tr-such-l" id="tr-such-l" role="listbox" aria-label="Treffer"></div>
+      <label>oder aus der Liste wählen<select id="tr-neu"><option value="">Übung wählen …</option>${TR_UEBUNGEN.map(([g, l]) => `<optgroup label="${g}">${l.map(([id, n]) => `<option value="${id}">${n}</option>`).join("")}</optgroup>`).join("")}
       ${Object.keys(TR.eigene).length ? `<optgroup label="Eigene">${Object.entries(TR.eigene).map(([id, u]) => `<option value="${id}">${esc(u.n)}</option>`).join("")}</optgroup>` : ""}<option value="__eigene">Eigene Übung …</option></select></label>
       <div id="tr-eigene" hidden class="tr-felder"><label>Name<input type="text" id="tr-eig-n" maxlength="60"></label>
         <label>Muskelgruppe<select id="tr-eig-g">${Object.entries(TR_GRUPPEN).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select></label>
@@ -324,6 +385,7 @@ document.addEventListener("click", (ev) => {
     if (s.ok && e.status === "laufend") trTimerStart(s.typ === "auf" ? TR.pause.auf : TR.pause[e.ziel]);
   } else if (a === "satz-weg") u.saetze.splice(+sEl.dataset.s, 1);
   else if (a === "ue-weg") e.uebungen.splice(+uEl.dataset.u, 1);
+  else if (a === "ue-add") e.uebungen.push({ ue: b.dataset.id, saetze: [] });
   else if (a === "hoch") { const i = +uEl.dataset.u; [e.uebungen[i - 1], e.uebungen[i]] = [e.uebungen[i], e.uebungen[i - 1]]; }
   else if (a === "eigene") {
     const n = $("tr-eig-n").value.trim(); if (!n) return;
@@ -371,3 +433,10 @@ document.addEventListener("change", async (ev) => {
 });
 /* Menü ⋯ schließt beim Tippen außerhalb */
 document.addEventListener("click", (ev) => { document.querySelectorAll(".tr-menu[open]").forEach(m => { if (!m.contains(ev.target)) m.open = false; }); });
+/* Übungssuche: Treffer live beim Tippen */
+document.addEventListener("input", (ev) => {
+  if (ev.target.id !== "tr-such") return;
+  const q = ev.target.value, r = trSuche(q), l = $("tr-such-l");
+  l.innerHTML = !q.trim() ? "" : r.length ? r.map(x => `<button type="button" role="option" class="tr-treffer" data-tr="ue-add" data-id="${esc(x.id)}">${esc(x.n)}<small>${esc((trUe(x.id).g || []).map(g => TR_GRUPPEN[g]).join(", "))}</small></button>`).join("")
+    : `<p class="cap">Nichts gefunden. Unter „Eigene Übung …“ in der Liste kannst du sie anlegen.</p>`;
+});
