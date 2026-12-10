@@ -1,0 +1,12 @@
+# Vorlage: Der Deploy-Workflow setzt die KV-ID ein (wrangler.toml wird nicht eingecheckt)
+name = "ts-sync"
+main = "index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "KV"
+id = "KV_ID"
+
+[triggers]
+crons = ["* * * * *"]
