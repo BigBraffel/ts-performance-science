@@ -54,7 +54,7 @@ async function load() {
   document.querySelectorAll("[data-bb]").forEach(a => { const on = a.dataset.bb === bb; a.classList.toggle("active", on); if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   spyEls = [];
   const PAGE_FN = { supplemente: renderSupOverview, suche: renderSearch, neu: renderNews, glossar: renderGlossar, hinweis: renderHinweis,
-    start: renderStart, ziel: renderZiel, mythen: renderMythen, vergleich: renderVergleich, sicherheit: renderSicherheit, wechselwirkungen: renderWW, stack: renderStack, training: renderTraining, arbeitsweise: renderArbeitsweise };
+    start: renderStart, ziel: renderZiel, mythen: renderMythen, vergleich: renderVergleich, sicherheit: renderSicherheit, wechselwirkungen: renderWW, stack: renderStack, training: renderTraining, sync: renderSync, arbeitsweise: renderArbeitsweise };
   if (PAGE_FN[r.topic]) return PAGE_FN[r.topic]();
   if (!AVAILABLE.includes(r.topic)) return renderPlanned(r.topic);
   if (!cache[r.topic]) {

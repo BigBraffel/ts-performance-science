@@ -64,7 +64,7 @@ Navigation, Laden und Darstellung eines Themas inkl. Wirkungsübersicht und Ziel
 - `renderMx()` – Z. 354
 - `mxLegend()` – Z. 360
 
-## js/seiten.js (606 Zeilen)
+## js/seiten.js (608 Zeilen)
 Werkzeugseiten: Übersicht, Suche, Neu, Mein Ziel, Start, Vergleich, Risiken, Wechselwirkungen, Stack, Mythen, Teilen, Melden
 
 - `renderSupOverview()` – Z. 4
@@ -99,21 +99,21 @@ Werkzeugseiten: Übersicht, Suche, Neu, Mein Ziel, Start, Vergleich, Risiken, We
 - `renderWW()` – Z. 424
 - `MINERALE` – Z. 443
 - `renderStack()` – Z. 444
-- `ERI_KEY` – Z. 494
-- `eriGet()` – Z. 495
-- `eriSet(e)` – Z. 496
-- `NOTIF` – Z. 502
-- `erinnerungHTML()` – Z. 503
-- `eriMelden(force)` – Z. 513
-- `eriIcs()` – Z. 523
-- `VERDICT` – Z. 553
-- `renderMythen()` – Z. 554
-- `DISCLAIMER` – Z. 572 – --- Hinweise und Haftungsausschluss ---
-- `disclaimerHTML(short)` – Z. 577
-- `SITE` – Z. 582 – --- Teilen: feste Adresse, damit es auch aus der installierten App und der claude.ai-Fassung klappt ---
-- `REPO` – Z. 592 – --- Melden: schwebender Knopf; Meldungen werden als GitHub-Issues gesammelt und bei der nächsten Aktualisierun
-- `fabText()` – Z. 594
-- `fabOpen(open)` – Z. 598
+- `ERI_KEY` – Z. 495
+- `eriGet()` – Z. 496
+- `eriSet(e)` – Z. 497
+- `NOTIF` – Z. 504
+- `erinnerungHTML()` – Z. 505
+- `eriMelden(force)` – Z. 515
+- `eriIcs()` – Z. 525
+- `VERDICT` – Z. 555
+- `renderMythen()` – Z. 556
+- `DISCLAIMER` – Z. 574 – --- Hinweise und Haftungsausschluss ---
+- `disclaimerHTML(short)` – Z. 579
+- `SITE` – Z. 584 – --- Teilen: feste Adresse, damit es auch aus der installierten App und der claude.ai-Fassung klappt ---
+- `REPO` – Z. 594 – --- Melden: schwebender Knopf; Meldungen werden als GitHub-Issues gesammelt und bei der nächsten Aktualisierun
+- `fabText()` – Z. 596
+- `fabOpen(open)` – Z. 600
 
 ## js/werkzeuge.js (381 Zeilen)
 Einführung (Tour), Haftungsausschluss, „Für dich berechnet“, Glossar, Forschungsverlauf

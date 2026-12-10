@@ -49,7 +49,7 @@ async function melden(env, h, p, m) {
   await env.KV.put(`m:${h}`, JSON.stringify(m), { expirationTtl: 86400 });
   const r = await pushSenden(env, p.sub);
   if (r.status === 404 || r.status === 410) { await env.KV.delete(`p:${h}`); await idxAendern(env, h, false); return false; }
-  return true;
+  return r.ok ? true : r.status;
 }
 
 /* Ortszeit des Geräts: Datum, Minuten seit Mitternacht, Wochentag (0 = Montag) */
@@ -114,7 +114,7 @@ export default {
       if (pfad === "/test" && req.method === "POST") {
         const p = await env.KV.get(`p:${h}`, "json"); if (!p) return antwort(req, { fehler: "Push nicht eingerichtet" }, 404);
         const ok = await melden(env, h, p, { titel: "Test", text: "Benachrichtigungen funktionieren.", url: "#sync", tag: "test" });
-        return antwort(req, { ok });
+        return antwort(req, ok === true ? { ok: true } : { ok: false, status: ok });
       }
     } catch (e) { return antwort(req, { fehler: "Anfrage fehlerhaft" }, 400); }
     return antwort(req, { fehler: "unbekannt" }, 404);

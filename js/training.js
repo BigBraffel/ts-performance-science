@@ -77,7 +77,7 @@ function trLaden() { try { return Object.assign({ einheiten: [], offen: null, pa
 let TR = trLaden();
 /* Status je Einheit: „laufend“ (höchstens eine, TR.offen) oder „fertig“; ältere Einträge ohne Status gelten als fertig */
 TR.einheiten.forEach(e => { if (!e.status) e.status = e.id === TR.offen ? "laufend" : "fertig"; });
-function trSpeichern() { try { localStorage.setItem(TR_KEY, JSON.stringify(TR)); } catch (e) {} }
+function trSpeichern() { try { localStorage.setItem(TR_KEY, JSON.stringify(TR)); } catch (e) {} if (typeof syncMerken === "function") syncMerken(); }
 const trUe = (id) => TR_U[id] || TR.eigene[id] || { n: id, g: [], kg: false, s: false };
 const trId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 const trDatum = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("de-DE", { weekday: "short", day: "2-digit", month: "2-digit", year: "numeric" });
@@ -250,7 +250,7 @@ function renderTraining() {
       ${trWocheHTML()}${trVerlaufHTML()}
       <h2>Sichern</h2><div class="card tr-knoepfe"><button type="button" class="btn-line" data-tr="export">Daten exportieren (JSON)</button>
         <label class="btn-line tr-import">Daten importieren<input type="file" accept="application/json,.json" id="tr-import" hidden></label></div>
-      <p class="cap">Plan und Tagebuch liegen nur im Browser dieses Geräts. Beim Löschen der Websitedaten gehen sie verloren – exportiere sie ab und zu.</p>`;
+      <p class="cap">${syGet().key ? `Online-Sicherung aktiv – Plan und Tagebuch werden verschlüsselt abgeglichen (<a href="#sync">Einstellungen</a>).` : `Plan und Tagebuch liegen nur auf diesem Gerät. <a href="#sync">Online-Sicherung einrichten</a>, damit sie bei gelöschten Websitedaten erhalten bleiben und auf mehreren Geräten verfügbar sind.`}</p>`;
   trMeldung = "";
   $("main").innerHTML = `<section class="tr"><h1>Trainingstagebuch</h1>${sitzung || pe ? "" : `<p class="lead">Plane deine Woche mit Kacheln, richte jede Einheit vorab ein und trage beim Training nur noch ein und hake ab. Hinweise erscheinen, wenn du mehr Sätze planst, als die Studien für dein Ziel als sinnvoll belegen.</p>`}${inhalt}</section>`;
 }

@@ -5,6 +5,6 @@ try { const th = localStorage.getItem("fs-theme"); if (th) document.documentElem
 if (location.hostname.endsWith("github.io")) {
   const m = document.createElement("meta");
   m.httpEquiv = "Content-Security-Policy";
-  m.content = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests";
+  m.content = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://ts-sync.ts-performance.workers.dev; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests";
   document.head.prepend(m);
 }

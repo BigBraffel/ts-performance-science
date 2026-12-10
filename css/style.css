@@ -686,3 +686,6 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .tr-treffer { all: unset; cursor: pointer; display: flex; flex-direction: column; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); }
 .tr-treffer small { color: var(--ink-3); font-size: .78rem; }
 .tr-treffer:hover, .tr-treffer:focus-visible { border-color: var(--accent); outline: none; }
+/* Online-Sicherung */
+.sy-fehler { color: var(--e4); }
+.sy input[type=text] { width: 100%; box-sizing: border-box; font-family: ui-monospace, monospace; font-size: .85rem; }

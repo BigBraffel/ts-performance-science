@@ -4,9 +4,9 @@
    Offline: aus dem Speicher.
    Zwei Speicher: APP (Programmdateien, mit jeder Version neu) und DATEN (Themen und Register, bleiben über Updates erhalten).
    Die Seite lässt alle Daten einmal täglich automatisch im Hintergrund speichern (Nachricht „alles-speichern“). */
-const APP = "fs-app-v35";
+const APP = "fs-app-v36";
 const DATEN = "fs-daten";
-const SHELL = ["./", "index.html", "css/style.css", "js/frueh.js", "js/grundlagen.js", "js/themen.js", "js/seiten.js", "js/werkzeuge.js", "js/training.js", "js/diagramme.js", "js/app.js",
+const SHELL = ["./", "index.html", "css/style.css", "js/frueh.js", "js/grundlagen.js", "js/themen.js", "js/seiten.js", "js/werkzeuge.js", "js/training.js", "js/sync.js", "js/diagramme.js", "js/app.js",
   "manifest.webmanifest", "icon-192.png", "icon-512.png", "logo-ts.png", "favicon-ts.png", "favicon.ico"];
 const FONTS = ["fonts.googleapis.com", "fonts.gstatic.com"];
 const speicherFuer = (url) => new URL(url, location.href).pathname.includes("/data/") ? DATEN : APP;
@@ -64,5 +64,18 @@ self.addEventListener("periodicsync", (e) => {
     s.gemeldet = tag;
     await (await caches.open("fs-einstellungen")).put("einstellungen/erinnerung.json", new Response(JSON.stringify(s)));
     await self.registration.showNotification("Zeit für deine Supplemente", { body: (s.stack || []).join(", "), tag: "stack-erinnerung", icon: "icon-192.png", data: { url: "#stack" } });
+  })());
+});
+
+/* Push vom eigenen Sync-Server (ohne Inhalt): Meldungstext dort abholen und anzeigen */
+self.addEventListener("push", (e) => {
+  e.waitUntil((async () => {
+    let m = { titel: "TS Performance Science", text: "", url: "./", tag: "ts" };
+    try {
+      const r = await (await caches.open("fs-einstellungen")).match("einstellungen/sync.json");
+      const s = await r.json(), x = await fetch(s.api + "/meldung", { headers: { "X-Sync": s.key } });
+      if (x.ok) m = Object.assign(m, await x.json());
+    } catch (err) {}
+    await self.registration.showNotification(m.titel, { body: m.text, tag: m.tag, icon: "icon-192.png", badge: "icon-192.png", data: { url: m.url } });
   })());
 });

@@ -34,7 +34,7 @@ jobs:
         run: |
           sub=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" | python3 -c "import sys,json; print(json.load(sys.stdin)['result']['subdomain'])")
           url="https://ts-sync.$sub.workers.dev"
-          curl -sf "$url/" > /dev/null
+          for i in 1 2 3 4 5 6 7 8 9 10; do curl -sf "$url/" > /dev/null && break; sleep 10; done
           printf '{"api": "%s"}\n' "$url" > data/sync.json
           if ! git diff --quiet -- data/sync.json || [ -n "$(git status --porcelain data/sync.json)" ]; then
             git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -485,6 +485,7 @@ document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-stack]"); if (!b) return;
   const id = b.dataset.stack; stack = stack.includes(id) ? stack.filter(x => x !== id) : [...stack, id];
   try { localStorage.setItem("fs-stack", JSON.stringify(stack)); } catch (err) {}
+  if (typeof syncMerken === "function") syncMerken();
   const y = scrollY; renderStack().then(() => scrollTo({ top: y, behavior: "instant" }));
 });
 
@@ -495,6 +496,7 @@ const ERI_KEY = "fs-erinnerung";
 function eriGet() { try { return Object.assign({ an: false, zeit: "08:00", genommen: "", gemeldet: "" }, JSON.parse(localStorage.getItem(ERI_KEY) || "{}")); } catch (e) { return { an: false, zeit: "08:00", genommen: "", gemeldet: "" }; } }
 function eriSet(e) {
   try { localStorage.setItem(ERI_KEY, JSON.stringify(e)); } catch (err) {}
+  if (typeof syncMerken === "function") syncMerken();
   /* Kopie für den Service Worker (hat keinen Zugriff auf localStorage) */
   if ("caches" in window) caches.open("fs-einstellungen").then(c => c.put("einstellungen/erinnerung.json", new Response(JSON.stringify({ ...e, stack: stack.map(findTitle) }), { headers: { "Content-Type": "application/json" } }))).catch(() => {});
 }
@@ -508,7 +510,7 @@ function erinnerungHTML() {
       <button type="button" class="btn-line" id="eri-ics">📅 Als Kalender-Erinnerung</button></div>
     <label class="eri-check"><input type="checkbox" id="eri-done"${done ? " checked" : ""}> Heute genommen</label>
     <p class="cap">${!NOTIF ? "Dieser Browser unterstützt keine Benachrichtigungen – nutze die Kalender-Erinnerung." : perm === "denied" ? "Benachrichtigungen sind für diese Seite blockiert. Erlaube sie in den Browser-Einstellungen oder nutze die Kalender-Erinnerung." : e.an ? `Aktiv: Erinnerung täglich ab ${esc(e.zeit)} Uhr, solange du heute noch nicht „genommen“ abgehakt hast.` : ""}
-    Ohne Server kann eine Web-App sich nicht zuverlässig selbst wecken: Benachrichtigungen kommen, wenn die App offen oder im Hintergrund ist (auf Android als installierte App teils auch danach). Wer sicher erinnert werden will, legt zusätzlich die Kalender-Erinnerung an – sie funktioniert auf jedem Gerät auch bei geschlossener App.</p></div>`;
+    Ohne Server kann eine Web-App sich nicht zuverlässig selbst wecken: Benachrichtigungen kommen, wenn die App offen oder im Hintergrund ist (auf Android als installierte App teils auch danach). Wer sicher erinnert werden will, richtet die <a href="#sync">Online-Sicherung mit Push</a> ein – dann kommt die Erinnerung auch bei geschlossener App – oder legt die Kalender-Erinnerung an.</p></div>`;
 }
 async function eriMelden(force) {
   const e = eriGet(); if (!e.an || !NOTIF || Notification.permission !== "granted" || !stack.length) return;
