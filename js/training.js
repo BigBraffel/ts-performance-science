@@ -113,7 +113,7 @@ const trKurz = (x) => x.art === "lauf" ? [x.lauf.km ? `${trNum(+x.lauf.km)} km` 
 
 function trPlanHTML() {
   const p = trPlan(), mo = trMontag(TR.wocheOffset || 0), heuteIso = heute();
-  return `<h2>Wochenplan</h2>
+  return `<div class="tr-planbereich"><h2>Wochenplan</h2>
     <p class="cap">Ziehe eine Kachel auf einen Tag – oder tippe sie an und dann auf „Hier einplanen“. Mit „Bearbeiten“ legst du Übungen und Ziel-Sätze fest; „Starten“ übernimmt alles ins Tagebuch. Der Plan gilt für jede Woche.</p>
     <div class="tr-kacheln" role="group" aria-label="Kacheln">${Object.entries(TR_KACHELN).map(([k, [, , n]]) => `<button type="button" class="tr-kachel k-${k}" data-kachel="${k}" aria-pressed="${trSel === k}">${n}</button>`).join("")}</div>
     <div class="tr-wnav"><button type="button" class="btn-line" data-tr="w-zurueck" aria-label="Vorherige Woche">←</button><b>KW ${trWoche(trIso(mo)).slice(-2)} · ${mo.toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit" })} – ${new Date(mo.getTime() + 6 * 864e5).toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit" })}</b><button type="button" class="btn-line" data-tr="w-vor" aria-label="Nächste Woche">→</button>${TR.wocheOffset ? `<button type="button" class="tr-x" data-tr="w-heute">Diese Woche</button>` : ""}</div>
@@ -126,7 +126,7 @@ function trPlanHTML() {
             <span class="cap">${trKurz(x)}</span>
             <div class="tr-knoepfe"><button type="button" class="tr-mini" data-tr="p-edit">Bearbeiten</button><button type="button" class="tr-mini primaer" data-tr="p-start" data-datum="${iso}">${done ? "Öffnen" : "Starten"}</button><button type="button" class="tr-x" data-tr="p-weg" title="Aus diesem Tag entfernen">×</button></div></div>`; }).join("")}
         ${log.filter(e => !e.planId || !p.tage[i].includes(e.planId)).map(e => `<div class="tr-plan frei k-${e.art === "lauf" ? "lauf" : e.ziel}" data-e="${e.id}"><b>${esc(trName(e))}</b><span class="cap">ohne Plan · ${trKurz(e)}</span><div class="tr-knoepfe"><button type="button" class="tr-mini" data-tr="oeffnen">Öffnen</button></div></div>`).join("")}
-        <button type="button" class="tr-hier"${trSel ? "" : " hidden"} data-tr="hier">+ Hier einplanen</button></div>`; }).join("")}</div>`;
+        <button type="button" class="tr-hier"${trSel ? "" : " hidden"} data-tr="hier">+ Hier einplanen</button></div>`; }).join("")}</div></div>`;
 }
 function trWocheHTML() {
   const w = trWoche(heute()), zeilen = [], liste = trWochenListe(w);
@@ -220,6 +220,7 @@ function trTimerStart(sek) {
   try { sessionStorage.setItem("fs-timer", JSON.stringify(trTimer)); } catch (e) {}
   trTimerZeigen();
 }
+function trTimerStopp() { trTimer = null; try { sessionStorage.removeItem("fs-timer"); } catch (e) {} trTimerZeigen(); }
 function trTimerZeigen() {
   let el = $("tr-timer");
   if (!trTimer) { if (el) el.hidden = true; return; }
@@ -245,7 +246,7 @@ setInterval(() => { if (trTimer) trTimerZeigen(); }, 250);
 document.addEventListener("click", (ev) => {
   const b = ev.target.closest("[data-timer]"); if (!b || !trTimer) return;
   const v = b.dataset.timer;
-  if (v === "stop") { trTimer = null; try { sessionStorage.removeItem("fs-timer"); } catch (e) {} }
+  if (v === "stop") trTimerStopp();
   else { trTimer.ende = Math.max(Date.now(), trTimer.ende + v * 1000); trTimer.gesamt = Math.max(trTimer.gesamt, Math.round((trTimer.ende - Date.now()) / 1000)); trTimer.gemeldet = false; }
   trTimerZeigen();
 });
@@ -272,7 +273,7 @@ document.addEventListener("click", (ev) => {
   else if (a === "p-fertig" || a === "zurueck") { TR.planEdit = null; if (a === "zurueck") { trSpeichern(); renderTraining(); return scrollTo(0, 0); } }
   else if (a === "frei") { const [art, ziel] = TR_KACHELN[b.dataset.k]; trStarten({ art, ziel }); trSpeichern(); renderTraining(); return scrollTo(0, 0); }
   else if (a === "w-vor" || a === "w-zurueck" || a === "w-heute") TR.wocheOffset = a === "w-heute" ? 0 : (TR.wocheOffset || 0) + (a === "w-vor" ? 1 : -1);
-  else if (a === "fertig") { TR.offen = null; if ("Notification" in window && Notification.permission === "default") Notification.requestPermission().catch(() => {}); }
+  else if (a === "fertig") { TR.offen = null; trTimerStopp(); if ("Notification" in window && Notification.permission === "default") Notification.requestPermission().catch(() => {}); }
   else if (a === "auf" || a === "arbeit") {
     const vor = [...u.saetze].reverse().find(s => s.typ === a);
     u.saetze.push({ typ: a, wdh: vor ? vor.wdh : null, kg: vor ? vor.kg : null, ok: false });
