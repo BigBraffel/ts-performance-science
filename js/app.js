@@ -8,7 +8,7 @@ window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); inst
 const appText = () => { const o = offlineInfo(); return o ? `Offline verfügbar, Stand ${new Date(o.datum).toLocaleDateString("de-DE")}; wird mit Internet täglich automatisch aktualisiert.` : "Alle Themen werden beim ersten Besuch mit Internet automatisch auf dem Gerät gespeichert."; };
 function offlineInfo() { try { return JSON.parse(localStorage.getItem("fs-offline") || "null"); } catch (e) { return null; } }
 function speichernAlles() {
-  const urls = ["./", "index.html", "css/style.css", "js/frueh.js", "js/grundlagen.js", "js/themen.js", "js/seiten.js", "js/werkzeuge.js", "js/training.js", "js/sync.js", "js/diagramme.js", "js/app.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "logo-ts.png", "data/mythen.json", "data/wechselwirkungen.json", "data/konsens.json", "data/fokus.json", ...AVAILABLE.flatMap(id => [`data/topics/${id}.json`, `data/screening/${id}.json`])];
+  const urls = ["./", "index.html", "css/style.css", "css/fonts.css", "js/frueh.js", "js/grundlagen.js", "js/themen.js", "js/seiten.js", "js/werkzeuge.js", "js/training.js", "js/sync.js", "js/diagramme.js", "js/app.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "logo-ts.png", "data/mythen.json", "data/wechselwirkungen.json", "data/konsens.json", "data/fokus.json", ...AVAILABLE.flatMap(id => [`data/topics/${id}.json`, `data/screening/${id}.json`])];
   navigator.serviceWorker.ready.then(reg => reg.active.postMessage({ type: "alles-speichern", urls }));
 }
 async function appButton() {

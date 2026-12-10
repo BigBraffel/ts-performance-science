@@ -1,14 +1,13 @@
 name: PubMed-Abfrage
 
-# Freitags 06:07 MEZ (05:07 UTC). Das Skript laeuft nur jede zweite Woche wirklich (Start 20.11.2026),
-# einige Stunden vor der inhaltlichen Auswertung durch Claude (11:23).
+# Woechentlich sonntags 19:07 MEZ (18:07 UTC), einige Stunden vor der inhaltlichen Auswertung durch Claude (montags 0:00).
 on:
   schedule:
-    - cron: '7 5 * * 5'
+    - cron: '7 18 * * 0'  # sonntags 19:07 MEZ, vor der Auswertung montags 0:00
   workflow_dispatch:
     inputs:
       immer:
-        description: 'Sofort abfragen, unabhängig vom 2-Wochen-Rhythmus'
+        description: 'Sofort abfragen'
         type: boolean
         default: true
 

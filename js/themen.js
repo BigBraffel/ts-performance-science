@@ -50,10 +50,10 @@ async function load() {
   const r = routeOf(location.hash);
   if (r.topic !== "suche") $("q").value = "";
   renderNav(location.hash.replace("#", "") || r.topic);
-  const bb = SUPPS.includes(r.topic) || ["vergleich", "sicherheit", "wechselwirkungen", "stack"].includes(r.topic) ? "supplemente" : r.topic;
+  const bb = SUPPS.includes(r.topic) || ["vergleich", "sicherheit", "wechselwirkungen"].includes(r.topic) ? "supplemente" : ["stack", "sync"].includes(r.topic) ? "training" : r.topic;
   document.querySelectorAll("[data-bb]").forEach(a => { const on = a.dataset.bb === bb; a.classList.toggle("active", on); if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   spyEls = [];
-  const PAGE_FN = { supplemente: renderSupOverview, suche: renderSearch, neu: renderNews, glossar: renderGlossar, hinweis: renderHinweis,
+  const PAGE_FN = { supplemente: renderSupOverview, suche: renderSearch, neu: renderNews, glossar: renderGlossar, hinweis: renderHinweis, datenschutz: renderDatenschutz,
     start: renderStart, ziel: renderZiel, mythen: renderMythen, vergleich: renderVergleich, sicherheit: renderSicherheit, wechselwirkungen: renderWW, stack: renderStack, training: renderTraining, sync: renderSync, arbeitsweise: renderArbeitsweise };
   if (PAGE_FN[r.topic]) return PAGE_FN[r.topic]();
   if (!AVAILABLE.includes(r.topic)) return renderPlanned(r.topic);
@@ -137,7 +137,7 @@ function renderTopic(t) {
     <div class="status-bar">
       <span><b>Stand:</b> ${fmtDate(t.stand)}</span>
       <span><b>Quellen:</b> <span class="num">${srcN}</span> (${Math.min(...years)}–${Math.max(...years)})</span>
-      <span><b>Automatische Aktualisierung:</b> alle 2 Wochen freitags</span>
+      <span><b>Automatische Aktualisierung:</b> wöchentlich (montags)</span>
     </div>
     <h1>${t.title}</h1>
     ${t.kurz ? `<p class="kurz"><span class="label">Kurz gesagt</span>${t.kurz}</p>` : ""}
@@ -156,7 +156,7 @@ function renderTopic(t) {
     <h2>Wirkungsübersicht</h2>
     <p class="lead">Alle untersuchten Wirkungen auf einen Blick: welche Evidenz es gibt (Buchstabe A–D), was es bewirkt (Farbe: grün = Nutzen, grau = kein Effekt, rot = Nachteil), wie stark (Effekt) und wie breit die Datenbasis ist. Für Befund und Quellen eine Zeile anklicken.</p>
     <div class="filters" role="group" aria-label="Bereich filtern" id="mx-filters"></div>
-    ${zgButtons("mx-zg")}
+    ${hatZG([t]) ? zgButtons("mx-zg") : ""}
     <div class="card mx" id="mx" style="margin-top:12px"></div>
     <details class="card table-view" style="margin-top:12px"><summary>Was bedeuten Buchstabe und Farbe?</summary><div style="margin-top:14px">${mxLegend()}</div></details>
   </section>` : ""}
@@ -216,7 +216,7 @@ function renderTopic(t) {
         <p><span class="pill ev-hoch">Hoch</span> mehrere Metaanalysen stimmen überein, aktuelle Bestätigung.</p>
         <p style="margin-top:8px"><span class="pill ev-moderat">Moderat</span> Metaanalysen vorhanden, aber Widersprüche, kleine Effekte oder methodische Grenzen.</p>
         <p style="margin-top:8px"><span class="pill ev-niedrig">Niedrig</span> nur systematische Reviews ohne Metaanalyse oder wenige Studien.</p></div>
-      <div class="card"><h3>Grenzen</h3><p>${t.limits || "Ausgewertet wurden überwiegend Abstracts; Zahlen stammen aus den Abstracts. Abbildungen der Originalarbeiten werden aus urheberrechtlichen Gründen nicht übernommen. Die automatische Aktualisierung läuft alle zwei Wochen freitags über eine feste PubMed-Suchanfrage je Thema; jeder neue Treffer wird anhand von Einschlusskriterien gesichtet, ergänzt durch eine Websuche nach Preprints und Positionspapieren."}</p></div>
+      <div class="card"><h3>Grenzen</h3><p>${t.limits || "Ausgewertet wurden überwiegend Abstracts; Zahlen stammen aus den Abstracts. Abbildungen der Originalarbeiten werden aus urheberrechtlichen Gründen nicht übernommen. Die automatische Aktualisierung läuft wöchentlich (montags) über eine feste PubMed-Suchanfrage je Thema; jeder neue Treffer wird anhand von Einschlusskriterien gesichtet, ergänzt durch eine Websuche nach Preprints und Positionspapieren."}</p></div>
     </div>
     <div class="card" id="screening">
       <h3>Screening-Register</h3>
@@ -307,6 +307,8 @@ const ZG = [["alle", "Alle", "Alle Befunde"], ["einsteiger", "Einsteiger", "Jün
 const ZG_KURZ = { alle: "gemischte Gruppen", einsteiger: "Einsteiger", trainiert: "Trainierte", aelter: "Ältere" };
 let zg = "alle"; try { zg = localStorage.getItem("fs-zg") || "alle"; } catch (e) {}
 const zgOk = (it) => zg === "alle" || !it.pop || it.pop === "alle" || it.pop === zg;
+/* Zielgruppen-Knöpfe nur anbieten, wo sie etwas ändern: mindestens eine Nutzen-Wirkung mit eigener Zielgruppe (Sicherheit/Nachteile werden nie gefiltert) */
+const hatZG = (tops) => tops.some(t => t && (t.matrix || []).some(g => g.kat !== "sicherheit" && g.items.some(i => i.pop && i.pop !== "alle" && i.b !== "schaden")));
 function zgButtons(id) {
   return `<div class="filters zg" role="group" aria-label="Zielgruppe" id="${id}"><span class="zg-l">Zielgruppe:</span>${ZG.map(([k, l, d]) => `<button type="button" data-zg="${k}" aria-pressed="${k === zg}" title="${d}">${l}</button>`).join("")}</div>`;
 }

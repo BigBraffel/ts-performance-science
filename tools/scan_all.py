@@ -1,22 +1,17 @@
 #!/usr/bin/env python3
 # Fragt PubMed fuer alle Themen ab und legt die manuell zu pruefenden Faelle in data/kandidaten/<thema>.json ab.
-# Laeuft automatisch per GitHub Actions (alle 2 Wochen freitags), kann aber auch lokal gestartet werden:
-#   python3 tools/scan_all.py            -> nur in Lauf-Wochen (Abstand zu 20.11.2026 durch 14 teilbar)
-#   python3 tools/scan_all.py --immer    -> sofort, unabhaengig vom Rhythmus
+# Laeuft automatisch per GitHub Actions (woechentlich sonntagabends, vor der Auswertung montags 0:00),
+# kann aber auch lokal gestartet werden: python3 tools/scan_all.py (--immer wird aus Kompatibilitaet akzeptiert)
 #
 # Kandidatendateien, die noch nicht ausgewertet sind ("bearbeitet": false), werden nicht ueberschrieben,
 # sondern um die neuen Faelle ergaenzt. So geht nichts verloren, falls eine Auswertung ausfaellt.
 import datetime, json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-START = datetime.date(2026, 11, 20)
 VORMERK = 2
 
 def main():
     heute = datetime.date.today()
-    if '--immer' not in sys.argv and (heute - START).days % 14 != 0:
-        print(f'{heute}: keine Lauf-Woche, nichts zu tun.')
-        return
     regdir = os.path.join(ROOT, 'data', 'screening')
     canddir = os.path.join(ROOT, 'data', 'kandidaten')
     os.makedirs(canddir, exist_ok=True)

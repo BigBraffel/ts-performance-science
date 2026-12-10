@@ -2,7 +2,7 @@
 const TOUR_KEY = "fs-tour-v1";
 const TOUR = [
   { page: "start", t: "Willkommen bei TS Performance Science", x: "TS steht für <i>Thesaurus Scientiae</i>, die „Schatzkammer des Wissens“. Hier findest du den wissenschaftlichen Forschungsstand zu Training, Ernährung und Supplementen – zusammengefasst, kritisch eingeordnet und mit Quellen belegt. Diese kurze Einführung zeigt dir Schritt für Schritt, wo du was findest." },
-  { t: "Wie recherchiert wird", x: "Grundlage sind ausschließlich wissenschaftliche Quellen aus PubMed, auch wenn nur der Abstract verfügbar ist. Alle zwei Wochen sucht eine KI automatisch nach neuen Studien, ordnet sie ein und aktualisiert die Seiten. Zurückgezogene Studien werden erkannt und entfernt. Zitiert wird nach APA 7." },
+  { t: "Wie recherchiert wird", x: "Grundlage sind ausschließlich wissenschaftliche Quellen aus PubMed, auch wenn nur der Abstract verfügbar ist. Jede Woche sucht eine KI automatisch nach neuen Studien, ordnet sie ein und aktualisiert die Seiten. Zurückgezogene Studien werden erkannt und entfernt. Zitiert wird nach APA 7." },
   { t: "Wie eingeordnet wird", x: "Nicht jede Studie zählt gleich viel. Ganz oben stehen Umbrella Reviews und Positionspapiere, dann Metaanalysen, systematische Reviews, Einzelstudien und zuletzt narrative Übersichten. Sagt eine Metaanalyse A und eine Einzelstudie B, gilt vermutlich A. Ältere Studien bleiben im Forschungsverlauf sichtbar." },
   { t: "Bitte beachten", x: "Die Seite ist im Aufbau, und an vielem wird noch gearbeitet. Recherche und Zusammenfassung macht eine KI: Fehler sind möglich, es gibt keinen Anspruch auf Richtigkeit oder Vollständigkeit. Dosierungen und Empfehlungen setzt du auf eigene Gefahr um; es kann unbekannte Risiken geben. Keine Haftung für Folgen. <a href=\"#hinweis\" data-tour-end>Vollständiger Haftungsausschluss</a>" },
   { sel: "#q", menu: true, t: "Suche", x: "Schon beim Tippen erscheinen passende Themen; Enter durchsucht alle Befunde, Empfehlungen und Quellen – zum Beispiel nach „Koffein“ oder „Schlaf“. Am Computer springt die Taste <b>/</b> direkt hierher, am Handy findest du die Suche in der Leiste unten. Der runde Knopf oben schaltet zwischen hellem, dunklem und automatischem Farbschema." },
@@ -90,6 +90,26 @@ function renderHinweis() {
   window.scrollTo(0, 0);
 }
 
+/* Datenschutzhinweis (DSGVO, TDDDG). Stand bei Änderungen an Diensten oder Speicherung anpassen. */
+function renderDatenschutz() {
+  page("Datenschutz");
+  const h = (t, x) => `<h2>${t}</h2>${x}`;
+  $("main").innerHTML = `<section class="ds"><h1>Datenschutzhinweis</h1>
+    <p class="lead">Kurz gesagt: Diese Seite setzt keine Cookies, kein Tracking, keine Werbung und keine Analyse-Werkzeuge ein. Deine Eingaben (Trainingstagebuch, Stack, Erinnerungen) bleiben auf deinem Gerät – es sei denn, du schaltest selbst die verschlüsselte Online-Sicherung ein.</p>
+    <p class="cap">Stand: 10.12.2026</p>
+    ${h("1. Verantwortlicher", `<p>Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist der Betreiber dieser privaten, nicht kommerziellen Website (GitHub-Konto „BigBraffel“). Kontakt: über ein <a href="${REPO}/issues" target="_blank" rel="noopener">Issue im GitHub-Repository</a>. Ein Datenschutzbeauftragter ist nicht bestellt und gesetzlich nicht erforderlich.</p>`)}
+    ${h("2. Bereitstellung der Website (GitHub Pages)", `<p>Die Seite wird über GitHub Pages der GitHub, Inc. (USA) ausgeliefert. Beim Aufruf verarbeitet GitHub technisch notwendige Verbindungsdaten, insbesondere deine IP-Adresse, Datum und Uhrzeit, aufgerufene Datei und Browserkennung, um die Seite auszuliefern und vor Missbrauch zu schützen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren Bereitstellung). Der Betreiber hat auf diese Protokolle keinen Zugriff. GitHub ist nach dem EU-U.S. Data Privacy Framework zertifiziert (Art. 45 DSGVO). Näheres: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>`)}
+    ${h("3. Schriften und externe Inhalte", `<p>Alle Schriften, Skripte und Grafiken werden von dieser Seite selbst geladen; es werden keine Daten an Google Fonts oder andere Drittanbieter übertragen. Links zu Quellen (z. B. PubMed, DOI, Verlage) führen erst beim Anklicken auf fremde Seiten; dort gelten deren Datenschutzbestimmungen.</p>`)}
+    ${h("4. Speicherung auf deinem Gerät", `<p>Die Seite speichert im Browser (localStorage, IndexedDB und Speicher des Service Workers): Farbschema, gelesene Neuigkeiten, Einführung gesehen, Zielgruppen- und Ansichtswahl, Körpergewicht für Berechnungen, Supplement-Stack, Erinnerungszeit, Trainingsplan und Trainingstagebuch sowie eine Offline-Kopie der Seite. Das geschieht nur, damit die von dir genutzten Funktionen arbeiten; die Daten verlassen dein Gerät nicht. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG (unbedingt erforderlich für den von dir gewünschten Dienst). Löschen: über die Browser-Einstellungen („Websitedaten löschen“).</p>`)}
+    ${h("5. Online-Sicherung (freiwillig)", `<p>Nur wenn du sie unter <a href="#sync">Online-Sicherung</a> einrichtest, werden Trainingsplan, Tagebuch, Stack und Erinnerung auf einem Server bei Cloudflare, Inc. (USA) gespeichert. Die Daten werden <b>vorher in deinem Browser</b> mit deinem Passwort verschlüsselt (AES-GCM, Schlüssel per PBKDF2 aus dem Passwort abgeleitet); der Server und der Betreiber können sie nicht lesen. Das Passwort wird nirgends gespeichert oder übertragen. Beim Abgleich verarbeitet Cloudflare technisch deine IP-Adresse. Rechtsgrundlage ist deine Einwilligung durch das Einrichten (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG); du kannst sie jederzeit widerrufen, indem du dich abmeldest – auf Wunsch löscht der Betreiber die verschlüsselten Daten (Anfrage über GitHub). Cloudflare ist nach dem EU-U.S. Data Privacy Framework zertifiziert.</p>`)}
+    ${h("6. Push-Benachrichtigungen (freiwillig)", `<p>Schaltest du Push ein, speichert der Server unverschlüsselt nur, was für die Erinnerungen nötig ist: die Push-Adresse deines Browsers, deine Zeitzone, die Erinnerungszeiten, an welchen Wochentagen Training geplant ist, ob die Supplemente heute abgehakt sind und gegebenenfalls das Ende einer laufenden Satzpause. Die Benachrichtigung selbst wird über den Push-Dienst deines Browser-Herstellers zugestellt (z. B. Google, Apple oder Mozilla); sie enthält keine Inhalte, der Text wird erst auf deinem Gerät abgerufen. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO); Widerruf jederzeit über „Push ausschalten“ oder die Browser-Einstellungen.</p>`)}
+    ${h("7. Fehler melden", `<p>Der Knopf „⚑ Melden“ öffnet ein vorausgefülltes Formular auf GitHub. Erst wenn du es dort mit deinem GitHub-Konto absendest, wird die Meldung öffentlich im Repository sichtbar gespeichert; dafür gelten die Bedingungen von GitHub.</p>`)}
+    ${h("8. Deine Rechte", `<p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21) sowie das Recht, eine erteilte Einwilligung jederzeit mit Wirkung für die Zukunft zu widerrufen (Art. 7 Abs. 3). Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO), insbesondere in dem Mitgliedstaat deines Aufenthaltsorts. Da die Daten aus Tagebuch und Stack nur auf deinem Gerät bzw. verschlüsselt vorliegen, kann der Betreiber dazu selbst keine Auskunft geben.</p>`)}
+    ${h("9. Keine automatisierte Entscheidung", `<p>Es findet kein Profiling und keine automatisierte Entscheidungsfindung im Sinne von Art. 22 DSGVO statt. Hinweise im Trainingstagebuch werden nur lokal auf deinem Gerät aus deinen Eingaben berechnet.</p>`)}
+  </section>`;
+  window.scrollTo(0, 0);
+}
+
 /* --- So arbeiten wir: Methodik der ganzen Seite --- */
 async function renderArbeitsweise() {
   page("So arbeiten wir");
@@ -99,7 +119,7 @@ async function renderArbeitsweise() {
   const CODES = [["A", "Aufgenommen"], ["V", "Vorgemerkt: relevant, Auswertung folgt"], ["X", "Übersichtsarbeit geprüft, nicht im Fokus (andere Zielgröße, Methode oder Population)"], ["S", "Einzelstudie, durch Übersichtsarbeiten abgedeckt"], ["P", "Ausgeschlossen: Population (Erkrankte, Kinder und Jugendliche, Tiere)"], ["E, C, M, K", "Gehört zu einem anderen Thema oder ist eine Akut- bzw. Messmethodenstudie"]];
   $("main").innerHTML = `<section id="aw-start">
     <h1>So arbeiten wir</h1>
-    <p class="kurz"><span class="label">Kurz gesagt</span>Jede Aussage beruht auf wissenschaftlichen Studien, vor allem auf Metaanalysen; sie wird kritisch eingeordnet, mit Quelle belegt und alle zwei Wochen automatisch gegen neue Forschung geprüft.</p>
+    <p class="kurz"><span class="label">Kurz gesagt</span>Jede Aussage beruht auf wissenschaftlichen Studien, vor allem auf Metaanalysen; sie wird kritisch eingeordnet, mit Quelle belegt und jede Woche automatisch gegen neue Forschung geprüft.</p>
     <div class="aw-zahlen"><div class="card"><b class="num">${tops.length}</b><span>Themen</span></div><div class="card"><b class="num">${fmtK(nS)}</b><span>zitierte Quellen</span></div><div class="card"><b class="num" id="aw-reg">…</b><span>gesichtete PubMed-Einträge</span></div><div class="card"><b class="num">14</b><span>Tage zwischen zwei Aktualisierungen</span></div></div>
   </section>
   <section id="aw-grundsaetze"><h2>Grundsätze</h2>
@@ -132,8 +152,8 @@ async function renderArbeitsweise() {
     </div></section>
   <section id="aw-aktualisierung"><h2>Wie aktualisiert wird</h2>
     <ol class="aw-steps">
-      <li><b>Freitagmorgen, alle zwei Wochen:</b> Ein automatischer Prozess fragt PubMed für alle Themen ab und legt neue oder geänderte Einträge als Kandidaten ab.</li>
-      <li><b>Auswertung:</b> Eine KI (Claude von Anthropic) liest die Abstracts und arbeitet relevante Arbeiten ein – nach festen, <a href="${REPO}/blob/main/docs/AUSWERTUNG.md" target="_blank" rel="noopener">öffentlich einsehbaren Regeln</a>: Evidenzhierarchie, nur berichtete Zahlen, APA-Zitat, kritische Einordnung.</li>
+      <li><b>Jede Woche, Sonntagabend:</b> Ein automatischer Prozess fragt PubMed für alle Themen ab und legt neue oder geänderte Einträge als Kandidaten ab.</li>
+      <li><b>Auswertung (montags 0 Uhr):</b> Eine KI (Claude von Anthropic) liest die Abstracts und arbeitet relevante Arbeiten ein – nach festen, <a href="${REPO}/blob/main/docs/AUSWERTUNG.md" target="_blank" rel="noopener">öffentlich einsehbaren Regeln</a>: Evidenzhierarchie, nur berichtete Zahlen, APA-Zitat, kritische Einordnung.</li>
       <li><b>Prüfung:</b> Die Daten werden automatisch auf Vollständigkeit geprüft; jede Änderung steht im Änderungsprotokoll des Themas und unter <a href="#neu">Neu</a>.</li>
       <li><b>Meldungen:</b> Hinweise über den Knopf „⚑ Melden“ werden bei der nächsten Aktualisierung gegen die Quellen geprüft – Meldende können sich irren, die KI auch.</li>
     </ol></section>

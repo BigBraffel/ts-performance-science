@@ -325,7 +325,7 @@ async function renderStart() {
   const tag = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 864e5);
   const m = myths.length ? myths[tag % myths.length] : null;
   $("main").innerHTML = `<section>
-    <div class="status-bar"><span><b>Stand:</b> ${fmtDate(stand)}</span><span><b>Themen:</b> <span class="num">${tops.length}</span></span><span><b>Quellen:</b> <span class="num">${fmtK(nS)}</span></span><span><b>Aktualisierung:</b> alle 2 Wochen automatisch aus PubMed</span><a href="#arbeitsweise">So arbeiten wir →</a></div>
+    <div class="status-bar"><span><b>Stand:</b> ${fmtDate(stand)}</span><span><b>Themen:</b> <span class="num">${tops.length}</span></span><span><b>Quellen:</b> <span class="num">${fmtK(nS)}</span></span><span><b>Aktualisierung:</b> wöchentlich automatisch aus PubMed</span><a href="#arbeitsweise">So arbeiten wir →</a></div>
     <div class="start-grid"><div class="start-main">
     <div class="hero"><img src="icon-192.png" alt="TS-Logo" width="96" height="96"><div><h1>TS Performance Science</h1><p class="hero-sub">Thesaurus Scientiae – Schatzkammer des Wissens für Training und Ernährung</p></div></div>
     <p class="lead">Was sagt die Wissenschaft zu Training, Ernährung und Supplementen? Jede Aussage stützt sich auf Studien – vor allem Metaanalysen und systematische Reviews –, ist kritisch eingeordnet und wird automatisch aktualisiert, wenn neue Forschung erscheint.</p>
@@ -346,7 +346,7 @@ async function renderStart() {
       <div class="card side-card"><h2>Zuletzt geändert</h2>
         <ul class="news compact">${zuletzt.map(i => `<li><span class="d">${i.ds}</span><span class="what"><a href="#${i.t.id}">${i.t.title}</a><span>${kuerzen(strip(i.text), 110)}</span></span></li>`).join("")}</ul>
         <a href="#neu">Alle Änderungen →</a></div>
-      <a class="card side-card link-card" href="#arbeitsweise"><span class="label">Transparenz</span><h3>So arbeiten wir</h3><p>Wie Studien gefunden, bewertet und alle zwei Wochen geprüft werden.</p><span class="more">Mehr erfahren →</span></a>
+      <a class="card side-card link-card" href="#arbeitsweise"><span class="label">Transparenz</span><h3>So arbeiten wir</h3><p>Wie Studien gefunden, bewertet und jede Woche geprüft werden.</p><span class="more">Mehr erfahren →</span></a>
     </aside></div>
   </section>`;
   window.scrollTo(0, 0);
@@ -372,7 +372,7 @@ async function renderVergleich() {
   $("main").innerHTML = `<section>
     <h1>Supplemente vergleichen</h1>
     <p class="lead">Zwei Supplemente auswählen und Wirkung für Wirkung vergleichen. Buchstabe = Evidenz (A–D), Farbe = Effekt (grün Nutzen, grau kein Effekt, rot Nachteil).</p>
-    ${zgButtons("cmp-zg")}
+    ${hatZG([A, B]) ? zgButtons("cmp-zg") : ""}
     <div class="cmp-pick"><label>Links <select id="cmp-a">${opts(cmpSel[0])}</select></label><label>Rechts <select id="cmp-b">${opts(cmpSel[1])}</select></label></div>
     <div class="tbl-wrap"><table class="cmp"><thead><tr><th>Bereich</th><th><a href="#${A.id}">${A.title}</a></th><th><a href="#${B.id}">${B.title}</a></th></tr></thead><tbody>${groups}</tbody></table></div>
   </section>`;
@@ -399,7 +399,6 @@ async function renderSicherheit() {
   $("main").innerHTML = `<section>
     <h1>Risiken und Gegenanzeigen</h1>
     <p class="lead">Alle untersuchten Nebenwirkungen, Nachteile und Warnhinweise der Supplemente auf einen Blick, mit Evidenzbuchstabe. Grau heißt hier: In Studien kein erhöhtes Risiko gefunden – das schließt seltene oder langfristige Risiken nicht aus.</p>
-    ${zgButtons("sich-zg")}
     ${disclaimerHTML(true)}
     <div class="card" role="note"><h3>Allgemein gilt</h3><p>Bei Erkrankungen, Medikamenteneinnahme, Schwangerschaft oder Stillzeit vor der Einnahme ärztlich abklären.</p></div>
     ${KONSENS ? verunreinigungHTML() : ""}
@@ -431,7 +430,7 @@ async function renderWW() {
     <h1>Wechselwirkungs-Check</h1>
     <p class="lead">Welche Supplemente sich gegenseitig verstärken, abschwächen oder nichts zusätzlich bringen. ${WW.hinweis}</p>
     <div class="filters" role="group" aria-label="Supplement wählen"><button type="button" data-ww="" aria-pressed="${!wwSel}">Alle</button>${ids.map(id => `<button type="button" data-ww="${id}" aria-pressed="${id === wwSel}">${findTitle(id)}</button>`).join("")}</div>
-    <p><a href="#stack">Eigene Kombination im Stack-Baukasten prüfen →</a></p>
+    <p><a href="#stack">Eigene Kombination im Supplement-Stack (Trainingstagebuch) prüfen →</a></p>
     <div class="myth-list">${list.map(wwCard).join("")}</div>
     ${disclaimerHTML(true)}
     <p class="cap">Stand ${fmtDate(WW.stand)}. Wechselwirkungen mit Medikamenten sind hier nicht erfasst – dafür ärztlich oder in der Apotheke beraten lassen.</p></section>`;
@@ -442,8 +441,8 @@ document.addEventListener("click", (e) => { const b = e.target.closest("[data-ww
 let stack = []; try { stack = JSON.parse(localStorage.getItem("fs-stack") || "[]"); } catch (e) {}
 const MINERALE = ["zink", "eisen", "magnesium", "calcium", "vitamin-c", "vitamin-d-k2", "b-vitamine"];
 async function renderStack() {
-  page("Stack-Baukasten");
-  $("main").innerHTML = `<section><h1>Stack-Baukasten</h1><p class="cap">Wird geladen …</p></section>`;
+  page("Supplement-Stack");
+  $("main").innerHTML = `<section><h1>Supplement-Stack</h1><p class="cap">Wird geladen …</p></section>`;
   await loadWW();
   const ids = supList().filter(id => cache[id] && cache[id].matrix);
   stack = stack.filter(id => ids.includes(id));
@@ -465,10 +464,10 @@ async function renderStack() {
   const nPairs = stack.length * (stack.length - 1) / 2;
   const multi = stack.includes("multivitamin") ? stack.filter(id => MINERALE.includes(id)) : [];
   $("main").innerHTML = `<section>
-    <h1>Stack-Baukasten</h1>
+    ${trReiter("stack")}<h1>Supplement-Stack</h1>
     <p class="lead">Stell deine Kombination zusammen: Du siehst für jedes Supplement die stärksten Wirkungen mit Evidenzbuchstabe, Einnahme und Warnhinweise sowie alle untersuchten Wechselwirkungen innerhalb deiner Auswahl. Die Auswahl wird auf diesem Gerät gespeichert.</p>
     <div class="filters" role="group" aria-label="Supplemente auswählen">${ids.map(id => `<button type="button" data-stack="${id}" aria-pressed="${stack.includes(id)}">${cache[id].title}</button>`).join("")}</div>
-    ${stack.length ? `${zgButtons("stack-zg")}
+    ${stack.length ? `${hatZG(stack.map(id => cache[id])) ? zgButtons("stack-zg") : ""}
     <div class="calc-in kg-in" style="margin-top:10px"><label>Dein Körpergewicht in kg<input type="number" id="stack-kg" min="30" max="250" step="1" value="${kg}" inputmode="decimal"></label></div>
     <h2>Wechselwirkungen in deiner Auswahl</h2>
     ${stack.length < 2 ? `<p class="cap">Wähle mindestens zwei Supplemente.</p>` : pairs.length ? `<div class="myth-list">${pairs.map(wwCard).join("")}</div>` : ""}

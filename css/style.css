@@ -691,3 +691,8 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .sy input[type=text] { width: 100%; box-sizing: border-box; font-family: ui-monospace, monospace; font-size: .85rem; }
 .tr-satz input { -moz-appearance: textfield; appearance: textfield; text-align: center; }
 .tr-satz input::-webkit-inner-spin-button, .tr-satz input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+/* Reiter des Trainingstagebuchs */
+.tr-reiter { display: flex; gap: 6px; margin: 0 0 14px; overflow-x: auto; }
+.tr-reiter a { flex: 0 0 auto; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-2); text-decoration: none; font-weight: 600; font-size: .9rem; }
+.tr-reiter a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.ds h2 { font-size: 1.15rem; margin-top: 22px; }

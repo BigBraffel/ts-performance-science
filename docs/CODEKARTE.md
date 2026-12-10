@@ -7,17 +7,17 @@ Ladereihenfolge: js/frueh.js → js/grundlagen.js → js/themen.js → js/seiten
 Läuft vor dem Rendern: gespeichertes Farbschema setzen und – nur auf GitHub Pages – eine Content-Security-Policy aktivieren.
 
 
-## js/grundlagen.js (177 Zeilen)
+## js/grundlagen.js (176 Zeilen)
 Konfiguration (Navigation, Themenliste), Hilfsfunktionen und globaler Zustand
 
 - `NAV` – Z. 3 – ===== Themenverzeichnis: neue Themen hier eintragen (Datei data/topics/<id>.json, Register data/screening/<id>
-- `TOOLS` – Z. 158 – Werkzeuge: als kompakte Leiste unter der Suche
-- `AVAILABLE` – Z. 160
-- `PAGES` – Z. 162
-- `SUPPS` – Z. 163
-- `TAGS` – Z. 167
+- `TOOLS` – Z. 157 – Werkzeuge: als kompakte Leiste unter der Suche
+- `AVAILABLE` – Z. 159
+- `PAGES` – Z. 161
+- `SUPPS` – Z. 162
+- `TAGS` – Z. 166
 
-## js/themen.js (380 Zeilen)
+## js/themen.js (382 Zeilen)
 Navigation, Laden und Darstellung eines Themas inkl. Wirkungsübersicht und Zielgruppen
 
 - `routeOf(hash)` – Z. 3 – ----- Navigation -----
@@ -56,15 +56,15 @@ Navigation, Laden und Darstellung eines Themas inkl. Wirkungsübersicht und Ziel
 - `oldNote(keys, sources)` – Z. 298
 - `ZG` – Z. 306
 - `ZG_KURZ` – Z. 307
-- `zgButtons(id)` – Z. 310
-- `mergeRows(items, sources, kat)` – Z. 314
-- `mxRow(it, opt)` – Z. 336
-- `mxGroup(title, sub, items, opt, open = true)` – Z. 346
-- `MX_COLS` – Z. 353
-- `renderMx()` – Z. 354
-- `mxLegend()` – Z. 360
+- `zgButtons(id)` – Z. 312
+- `mergeRows(items, sources, kat)` – Z. 316
+- `mxRow(it, opt)` – Z. 338
+- `mxGroup(title, sub, items, opt, open = true)` – Z. 348
+- `MX_COLS` – Z. 355
+- `renderMx()` – Z. 356
+- `mxLegend()` – Z. 362
 
-## js/seiten.js (608 Zeilen)
+## js/seiten.js (607 Zeilen)
 Werkzeugseiten: Übersicht, Suche, Neu, Mein Ziel, Start, Vergleich, Risiken, Wechselwirkungen, Stack, Mythen, Teilen, Melden
 
 - `renderSupOverview()` – Z. 4
@@ -92,30 +92,30 @@ Werkzeugseiten: Übersicht, Suche, Neu, Mein Ziel, Start, Vergleich, Risiken, We
 - `renderVergleich()` – Z. 356
 - `RISK_RX` – Z. 383
 - `renderSicherheit()` – Z. 384
-- `WW_ART` – Z. 412 – --- Wechselwirkungen (data/wechselwirkungen.json) und Stack-Baukasten ---
-- `WW` – Z. 413
-- `loadWW()` – Z. 414
-- `wwCard(i)` – Z. 416
-- `renderWW()` – Z. 424
-- `MINERALE` – Z. 443
-- `renderStack()` – Z. 444
-- `ERI_KEY` – Z. 495
-- `eriGet()` – Z. 496
-- `eriSet(e)` – Z. 497
-- `NOTIF` – Z. 504
-- `erinnerungHTML()` – Z. 505
-- `eriMelden(force)` – Z. 515
-- `eriIcs()` – Z. 525
-- `VERDICT` – Z. 555
-- `renderMythen()` – Z. 556
-- `DISCLAIMER` – Z. 574 – --- Hinweise und Haftungsausschluss ---
-- `disclaimerHTML(short)` – Z. 579
-- `SITE` – Z. 584 – --- Teilen: feste Adresse, damit es auch aus der installierten App und der claude.ai-Fassung klappt ---
-- `REPO` – Z. 594 – --- Melden: schwebender Knopf; Meldungen werden als GitHub-Issues gesammelt und bei der nächsten Aktualisierun
-- `fabText()` – Z. 596
-- `fabOpen(open)` – Z. 600
+- `WW_ART` – Z. 411 – --- Wechselwirkungen (data/wechselwirkungen.json) und Stack-Baukasten ---
+- `WW` – Z. 412
+- `loadWW()` – Z. 413
+- `wwCard(i)` – Z. 415
+- `renderWW()` – Z. 423
+- `MINERALE` – Z. 442
+- `renderStack()` – Z. 443
+- `ERI_KEY` – Z. 494
+- `eriGet()` – Z. 495
+- `eriSet(e)` – Z. 496
+- `NOTIF` – Z. 503
+- `erinnerungHTML()` – Z. 504
+- `eriMelden(force)` – Z. 514
+- `eriIcs()` – Z. 524
+- `VERDICT` – Z. 554
+- `renderMythen()` – Z. 555
+- `DISCLAIMER` – Z. 573 – --- Hinweise und Haftungsausschluss ---
+- `disclaimerHTML(short)` – Z. 578
+- `SITE` – Z. 583 – --- Teilen: feste Adresse, damit es auch aus der installierten App und der claude.ai-Fassung klappt ---
+- `REPO` – Z. 593 – --- Melden: schwebender Knopf; Meldungen werden als GitHub-Issues gesammelt und bei der nächsten Aktualisierun
+- `fabText()` – Z. 595
+- `fabOpen(open)` – Z. 599
 
-## js/werkzeuge.js (381 Zeilen)
+## js/werkzeuge.js (401 Zeilen)
 Einführung (Tour), Haftungsausschluss, „Für dich berechnet“, Glossar, Forschungsverlauf
 
 - `TOUR_KEY` – Z. 2 – Einführung (Tour), Haftungsausschluss, „Für dich berechnet“, Glossar, Forschungsverlauf
@@ -126,29 +126,30 @@ Einführung (Tour), Haftungsausschluss, „Für dich berechnet“, Glossar, Fors
 - `showStep(i)` – Z. 38
 - `placeTour()` – Z. 57
 - `renderHinweis()` – Z. 87
-- `renderArbeitsweise()` – Z. 94 – --- So arbeiten wir: Methodik der ganzen Seite ---
-- `THEMES` – Z. 165 – --- Farbschema: automatisch (Systemeinstellung), hell oder dunkel ---
-- `themeSet(v, save)` – Z. 168
-- `DOSIS` – Z. 184
-- `TESTS` – Z. 203 – Testauswertung: nur Formeln, die wörtlich im Abstract der zitierten Quelle stehen
-- `drawTests(kg)` – Z. 217
-- `selbstHTML(t)` – Z. 235
-- `mountSelbst(t)` – Z. 247
-- `GLOSSAR` – Z. 260 – --- Glossar ---
-- `SKIP` – Z. 285
-- `applyGlossar(root)` – Z. 286
-- `GL_MAP` – Z. 307
-- `showGl(el)` – Z. 308
-- `renderGlossar()` – Z. 321
-- `renderTimeline()` – Z. 330
-- `KONSENS` – Z. 340 – ----- Abgleich mit Expertenkonsens und Verunreinigung (data/konsens.json) -----
-- `ABGLEICH` – Z. 341
-- `loadKonsensData()` – Z. 342
-- `EU_ART` – Z. 345 – Zugelassene Gesundheitsangaben der EU (Verordnung 432/2012)
-- `euHTML(e)` – Z. 346
-- `verunreinigungHTML()` – Z. 353
-- `loadKonsens(id)` – Z. 357
-- `loadScreening(id)` – Z. 366
+- `renderDatenschutz()` – Z. 94 – Datenschutzhinweis (DSGVO, TDDDG). Stand bei Änderungen an Diensten oder Speicherung anpassen.
+- `renderArbeitsweise()` – Z. 114 – --- So arbeiten wir: Methodik der ganzen Seite ---
+- `THEMES` – Z. 185 – --- Farbschema: automatisch (Systemeinstellung), hell oder dunkel ---
+- `themeSet(v, save)` – Z. 188
+- `DOSIS` – Z. 204
+- `TESTS` – Z. 223 – Testauswertung: nur Formeln, die wörtlich im Abstract der zitierten Quelle stehen
+- `drawTests(kg)` – Z. 237
+- `selbstHTML(t)` – Z. 255
+- `mountSelbst(t)` – Z. 267
+- `GLOSSAR` – Z. 280 – --- Glossar ---
+- `SKIP` – Z. 305
+- `applyGlossar(root)` – Z. 306
+- `GL_MAP` – Z. 327
+- `showGl(el)` – Z. 328
+- `renderGlossar()` – Z. 341
+- `renderTimeline()` – Z. 350
+- `KONSENS` – Z. 360 – ----- Abgleich mit Expertenkonsens und Verunreinigung (data/konsens.json) -----
+- `ABGLEICH` – Z. 361
+- `loadKonsensData()` – Z. 362
+- `EU_ART` – Z. 365 – Zugelassene Gesundheitsangaben der EU (Verordnung 432/2012)
+- `euHTML(e)` – Z. 366
+- `verunreinigungHTML()` – Z. 373
+- `loadKonsens(id)` – Z. 377
+- `loadScreening(id)` – Z. 386
 
 ## js/diagramme.js (169 Zeilen)
 Tooltip, Tabellen und Diagrammtypen (CHARTS)

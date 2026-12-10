@@ -110,8 +110,8 @@ async function renderSync() {
   const api = await syApiUrl(), s = syGet(), push = "PushManager" in window && "serviceWorker" in navigator;
   const ios = /iPhone|iPad/.test(navigator.userAgent) && !(matchMedia("(display-mode: standalone)").matches || navigator.standalone);
   const datum = (t) => t ? new Date(t).toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" }) : "noch nie";
-  $("main").innerHTML = `<section class="tr sy"><h1>Online-Sicherung und Erinnerungen</h1>
-    <p class="lead">Trainingsplan, Tagebuch, Stack und Erinnerung werden verschlüsselt auf deinem eigenen Server gesichert und zwischen deinen Geräten abgeglichen. Lesen kann sie nur, wer Sync-Schlüssel <b>und</b> Passwort kennt – auch der Server nicht.</p>
+  $("main").innerHTML = `<section class="tr sy">${trReiter("sync")}<h1>Online-Sicherung und Erinnerungen</h1>
+    <p class="lead">Trainingsplan, Tagebuch, Stack und Erinnerung werden verschlüsselt auf deinem eigenen Server gesichert und zwischen deinen Geräten abgeglichen. Lesen kann sie nur, wer Sync-Schlüssel <b>und</b> Passwort kennt – auch der Server nicht. Details im <a href="#datenschutz">Datenschutzhinweis</a>.</p>
     ${syMeldung ? `<div class="card tr-offen" role="status"><span>${syMeldung}</span></div>` : ""}
     ${!api ? `<div class="card"><p>Der Sync-Server ist noch nicht eingerichtet.</p></div>` : !s.key ? `
     <div class="card tr-kopf"><h2>Neu einrichten</h2>
@@ -131,7 +131,7 @@ async function renderSync() {
     <div class="card tr-kopf">
       ${!push ? `<p>Dieser Browser unterstützt keine Push-Benachrichtigungen.</p>` : ios ? `<p>Auf dem iPhone funktionieren Push-Benachrichtigungen nur, wenn die App über „Teilen → Zum Home-Bildschirm“ installiert ist. Öffne sie danach vom Home-Bildschirm.</p>` : `
       <div class="tr-knoepfe"><button type="button" class="${s.push ? "btn-line" : "btn-primary"}" data-sy="push">${s.push ? "Push auf diesem Gerät ausschalten" : "🔔 Push auf diesem Gerät einschalten"}</button>${s.push ? `<button type="button" class="btn-line" data-sy="test">Test senden</button>` : ""}</div>
-      ${s.push ? `<label class="eri-check"><input type="checkbox" data-syopt="supp"${s.supp ? " checked" : ""}> Supplement-Erinnerung (Uhrzeit wie im <a href="#stack">Stack-Baukasten</a>)</label>
+      ${s.push ? `<label class="eri-check"><input type="checkbox" data-syopt="supp"${s.supp ? " checked" : ""}> Supplement-Erinnerung (Uhrzeit wie im <a href="#stack">Supplement-Stack</a>)</label>
       <label class="eri-check"><input type="checkbox" data-syopt="training"${s.training ? " checked" : ""}> Trainingstag-Erinnerung an Tagen mit Einheit im Wochenplan</label>
       <label>Uhrzeit Trainingstag-Erinnerung<input type="time" id="sy-tzeit" value="${esc(s.tzeit)}"></label>
       <label class="eri-check"><input type="checkbox" data-syopt="timer"${s.timer ? " checked" : ""}> Pausenende melden, wenn die App im Hintergrund ist</label>
