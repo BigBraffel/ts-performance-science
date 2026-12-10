@@ -29,6 +29,7 @@ const trAktuell = () => TR.einheiten.find(e => e.id === TR.offen);
 
 /* ----- Wochenplan: Kacheln per Ziehen (oder Antippen) auf Wochentage legen; der Plan wiederholt sich jede Woche ----- */
 const TR_TAGE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"];
+/* Farbklassen der Kacheln: k-kraft, k-hypertrophie, k-kraftausdauer, k-lauf */
 const TR_KACHELN = { kraft: ["kraft", "kraft", "🏋️ Maximalkraft"], hypertrophie: ["kraft", "hypertrophie", "💪 Hypertrophie"], kraftausdauer: ["kraft", "kraftausdauer", "🔁 Kraftausdauer"], lauf: ["lauf", null, "🏃 Laufen"] };
 const trPlan = () => { TR.plan = TR.plan || {}; TR.plan.eintraege = TR.plan.eintraege || {}; TR.plan.tage = TR.plan.tage || [[], [], [], [], [], [], []]; return TR.plan; };
 const trName = (x) => x.name || (x.art === "lauf" ? "Laufen" : TR_ZIELE[x.ziel]);
