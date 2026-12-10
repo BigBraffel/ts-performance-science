@@ -999,5 +999,9 @@
    "apa": "Youngstedt, S. D., O'Connor, P. J. &amp; Dishman, R. K. (1997). The effects of acute exercise on sleep: A quantitative synthesis. <em>Sleep, 20</em>(3), 203–214.",
    "doi": "10.1093/sleep/20.3.203"
   }
- }
+ },
+ "kern": [
+  "sl-domains",
+  "sl-nap"
+ ]
 }

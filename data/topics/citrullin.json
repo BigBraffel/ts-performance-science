@@ -1249,6 +1249,121 @@
    "pmid": "43097609",
    "apa": "Xiao, J., Luo, P. &amp; Gao, Z. (2026). Can oral L-citrulline or L-citrulline malate augment the post-exercise hypotension response? A systematic review and meta-analysis of randomized controlled trials. <em>Blood Pressure, 35</em>(1), Artikel 2762598.",
    "doi": "10.1080/08037051.2026.2762598"
+  },
+  "moinard2008": {
+   "short": "Moinard et al., 2008",
+   "year": 2008,
+   "type": "RCT (Crossover)",
+   "basis": "Abstract",
+   "pmid": "17953788",
+   "apa": "Moinard, C., Nicolis, I., Neveux, N., Darquy, S., Bénazeth, S. &amp; Cynober, L. (2008). Dose-ranging effects of citrulline administration on plasma amino acids and hormonal patterns in healthy subjects: The Citrudose pharmacokinetic study. <em>British Journal of Nutrition, 99</em>(4), 855–862.",
+   "doi": "10.1017/S0007114507841110"
   }
- }
+ },
+ "dosis": [
+  {
+   "titel": "Citrullinmalat vor dem Krafttraining",
+   "opts": {
+    "min": 0,
+    "max": 12,
+    "ticks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12
+    ],
+    "unit": "g",
+    "vor": [
+     "e0",
+     "kaum untersucht"
+    ]
+   },
+   "marks": [
+    {
+     "art": "med",
+     "w": 6,
+     "l": "Studienbereich ab",
+     "t": "6–8 g Citrullinmalat 40–60 Minuten vorher erlaubten im Mittel etwa 3 Wiederholungen mehr (kleiner Effekt).",
+     "s": [
+      "varvik2021"
+     ]
+    },
+    {
+     "art": "max",
+     "w": 8,
+     "l": "Studienbereich bis",
+     "t": "8 g war die häufigste Studiendosis; ob mehr besser wirkt, ist nicht untersucht.",
+     "s": [
+      "rhim2020",
+      "gough2021"
+     ],
+     "zone": [
+      "e0",
+      "nicht untersucht"
+     ]
+    }
+   ],
+   "hinweis": "Das Verhältnis Citrullin zu Malat entsprach in Analysen teils nicht der Deklaration."
+  },
+  {
+   "titel": "L-Citrullin pro Tag (Blutdruck, Gefäße)",
+   "opts": {
+    "min": 0,
+    "max": 16,
+    "ticks": [
+     0,
+     4,
+     8,
+     12,
+     16
+    ],
+    "unit": "g",
+    "vor": [
+     "e2",
+     "kaum Wirkung auf den Blutdruck"
+    ]
+   },
+   "marks": [
+    {
+     "art": "med",
+     "w": 6,
+     "l": "Wirksam ab",
+     "t": "Der diastolische Blutdruck sank nur in Studien mit mindestens 6 g/Tag; untersucht wurden 3–9 g/Tag.",
+     "s": [
+      "barkhidarian2019"
+     ]
+    },
+    {
+     "art": "max",
+     "w": 9,
+     "l": "Studienbereich bis",
+     "t": "Höchste in den Blutdruckstudien eingesetzte Tagesdosis.",
+     "s": [
+      "barkhidarian2019"
+     ],
+     "zone": [
+      "e0",
+      "nicht auf Wirkung untersucht"
+     ]
+    },
+    {
+     "art": "safe",
+     "w": 15,
+     "l": "Einmalig vertragen bis",
+     "t": "Einzeldosen von 2–15 g verursachten bei Gesunden keine Nebenwirkungen; ab hohen Dosen steigt Arginin im Blut aber weniger als erwartet an.",
+     "s": [
+      "moinard2008"
+     ],
+     "zone": [
+      "e3",
+      "nicht untersucht"
+     ]
+    }
+   ],
+   "hinweis": "In den Studien, die Sicherheit erfassten, wurden keine Nebenwirkungen von Citrullin berichtet (Bahari et al., 2026)."
+  }
+ ]
 }

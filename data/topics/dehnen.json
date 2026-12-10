@@ -1213,5 +1213,9 @@
     }
    ]
   }
+ ],
+ "kern": [
+  "deh-dauer",
+  "deh-verl"
  ]
 }

@@ -475,6 +475,7 @@ async function renderStack() {
     ${stack.length < 2 ? `<p class="cap">Wähle mindestens zwei Supplemente.</p>` : pairs.length ? `<div class="myth-list">${pairs.map(wwCard).join("")}</div>` : ""}
     ${stack.length >= 2 ? `<p class="cap">${pairs.length} von ${nPairs} möglichen Kombinationen sind untersucht. Für die übrigen liegen keine Studien vor – das heißt nicht, dass es keine Wechselwirkung gibt.</p>` : ""}
     ${multi.length ? `<div class="card" role="note"><h3>Doppelt eingenommen</h3><p>Multivitaminpräparate enthalten meist auch ${multi.map(findTitle).join(", ")}. Die Mengen addieren sich – Gesamtmenge mit dem Etikett abgleichen und die Hinweise im jeweiligen Thema beachten.</p></div>` : ""}
+    ${erinnerungHTML()}
     <h2>Deine Supplemente</h2>
     <div class="sup-grid">${stack.map(card).join("")}</div>` : `<p class="cap" style="margin-top:12px">Tippe oben auf die Supplemente, die du nimmst oder nehmen möchtest.</p>`}
     ${disclaimerHTML(true)}
@@ -487,6 +488,68 @@ document.addEventListener("click", (e) => {
   try { localStorage.setItem("fs-stack", JSON.stringify(stack)); } catch (err) {}
   const y = scrollY; renderStack().then(() => scrollTo({ top: y, behavior: "instant" }));
 });
+
+/* --- Tägliche Erinnerung an den Stack ---
+   Benachrichtigung über den Service Worker, solange die App offen oder im Hintergrund ist (Android/Chrome als installierte App
+   zusätzlich per „periodicsync“, Zeitpunkt bestimmt der Browser). Zuverlässig bei geschlossener App: Kalendertermin (.ics). */
+const ERI_KEY = "fs-erinnerung";
+function eriGet() { try { return Object.assign({ an: false, zeit: "08:00", genommen: "", gemeldet: "" }, JSON.parse(localStorage.getItem(ERI_KEY) || "{}")); } catch (e) { return { an: false, zeit: "08:00", genommen: "", gemeldet: "" }; } }
+function eriSet(e) {
+  try { localStorage.setItem(ERI_KEY, JSON.stringify(e)); } catch (err) {}
+  /* Kopie für den Service Worker (hat keinen Zugriff auf localStorage) */
+  if ("caches" in window) caches.open("fs-einstellungen").then(c => c.put("einstellungen/erinnerung.json", new Response(JSON.stringify({ ...e, stack: stack.map(findTitle) }), { headers: { "Content-Type": "application/json" } }))).catch(() => {});
+}
+const heute = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+const NOTIF = "Notification" in window;
+function erinnerungHTML() {
+  const e = eriGet(), done = e.genommen === heute(), perm = NOTIF ? Notification.permission : "nicht verfügbar";
+  return `<h2>Tägliche Erinnerung</h2><div class="card eri" id="eri">
+    <div class="eri-row"><label>Uhrzeit<input type="time" id="eri-zeit" value="${esc(e.zeit)}"></label>
+      <button type="button" class="${e.an ? "btn-line" : "btn-primary"}" id="eri-an" ${NOTIF ? "" : "disabled"}>${e.an ? "Benachrichtigung ausschalten" : "🔔 Benachrichtigung einschalten"}</button>
+      <button type="button" class="btn-line" id="eri-ics">📅 Als Kalender-Erinnerung</button></div>
+    <label class="eri-check"><input type="checkbox" id="eri-done"${done ? " checked" : ""}> Heute genommen</label>
+    <p class="cap">${!NOTIF ? "Dieser Browser unterstützt keine Benachrichtigungen – nutze die Kalender-Erinnerung." : perm === "denied" ? "Benachrichtigungen sind für diese Seite blockiert. Erlaube sie in den Browser-Einstellungen oder nutze die Kalender-Erinnerung." : e.an ? `Aktiv: Erinnerung täglich ab ${esc(e.zeit)} Uhr, solange du heute noch nicht „genommen“ abgehakt hast.` : ""}
+    Ohne Server kann eine Web-App sich nicht zuverlässig selbst wecken: Benachrichtigungen kommen, wenn die App offen oder im Hintergrund ist (auf Android als installierte App teils auch danach). Wer sicher erinnert werden will, legt zusätzlich die Kalender-Erinnerung an – sie funktioniert auf jedem Gerät auch bei geschlossener App.</p></div>`;
+}
+async function eriMelden(force) {
+  const e = eriGet(); if (!e.an || !NOTIF || Notification.permission !== "granted" || !stack.length) return;
+  const d = heute(), [h, m] = e.zeit.split(":").map(Number), now = new Date();
+  if (!force && (e.genommen === d || e.gemeldet === d || now.getHours() * 60 + now.getMinutes() < h * 60 + m)) return;
+  try { const r = await (await caches.open("fs-einstellungen")).match("einstellungen/erinnerung.json"); if (r && (await r.json()).gemeldet === d) { e.gemeldet = d; return eriSet(e); } } catch (err) {}
+  e.gemeldet = d; eriSet(e);
+  const opt = { body: stack.map(findTitle).join(", "), tag: "stack-erinnerung", icon: "icon-192.png", badge: "icon-192.png", data: { url: "#stack" } };
+  try { const reg = await navigator.serviceWorker?.ready; if (reg) return reg.showNotification("Zeit für deine Supplemente", opt); } catch (err) {}
+  try { new Notification("Zeit für deine Supplemente", opt); } catch (err) {}
+}
+function eriIcs() {
+  const e = eriGet(), [h, m] = e.zeit.split(":"), d = heute().replace(/-/g, ""), stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+  const txt = (s) => s.replace(/[\\,;]/g, (c) => "\\" + c);
+  const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//TS Performance Science//Stack//DE", "BEGIN:VEVENT", `UID:stack-${stamp}@ts-performance-science`, `DTSTAMP:${stamp}`,
+    `DTSTART:${d}T${h}${m}00`, "DURATION:PT5M", "RRULE:FREQ=DAILY", `SUMMARY:${txt("Supplemente nehmen")}`, `DESCRIPTION:${txt(stack.map(findTitle).join(", "))}`,
+    "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${txt("Supplemente nehmen")}`, "TRIGGER:PT0M", "END:VALARM", "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" })); a.download = "supplement-erinnerung.ics";
+  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+document.addEventListener("click", async (ev) => {
+  if (ev.target.closest("#eri-ics")) return eriIcs();
+  if (!ev.target.closest("#eri-an")) return;
+  const e = eriGet();
+  if (e.an) { e.an = false; eriSet(e); return renderStack(); }
+  const p = await Notification.requestPermission();
+  if (p === "granted") {
+    e.an = true; eriSet(e);
+    try { const reg = await navigator.serviceWorker?.ready; if (reg && "periodicSync" in reg) await reg.periodicSync.register("stack-erinnerung", { minInterval: 60 * 60 * 1000 }); } catch (err) {}
+  }
+  const y = scrollY; renderStack().then(() => scrollTo({ top: y, behavior: "instant" }));
+});
+document.addEventListener("change", (ev) => {
+  if (ev.target.id === "eri-zeit") { const e = eriGet(); e.zeit = ev.target.value || "08:00"; e.gemeldet = ""; eriSet(e); }
+  if (ev.target.id === "eri-done") { const e = eriGet(); e.genommen = ev.target.checked ? heute() : ""; eriSet(e); }
+});
+/* Beim Öffnen, beim Zurückkehren in die App und jede Minute prüfen */
+setInterval(() => eriMelden(), 60000);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") eriMelden(); });
+setTimeout(() => eriMelden(), 3000);
 
 const VERDICT = { "falsch": ["e4", "Falsch"], "stark übertrieben": ["e3", "Stark übertrieben"], "nicht belegt": ["e0", "Nicht belegt"], "teilweise": ["em", "Teilweise richtig"], "stimmt": ["e1", "Stimmt"] };
 async function renderMythen() {

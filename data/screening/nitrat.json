@@ -1255,7 +1255,8 @@
   "43115523": "P",
   "43092933": "X",
   "43059093": "A",
-  "43056250": "X"
+  "43056250": "X",
+  "32625505": "A"
  },
  "d": {
   "23580439": {
@@ -1424,6 +1425,12 @@
    "t": "Effects of Beetroot-Based Supplements on Muscular Endurance and Strength in Healthy Male Individuals: A Systematic Review and Meta-Analysis.",
    "y": "2024",
    "j": "Journal of the American Nutrition Association",
+   "n": ""
+  },
+  "32625505": {
+   "t": "Re-evaluation of sodium nitrate (E 251) and potassium nitrate (E 252) as food additives.",
+   "y": "2017",
+   "j": "EFSA journal. European Food Safety Authority",
    "n": ""
   }
  }

@@ -341,6 +341,52 @@
    "critic": "Bayesianische Analyse mit wenigen Studien, überwiegend untrainierte junge Männer. Der Mechanismus ist plausibel: Kurze Pausen verringern Last und Wiederholungen in den Folgesätzen.",
    "figs": [
     {
+     "id": "h-pause",
+     "type": "dosis",
+     "title": "Kosten-Nutzen: Satzpause für Muskelaufbau",
+     "cap": "Pausen über 60 s brachten einen kleinen Vorteil; über 90 s hinaus war kein weiterer Unterschied erkennbar – längere Pausen kosten dann nur Zeit (Singer et al., 2024).",
+     "data": [
+      {
+       "art": "med",
+       "w": 60,
+       "l": "Kleiner Vorteil ab",
+       "t": "",
+       "s": [
+        "singer2024"
+       ]
+      },
+      {
+       "art": "max",
+       "w": 90,
+       "l": "Kein Zusatznutzen ab",
+       "t": "",
+       "s": [
+        "singer2024"
+       ],
+       "zone": [
+        "em",
+        "kein Zusatznutzen, nur mehr Zeit"
+       ]
+      }
+     ],
+     "opts": {
+      "min": 0,
+      "max": 240,
+      "ticks": [
+       0,
+       60,
+       120,
+       180,
+       240
+      ],
+      "unit": "s",
+      "vor": [
+       "e2",
+       "etwas weniger Wachstum"
+      ]
+     }
+    },
+    {
      "id": "h-rest",
      "title": "Längere vs. kürzere Satzpausen",
      "cap": "SMD mit 95-%-Glaubwürdigkeitsintervall (Singer et al., 2024). Werte rechts von 0 begünstigen längere Pausen.",
@@ -1346,5 +1392,11 @@
   "s": [
    "haun2019"
   ]
- }
+ },
+ "kern": [
+  "h-krieger",
+  "h-pause",
+  "h-fail",
+  "h-erw"
+ ]
 }

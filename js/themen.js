@@ -54,7 +54,7 @@ async function load() {
   document.querySelectorAll("[data-bb]").forEach(a => { const on = a.dataset.bb === bb; a.classList.toggle("active", on); if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   spyEls = [];
   const PAGE_FN = { supplemente: renderSupOverview, suche: renderSearch, neu: renderNews, glossar: renderGlossar, hinweis: renderHinweis,
-    start: renderStart, ziel: renderZiel, mythen: renderMythen, vergleich: renderVergleich, sicherheit: renderSicherheit, wechselwirkungen: renderWW, stack: renderStack, arbeitsweise: renderArbeitsweise };
+    start: renderStart, ziel: renderZiel, mythen: renderMythen, vergleich: renderVergleich, sicherheit: renderSicherheit, wechselwirkungen: renderWW, stack: renderStack, training: renderTraining, arbeitsweise: renderArbeitsweise };
   if (PAGE_FN[r.topic]) return PAGE_FN[r.topic]();
   if (!AVAILABLE.includes(r.topic)) return renderPlanned(r.topic);
   if (!cache[r.topic]) {
@@ -114,7 +114,21 @@ function dosisHTML(t) {
       <ul class="dos-l">${d.marks.map(m => `<li><b>${m.l || DOS_ART[m.art]}: ${String(m.w).replace(".", ",")} ${d.opts.unit || ""}</b> – ${m.t} <span class="cite">${citeList(m.s)}</span></li>`).join("")}</ul>
       ${d.hinweis ? `<p class="cap">${d.hinweis}</p>` : ""}</figure>`).join("")}`;
 }
+/* In der App und am Handy starten die Abschnitte „Im Detail“ geschlossen, damit die Seite nicht überlädt */
+const varsGeschlossen = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true || matchMedia("(max-width: 899px)").matches;
+/* Wichtigste Abbildungen eines Themas (Feld kern: Abbildungs-IDs aus vars) – erscheinen zusätzlich im Kurzfazit */
+function kernFigs(t) { return (t.kern || []).map(id => { for (const v of t.vars) { const f = (v.figs || []).find(f => f.id === id); if (f) return { f, v }; } return null; }).filter(Boolean); }
+function kernHTML(t) {
+  const k = kernFigs(t); if (!k.length) return "";
+  return `<h2>Das Wichtigste in Grafiken</h2><div class="figrow kern">${k.map(({ f, v }) => `
+    <figure class="fig card${f.type === "dosis" || f.type === "forest" || f.type === "dots" ? " wide" : ""}" style="margin:0">
+      <h5>${f.title}</h5><div class="chart chart-${f.type}" id="k-${f.id}"></div>
+      <figcaption class="cap">${f.cap} <a href="#var-${v.id}">Mehr zu ${v.name} →</a></figcaption>
+      <details class="table-view"><summary>Als Tabelle anzeigen</summary><div class="tbl-wrap" id="k-${f.id}-tbl"></div></details>
+    </figure>`).join("")}</div>`;
+}
 function renderTopic(t) {
+  const varsZu = varsGeschlossen();
   const srcN = Object.keys(t.sources).length;
   const years = Object.values(t.sources).map(s => s.year).filter(Boolean);
   const intro = t.intro ? `<div class="card" style="display:flex;flex-direction:column;gap:8px">${t.intro}</div>` : "";
@@ -136,6 +150,7 @@ function renderTopic(t) {
         <div class="head"><h3>${x.t}</h3><span class="pill ev-${x.ev}">${evLabel[x.ev]}</span></div>
         <p>${x.p}</p><span class="cite">${citeList(x.s)}</span>
       </article>`).join("")}</div>
+    ${kernHTML(t)}
   </section>
   ${t.matrix ? `<section id="wirkung">
     <h2>Wirkungsübersicht</h2>
@@ -158,7 +173,7 @@ function renderTopic(t) {
     <h2>${t.varstitle || "Im Detail"}</h2>
     <p class="lead">${t.varslead || "Je Abschnitt: Befunde, eigene Abbildungen aus den berichteten Kennzahlen, kritische Einordnung und Quellen. Die Befunde sind nach Aussagekraft der Quelle geordnet: Positionspapiere und Umbrella Reviews zuerst, dann Metaanalysen, systematische Reviews, Einzelstudien und narrative Reviews; innerhalb einer Stufe zuerst die Arbeiten mit den meisten Studien, dann die neuesten. Effektstärken (SMD/ES) sind standardisierte Mittelwertunterschiede: etwa 0,2 gilt als klein, 0,5 als mittel, 0,8 als groß."}</p>
     <div class="vars">${t.vars.map(v => `
-      <details class="card var" id="var-${v.id}" open>
+      <details class="card var" id="var-${v.id}"${varsZu ? "" : " open"}>
         <summary><h3>${v.name}</h3><span class="pill ev-${v.ev}">${evLabel[v.ev]}</span><span class="q">${v.q}${oldNote(v.s, t.sources)}</span></summary>
         <div class="body">
           <div><h4>Befunde, nach Aussagekraft geordnet</h4><ol class="findings">${rankFindings(v, t).map(f => `<li class="lv${f.lv}"><span class="lvl">${LV_NAMES[f.lv]}${f.n ? " · " + f.n + " Studien" : ""}${f.yr ? " · " + f.yr : ""}</span><span>${f.k}</span></li>`).join("")}</ol></div>
@@ -222,6 +237,7 @@ function renderTopic(t) {
   renderTimeline();
   $("tl-filters").addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (!b) return; active = b.dataset.f; renderTimeline(); });
   t.vars.forEach(v => (v.figs || []).forEach(f => CHARTS[f.type](f.id, f.data, f.opts || {})));
+  kernFigs(t).forEach(({ f }) => CHARTS[f.type](`k-${f.id}`, f.data, f.opts || {}));
   (t.dosis || []).forEach((d, i) => CHARTS.dosis(`dos-${i}`, d.marks, d.opts));
   (t.trend || []).forEach(f => CHARTS.trend(f.id, f.data.map(d => ({ ...d, sub: t.sources[d.s].short })), f.opts));
   loadScreening(t.id);

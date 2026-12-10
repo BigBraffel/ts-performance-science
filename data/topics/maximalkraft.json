@@ -872,6 +872,57 @@
    "critic": "Schwächste Evidenz auf dieser Seite. Die Metaanalyse ist ein nicht begutachteter Preprint mit nur drei Studien im Kraft-Vergleich, die sich teils widersprechen (eine Studie begünstigt kurze Pausen), und mit Unstimmigkeiten im Text. Der gepoolte Effekt passt aber zur Empfehlung des älteren Reviews. Längere Pausen erlauben mehr Last und Wiederholungen pro Satz, wirken also wahrscheinlich über das Volumen.",
    "figs": [
     {
+     "id": "mk-pause",
+     "type": "dosis",
+     "title": "Kosten-Nutzen: Satzpause für Kraft",
+     "cap": "Kürzere Pausen sparen Zeit und bringen trotzdem deutliche Kraftzuwächse; für Untrainierte reichen 60–120 s. Für Trainierte werden über 2 min empfohlen, um den Zuwachs zu maximieren (Grgic et al., 2018b); gepoolt Vorteil für > 60 s bei Trainierten (Davidson &amp; Barillas, 2025, Preprint).",
+     "data": [
+      {
+       "art": "med",
+       "w": 60,
+       "l": "Untrainierte: reicht ab",
+       "t": "",
+       "s": [
+        "grgic2018r"
+       ],
+       "zone": [
+        "e2",
+        "Untrainierte: ausreichend"
+       ]
+      },
+      {
+       "art": "med",
+       "w": 120,
+       "l": "Trainierte: empfohlen ab",
+       "t": "",
+       "s": [
+        "grgic2018r"
+       ],
+       "zone": [
+        "e1",
+        "Trainierte: maximaler Zuwachs"
+       ]
+      }
+     ],
+     "opts": {
+      "min": 0,
+      "max": 300,
+      "ticks": [
+       0,
+       60,
+       120,
+       180,
+       240,
+       300
+      ],
+      "unit": "s",
+      "vor": [
+       "e0",
+       "Zuwachs möglich, aber kleiner"
+      ]
+     }
+    },
+    {
      "id": "fig-rest",
      "title": "Längere (> 60 s) vs. kürzere (< 60 s) Pausen, Kraft",
      "cap": "SMD der Einzelstudien und gepoolter Wert mit 95-%-KI (Davidson & Barillas, 2025, Preprint). Werte rechts von 0 begünstigen längere Pausen. Für die Einzelstudien sind keine Intervalle berichtet.",
@@ -2474,5 +2525,12 @@
   "s": [
    "suchomel2016"
   ]
- }
+ },
+ "kern": [
+  "fig-vol",
+  "mk-kn",
+  "fig-freq2",
+  "mk-pause",
+  "fig-fail"
+ ]
 }

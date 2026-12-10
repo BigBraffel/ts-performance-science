@@ -1028,5 +1028,50 @@
    "doi": "10.1002/ptr.70157",
    "pmcid": "PMC13436226"
   }
- }
+ },
+ "dosis": [
+  {
+   "titel": "Standardisierter Wurzelextrakt pro Tag",
+   "opts": {
+    "min": 0,
+    "max": 1000,
+    "ticks": [
+     0,
+     200,
+     400,
+     600,
+     800,
+     1000
+    ],
+    "unit": "mg"
+   },
+   "marks": [
+    {
+     "art": "med",
+     "w": 300,
+     "l": "Stress ab",
+     "t": "Für Stress waren 300–600 mg/Tag am günstigsten; für Leistung war 500–600 mg/Tag der am besten belegte Bereich, für den Schlaf wirkten vor allem ≥ 600 mg/Tag über ≥ 8 Wochen.",
+     "s": [
+      "akhgarjand2022",
+      "lix2026",
+      "cheah2021"
+     ]
+    },
+    {
+     "art": "safe",
+     "w": 600,
+     "l": "Untersucht bis",
+     "t": "Bei Gesunden waren 125–600 mg/Tag über bis zu 180 Tage gut verträglich, Leber-, Nieren- und Hormonwerte blieben normal. Höhere Dosen und längere Einnahme sind kaum auf Sicherheit untersucht.",
+     "s": [
+      "coope2026"
+     ],
+     "zone": [
+      "e3",
+      "nicht auf Sicherheit untersucht"
+     ]
+    }
+   ],
+   "hinweis": "Fallberichte über Leberschäden betreffen vor allem nicht standardisierte oder gemischte Produkte und Menschen mit Vorerkrankungen; die EU prüft ein Verbot in Nahrungsergänzungsmitteln."
+  }
+ ]
 }

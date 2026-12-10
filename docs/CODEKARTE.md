@@ -17,7 +17,7 @@ Konfiguration (Navigation, Themenliste), Hilfsfunktionen und globaler Zustand
 - `SUPPS` – Z. 163
 - `TAGS` – Z. 167
 
-## js/themen.js (364 Zeilen)
+## js/themen.js (380 Zeilen)
 Navigation, Laden und Darstellung eines Themas inkl. Wirkungsübersicht und Zielgruppen
 
 - `routeOf(hash)` – Z. 3 – ----- Navigation -----
@@ -38,31 +38,33 @@ Navigation, Laden und Darstellung eines Themas inkl. Wirkungsübersicht und Ziel
 - `rankFindings(v, t)` – Z. 93
 - `DOS_ART` – Z. 108 – Dosierung: Mindestdosis, Obergrenze des Nutzens, Nebenwirkungen, Sicherheitsgrenze – nur Werte aus den zitiert
 - `dosisHTML(t)` – Z. 109
-- `renderTopic(t)` – Z. 117
-- `LT_TEXT` – Z. 232 – ----- Wirkungsübersicht -----
-- `evLetter(it, sources)` – Z. 233
-- `EFF_TEXT` – Z. 243
-- `effClass(it)` – Z. 244
-- `ltHTML(it, sources, small)` – Z. 251
-- `AREAS` – Z. 256
-- `KAT` – Z. 257
-- `ICON_DOC` – Z. 261
-- `ICON_PERS` – Z. 262
-- `effLabel(it)` – Z. 263
-- `effGlyph(it)` – Z. 271
-- `newestYear(keys, sources)` – Z. 281
-- `oldNote(keys, sources)` – Z. 282
-- `ZG` – Z. 290
-- `ZG_KURZ` – Z. 291
-- `zgButtons(id)` – Z. 294
-- `mergeRows(items, sources, kat)` – Z. 298
-- `mxRow(it, opt)` – Z. 320
-- `mxGroup(title, sub, items, opt, open = true)` – Z. 330
-- `MX_COLS` – Z. 337
-- `renderMx()` – Z. 338
-- `mxLegend()` – Z. 344
+- `kernFigs(t)` – Z. 120 – Wichtigste Abbildungen eines Themas (Feld kern: Abbildungs-IDs aus vars) – erscheinen zusätzlich im Kurzfazit
+- `kernHTML(t)` – Z. 121
+- `renderTopic(t)` – Z. 130
+- `LT_TEXT` – Z. 248 – ----- Wirkungsübersicht -----
+- `evLetter(it, sources)` – Z. 249
+- `EFF_TEXT` – Z. 259
+- `effClass(it)` – Z. 260
+- `ltHTML(it, sources, small)` – Z. 267
+- `AREAS` – Z. 272
+- `KAT` – Z. 273
+- `ICON_DOC` – Z. 277
+- `ICON_PERS` – Z. 278
+- `effLabel(it)` – Z. 279
+- `effGlyph(it)` – Z. 287
+- `newestYear(keys, sources)` – Z. 297
+- `oldNote(keys, sources)` – Z. 298
+- `ZG` – Z. 306
+- `ZG_KURZ` – Z. 307
+- `zgButtons(id)` – Z. 310
+- `mergeRows(items, sources, kat)` – Z. 314
+- `mxRow(it, opt)` – Z. 336
+- `mxGroup(title, sub, items, opt, open = true)` – Z. 346
+- `MX_COLS` – Z. 353
+- `renderMx()` – Z. 354
+- `mxLegend()` – Z. 360
 
-## js/seiten.js (544 Zeilen)
+## js/seiten.js (607 Zeilen)
 Werkzeugseiten: Übersicht, Suche, Neu, Mein Ziel, Start, Vergleich, Risiken, Wechselwirkungen, Stack, Mythen, Teilen, Melden
 
 - `renderSupOverview()` – Z. 4
@@ -97,14 +99,21 @@ Werkzeugseiten: Übersicht, Suche, Neu, Mein Ziel, Start, Vergleich, Risiken, We
 - `renderWW()` – Z. 425
 - `MINERALE` – Z. 444
 - `renderStack()` – Z. 445
-- `VERDICT` – Z. 491
-- `renderMythen()` – Z. 492
-- `DISCLAIMER` – Z. 510 – --- Hinweise und Haftungsausschluss ---
-- `disclaimerHTML(short)` – Z. 515
-- `SITE` – Z. 520 – --- Teilen: feste Adresse, damit es auch aus der installierten App und der claude.ai-Fassung klappt ---
-- `REPO` – Z. 530 – --- Melden: schwebender Knopf; Meldungen werden als GitHub-Issues gesammelt und bei der nächsten Aktualisierun
-- `fabText()` – Z. 532
-- `fabOpen(open)` – Z. 536
+- `ERI_KEY` – Z. 495
+- `eriGet()` – Z. 496
+- `eriSet(e)` – Z. 497
+- `NOTIF` – Z. 503
+- `erinnerungHTML()` – Z. 504
+- `eriMelden(force)` – Z. 514
+- `eriIcs()` – Z. 524
+- `VERDICT` – Z. 554
+- `renderMythen()` – Z. 555
+- `DISCLAIMER` – Z. 573 – --- Hinweise und Haftungsausschluss ---
+- `disclaimerHTML(short)` – Z. 578
+- `SITE` – Z. 583 – --- Teilen: feste Adresse, damit es auch aus der installierten App und der claude.ai-Fassung klappt ---
+- `REPO` – Z. 593 – --- Melden: schwebender Knopf; Meldungen werden als GitHub-Issues gesammelt und bei der nächsten Aktualisierun
+- `fabText()` – Z. 595
+- `fabOpen(open)` – Z. 599
 
 ## js/werkzeuge.js (381 Zeilen)
 Einführung (Tour), Haftungsausschluss, „Für dich berechnet“, Glossar, Forschungsverlauf

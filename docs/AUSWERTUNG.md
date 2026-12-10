@@ -135,6 +135,10 @@ Jede Wirkung in `matrix` hat `pop` (Zielgruppe der Studien: `alle`, `einsteiger`
 - Neue Erkenntnisse (z. B. neue Dosis-Wirkungs-Metaanalysen, neue EFSA-Gutachten) ändern die Marken; widersprechen Studiendosen der Höchstmenge, steht das im `hinweis`.
 - Trainingsvariablen nutzen denselben Typ als Abbildung (`type: "dosis"`, `data` = Marken), z. B. Wochensätze für Kraft; abnehmenden Nutzen zeigen `lineci`-Abbildungen aus berichteten Stufenwerten.
 
+- Trainingsthemen haben ein Feld `kern` (2–5 Abbildungs-IDs aus `vars`): diese erscheinen zusätzlich unter „Das Wichtigste in Grafiken“ direkt nach dem Kurzfazit. Vorrang haben Dosis-Wirkungs- und Kosten-Nutzen-Abbildungen (Volumen, Frequenz, Pausen, Versagen). Neue wichtige Abbildungen dort ergänzen, veraltete ersetzen; `pruefen.py` meldet IDs, die es nicht gibt.
+- „Im Detail“-Abschnitte starten in der App und am Handy geschlossen.
+- Das Trainingstagebuch (`js/training.js`) nutzt dieselben Grenzen für seine Hinweise (Kraft: > 5 Wochensätze pro Muskelgruppe; Hypertrophie: > 6 Sätze pro Übung und Einheit; Pausenvorgaben 180 s / 90 s). Ändert sich die Studienlage dazu, Texte und Grenzwerte dort mit anpassen.
+
 ## Code sauber halten
 Aufbau: `index.html` ist nur das Gerüst; Gestaltung in `css/style.css`, Programmcode in `js/` (`grundlagen` → `themen` → `seiten` → `werkzeuge` → `diagramme` → `app`, in dieser Reihenfolge geladen; `app.js` startet die Seite und bleibt die letzte). Neue Dateien in `index.html`, `sw.js` und der Liste in `js/app.js` (`speichernAlles`) eintragen und `CACHE` in `sw.js` hochzählen.
 Graphify: Das Repository ist bei Graphify indexiert (Codegraph aus Funktionen, Aufrufen und Abhängigkeiten). Vor dem Löschen oder Umbauen einer Funktion mit `graphify_callers` bzw. `graphify_impact` prüfen, wer sie nutzt; der Graph beschreibt den Stand des angegebenen Commits, bei neueren Änderungen die Datei selbst lesen. Ist Graphify nicht verfügbar, genügt `tools/pruefen.py` plus Textsuche.

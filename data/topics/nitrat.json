@@ -1509,6 +1509,118 @@
    "pmid": "37167368",
    "apa": "Evangelista, J. F., Meirelles, C. M., Aguiar, G. S., Alves, R. &amp; Matsuura, C. (2024). Effects of beetroot-based supplements on muscular endurance and strength in healthy male individuals: A systematic review and meta-analysis. <em>Journal of the American Nutrition Association, 43</em>(1), 77–91.",
    "doi": "10.1080/27697061.2023.2211318"
+  },
+  "efsa2017": {
+   "short": "EFSA ANS Panel, 2017",
+   "year": 2017,
+   "type": "Positionspapier",
+   "basis": "Abstract",
+   "pmid": "32625505",
+   "apa": "EFSA Panel on Food Additives and Nutrient Sources added to Food (ANS). (2017). Re-evaluation of sodium nitrate (E 251) and potassium nitrate (E 252) as food additives. <em>EFSA Journal, 15</em>(6), Artikel e04787.",
+   "doi": "10.2903/j.efsa.2017.4787"
   }
- }
+ },
+ "dosis": [
+  {
+   "titel": "Nitrat als Einzeldosis vor der Belastung",
+   "opts": {
+    "min": 0,
+    "max": 20,
+    "ticks": [
+     0,
+     5,
+     10,
+     15,
+     20
+    ],
+    "unit": "mmol",
+    "vor": [
+     "e0",
+     "zu wenig für einen belegten Effekt"
+    ]
+   },
+   "marks": [
+    {
+     "art": "safe",
+     "w": 4.2,
+     "l": "ADI bei 70 kg",
+     "t": "Zulässige tägliche Aufnahme (ADI) 3,7 mg Nitrat pro kg Körpergewicht, bei 70 kg etwa 260 mg bzw. 4,2 mmol – gedacht für die lebenslange tägliche Aufnahme.",
+     "s": [
+      "efsa2017"
+     ],
+     "zone": [
+      "e0",
+      "über ADI, aber noch kein belegter Effekt"
+     ]
+    },
+    {
+     "art": "med",
+     "w": 5,
+     "l": "Wirksam ab",
+     "t": "Am wirksamsten waren akut 5–14,9 mmol, mindestens 150 Minuten vor der Belastung.",
+     "s": [
+      "silva2022"
+     ]
+    },
+    {
+     "art": "max",
+     "w": 14.9,
+     "l": "Optimaler Bereich bis",
+     "t": "Obergrenze des optimalen Bereichs; höhere Dosen waren nicht besser belegt.",
+     "s": [
+      "silva2022"
+     ],
+     "zone": [
+      "e0",
+      "nicht besser belegt"
+     ]
+    }
+   ],
+   "hinweis": "Alle wirksamen Dosen liegen über der ADI. Laut EFSA wird die ADI schon mit normaler Ernährung (v. a. Gemüse) im Mittel überschritten; die daraus entstehenden Methämoglobinwerte wären nicht klinisch bedeutsam. Rote-Bete-Saft kann die ADI leicht überschreiten, was die Bildung von N-Nitroso-Verbindungen fördern kann (Zamani et al., 2021) – daher gezielt vor wichtigen Belastungen statt dauerhaft."
+  },
+  {
+   "titel": "Nitrat über mehrere Tage (pro Tag)",
+   "opts": {
+    "min": 0,
+    "max": 16,
+    "ticks": [
+     0,
+     4,
+     8,
+     12,
+     16
+    ],
+    "unit": "mmol",
+    "vor": [
+     "e0",
+     "zu wenig für einen belegten Effekt"
+    ]
+   },
+   "marks": [
+    {
+     "art": "med",
+     "w": 5,
+     "l": "Optimal ab",
+     "t": "Bei Protokollen über ≥ 2 Tage lag die optimale Dosis bei 5–9,9 mmol pro Tag; mindestens 6 mmol über > 3 Tage verlängerte die Zeit bis zur Erschöpfung deutlicher.",
+     "s": [
+      "silva2022",
+      "poon2025"
+     ]
+    },
+    {
+     "art": "max",
+     "w": 9.9,
+     "l": "Optimal bis",
+     "t": "Über mehrere Tage zeigte sich eine umgekehrte Dosis-Wirkungs-Beziehung: höhere Tagesdosen wirkten nicht besser.",
+     "s": [
+      "silva2022"
+     ],
+     "zone": [
+      "em",
+      "kein Zusatznutzen, eher schwächer"
+     ]
+    }
+   ]
+  }
+ ]
 }

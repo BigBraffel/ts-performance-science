@@ -974,5 +974,9 @@
    "doi": "10.1007/s00421-025-05883-2",
    "pmcid": "PMC12881108"
   }
- }
+ },
+ "kern": [
+  "int-ueberblick",
+  "int-reihenfolge"
+ ]
 }

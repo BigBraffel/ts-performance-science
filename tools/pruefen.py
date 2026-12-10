@@ -64,6 +64,17 @@ for sub in ('topics', 'screening', 'kandidaten'):
             for fig in v.get('figs', []):
                 if not fig.get('data'):
                     fehler.append(f'{sub}/{f}: Abbildung "{fig.get("id")}" ohne Daten')
+                for m in (fig.get('data') if fig.get('type') == 'dosis' else []):
+                    for k in m.get('s', []):
+                        if k not in src: fehler.append(f'{sub}/{f}: Kosten-Nutzen-Abbildung "{fig.get("id")}" zitiert fehlende Quelle "{k}"')
+        fids = {fg['id'] for v in j.get('vars', []) for fg in v.get('figs', [])}
+        for k in j.get('kern', []):
+            if k not in fids: fehler.append(f'{sub}/{f}: Kernabbildung "{k}" gibt es nicht')
+        for dz in j.get('dosis', []):
+            for m in dz.get('marks', []):
+                if m.get('art') not in ('med', 'max', 'nw', 'safe'): fehler.append(f'{sub}/{f}: Dosis-Marke mit unbekannter Art "{m.get("art")}"')
+                for k in m.get('s', []):
+                    if k not in src: fehler.append(f'{sub}/{f}: Dosis-Marke zitiert fehlende Quelle "{k}"')
 
 for m in json.load(open(os.path.join(ROOT, 'data', 'mythen.json')))['items']:
     tp = os.path.join(ROOT, 'data', 'topics', m['topic'] + '.json')
