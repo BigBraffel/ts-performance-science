@@ -181,7 +181,7 @@
     {
      "id": "per-modelle",
      "title": "Wellenförmig vs. linear",
-     "cap": "Effektstärke mit 95-%-KI (Moesgaard et al., 2022). Werte rechts von 0 = Vorteil für wellenförmige Periodisierung.",
+     "cap": "Effektstärke mit 95-%-KI (Moesgaard et al., 2022). Werte rechts von 0 = Vorteil für wellenförmige Periodisierung. Muskelwachstum: siehe „Periodisierung und Muskelwachstum“.",
      "type": "forest",
      "data": [
       {
@@ -204,13 +204,6 @@
        "es": 0.06,
        "lo": -0.2,
        "hi": 0.31
-      },
-      {
-       "l": "Muskelwachstum",
-       "sub": "Moesgaard et al., 2022",
-       "es": 0.05,
-       "lo": -0.2,
-       "hi": 0.29
       }
      ],
      "opts": {
@@ -558,6 +551,10 @@
  ],
  "changelog": [
   {
+   "d": "10.12.2026",
+   "t": "Doppelte Darstellung entfernt: Der Wert für Muskelwachstum (Moesgaard et al., 2022) steht nur noch in der Abbildung „Periodisierung und Muskelwachstum“, die dafür in „Das Wichtigste in Grafiken“ aufgenommen wurde."
+  },
+  {
    "d": "21.11.2026",
    "t": "Erstfassung: PubMed-Sichtung von 1 415 Einträgen, 288 Übersichtsarbeiten nach Titel geprüft, 18 Quellen aufgenommen."
   }
@@ -791,6 +788,7 @@
  ],
  "kern": [
   "per-verlauf",
-  "per-modelle"
+  "per-modelle",
+  "per-hyp"
  ]
 }

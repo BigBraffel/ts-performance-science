@@ -421,8 +421,8 @@
    "figs": [
     {
      "id": "vegan-risk",
-     "title": "Vegane Ernährung: Herz, Krebs, Sterblichkeit, Frakturen",
-     "cap": "Relatives Risiko bzw. Hazard Ratio gegenüber Mischköstlern mit 95-%-KI. Werte unter 1 bedeuten ein geringeres Risiko.",
+     "title": "Vegane Ernährung: Herz, Krebs, Sterblichkeit",
+     "cap": "Relatives Risiko bzw. Hazard Ratio gegenüber Mischköstlern mit 95-%-KI. Werte unter 1 bedeuten ein geringeres Risiko. Frakturen: siehe Abschnitt Knochen.",
      "type": "forest",
      "data": [
       {
@@ -445,32 +445,17 @@
        "es": 0.87,
        "lo": 0.75,
        "hi": 1.01
-      },
-      {
-       "l": "Frakturen",
-       "sub": "Selinger et al., 2023",
-       "es": 1.46,
-       "lo": 1.03,
-       "hi": 2.07
-      },
-      {
-       "l": "Hüftfrakturen",
-       "sub": "Ballarin et al., 2026",
-       "es": 1.75,
-       "lo": 1.17,
-       "hi": 2.63
       }
      ],
      "opts": {
       "min": 0.5,
-      "max": 3,
+      "max": 1.5,
       "ticks": [
        0.5,
+       0.75,
        1,
-       1.5,
-       2,
-       2.5,
-       3
+       1.25,
+       1.5
       ],
       "ref": 1,
       "leftLab": "geringeres Risiko",
@@ -777,6 +762,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Doppelte Darstellung entfernt: Die Frakturrisiken stehen nur noch in der Abbildung im Abschnitt Knochen."
+  },
   {
    "d": "08.12.2026",
    "t": "Aufgeteilt: Vegetarische Ernährung hat jetzt ein eigenes Thema. Vegane Seite ausführlicher: 6 randomisierte Trainingsstudien zum Muskelaufbau, Jod, RCTs zu Gewicht, Blutzucker und Blutdruck, Psyche und Essverhalten; 38 Quellen."

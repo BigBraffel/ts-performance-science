@@ -529,10 +529,17 @@
    "figs": [
     {
      "id": "h-per",
-     "title": "Periodisierung und Hypertrophie",
-     "cap": "Effektstärke mit 95-%-KI (Moesgaard et al., 2022).",
+     "title": "Periodisierung und Muskelwachstum",
+     "cap": "Effektstärke mit 95-%-KI. Werte nahe 0 = kein Unterschied.",
      "type": "forest",
      "data": [
+      {
+       "l": "Linear vs. täglich wellenförmig",
+       "sub": "Grgic et al., 2017",
+       "es": -0.02,
+       "lo": -0.25,
+       "hi": 0.21
+      },
       {
        "l": "Periodisiert vs. nicht periodisiert",
        "sub": "Moesgaard et al., 2022",
@@ -541,7 +548,7 @@
        "hi": 0.36
       },
       {
-       "l": "Undulierend vs. linear",
+       "l": "Wellenförmig vs. linear",
        "sub": "Moesgaard et al., 2022",
        "es": 0.05,
        "lo": -0.2,
@@ -549,9 +556,10 @@
       }
      ],
      "opts": {
-      "min": -0.3,
+      "min": -0.4,
       "max": 0.5,
       "ticks": [
+       -0.4,
        -0.2,
        0,
        0.2,
@@ -564,7 +572,8 @@
    ],
    "s": [
     "moesgaard2022",
-    "acsm2026"
+    "acsm2026",
+    "grgic2017"
    ]
   },
   {
@@ -1030,6 +1039,10 @@
  "changelog": [
   {
    "d": "10.12.2026",
+   "t": "Abbildung zur Periodisierung vereinheitlicht: Sie ist jetzt identisch mit der im Thema Periodisierung und enthält zusätzlich Grgic et al. (2017)."
+  },
+  {
+   "d": "10.12.2026",
    "t": "Ergänzt: volumengleiche Frequenz-Metaanalyse (Preprint), Fasertyp-Wachstum nach Last und einseitiges vs. beidseitiges Training."
   },
   {
@@ -1421,6 +1434,16 @@
    "pmid": "42458613",
    "apa": "Xin, X., Liu, Q., Guo, Y., Wang, P., Li, X., Hu, Z., Wu, B., Liu, Q., Qi, Z., Chen, J., Kong, Z., Che, L. &amp; Xie, J. (2026). Comparative effects of unilateral versus bilateral training on performance adaptations: A systematic review and multilevel meta-analysis. <em>BMC Sports Science, Medicine and Rehabilitation, 18</em>(1), 475.",
    "doi": "10.1186/s13102-026-01834-2"
+  },
+  "grgic2017": {
+   "short": "Grgic et al., 2017",
+   "year": 2017,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "28848690",
+   "apa": "Grgic, J., Mikulic, P., Podnar, H. &amp; Pedisic, Z. (2017). Effects of linear and daily undulating periodized resistance training programs on measures of muscle hypertrophy: A systematic review and meta-analysis. <em>PeerJ, 5</em>, Artikel e3695.",
+   "doi": "10.7717/peerj.3695",
+   "pmcid": "PMC5571788"
   }
  },
  "def": {

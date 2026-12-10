@@ -14,9 +14,9 @@
   },
   {
    "label": "Volumen",
-   "value": "2–3 Sätze / Übung, ca. 5–10 / Woche",
-   "text": "Mehr Sätze bringen mehr, aber mit stark abnehmendem Ertrag. Schon 1 Satz pro Woche erhöht bei Trainierten das 1RM.",
-   "cite": "Krieger 2009; Ralston et al. 2017; Pelland et al. 2026; Androulakis-Korakakis et al. 2020"
+   "value": "2–3 Sätze / Übung, um 5 / Muskel / Woche",
+   "text": "Mehr Sätze bringen mehr, aber mit stark abnehmendem Ertrag: Ab etwa 5 Sätzen pro Muskelgruppe und Woche kam in der Preprint-Fassung der größten Analyse kein verlässlicher Kraftzuwachs mehr hinzu; eine ältere Analyse fand für mehr als 5 Sätze pro Übung einen kleinen Vorteil. Schon 1 Satz pro Woche erhöht bei Trainierten das 1RM.",
+   "cite": "Krieger 2009; Ralston et al. 2017; Pelland et al. 2024, 2026; Androulakis-Korakakis et al. 2020"
   },
   {
    "label": "Frequenz",
@@ -2527,6 +2527,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Ableitung zum Volumen präzisiert („um 5 Sätze pro Muskelgruppe und Woche“ statt „ca. 5–10“), damit sie zur Kosten-Nutzen-Grafik und zum Hinweis im Trainingstagebuch passt."
+  },
   {
    "d": "10.12.2026",
    "t": "Ergänzt: Metaanalysen zu Satzpausen (Men et al., 2026), einseitigem vs. beidseitigem Training und zur Laststeuerung (Netzwerk-Metaanalyse)."

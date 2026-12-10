@@ -10,7 +10,7 @@
   {
    "label": "Muskelaufbau",
    "value": "vollständiges Protein statt BCAA",
-   "text": "1,4–2,0 g Protein pro kg und Tag, je Mahlzeit 20–40 g mit 700–3000 mg Leucin. BCAA allein regen die Muskelproteinsynthese schwächer an als vollständiges Protein.",
+   "text": "Etwa 1,6 g Protein pro kg und Tag reichen den meisten (ISSN-Spanne 1,4–2,0 g/kg; darüber kaum Zusatznutzen, siehe Thema Protein), je Mahlzeit 20–40 g mit 700–3000 mg Leucin. BCAA allein regen die Muskelproteinsynthese schwächer an als vollständiges Protein.",
    "cite": "Jäger et al. 2017; Kaspy et al. 2024"
   },
   {
@@ -531,6 +531,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Proteinempfehlung an das Thema Protein angeglichen (etwa 1,6 g/kg/Tag, ISSN-Spanne 1,4–2,0 g/kg)."
+  },
   {
    "d": "23.11.2026",
    "t": "Wirkungsübersicht nach Zielgruppen gegliedert (Zielgruppe der Studien je Befund ergänzt)."

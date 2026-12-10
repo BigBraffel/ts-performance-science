@@ -70,7 +70,7 @@ function trSuche(q) {
   }).filter(x => x.sc >= 0.55).sort((a, b) => b.sc - a.sc || a.n.localeCompare(b.n, "de")).slice(0, 10);
 }
 const TR_ZIELE = { kraft: "Maximalkraft", hypertrophie: "Hypertrophie", kraftausdauer: "Kraftausdauer" };
-/* Pausenvorgaben: Kraft > 2 min für Trainierte (Grgic et al., 2018b), Hypertrophie > 60–90 s (Singer et al., 2024); Kraftausdauer frei gewählt */
+/* Pausenvorgaben: Kraft > 2 min für Trainierte (Grgic et al., 2018b), Hypertrophie > 60–90 s (Singer et al., 2024); Kraftausdauer < 90 s (ACSM, 2009) */
 const TR_PAUSE = { kraft: 180, hypertrophie: 90, kraftausdauer: 60, auf: 60 };
 
 function trLaden() { try { return Object.assign({ einheiten: [], offen: null, pause: { ...TR_PAUSE }, eigene: {} }, JSON.parse(localStorage.getItem(TR_KEY) || "{}")); } catch (e) { return { einheiten: [], offen: null, pause: { ...TR_PAUSE }, eigene: {} }; } }
@@ -213,7 +213,7 @@ function trVerlaufHTML() {
       <div class="tr-knoepfe"><button type="button" class="btn-line" data-tr="ansehen" data-id="${e.id}">${e.status === "laufend" ? "Läuft – fortsetzen" : "Ansehen"}</button><button type="button" class="tr-x" data-tr="loeschen">${e._weg ? "Wirklich löschen?" : "Löschen"}</button></div></div>`;
   }).join("")}</div>`;
 }
-const TR_PAUSE_TXT = { kraft: "Vorgabe 180 s: für Trainierte werden über 2 min empfohlen, Untrainierten reichen 60–120 s (Grgic et al., 2018b).", hypertrophie: "Vorgabe 90 s: über 60 s kleiner Vorteil, über 90 s hinaus kein weiterer (Singer et al., 2024).", kraftausdauer: "Vorgabe 60 s, frei gewählt – für Kraftausdauer gibt es keine eigene Pausenauswertung auf dieser Seite." };
+const TR_PAUSE_TXT = { kraft: "Vorgabe 180 s: für Trainierte werden über 2 min empfohlen, Untrainierten reichen 60–120 s (Grgic et al., 2018b).", hypertrophie: "Vorgabe 90 s: über 60 s kleiner Vorteil, über 90 s hinaus kein weiterer (Singer et al., 2024).", kraftausdauer: "Vorgabe 60 s: für gezieltes Kraftausdauertraining empfiehlt das ACSM kurze Pausen unter 90 s (ACSM, 2009)." };
 let trSel = null, trPlanAnsicht = false, trAnsehen = null, trEditDatum = null, trMeldung = "", trVerwerfen = false;
 /* trPlanAnsicht: Wochenplan zeigen, obwohl eine Einheit läuft; trAnsehen: abgeschlossene Einheit ansehen/korrigieren */
 const trMenue = (items) => `<details class="tr-menu"><summary aria-label="Weitere Aktionen" title="Weitere Aktionen">⋯</summary><div class="tr-menu-l" role="menu">${items.filter(Boolean).map(([a, t, x]) => `<button type="button" role="menuitem" data-tr="${a}"${x ? ` class="${x}"` : ""}>${t}</button>`).join("")}</div></details>`;

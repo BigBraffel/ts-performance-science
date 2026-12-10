@@ -138,63 +138,6 @@
    "critic": "Ein gutes Beispiel für kritische Bewertung: Ältere positive Befunde stammen überwiegend aus älteren Populationen mit Mangel (Beaudart et al., 2014) oder aus einer kleinen Analyse mit 310 jungen Erwachsenen (Tomlinson et al., 2015). Neuere Analysen speziell bei Sportlern (Farrokhyar et al., 2017; Zhang et al., 2019; Gu et al., 2026), eine Individualdaten-Metaanalyse (Bislev et al., 2022) und eine große Analyse zur Kombination mit Training (Kazeminasab et al., 2026) finden keinen gesicherten Effekt. Einzelne positive Befunde (z. B. Unterkörperkraft) halten einer methodisch korrekten Reanalyse nicht stand (Trexler, 2024). Wahrscheinlichste Lesart: bei ausreichend versorgten jungen Sportlern kein Leistungseffekt; ein kleiner Nutzen ist allenfalls bei Älteren mit ausgeprägtem Mangel plausibel.",
    "figs": [
     {
-     "id": "v-perf",
-     "title": "Vitamin D und Leistung bei Sportlern",
-     "cap": "SMD bzw. Hedges’ g mit 95-%-KI; Werte rechts von 0 begünstigen Vitamin D.",
-     "type": "forest",
-     "data": [
-      {
-       "l": "Muskelkraft gesamt",
-       "sub": "Zhang et al., 2019",
-       "es": 0.05,
-       "lo": -0.39,
-       "hi": 0.48
-      },
-      {
-       "l": "Reanalyse, korrigiert",
-       "sub": "Trexler, 2024",
-       "es": 0.16,
-       "lo": -0.24,
-       "hi": 0.56
-      },
-      {
-       "l": "Sprung, Fußballspieler",
-       "sub": "Gu et al., 2026",
-       "es": 0.21,
-       "lo": -0.1,
-       "hi": 0.53
-      },
-      {
-       "l": "Sprint, Fußballspieler",
-       "sub": "Gu et al., 2026",
-       "es": -0.03,
-       "lo": -0.4,
-       "hi": 0.34
-      },
-      {
-       "l": "Muskelleistung, Fußballspieler",
-       "sub": "Gu et al., 2026",
-       "es": 0.19,
-       "lo": -0.14,
-       "hi": 0.51
-      }
-     ],
-     "opts": {
-      "min": -0.6,
-      "max": 0.8,
-      "ticks": [
-       -0.4,
-       -0.2,
-       0,
-       0.2,
-       0.4,
-       0.6
-      ],
-      "leftLab": "Placebo besser",
-      "rightLab": "Vitamin D besser"
-     }
-    },
-    {
      "id": "v-perf-verlauf",
      "title": "Krafteffekte im Forschungsverlauf",
      "cap": "SMD mit 95-%-KI; Werte rechts von 0 begünstigen Vitamin D. Frühe positive Befunde (2014–2015) gegenüber neueren Analysen bei Sportlern und der korrigierten Reanalyse (Beaudart et al., 2014; Tomlinson et al., 2015; Zhang et al., 2019; Trexler, 2024).",
@@ -241,6 +184,49 @@
        "es": 0.16,
        "lo": -0.24,
        "hi": 0.56
+      }
+     ],
+     "opts": {
+      "min": -0.6,
+      "max": 0.8,
+      "ticks": [
+       -0.4,
+       -0.2,
+       0,
+       0.2,
+       0.4,
+       0.6
+      ],
+      "leftLab": "Placebo besser",
+      "rightLab": "Vitamin D besser"
+     }
+    },
+    {
+     "id": "v-perf",
+     "title": "Vitamin D bei Fußballspielern",
+     "cap": "Hedges’ g mit 95-%-KI (Gu et al., 2026); Werte rechts von 0 begünstigen Vitamin D. Ältere Analysen bei Sportlern zeigt die Abbildung „Krafteffekte im Forschungsverlauf“.",
+     "type": "forest",
+     "data": [
+      {
+       "l": "Sprung, Fußballspieler",
+       "sub": "Gu et al., 2026",
+       "es": 0.21,
+       "lo": -0.1,
+       "hi": 0.53
+      },
+      {
+       "l": "Sprint, Fußballspieler",
+       "sub": "Gu et al., 2026",
+       "es": -0.03,
+       "lo": -0.4,
+       "hi": 0.34
+      },
+      {
+       "l": "Muskelleistung, Fußballspieler",
+       "sub": "Gu et al., 2026",
+       "es": 0.19,
+       "lo": -0.14,
+       "hi": 0.51
       }
      ],
      "opts": {
@@ -552,6 +538,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "10.12.2026",
+   "t": "Doppelte Darstellung entfernt: Zhang et al. (2019) und die Reanalyse von Trexler (2024) stehen nur noch im Forschungsverlauf; die zweite Abbildung zeigt jetzt nur die Fußballdaten."
+  },
   {
    "d": "10.12.2026",
    "t": "Netzwerk-Metaanalyse nach Dosisstufen ergänzt: kein Nutzen für Muskelmasse, Kraft oder Funktion."
