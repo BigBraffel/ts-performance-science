@@ -1614,7 +1614,8 @@
   "42982141": "X",
   "42451097": "A",
   "42343002": "A",
-  "40685646": "A"
+  "40685646": "A",
+  "37560437": "A"
  },
  "d": {
   "25277808": {
@@ -1753,6 +1754,12 @@
    "t": "Effect of vitamin D supplementation for major adverse cardiovascular events: a meta-analysis based on randomised controlled trials.",
    "y": "2025",
    "j": "The British journal of nutrition",
+   "n": ""
+  },
+  "37560437": {
+   "t": "Scientific opinion on the tolerable upper intake level for vitamin D, including the derivation of a conversion factor for calcidiol monohydrate.",
+   "y": "2023",
+   "j": "EFSA journal. European Food Safety Authority",
    "n": ""
   }
  }

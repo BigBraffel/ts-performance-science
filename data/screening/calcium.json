@@ -4035,7 +4035,8 @@
   "42908486": "P",
   "42875377": "P",
   "42593257": "P",
-  "38698349": "A"
+  "38698349": "A",
+  "42016128": "A"
  },
  "d": {
   "12202470": {
@@ -4204,6 +4205,12 @@
    "t": "Effects of calcium plus vitamin D supplementation on blood pressure: a systematic review and meta-analysis of randomized controlled trials.",
    "y": "2017",
    "j": "Journal of human hypertension",
+   "n": ""
+  },
+  "42016128": {
+   "t": "Scientific Opinion on the Tolerable Upper Intake Level of calcium.",
+   "y": "2012",
+   "j": "EFSA journal. European Food Safety Authority",
    "n": ""
   }
  }

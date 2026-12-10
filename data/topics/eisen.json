@@ -1096,6 +1096,75 @@
    "apa": "McCarthy, E., Pekler, J. P., Tran, T., Deluca, L. E., Fresco, T., Hampton-Marcell, J., Bernabe, B. P., Hamstra-Wright, K., Koenig, M. D., Colegrove, D. &amp; Tussing-Humphreys, L. (2026). The effect of diet and dietary supplements on iron status of active females: A systematic review and meta-analysis of interventional trials. <em>Sports Medicine, 56</em>(10), 2527–2549.",
    "doi": "10.1007/s40279-026-02464-x",
    "pmcid": "PMC13614990"
+  },
+  "efsa2024": {
+   "short": "EFSA NDA Panel, 2024",
+   "year": 2024,
+   "type": "Positionspapier",
+   "basis": "Abstract",
+   "pmid": "38868106",
+   "apa": "EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA). (2024). Scientific opinion on the tolerable upper intake level for iron. <em>EFSA Journal, 22</em>(6), Artikel e8819.",
+   "doi": "10.2903/j.efsa.2024.8819"
   }
- }
+ },
+ "dosis": [
+  {
+   "titel": "Eisen pro Tag",
+   "opts": {
+    "min": 0,
+    "max": 110,
+    "ticks": [
+     0,
+     20,
+     40,
+     60,
+     80,
+     100
+    ],
+    "unit": "mg",
+    "vor": [
+     "e0",
+     "unter dem Studienbereich"
+    ]
+   },
+   "marks": [
+    {
+     "art": "med",
+     "w": 16,
+     "l": "Bei Mangel wirksam ab",
+     "t": "Bei Sportlern mit niedrigem Ferritin wirkten 16–100 mg elementares Eisen über 6–8 Wochen.",
+     "s": [
+      "smid2024"
+     ]
+    },
+    {
+     "art": "safe",
+     "w": 40,
+     "l": "Sichere Menge (Gesunde)",
+     "t": "EFSA: sichere Gesamtzufuhr 40 mg/Tag für Erwachsene (Nahrung plus etwa 20–25 mg aus Supplementen); einen Höchstwert (UL) konnte sie nicht festlegen.",
+     "s": [
+      "efsa2024"
+     ],
+     "zone": [
+      "e3",
+      "nur bei nachgewiesenem Mangel"
+     ]
+    },
+    {
+     "art": "max",
+     "w": 100,
+     "l": "Studienbereich bis",
+     "t": "Höchste in den Sportlerstudien eingesetzte Dosis.",
+     "s": [
+      "smid2024"
+     ],
+     "zone": [
+      "e0",
+      "nicht untersucht"
+     ]
+    }
+   ],
+   "hinweis": "Eisen ohne Mangel bringt keinen Nutzen, Eisenüberladung schädigt Organe. Dosen über der sicheren Menge nur bei gemessenem Mangel und ärztlich begleitet; Magen-Darm-Beschwerden waren bei Eisensulfat häufig."
+  }
+ ]
 }

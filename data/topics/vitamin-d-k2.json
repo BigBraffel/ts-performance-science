@@ -790,6 +790,15 @@
    "pmid": "40685646",
    "apa": "Cheng, X., Chen, Z., Fang, Y., Zhang, Q., Chen, B., Xi, W., Pan, Z. &amp; Guo, L. (2025). Effect of vitamin D supplementation for major adverse cardiovascular events: A meta-analysis based on randomised controlled trials. <em>The British Journal of Nutrition, 134</em>(2), 124–133.",
    "doi": "10.1017/S0007114525103954"
+  },
+  "efsa2023d": {
+   "short": "EFSA NDA Panel, 2023",
+   "year": 2023,
+   "type": "Positionspapier",
+   "basis": "Abstract",
+   "pmid": "37560437",
+   "apa": "EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA). (2023). Scientific opinion on the tolerable upper intake level for vitamin D, including the derivation of a conversion factor for calcidiol monohydrate. <em>EFSA Journal, 21</em>(8), Artikel e08145.",
+   "doi": "10.2903/j.efsa.2023.8145"
   }
  },
  "matrix": [
@@ -1189,6 +1198,57 @@
      "pop": "alle"
     }
    ]
+  }
+ ],
+ "dosis": [
+  {
+   "titel": "Vitamin D, Gesamtzufuhr pro Tag",
+   "opts": {
+    "min": 0,
+    "max": 280,
+    "ticks": [
+     0,
+     50,
+     100,
+     150,
+     200,
+     250
+    ],
+    "unit": "µg",
+    "vor": [
+     "e2",
+     "zulässig, Nutzen v. a. bei Mangel"
+    ]
+   },
+   "marks": [
+    {
+     "art": "safe",
+     "w": 100,
+     "l": "Höchstmenge (UL)",
+     "t": "EFSA-Höchstmenge für Erwachsene: 100 µg (4 000 IE) pro Tag aus Lebensmitteln und Supplementen.",
+     "s": [
+      "efsa2023d"
+     ],
+     "zone": [
+      "e3",
+      "über der Höchstmenge"
+     ]
+    },
+    {
+     "art": "nw",
+     "w": 250,
+     "l": "Nebenwirkung ab",
+     "t": "Ab 250 µg (10 000 IE) pro Tag trat in Studien vermehrt Calcium im Urin auf (niedrigste Dosis mit Nebenwirkung).",
+     "s": [
+      "efsa2023d"
+     ],
+     "zone": [
+      "e4",
+      "Nebenwirkung beobachtet"
+     ]
+    }
+   ],
+   "hinweis": "Bei Mangel brachten 3 000–5 000 IE (75–125 µg) pro Tag Sportler in den ausreichenden Bereich (Farrokhyar et al., 2017) – das liegt am oberen Rand bzw. über der Höchstmenge für die Daueraufnahme. Solche Dosen daher nur nach Spiegelmessung und zeitlich begrenzt; 1 µg = 40 IE."
   }
  ]
 }

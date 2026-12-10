@@ -89,6 +89,28 @@ const CHARTS = {
     });
     mount(id, s + "</svg>", table(["Gruppe / Quelle", u], rows.map(d => [`${d.l}${d.sub ? ` (${d.sub})` : ""}`, (d.open ? (d.sym || "> ") : "") + fmtN(d.v)])));
   },
+  /* Dosis-Lineal: Bereiche zwischen Mindestdosis (med), Obergrenze des Nutzens (max), Zunahme der Nebenwirkungen (nw) und Sicherheitsgrenze (safe).
+     Zeigt zugleich Kosten und Nutzen: grün = Nutzen, gelb = nur noch Kosten ohne Zusatznutzen, orange/rot = mehr Risiko. */
+  dosis(id, marks, o) {
+    const c = $(id), W = Math.round(Math.max(300, Math.min(760, (c && c.clientWidth) || 640))), H = 124, l = 10, r = 10, top = 36, h = 28, x = v => l + (v - o.min) / (o.max - o.min) * (W - l - r), fv = v => String(v).replace(".", ",") + (o.unit ? " " + o.unit : "");
+    const Z = { med: ["e1", "wirksam"], max: ["em", "kein Zusatznutzen"], nw: ["e3", "mehr Nebenwirkungen"], safe: ["e4", "über der Sicherheitsgrenze"] };
+    const ms = [...marks].sort((a, b) => a.w - b.w);
+    const first = o.vor || (ms[0] && ms[0].art === "med" ? ["e0", "zu wenig für einen belegten Effekt"] : ["e1", "wirksam"]);
+    const zones = [[o.min, first]].concat(ms.map(m => [m.w, m.zone || Z[m.art]]));
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Dosisbereiche">`;
+    zones.forEach(([a, z], i) => { const b = i + 1 < zones.length ? zones[i + 1][0] : o.max, w = x(b) - x(a); if (w <= 0) return;
+      s += `<g class="row" tabindex="0" data-tip="${esc(`<b>${z[1]}</b><br>${fv(a)} bis ${b === o.max && i + 1 === zones.length ? "darüber" : fv(b)}`)}"><rect x="${x(a)}" y="${top}" width="${w}" height="${h}" style="fill:var(--${z[0]})" rx="${i === 0 || i + 1 === zones.length ? 4 : 0}"/>${w > z[1].length * 6.2 + 8 ? `<text x="${x(a) + w / 2}" y="${top + h / 2 + 4}" text-anchor="middle" style="font-size:11.5px;fill:var(--${z[0]}-ink)">${z[1]}</text>` : ""}</g>`; });
+    const last = { true: [], false: [] };
+    ms.forEach((m, i) => {
+      const up = i % 2 === 0, lab = fv(m.w), lw = lab.length * 7, anc = x(m.w) > W - lw / 2 - 4 ? "end" : x(m.w) < lw / 2 + 4 ? "start" : "middle";
+      const x0 = anc === "end" ? x(m.w) - lw : anc === "start" ? x(m.w) : x(m.w) - lw / 2, row = last[up].some(e => x0 < e + 6) ? 1 : 0; last[up].push(x0 + lw);
+      const ty = up ? top - 12 - row * 14 : top + h + 20 + row * 14;
+      s += `<line x1="${x(m.w)}" x2="${x(m.w)}" y1="${up ? ty + 4 : top}" y2="${up ? top + h : ty - 13}" stroke="var(--ink)" stroke-width="2"/>
+      <text x="${x(m.w)}" y="${ty}" text-anchor="${anc}" class="num" style="font-size:12px;font-weight:600;fill:var(--ink)"><title>${m.l}</title>${lab}</text>`; });
+    (o.ticks || []).forEach(t => { s += `<text class="muted num" x="${x(t)}" y="${H - 4}" text-anchor="middle" style="font-size:11px">${String(t).replace(".", ",")}</text>`; });
+    s += `</svg>`;
+    mount(id, s, table(["Grenze", "Wert", "Bedeutung"], ms.map(m => [m.l, fv(m.w), (m.zone || Z[m.art])[1] + " ab hier"])));
+  },
   bars(id, rows, o) {
     const W = 440, H = 270, l = 48, r = 14, t = 16, b = 46, mn = o.min || 0;
     const bw = Math.min(54, (W - l - r) / rows.length * 0.6), gap = (W - l - r - bw * rows.length) / rows.length, y = v => t + (1 - (v - mn) / (o.max - mn)) * (H - t - b), fv = unitFmt(o);

@@ -582,3 +582,7 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .pill.oa { color: var(--good); background: var(--good-bg); text-decoration: none; }
 .pill.oa::before { display: none; }
 .pill.oa:hover { text-decoration: underline; }
+/* Dosierung: Minimum, Maximum, Sicherheit */
+.dos-h { margin: 22px 0 6px; }
+.dos .chart svg { width: 100%; height: auto; }
+.dos-l { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px; font-size: .92rem; }

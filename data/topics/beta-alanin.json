@@ -944,5 +944,48 @@
    "doi": "10.3389/fnut.2026.1857513",
    "pmcid": "PMC13294097"
   }
- }
+ },
+ "dosis": [
+  {
+   "titel": "Beta-Alanin pro Tag",
+   "opts": {
+    "min": 0,
+    "max": 9,
+    "ticks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "unit": "g"
+   },
+   "marks": [
+    {
+     "art": "med",
+     "w": 4,
+     "l": "Studienbereich ab",
+     "t": "Täglich 4–6 g über mindestens 2–4 Wochen erhöhten das Muskelcarnosin.",
+     "s": [
+      "trexler2015"
+     ]
+    },
+    {
+     "art": "max",
+     "w": 6,
+     "l": "Studienbereich bis",
+     "t": "Obergrenze des untersuchten Bereichs; in den verwendeten Dosen keine Nebenwirkungen außer Kribbeln.",
+     "s": [
+      "trexler2015",
+      "dolan2019"
+     ],
+     "zone": [
+      "e0",
+      "kaum untersucht"
+     ]
+    }
+   ],
+   "hinweis": "Kribbeln (Parästhesien) ist die einzige belegte Nebenwirkung und hängt von der Einzeldosis ab: höchstens 1,6 g pro Portion oder Retardpräparate."
+  }
+ ]
 }

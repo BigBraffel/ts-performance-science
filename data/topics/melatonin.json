@@ -1116,5 +1116,62 @@
    "apa": "Mostafavi, S. A., Akhondzadeh, S., Mohammadi, M. R., Keshtkar, A. A., Hosseini, S., Eshraghian, M. R., Motlagh, T. A., Alipour, R. &amp; Keshavarz, S. A. (2017). Role of melatonin in body weight: A systematic review and meta-analysis. <em>Current Pharmaceutical Design, 23</em>(23), 3445–3452.",
    "doi": "10.2174/1381612822666161129145618"
   }
- }
+ },
+ "dosis": [
+  {
+   "titel": "Melatonin gegen Jetlag (pro Abend)",
+   "opts": {
+    "min": 0,
+    "max": 13,
+    "ticks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12
+    ],
+    "unit": "mg"
+   },
+   "marks": [
+    {
+     "art": "med",
+     "w": 0.5,
+     "l": "Wirksam ab",
+     "t": "0,5–5 mg zur Schlafenszeit am Zielort waren ähnlich wirksam; mit 5 mg schlief man etwas schneller und besser ein.",
+     "s": [
+      "herxheimer2002"
+     ]
+    },
+    {
+     "art": "max",
+     "w": 5,
+     "l": "Kein Zusatznutzen ab",
+     "t": "Dosen über 5 mg wirkten nicht besser.",
+     "s": [
+      "herxheimer2002"
+     ],
+     "zone": [
+      "em",
+      "kein Zusatznutzen"
+     ]
+    },
+    {
+     "art": "nw",
+     "w": 10,
+     "l": "Mehr Nebenwirkungen ab",
+     "t": "Ab 10 mg keine schweren, aber mehr leichte Nebenwirkungen (Benommenheit, Kopfschmerz, Schwindel; RR 1,40).",
+     "s": [
+      "menczelschrire2022"
+     ],
+     "zone": [
+      "e3",
+      "mehr leichte Nebenwirkungen"
+     ]
+    }
+   ],
+   "hinweis": "Zum Einschlafen wirkte Melatonin bis etwa 4 mg/Tag am stärksten. In der EU ist Melatonin in höheren Dosen als Arzneimittel geregelt."
+  }
+ ]
 }

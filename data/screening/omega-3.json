@@ -1469,7 +1469,8 @@
   "42735611": "A",
   "40836005": "A",
   "38890670": "A",
-  "37859571": "A"
+  "37859571": "A",
+  "42016086": "A"
  },
  "d": {
   "39810703": {
@@ -1602,6 +1603,12 @@
    "t": "Omega-3 fatty acids and endothelial function: A GRADE-assessed systematic review and meta-analysis.",
    "y": "2024",
    "j": "European journal of clinical investigation",
+   "n": ""
+  },
+  "42016086": {
+   "t": "Scientific Opinion on the Tolerable Upper Intake Level of eicosapentaenoic acid (EPA), docosahexaenoic acid (DHA) and docosapentaenoic acid (DPA).",
+   "y": "2012",
+   "j": "EFSA journal. European Food Safety Authority",
    "n": ""
   }
  }

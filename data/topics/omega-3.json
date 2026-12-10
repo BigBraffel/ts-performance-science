@@ -809,6 +809,15 @@
    "pmid": "37859571",
    "apa": "Arabi, S. M., Bahari, H., Chambari, M., Bahrami, L. S., Mohaildeen Gubari, M. I., Watts, G. F. &amp; Sahebkar, A. (2024). Omega-3 fatty acids and endothelial function: A GRADE-assessed systematic review and meta-analysis. <em>European Journal of Clinical Investigation, 54</em>(2), Artikel e14109.",
    "doi": "10.1111/eci.14109"
+  },
+  "efsa2012": {
+   "short": "EFSA NDA Panel, 2012",
+   "year": 2012,
+   "type": "Positionspapier",
+   "basis": "Abstract",
+   "pmid": "42016086",
+   "apa": "EFSA Panel on Dietetic Products, Nutrition and Allergies (NDA). (2012). Scientific opinion on the tolerable upper intake level of eicosapentaenoic acid (EPA), docosahexaenoic acid (DHA) and docosapentaenoic acid (DPA). <em>EFSA Journal, 10</em>(7), Artikel 2815.",
+   "doi": "10.2903/j.efsa.2012.2815"
   }
  },
  "matrix": [
@@ -1136,6 +1145,47 @@
      "s": "yan2024"
     }
    ]
+  }
+ ],
+ "dosis": [
+  {
+   "titel": "EPA + DHA pro Tag",
+   "opts": {
+    "min": 0,
+    "max": 6.5,
+    "ticks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "unit": "g"
+   },
+   "marks": [
+    {
+     "art": "med",
+     "w": 2,
+     "l": "Deutliche Wirkung ab",
+     "t": "Entzündungsmarker und Muskelkater sanken am stärksten ab 2 g/Tag über mindestens 6 Wochen; bei Angst wirkten Dosen unter 2 g nicht.",
+     "s": [
+      "li2026",
+      "bafkar2024"
+     ]
+    },
+    {
+     "art": "safe",
+     "w": 5,
+     "l": "Unbedenklich bis",
+     "t": "EFSA: Langfristig bis etwa 5 g EPA + DHA pro Tag ohne Sicherheitsbedenken für Erwachsene; einen Höchstwert (UL) konnte sie nicht festlegen.",
+     "s": [
+      "efsa2012"
+     ]
+    }
+   ],
+   "hinweis": "Die EFSA-Ernährungsempfehlung für die Herzgesundheit liegt bei 250–500 mg/Tag; die höheren Mengen betreffen gezielte Effekte wie Erholung."
   }
  ]
 }

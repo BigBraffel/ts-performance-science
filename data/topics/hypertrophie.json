@@ -141,13 +141,14 @@
    "ev": "hoch",
    "key": [
     "Jeder zusätzliche Wochensatz ging mit etwa 0,37 % mehr Muskelwachstum einher; höheres gegenüber niedrigerem Volumen: ES-Differenz 0,24 (Schoenfeld et al., 2017; 15 Studien).",
+    "Mehrere Sätze pro Übung brachten 40 % größere Effekte als 1 Satz (ES 0,24 bei 1 Satz, 0,34 bei 2–3 und 0,44 bei 4–6 Sätzen); 2–3 und 4–6 Sätze unterschieden sich nicht signifikant (Krieger, 2010; 8 Studien).",
     "Die Wahrscheinlichkeit, dass mehr Volumen mehr Wachstum bringt, lag bei 100 %; die Kurve flacht ab, aber deutlich weniger als bei Kraft (Pelland et al., 2026; 67 Studien).",
     "Positionspapier 2026: Hypertrophie profitiert von höherem Volumen (≥ 10 Sätze pro Woche) und exzentrischer Überlast (Currier et al., 2026).",
     "Systematischer Review mit 14 Studien: Die Zahl der Sätze bis oder nahe ans Versagen ist ein geeignetes Maß für das Trainingsvolumen, wenn die Wiederholungszahl zwischen 6 und über 20 liegt und alle anderen Variablen gleich bleiben (Baz-Valle et al., 2021).",
     "111 Studien mit gesunden Männern: Muskelmasse nahm im Mittel um 1,53 kg [1,30; 1,76] zu. Einziger Trainingsfaktor mit Einfluss war die Satzzahl pro Einheit, und zwar negativ (Moderator −0,03 [−0,05; −0,001]): sehr viele Sätze in einer Einheit gingen mit etwas weniger Zuwachs einher (Benito et al., 2020).",
     "Bei untrainierten jungen Erwachsenen wuchs die Muskelmasse mit allen untersuchten Programmen, außer bei weniger als 3 Sätzen pro Übung; einen eigenen Einfluss von Frequenz, Versagen oder Periodisierung auf die Muskelmasse fand die Analyse bei Jüngeren nicht (Polito et al., 2021)."
    ],
-   "critic": "Konsistent über Analysen von 2017 bis 2026: Mehr Wochensätze bringen mehr Wachstum. Benito et al. (2020) fanden einen leicht negativen Zusammenhang mit der Satzzahl pro Einheit. Das widerspricht dem Wochenvolumen-Befund nicht: Es spricht eher dafür, ein hohes Wochenvolumen auf mehrere Einheiten zu verteilen, statt sehr viele Sätze in eine Einheit zu packen. Die Metaregression ist allerdings beobachtend und der Effekt klein. Unsicher bleibt der obere Bereich: Wie weit über 10 bis 20 Wochensätze der Nutzen reicht, ist bei Trainierten wenig untersucht, und sehr hohe Volumina werden oft in kurzen Studien getestet, in denen Schwellungen die Messung verfälschen können. Gezählt werden sollten nur harte Sätze nahe am Versagen (Baz-Valle et al., 2021).",
+   "critic": "Konsistent über Analysen von 2017 bis 2026: Mehr Wochensätze bringen mehr Wachstum. Benito et al. (2020) fanden einen leicht negativen Zusammenhang mit der Satzzahl pro Einheit. Das widerspricht dem Wochenvolumen-Befund nicht: Es spricht eher dafür, ein hohes Wochenvolumen auf mehrere Einheiten zu verteilen, statt sehr viele Sätze in eine Einheit zu packen. Die Metaregression ist allerdings beobachtend und der Effekt klein. Unsicher bleibt der obere Bereich: Wie weit über 10 bis 20 Wochensätze der Nutzen reicht, ist bei Trainierten wenig untersucht, und sehr hohe Volumina werden oft in kurzen Studien getestet, in denen Schwellungen die Messung verfälschen können. Gezählt werden sollten nur harte Sätze nahe am Versagen (Baz-Valle et al., 2021). Kosten-Nutzen: Bei der Kraft flacht die Kurve früh ab, beim Muskelwachstum steigt sie länger an. Wer vor allem Muskeln aufbauen will, gewinnt mit zusätzlichen Sätzen noch etwas, zahlt aber mit Zeit und Erholung; der Gewinn je Satz wird kleiner (Krieger, 2010; Pelland et al., 2026).",
    "figs": [
     {
      "id": "h-vol",
@@ -173,10 +174,42 @@
       "leftLab": "weniger besser",
       "rightLab": "mehr besser"
      }
+    },
+    {
+     "id": "h-krieger",
+     "title": "Sätze pro Übung und Einheit: abnehmender, aber anhaltender Nutzen",
+     "cap": "Mittlere Effektstärke für Muskelwachstum nach Satzzahl pro Übung (Krieger, 2010; 8 Studien). 2–3 und 4–6 Sätze waren nicht signifikant verschieden. Für die einzelnen Stufen sind im Abstract keine Intervalle angegeben.",
+     "type": "lineci",
+     "data": [
+      {
+       "l": "1 Satz",
+       "es": 0.24
+      },
+      {
+       "l": "2–3 Sätze",
+       "es": 0.34
+      },
+      {
+       "l": "4–6 Sätze",
+       "es": 0.44
+      }
+     ],
+     "opts": {
+      "max": 0.6,
+      "ticks": [
+       0,
+       0.2,
+       0.4,
+       0.6
+      ],
+      "xlab": "Sätze pro Übung und Einheit",
+      "src": "Krieger, 2010"
+     }
     }
    ],
    "s": [
     "schoenfeld2017v",
+    "krieger2010",
     "pelland2026",
     "acsm2026",
     "bazvalle2021",
@@ -1297,6 +1330,15 @@
    "pmid": "42879811",
    "apa": "Dias, N., Silva, D., Camargo, J., Nacafucasaco, E., Chaves, T. &amp; Libardi, C. (2026). Where are the female participants in resistance training and muscle hypertrophy research? A review of gender/sex representation. <em>Applied Physiology, Nutrition, and Metabolism, 51</em>, 1–10.",
    "doi": "10.1139/apnm-2026-0087"
+  },
+  "krieger2010": {
+   "short": "Krieger, 2010",
+   "year": 2010,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "20300012",
+   "apa": "Krieger, J. W. (2010). Single vs. multiple sets of resistance exercise for muscle hypertrophy: a meta-analysis. <em>Journal of Strength and Conditioning Research, 24</em>(4), 1150–9.",
+   "doi": "10.1519/JSC.0b013e3181d4d436"
   }
  },
  "def": {

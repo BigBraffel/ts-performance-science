@@ -17,7 +17,7 @@ Konfiguration (Navigation, Themenliste), Hilfsfunktionen und globaler Zustand
 - `SUPPS` – Z. 163
 - `TAGS` – Z. 167
 
-## js/themen.js (352 Zeilen)
+## js/themen.js (364 Zeilen)
 Navigation, Laden und Darstellung eines Themas inkl. Wirkungsübersicht und Zielgruppen
 
 - `routeOf(hash)` – Z. 3 – ----- Navigation -----
@@ -36,29 +36,31 @@ Navigation, Laden und Darstellung eines Themas inkl. Wirkungsübersicht und Ziel
 - `LV_NAMES` – Z. 84
 - `srcLevel(type)` – Z. 85
 - `rankFindings(v, t)` – Z. 93
-- `renderTopic(t)` – Z. 107
-- `LT_TEXT` – Z. 220 – ----- Wirkungsübersicht -----
-- `evLetter(it, sources)` – Z. 221
-- `EFF_TEXT` – Z. 231
-- `effClass(it)` – Z. 232
-- `ltHTML(it, sources, small)` – Z. 239
-- `AREAS` – Z. 244
-- `KAT` – Z. 245
-- `ICON_DOC` – Z. 249
-- `ICON_PERS` – Z. 250
-- `effLabel(it)` – Z. 251
-- `effGlyph(it)` – Z. 259
-- `newestYear(keys, sources)` – Z. 269
-- `oldNote(keys, sources)` – Z. 270
-- `ZG` – Z. 278
-- `ZG_KURZ` – Z. 279
-- `zgButtons(id)` – Z. 282
-- `mergeRows(items, sources, kat)` – Z. 286
-- `mxRow(it, opt)` – Z. 308
-- `mxGroup(title, sub, items, opt, open = true)` – Z. 318
-- `MX_COLS` – Z. 325
-- `renderMx()` – Z. 326
-- `mxLegend()` – Z. 332
+- `DOS_ART` – Z. 108 – Dosierung: Mindestdosis, Obergrenze des Nutzens, Nebenwirkungen, Sicherheitsgrenze – nur Werte aus den zitiert
+- `dosisHTML(t)` – Z. 109
+- `renderTopic(t)` – Z. 117
+- `LT_TEXT` – Z. 232 – ----- Wirkungsübersicht -----
+- `evLetter(it, sources)` – Z. 233
+- `EFF_TEXT` – Z. 243
+- `effClass(it)` – Z. 244
+- `ltHTML(it, sources, small)` – Z. 251
+- `AREAS` – Z. 256
+- `KAT` – Z. 257
+- `ICON_DOC` – Z. 261
+- `ICON_PERS` – Z. 262
+- `effLabel(it)` – Z. 263
+- `effGlyph(it)` – Z. 271
+- `newestYear(keys, sources)` – Z. 281
+- `oldNote(keys, sources)` – Z. 282
+- `ZG` – Z. 290
+- `ZG_KURZ` – Z. 291
+- `zgButtons(id)` – Z. 294
+- `mergeRows(items, sources, kat)` – Z. 298
+- `mxRow(it, opt)` – Z. 320
+- `mxGroup(title, sub, items, opt, open = true)` – Z. 330
+- `MX_COLS` – Z. 337
+- `renderMx()` – Z. 338
+- `mxLegend()` – Z. 344
 
 ## js/seiten.js (544 Zeilen)
 Werkzeugseiten: Übersicht, Suche, Neu, Mein Ziel, Start, Vergleich, Risiken, Wechselwirkungen, Stack, Mythen, Teilen, Melden
@@ -139,7 +141,7 @@ Einführung (Tour), Haftungsausschluss, „Für dich berechnet“, Glossar, Fors
 - `loadKonsens(id)` – Z. 357
 - `loadScreening(id)` – Z. 366
 
-## js/diagramme.js (147 Zeilen)
+## js/diagramme.js (169 Zeilen)
 Tooltip, Tabellen und Diagrammtypen (CHARTS)
 
 - `showTip(evt, html)` – Z. 5

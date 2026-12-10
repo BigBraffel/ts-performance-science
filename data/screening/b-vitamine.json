@@ -3285,7 +3285,8 @@
   "42383022": "S",
   "41487001": "P",
   "43092876": "X",
-  "34478339": "A"
+  "34478339": "A",
+  "37207271": "A"
  },
  "d": {
   "9569395": {
@@ -3418,6 +3419,12 @@
    "t": "Folic acid supplementation and blood pressure: a GRADE-assessed systematic review and dose-response meta-analysis of 41,633 participants.",
    "y": "2023",
    "j": "Critical reviews in food science and nutrition",
+   "n": ""
+  },
+  "37207271": {
+   "t": "Scientific opinion on the tolerable upper intake level for vitamin B6.",
+   "y": "2023",
+   "j": "EFSA journal. European Food Safety Authority",
    "n": ""
   }
  }

@@ -1085,6 +1085,66 @@
    "pmid": "34478339",
    "apa": "Asbaghi, O., Salehpour, S., Rezaei Kelishadi, M., Bagheri, R., Ashtary-Larky, D., Nazarian, B., Mombaini, D., Ghanavati, M., Clark, C. C. T., Wong, A. &amp; Naeini, A. A. (2023). Folic acid supplementation and blood pressure: A GRADE-assessed systematic review and dose-response meta-analysis of 41,633 participants. <em>Critical Reviews in Food Science and Nutrition, 63</em>(13), 1846–1861.",
    "doi": "10.1080/10408398.2021.1968787"
+  },
+  "efsa2023": {
+   "short": "EFSA NDA Panel, 2023",
+   "year": 2023,
+   "type": "Positionspapier",
+   "basis": "Abstract",
+   "pmid": "37207271",
+   "apa": "EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA). (2023). Scientific opinion on the tolerable upper intake level for vitamin B6. <em>EFSA Journal, 21</em>(5), Artikel e08006.",
+   "doi": "10.2903/j.efsa.2023.8006"
   }
- }
+ },
+ "dosis": [
+  {
+   "titel": "Vitamin B6, Gesamtzufuhr pro Tag",
+   "opts": {
+    "min": 0,
+    "max": 56,
+    "ticks": [
+     0,
+     10,
+     20,
+     30,
+     40,
+     50
+    ],
+    "unit": "mg",
+    "vor": [
+     "e2",
+     "zulässig"
+    ]
+   },
+   "marks": [
+    {
+     "art": "safe",
+     "w": 12,
+     "l": "Höchstmenge (UL)",
+     "t": "EFSA-Höchstmenge für Erwachsene: 12 mg/Tag aus Nahrung und Supplementen.",
+     "s": [
+      "efsa2023"
+     ],
+     "zone": [
+      "e3",
+      "über der Höchstmenge"
+     ]
+    },
+    {
+     "art": "nw",
+     "w": 50,
+     "l": "Nervenschäden ab",
+     "t": "Bezugspunkt für Nervenschäden (periphere Neuropathie) aus einer Fall-Kontroll-Studie und Fallberichten.",
+     "s": [
+      "efsa2023"
+     ],
+     "zone": [
+      "e4",
+      "Nervenschäden berichtet"
+     ]
+    }
+   ],
+   "hinweis": "Viele B-Komplex- und Magnesiumpräparate enthalten B6 – die Mengen aus mehreren Produkten addieren sich."
+  }
+ ]
 }

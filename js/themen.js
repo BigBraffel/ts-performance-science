@@ -104,6 +104,16 @@ function rankFindings(v, t) {
     return { k, i, lv, yr, n };
   }).sort((a, b) => a.lv - b.lv || b.n - a.n || b.yr - a.yr || a.i - b.i);
 }
+/* Dosierung: Mindestdosis, Obergrenze des Nutzens, Nebenwirkungen, Sicherheitsgrenze – nur Werte aus den zitierten Quellen */
+const DOS_ART = { med: "Mindestens wirksam", max: "Obergrenze des Nutzens", nw: "Mehr Nebenwirkungen ab", safe: "Sicherheitsgrenze" };
+function dosisHTML(t) {
+  return `<h3 class="dos-h">Dosierung: Minimum, Maximum, Sicherheit</h3>
+    <p class="lead">Wie viel braucht es mindestens, ab wann bringt mehr nichts mehr, und wo beginnen Risiken? Grün ist der Bereich mit Nutzen, gelb kostet nur noch Geld ohne Zusatznutzen, orange und rot bedeuten mehr Nebenwirkungen bzw. Überschreitung der Sicherheitsgrenze. Fehlt eine Grenze, ist sie nicht erforscht.</p>
+    ${t.dosis.map((d, i) => `<figure class="fig wide card dos" style="margin:0 0 12px"><h5>${d.titel}</h5>
+      <div class="chart" id="dos-${i}"></div><details class="table-view"><summary>Als Tabelle</summary><div id="dos-${i}-tbl"></div></details>
+      <ul class="dos-l">${d.marks.map(m => `<li><b>${m.l || DOS_ART[m.art]}: ${String(m.w).replace(".", ",")} ${d.opts.unit || ""}</b> – ${m.t} <span class="cite">${citeList(m.s)}</span></li>`).join("")}</ul>
+      ${d.hinweis ? `<p class="cap">${d.hinweis}</p>` : ""}</figure>`).join("")}`;
+}
 function renderTopic(t) {
   const srcN = Object.keys(t.sources).length;
   const years = Object.values(t.sources).map(s => s.year).filter(Boolean);
@@ -140,6 +150,7 @@ function renderTopic(t) {
     <p class="lead">${t.rxlead}</p>
     <div class="rx">${t.rx.map(c => `<div class="card"><span class="label">${c.label}</span><span class="value">${c.value}</span><p>${c.text}</p><span class="cite">[${c.cite}]</span></div>`).join("")}</div>
     ${t.note ? `<p class="note">${t.note}</p>` : ""}
+    ${t.dosis ? dosisHTML(t) : ""}
     ${SUPPS.includes(t.id) ? `<div id="konsens"></div>` : ""}
   </section>
   ${selbstHTML(t)}
@@ -153,7 +164,7 @@ function renderTopic(t) {
           <div><h4>Befunde, nach Aussagekraft geordnet</h4><ol class="findings">${rankFindings(v, t).map(f => `<li class="lv${f.lv}"><span class="lvl">${LV_NAMES[f.lv]}${f.n ? " · " + f.n + " Studien" : ""}${f.yr ? " · " + f.yr : ""}</span><span>${f.k}</span></li>`).join("")}</ol></div>
           <div><h4>Quellen</h4><ul>${v.s.map(k => `<li><a href="#ref-${k}">${t.sources[k].short}</a> · ${t.sources[k].type}</li>`).join("")}</ul></div>
           ${v.figs && v.figs.length ? `<div class="figrow">${v.figs.map(f => `
-            <figure class="fig${f.wide || f.type === "forest" || f.type === "dots" ? " wide" : ""}" style="margin:0">
+            <figure class="fig${f.wide || f.type === "dosis" || f.type === "forest" || f.type === "dots" ? " wide" : ""}" style="margin:0">
               <h5>${f.title}</h5><div class="chart chart-${f.type}" id="${f.id}"></div>
               <figcaption class="cap">${f.cap}</figcaption>
               <details class="table-view"><summary>Als Tabelle anzeigen</summary><div class="tbl-wrap" id="${f.id}-tbl"></div></details>
@@ -211,6 +222,7 @@ function renderTopic(t) {
   renderTimeline();
   $("tl-filters").addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (!b) return; active = b.dataset.f; renderTimeline(); });
   t.vars.forEach(v => (v.figs || []).forEach(f => CHARTS[f.type](f.id, f.data, f.opts || {})));
+  (t.dosis || []).forEach((d, i) => CHARTS.dosis(`dos-${i}`, d.marks, d.opts));
   (t.trend || []).forEach(f => CHARTS.trend(f.id, f.data.map(d => ({ ...d, sub: t.sources[d.s].short })), f.opts));
   loadScreening(t.id);
   if (SUPPS.includes(t.id)) loadKonsens(t.id);

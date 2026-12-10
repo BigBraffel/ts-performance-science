@@ -1348,5 +1348,50 @@
     }
    ]
   }
+ ],
+ "dosis": [
+  {
+   "titel": "Kreatin-Monohydrat pro Tag",
+   "opts": {
+    "min": 0,
+    "max": 34,
+    "ticks": [
+     0,
+     5,
+     10,
+     15,
+     20,
+     25,
+     30
+    ],
+    "unit": "g"
+   },
+   "marks": [
+    {
+     "art": "med",
+     "w": 3,
+     "l": "Erhaltung ab",
+     "t": "In Studien meist 3–5 g täglich; laut ISSN-Positionspapier ist etwa 3 g/Tag über die Lebensspanne gesundheitlich sinnvoll.",
+     "s": [
+      "kreider2017",
+      "desai2024"
+     ]
+    },
+    {
+     "art": "safe",
+     "w": 30,
+     "l": "Untersucht bis",
+     "t": "Bis 30 g/Tag über bis zu 5 Jahre bei Gesunden sicher und gut verträglich; darüber fehlen Daten.",
+     "s": [
+      "kreider2017"
+     ],
+     "zone": [
+      "e3",
+      "nicht untersucht"
+     ]
+    }
+   ],
+   "hinweis": "Eine Ladephase mit 20 g/Tag über 5–7 Tage war in vielen Studien üblich und füllt die Speicher schneller; danach reicht die Erhaltungsdosis. Mehr als die Erhaltungsdosis kostet nur Geld, eine klare Obergrenze des Nutzens nennen die Quellen nicht."
+  }
  ]
 }

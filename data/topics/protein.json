@@ -1393,5 +1393,42 @@
     }
    ]
   }
+ ],
+ "dosis": [
+  {
+   "titel": "Gesamte Proteinzufuhr bei Krafttraining",
+   "opts": {
+    "min": 0.8,
+    "max": 3.4,
+    "ticks": [
+     1,
+     1.5,
+     2,
+     2.5,
+     3
+    ],
+    "unit": "g/kg",
+    "vor": [
+     "e1",
+     "mehr Protein: mehr Zuwachs"
+    ]
+   },
+   "marks": [
+    {
+     "art": "max",
+     "w": 1.62,
+     "l": "Plateau ab",
+     "t": "Über eine Gesamtzufuhr von 1,62 g/kg/Tag hinaus brachte zusätzliches Protein im Mittel keinen weiteren Zuwachs an fettfreier Masse.",
+     "s": [
+      "morton2018"
+     ],
+     "zone": [
+      "em",
+      "kein weiterer Muskelzuwachs"
+     ]
+    }
+   ],
+   "hinweis": "Das Plateau ist ein Mittelwert über viele Studien; im Kaloriendefizit liegt der Bedarf höher (siehe Energiebilanz). Höhere Mengen schadeten gesunden Nieren nicht, kosten aber Geld und Platz im Speiseplan."
+  }
  ]
 }

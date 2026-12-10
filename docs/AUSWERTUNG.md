@@ -128,6 +128,13 @@ Jede Wirkung in `matrix` hat `pop` (Zielgruppe der Studien: `alle`, `einsteiger`
 - Danach `"basis": "Volltext"` setzen und die PMID in `data/quellencheck_stand.json` unter `gesichtet.volltext` mit kurzer Notiz eintragen (z. B. „Werte bestätigt“ oder „Subgruppe Trainierte ergänzt“). Änderungen an Aussagen kommen ins Changelog des Themas.
 - Die Lizenz (`offene_lizenz`) erlaubt nicht, Text oder Abbildungen zu kopieren; zusammenfassen und zitieren wie bei Abstracts.
 
+## Dosierung und Kosten-Nutzen (Feld `dosis`, Abbildungstyp `dosis`)
+
+- Supplementseiten können `dosis: [{titel, opts:{min,max,ticks,unit,vor?}, marks:[{art,w,l,t,s,zone?}], hinweis}]` haben. `art`: `med` (Mindestdosis mit belegtem Effekt), `max` (darüber kein Zusatznutzen), `nw` (mehr Nebenwirkungen ab), `safe` (Höchstmenge/UL bzw. untersuchte sichere Menge). `zone` überschreibt Farbe und Text des Bereichs rechts der Marke, `opts.vor` den Bereich links der ersten Marke.
+- Nur Werte, die eine zitierte Quelle wörtlich nennt (Abstract oder Positionspapier); fehlt eine Grenze, wird sie weggelassen, nicht geschätzt. Höchstmengen bevorzugt aus EFSA-Gutachten (UL, „safe level“), mit Hinweis, ob sie für die Gesamtzufuhr gelten.
+- Neue Erkenntnisse (z. B. neue Dosis-Wirkungs-Metaanalysen, neue EFSA-Gutachten) ändern die Marken; widersprechen Studiendosen der Höchstmenge, steht das im `hinweis`.
+- Trainingsvariablen nutzen denselben Typ als Abbildung (`type: "dosis"`, `data` = Marken), z. B. Wochensätze für Kraft; abnehmenden Nutzen zeigen `lineci`-Abbildungen aus berichteten Stufenwerten.
+
 ## Code sauber halten
 Aufbau: `index.html` ist nur das Gerüst; Gestaltung in `css/style.css`, Programmcode in `js/` (`grundlagen` → `themen` → `seiten` → `werkzeuge` → `diagramme` → `app`, in dieser Reihenfolge geladen; `app.js` startet die Seite und bleibt die letzte). Neue Dateien in `index.html`, `sw.js` und der Liste in `js/app.js` (`speichernAlles`) eintragen und `CACHE` in `sw.js` hochzählen.
 Graphify: Das Repository ist bei Graphify indexiert (Codegraph aus Funktionen, Aufrufen und Abhängigkeiten). Vor dem Löschen oder Umbauen einer Funktion mit `graphify_callers` bzw. `graphify_impact` prüfen, wer sie nutzt; der Graph beschreibt den Stand des angegebenen Commits, bei neueren Änderungen die Datei selbst lesen. Ist Graphify nicht verfügbar, genügt `tools/pruefen.py` plus Textsuche.

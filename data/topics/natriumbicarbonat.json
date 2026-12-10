@@ -1207,5 +1207,48 @@
    "doi": "10.3390/metabo16090658",
    "pmcid": "PMC13609103"
   }
- }
+ },
+ "dosis": [
+  {
+   "titel": "Natriumbicarbonat als Einzeldosis",
+   "opts": {
+    "min": 0,
+    "max": 0.55,
+    "ticks": [
+     0,
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5
+    ],
+    "unit": "g/kg"
+   },
+   "marks": [
+    {
+     "art": "med",
+     "w": 0.2,
+     "l": "Mindestens wirksam",
+     "t": "Kleinste Einzeldosis mit Leistungsverbesserung.",
+     "s": [
+      "grgic2021"
+     ]
+    },
+    {
+     "art": "max",
+     "w": 0.3,
+     "l": "Optimal",
+     "t": "Optimale Dosis; 0,4–0,5 g/kg brachten keinen Zusatznutzen, aber häufigere und stärkere Magen-Darm-Beschwerden.",
+     "s": [
+      "grgic2021"
+     ],
+     "zone": [
+      "e3",
+      "kein Zusatznutzen, mehr Beschwerden"
+     ]
+    }
+   ],
+   "hinweis": "Gilt für eine einzelne Dosis 60–180 Minuten vorher. Mehrtägige Protokolle verteilen 0,4–0,5 g/kg pro Tag auf mehrere kleine Portionen."
+  }
+ ]
 }

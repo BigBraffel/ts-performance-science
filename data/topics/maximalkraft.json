@@ -429,6 +429,56 @@
      }
     },
     {
+     "id": "mk-kn",
+     "wide": true,
+     "title": "Kosten-Nutzen: Wochensätze pro Muskelgruppe für Kraft",
+     "cap": "Grün: hier entsteht der Großteil des Kraftzuwachses. Gelb: weitere Sätze kosten Zeit und Erholung, bringen für die Kraft aber keinen verlässlichen Zusatznutzen mehr (Pelland et al., 2024, Preprint; abnehmende Erträge bestätigt von Pelland et al., 2026, und Lyristakis et al., 2026). Für Muskelaufbau liegt die Grenze höher (siehe Hypertrophie).",
+     "type": "dosis",
+     "data": [
+      {
+       "art": "med",
+       "w": 1,
+       "l": "Mindestdosis",
+       "t": "1 Satz pro Woche überschreitet bereits den kleinsten messbaren Effekt",
+       "s": [
+        "pelland2024",
+        "androulakis2020"
+       ]
+      },
+      {
+       "art": "max",
+       "w": 5,
+       "l": "Kaum Zusatznutzen ab",
+       "t": "ab etwa 5 Sätzen pro Muskelgruppe kein verlässlicher weiterer Kraftzuwachs",
+       "s": [
+        "pelland2024"
+       ],
+       "zone": [
+        "em",
+        "mehr Zeit und Ermüdung, kaum mehr Kraft"
+       ]
+      }
+     ],
+     "opts": {
+      "min": 0,
+      "max": 12,
+      "ticks": [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10,
+       12
+      ],
+      "unit": "",
+      "vor": [
+       "e0",
+       "kein Training"
+      ]
+     }
+    },
+    {
      "id": "fig-eff",
      "title": "Abnehmender Ertrag je weiterem Satz",
      "cap": "Zusätzliche Wochensätze pro Muskelgruppe, die nötig sind, um den Kraftzuwachs um den kleinsten messbaren Effekt (3,96 %) zu steigern (Pelland et al., 2024, Preprint). Je höher der Balken, desto weniger bringt ein weiterer Satz.",

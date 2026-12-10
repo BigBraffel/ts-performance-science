@@ -1563,5 +1563,63 @@
    "apa": "Irwin, C., Khalesi, S., Desbrow, B. &amp; McCartney, D. (2020). Effects of acute caffeine consumption following sleep loss on cognitive, physical, occupational and driving performance: A systematic review and meta-analysis. <em>Neuroscience and Biobehavioral Reviews, 108</em>, 877–888.",
    "doi": "10.1016/j.neubiorev.2019.12.008"
   }
- }
+ },
+ "dosis": [
+  {
+   "titel": "Koffein vor der Belastung",
+   "opts": {
+    "min": 0,
+    "max": 11,
+    "ticks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "mg/kg"
+   },
+   "marks": [
+    {
+     "art": "med",
+     "w": 0.9,
+     "l": "Kraft schon ab",
+     "t": "Im Krafttraining wirkten bereits 0,9–2 mg/kg ähnlich stark wie höhere Dosen; allgemein kann die Mindestdosis bei etwa 2 mg/kg liegen.",
+     "s": [
+      "grgic2022",
+      "guest2021"
+     ]
+    },
+    {
+     "art": "max",
+     "w": 6,
+     "l": "Gut belegt bis",
+     "t": "3–6 mg/kg verbessern die Leistung zuverlässig; im Zeitfahren war etwa 3 mg/kg am wirksamsten.",
+     "s": [
+      "guest2021",
+      "xue2025"
+     ],
+     "zone": [
+      "em",
+      "kein Zusatznutzen belegt"
+     ]
+    },
+    {
+     "art": "nw",
+     "w": 9,
+     "l": "Viele Nebenwirkungen ab",
+     "t": "Sehr hohe Dosen wie 9 mg/kg gehen mit vielen Nebenwirkungen einher und sind für die Wirkung nicht nötig.",
+     "s": [
+      "guest2021"
+     ],
+     "zone": [
+      "e3",
+      "mehr Nebenwirkungen, kein Nutzen"
+     ]
+    }
+   ],
+   "hinweis": "Bei 70 kg entsprechen 3 mg/kg etwa 210 mg. Schlechterer Schlaf und Unruhe können schon bei üblichen Dosen auftreten und hängen von der Person ab."
+  }
+ ]
 }
