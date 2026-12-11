@@ -1,6 +1,6 @@
 /* TS Performance Science – Sync- und Erinnerungs-Server (Cloudflare Worker, kostenloser Tarif)
    - /daten: verschlüsselter Datenblock je Sync-Schlüssel (der Server kann ihn nicht lesen)
-   - /push, /timer, /meldung: Push-Erinnerungen (Supplemente, Trainingstag, Pausenende)
+   - /push, /timer, /meldung: Push-Erinnerungen (Supplemente, Trainingstag, Einnahme vor dem Training, Pausenende)
    - jede Minute (Cron): fällige Erinnerungen senden; Web Push ohne Nutzlast, der Service Worker holt den Text über /meldung
    KV-Schlüssel: d:<h> Daten · p:<h> Push-Einstellungen · t:<h> laufende Pause · m:<h> letzte Meldung · idx Liste aller h · vapid Schlüsselpaar */
 const ERLAUBT = ["https://bigbraffel.github.io"];
@@ -73,6 +73,13 @@ async function takt(env) {
       p.training.gemeldet = o.tag; geaendert = true;
       if (!(await melden(env, h, p, { titel: "Heute ist Trainingstag", text: "Dein Wochenplan für heute wartet.", url: "#training", tag: "training-erinnerung" }))) continue;
     }
+    /* Vorher-Erinnerungen (z. B. Koffein vor einer Einheit mit Uhrzeit); höchstens 2 h nach dem Zeitpunkt nachgeholt */
+    for (const [i, v] of (p.vor || []).entries()) {
+      const g = (p.vorG = p.vorG && p.vorG.tag === o.tag ? p.vorG : { tag: o.tag, n: [] });
+      if (v.wt !== o.wt || o.min < v.min || o.min > v.min + 120 || g.n.includes(i)) continue;
+      g.n.push(i); geaendert = true;
+      await melden(env, h, p, { titel: v.titel, text: v.text, url: "#coach", tag: `vor-${i}` });
+    }
     if (geaendert) await env.KV.put(`p:${h}`, JSON.stringify(p));
     if (p.timer) {
       const t = await env.KV.get(`t:${h}`, "json");
@@ -103,7 +110,9 @@ export default {
         if (!b.sub || !/^https:\/\//.test(b.sub.endpoint || "")) return antwort(req, { fehler: "Abo fehlt" }, 400);
         const p = { sub: b.sub, tz: String(b.tz || "Europe/Berlin").slice(0, 60), timer: !!b.timer,
           supp: b.supp ? { an: !!b.supp.an, zeit: String(b.supp.zeit || "08:00").slice(0, 5), genommen: String(b.supp.genommen || "").slice(0, 10), gemeldet: (alt.supp || {}).gemeldet || "" } : null,
-          training: b.training ? { an: !!b.training.an, zeit: String(b.training.zeit || "07:00").slice(0, 5), tage: (b.training.tage || []).slice(0, 7).map(Boolean), gemeldet: (alt.training || {}).gemeldet || "" } : null };
+          training: b.training ? { an: !!b.training.an, zeit: String(b.training.zeit || "07:00").slice(0, 5), tage: (b.training.tage || []).slice(0, 7).map(Boolean), gemeldet: (alt.training || {}).gemeldet || "" } : null,
+          vor: (Array.isArray(b.vor) ? b.vor : []).slice(0, 14).map((v) => ({ wt: Math.min(6, Math.max(0, v.wt | 0)), min: Math.min(1439, Math.max(0, v.min | 0)), titel: String(v.titel || "").slice(0, 80), text: String(v.text || "").slice(0, 160) })),
+          vorG: alt.vorG || {} };
         await env.KV.put(`p:${h}`, JSON.stringify(p)); await idxAendern(env, h, true);
         return antwort(req, { ok: true });
       }

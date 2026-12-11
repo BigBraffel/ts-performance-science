@@ -1,8 +1,8 @@
 /* Online-Sicherung und Push-Erinnerungen über den eigenen Sync-Server (worker/, Cloudflare).
    Daten (Trainingsplan, Tagebuch, Stack, Erinnerung) werden im Browser mit einem Passwort verschlüsselt (PBKDF2 + AES-GCM);
-   der Server sieht nur unlesbaren Text. Für Erinnerungen kennt er nur Uhrzeiten, Wochentage mit Training und das Push-Abo. */
+   der Server sieht nur unlesbaren Text. Für Erinnerungen kennt er nur Uhrzeiten, Wochentage mit Training, die Texte der Vorher-Erinnerungen und das Push-Abo. */
 const SY_KEY = "fs-sync", SY_DATEN = ["fs-training", "fs-stack", "fs-erinnerung"];
-function syGet() { try { return Object.assign({ key: "", lokal: 0, remote: 0, zuletzt: 0, push: false, timer: true, supp: true, training: false, tzeit: "07:00", pushStand: "" }, JSON.parse(localStorage.getItem(SY_KEY) || "{}")); } catch (e) { return { key: "" }; } }
+function syGet() { try { return Object.assign({ key: "", lokal: 0, remote: 0, zuletzt: 0, push: false, timer: true, supp: true, training: false, vor: false, tzeit: "07:00", pushStand: "" }, JSON.parse(localStorage.getItem(SY_KEY) || "{}")); } catch (e) { return { key: "" }; } }
 function sySet(s) { try { localStorage.setItem(SY_KEY, JSON.stringify(s)); } catch (e) {} }
 let syApi = null;
 async function syApiUrl() {
@@ -91,7 +91,7 @@ async function syPushAbgleich(force) {
   const sub = await syAbo(false); if (!sub) return;
   let eri = {}; try { eri = JSON.parse(localStorage.getItem("fs-erinnerung") || "{}"); } catch (e) {}
   const tage = (typeof trPlan === "function" ? trPlan().tage : []).map((t) => t.length > 0);
-  const nutz = { sub: sub.toJSON(), tz: syTz(), timer: !!s.timer, supp: { an: !!s.supp, zeit: eri.zeit || "08:00", genommen: eri.genommen || "" }, training: { an: !!s.training, zeit: s.tzeit || "07:00", tage } };
+  const nutz = { sub: sub.toJSON(), tz: syTz(), timer: !!s.timer, supp: { an: !!s.supp, zeit: eri.zeit || "08:00", genommen: eri.genommen || "" }, training: { an: !!s.training, zeit: s.tzeit || "07:00", tage }, vor: s.vor && typeof coVorherListe === "function" ? coVorherListe() : [] };
   const z = JSON.stringify(nutz); if (!force && z === s.pushStand) return;
   await syAnfrage("/push", { method: "PUT", body: z }); s.pushStand = z; sySet(s);
 }
@@ -134,6 +134,7 @@ async function renderSync() {
       ${s.push ? `<label class="eri-check"><input type="checkbox" data-syopt="supp"${s.supp ? " checked" : ""}> Supplement-Erinnerung (Uhrzeit wie im <a href="#stack">Supplement-Stack</a>)</label>
       <label class="eri-check"><input type="checkbox" data-syopt="training"${s.training ? " checked" : ""}> Trainingstag-Erinnerung an Tagen mit Einheit im Wochenplan</label>
       <label>Uhrzeit Trainingstag-Erinnerung<input type="time" id="sy-tzeit" value="${esc(s.tzeit)}"></label>
+      <label class="eri-check"><input type="checkbox" data-syopt="vor"${s.vor ? " checked" : ""}> Erinnerung vor dem Training: Supplemente aus dem Stack (z. B. Koffein) zur passenden Zeit vor Einheiten mit Uhrzeit</label>
       <label class="eri-check"><input type="checkbox" data-syopt="timer"${s.timer ? " checked" : ""}> Pausenende melden, wenn die App im Hintergrund ist</label>
       <p class="cap">Der Server prüft jede Minute; Erinnerungen und Pausenende können daher bis zu etwa einer Minute später kommen.</p>` : ""}`}
     </div>`}

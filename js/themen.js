@@ -50,11 +50,11 @@ async function load() {
   const r = routeOf(location.hash);
   if (r.topic !== "suche") $("q").value = "";
   renderNav(location.hash.replace("#", "") || r.topic);
-  const bb = SUPPS.includes(r.topic) || ["vergleich", "sicherheit", "wechselwirkungen"].includes(r.topic) ? "supplemente" : ["stack", "sync"].includes(r.topic) ? "training" : r.topic;
+  const bb = SUPPS.includes(r.topic) || ["vergleich", "sicherheit", "wechselwirkungen"].includes(r.topic) ? "supplemente" : ["stack", "sync", "coach"].includes(r.topic) ? "training" : r.topic;
   document.querySelectorAll("[data-bb]").forEach(a => { const on = a.dataset.bb === bb; a.classList.toggle("active", on); if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   spyEls = [];
   const PAGE_FN = { supplemente: renderSupOverview, suche: renderSearch, neu: renderNews, glossar: renderGlossar, hinweis: renderHinweis, datenschutz: renderDatenschutz,
-    start: renderStart, ziel: renderZiel, mythen: renderMythen, vergleich: renderVergleich, sicherheit: renderSicherheit, wechselwirkungen: renderWW, stack: renderStack, training: renderTraining, sync: renderSync, arbeitsweise: renderArbeitsweise };
+    start: renderStart, ziel: renderZiel, mythen: renderMythen, vergleich: renderVergleich, sicherheit: renderSicherheit, wechselwirkungen: renderWW, stack: renderStack, training: renderTraining, coach: renderCoach, sync: renderSync, arbeitsweise: renderArbeitsweise };
   if (PAGE_FN[r.topic]) return PAGE_FN[r.topic]();
   if (!AVAILABLE.includes(r.topic)) return renderPlanned(r.topic);
   if (!cache[r.topic]) {

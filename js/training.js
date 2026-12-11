@@ -19,7 +19,7 @@ const TR_UEBUNGEN = [
     ["kickback", "Gesäß-Kickback (Maschine/Kabel)", ["hueft"]], ["abduktoren", "Abduktorenmaschine", ["hueft"]], ["adduktorenm", "Adduktorenmaschine", ["adduktoren"]],
     ["copenhagen", "Copenhagen Plank (Sekunden)", ["adduktoren"], 1, 1], ["wadenst", "Wadenheben stehend", ["waden"]], ["wadensi", "Wadenheben sitzend", ["waden"]],
     ["wadenpresse", "Wadenheben an der Beinpresse", ["waden"]], ["tibialis", "Tibialis-Heben", ["waden"]]]],
-  ["Körpergewicht", [["klimmzug", "Klimmzüge", ["ruecken", "arme"], 1], ["chinup", "Chin-ups (Untergriff)", ["ruecken", "arme"], 1], ["dips", "Dips", ["brust", "arme"], 1], ["liegestuetz", "Liegestütze", ["brust"], 1], ["muscleup", "Muscle-up", ["ruecken", "brust"], 1], ["hspu", "Handstand-Liegestütze", ["schulter"], 1], ["pistol", "Pistol Squat", ["beine"], 1], ["ringrudern", "Rudern am Ring / Australian Pull-up", ["ruecken"], 1], ["nordic", "Nordic Hamstring Curl", ["hueft"], 1], ["beinheben", "Hängendes Beinheben", ["rumpf"], 1], ["lsit", "L-Sit (Sekunden)", ["rumpf"], 1, 1], ["frontlever", "Front Lever (Sekunden)", ["ruecken", "rumpf"], 1, 1], ["planche", "Planche (Sekunden)", ["schulter"], 1, 1], ["handstand", "Handstand (Sekunden)", ["schulter"], 1, 1]]],
+  ["Körpergewicht", [["klimmzug", "Klimmzüge", ["ruecken", "arme"], 1], ["negklimmzug", "Negativ-Klimmzüge", ["ruecken", "arme"], 1], ["chinup", "Chin-ups (Untergriff)", ["ruecken", "arme"], 1], ["dips", "Dips", ["brust", "arme"], 1], ["liegestuetz", "Liegestütze", ["brust"], 1], ["knieliegestuetz", "Knieliegestütze", ["brust"], 1], ["pikeliegestuetz", "Pike-Liegestütze", ["schulter"], 1], ["muscleup", "Muscle-up", ["ruecken", "brust"], 1], ["hspu", "Handstand-Liegestütze", ["schulter"], 1], ["pistol", "Pistol Squat", ["beine"], 1], ["assistpistol", "Pistol Squat mit Hilfe (Box oder Halt)", ["beine"], 1], ["ringrudern", "Rudern am Ring / Australian Pull-up", ["ruecken"], 1], ["nordic", "Nordic Hamstring Curl", ["hueft"], 1], ["beinheben", "Hängendes Beinheben", ["rumpf"], 1], ["lsit", "L-Sit (Sekunden)", ["rumpf"], 1, 1], ["tuckfrontlever", "Tuck Front Lever (Sekunden)", ["ruecken", "rumpf"], 1, 1], ["frontlever", "Front Lever (Sekunden)", ["ruecken", "rumpf"], 1, 1], ["tuckplanche", "Tuck Planche (Sekunden)", ["schulter"], 1, 1], ["planche", "Planche (Sekunden)", ["schulter"], 1, 1], ["wandhandstand", "Handstand an der Wand (Sekunden)", ["schulter"], 1, 1], ["handstand", "Handstand (Sekunden)", ["schulter"], 1, 1]]],
 ];
 const TR_U = {}; TR_UEBUNGEN.forEach(([, l]) => l.forEach(([id, n, g, kg, s]) => { TR_U[id] = { n, g, kg: !!kg, s: !!s }; }));
 /* Suchbegriffe je Übung (englische Namen, Abkürzungen, Umgangssprache); die Suche toleriert zusätzlich Tippfehler */
@@ -31,7 +31,7 @@ const TR_ALIAS = {
   rdl: "romanian deadlift rdl gestreckte beine stiff leg", hipthrust: "hip thrust glute bridge gesäß", ausfallschritte: "lunges walking lunges ausfallschritt", bulgarisch: "bulgarian split squat split squat bss",
   klimmzug: "pull up pullup klimmzug obergriff", chinup: "chin up chinup untergriff", dips: "dip barren", liegestuetz: "push up pushup liegestütz", muscleup: "muscle up",
   hspu: "handstand push up hspu", pistol: "pistol squat einbeinige kniebeuge", ringrudern: "inverted row australian pull up ring row", nordic: "nordic curl nordic hamstring",
-  beinheben: "hanging leg raise knee raise beinheben bauch", lsit: "l sit", frontlever: "front lever", planche: "planche", handstand: "handstand",
+  beinheben: "hanging leg raise knee raise beinheben bauch", lsit: "l sit", frontlever: "front lever", planche: "planche", handstand: "handstand", negklimmzug: "negative pull up exzentrisch eccentric", knieliegestuetz: "knee push up knie", pikeliegestuetz: "pike push up", assistpistol: "assisted pistol box pistol", tuckfrontlever: "tuck front lever", tuckplanche: "tuck planche", wandhandstand: "wall handstand wand",
   beinstrecker: "leg extension beinstrecker quadrizeps maschine", hacksquat: "hack squat hackenschmidt hackschmidt", beinpresse45: "leg press beinpresse 45", beinpresseh: "leg press horizontal sitzende beinpresse",
   pendulum: "pendulum squat pendel", beltsquat: "belt squat gürtel kniebeuge", smithsquat: "smith machine squat multipresse smith", safetybar: "safety bar squat ssb",
   boxsquat: "box squat kasten", zercher: "zercher squat", goblet: "goblet squat kurzhantel kniebeuge kettlebell", sissy: "sissy squat",
@@ -112,18 +112,18 @@ function trGruppenSaetze(liste, nurOk) {
 }
 const trPlanListe = () => { const p = trPlan(); return p.tage.flat().map(id => p.eintraege[id]).filter(Boolean); };
 const trWochenListe = (woche) => TR.einheiten.filter(e => trWoche(e.datum) === woche);
+/* Hinweise beim Eintragen und Planen; Texte und Schwellen aus dem Regelwerk des Coachs (data/coach.json, js/coach.js) */
 function trHinweise(e, plan) {
-  const h = [], link = (t, v, x) => `<a href="#${t}" data-goto="var-${v}">${x}</a>`;
-  if (e.art !== "kraft") return h;
+  const h = []; if (e.art !== "kraft" || typeof CO === "undefined" || !CO) return h;
   if (e.ziel === "kraft") {
-    const w = trGruppenSaetze(plan ? trPlanListe() : trWochenListe(trWoche(e.datum)));
-    const eig = new Set(e.uebungen.flatMap(u => trUe(u.ue).g));
-    Object.entries(w).filter(([g, n]) => n > 5 && eig.has(g)).forEach(([g, n]) => h.push(`<b>${TR_GRUPPEN[g]}: ${n} Arbeitssätze ${plan ? "pro Woche im Plan" : "diese Woche"} mit Ziel Maximalkraft.</b> Ab etwa 5 Sätzen pro Muskelgruppe und Woche brachte mehr Volumen keinen verlässlichen Zusatznutzen für die Kraft (Pelland et al., 2024, Preprint); weitere Sätze kosten Zeit und Erholung. ${link("maximalkraft", "volumen", "Zur Studienlage →")}`));
+    const w = trGruppenSaetze(plan ? trPlanListe() : trWochenListe(trWoche(e.datum))), kv = coR("kraft_volumen").wert, eig = new Set(e.uebungen.flatMap(u => trUe(u.ue).g));
+    Object.entries(w).filter(([g, n]) => n > kv && eig.has(g)).forEach(([g, n]) => h.push(`<b>${TR_GRUPPEN[g]}: ${n} Arbeitssätze ${plan ? "pro Woche im Plan" : "diese Woche"} mit Ziel Maximalkraft.</b> ${coText("kraft_volumen")} ${coWarum("kraft_volumen")}`));
+    if (!plan && TR.pause.kraft < coR("kraft_pause").wert) h.push(`<b>Pause ${TR.pause.kraft} s:</b> ${coText("kraft_pause")} ${coWarum("kraft_pause")}`);
   }
   if (e.ziel === "hypertrophie") {
     e.uebungen.forEach(u => { const n = u.saetze.filter(s => s.typ === "arbeit").length;
-      if (n > 6) h.push(`<b>${esc(trUe(u.ue).n)}: ${n} Arbeitssätze in dieser Einheit.</b> Mehr als 4–6 Sätze pro Übung und Einheit sind kaum untersucht; 2–3 und 4–6 Sätze unterschieden sich nicht signifikant (Krieger, 2010), sehr viele Sätze pro Einheit gingen mit etwas weniger Zuwachs einher (Benito et al., 2020). Zusätzliches Volumen lieber auf eine weitere Einheit verteilen. ${link("hypertrophie", "volumen", "Zur Studienlage →")}`); });
-    if (TR.pause.hypertrophie > 90) h.push(`<b>Pause ${TR.pause.hypertrophie} s:</b> Für Muskelaufbau brachten Pausen über 90 s keinen weiteren Vorteil (Singer et al., 2024). ${link("hypertrophie", "pausen", "Zur Studienlage →")}`);
+      if (n > coR("hyp_einheit").wert) h.push(`<b>${esc(trUe(u.ue).n)}: ${n} Arbeitssätze in dieser Einheit.</b> ${coText("hyp_einheit")} ${coWarum("hyp_einheit")}`); });
+    if (TR.pause.hypertrophie > coR("hyp_pause").wert) h.push(`<b>Pause ${TR.pause.hypertrophie} s:</b> ${coText("hyp_pause")} ${coWarum("hyp_pause")}`);
   }
   return h;
 }
@@ -159,7 +159,7 @@ function trEinheitHTML(e, plan) {
   }
   return `<div class="tr-ues">${e.uebungen.map((u, ui) => `<article class="card tr-ue" data-u="${ui}">
       <div class="tr-ue-kopf"><h3>${esc(trUe(u.ue).n)}</h3><div class="tr-knoepfe">${ui ? `<button type="button" class="tr-x" data-tr="hoch" title="Nach oben">↑</button>` : ""}<button type="button" class="tr-x" data-tr="ue-weg">Entfernen</button></div></div>
-      ${trLetztes(u.ue, e.id) ? `<p class="cap">${esc(trLetztes(u.ue, e.id))}</p>` : ""}
+      ${trLetztes(u.ue, e.id) ? `<p class="cap">${esc(trLetztes(u.ue, e.id))}</p>` : ""}${typeof coVorschlagHTML === "function" ? coVorschlagHTML(u.ue, e.ziel) : ""}
       ${plan && !u.saetze.length ? `<p class="cap">Lege Ziel-Sätze an – beim Training werden sie vorausgefüllt.</p>` : ""}
       <div class="tr-saetze">${u.saetze.map((s, i) => trSatzHTML(u, s, i, plan)).join("")}</div>
       <div class="tr-knoepfe"><button type="button" class="btn-line" data-tr="auf">+ Aufwärmsatz</button><button type="button" class="btn-primary" data-tr="arbeit">+ Arbeitssatz</button></div>
@@ -187,20 +187,11 @@ function trPlanHTML() {
       return `<div class="tr-tag${iso === heuteIso ? " heute" : ""}" data-tag="${i}"><div class="tr-tag-kopf"><b>${tag}</b><span class="cap">${d.toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit" })}</span></div>
         ${p.tage[i].map(id => p.eintraege[id]).filter(Boolean).map(x => { const done = log.find(e => e.planId === x.id);
           return `<div class="tr-plan k-${x.art === "lauf" ? "lauf" : x.ziel}${done ? " done" : ""}" data-p="${x.id}" data-von="${i}">
-            <div class="tr-plan-kopf"><span class="tr-griff" data-griff title="Ziehen zum Verschieben" aria-hidden="true">⠿</span><b>${esc(trName(x))}</b>${done ? `<span class="tr-ok-mini" title="Erledigt">✓</span>` : ""}</div>
+            <div class="tr-plan-kopf"><span class="tr-griff" data-griff title="Ziehen zum Verschieben" aria-hidden="true">⠿</span><b>${esc(trName(x))}</b>${x.zeit ? `<span class="cap">${esc(x.zeit)}</span>` : ""}${done ? `<span class="tr-ok-mini" title="Erledigt">✓</span>` : ""}</div>
             <span class="cap">${trKurz(x)}</span>
             <div class="tr-knoepfe"><button type="button" class="tr-mini${done ? "" : " primaer"}" data-tr="p-edit" data-datum="${iso}">Öffnen</button>${done ? `<button type="button" class="tr-mini primaer" data-tr="ansehen" data-id="${done.id}">${done.status === "laufend" ? "Läuft – fortsetzen" : "Ergebnis"}</button>` : ""}<button type="button" class="tr-x" data-tr="p-weg" title="Aus diesem Tag entfernen">×</button></div></div>`; }).join("")}
         ${log.filter(e => !e.planId || !p.tage[i].includes(e.planId)).map(e => `<div class="tr-plan frei k-${e.art === "lauf" ? "lauf" : e.ziel}" data-e="${e.id}"><b>${esc(trName(e))}</b><span class="cap">ohne Plan · ${trKurz(e)}</span><div class="tr-knoepfe"><button type="button" class="tr-mini" data-tr="ansehen" data-id="${e.id}">${e.status === "laufend" ? "Fortsetzen" : "Ergebnis"}</button></div></div>`).join("")}
-        <button type="button" class="tr-hier"${trSel ? "" : " hidden"} data-tr="hier">+ Hier einplanen</button></div>`; }).join("")}</div></div>`;
-}
-function trWocheHTML() {
-  const w = trWoche(heute()), zeilen = [], liste = trWochenListe(w);
-  for (const z of Object.keys(TR_ZIELE)) { const n = trGruppenSaetze(liste.filter(e => e.ziel === z).map(e => ({ ...e, ziel: "kraft" })), true);
-    if (Object.keys(n).length) zeilen.push(`<tr><th>${TR_ZIELE[z]}</th><td>${Object.entries(n).map(([g, k]) => `${TR_GRUPPEN[g]} <b class="num">${k}</b>${z === "kraft" && k > 5 ? " ⚠" : ""}`).join(" · ")}</td></tr>`); }
-  const km = liste.filter(e => e.art === "lauf").reduce((a, e) => a + (+e.lauf.km || 0), 0);
-  if (km) zeilen.push(`<tr><th>Laufen</th><td><b class="num">${trNum(km)}</b> km</td></tr>`);
-  return `<h2>Diese Woche trainiert</h2><div class="card">${zeilen.length ? `<table class="tr-tab">${zeilen.join("")}</table>` : `<p class="cap">Noch keine Sätze oder Läufe in dieser Woche.</p>`}
-    <p class="cap">Gezählt werden abgehakte Arbeitssätze je Hauptmuskelgruppe der Übung. Orientierung aus den Studien: Kraft profitiert kaum über etwa 5 Wochensätze pro Muskelgruppe hinaus (<a href="#maximalkraft" data-goto="var-volumen">Maximalkraft</a>); für Muskelaufbau sind ≥ 10 Wochensätze förderlich, der Zusatznutzen wird aber kleiner (<a href="#hypertrophie" data-goto="var-volumen">Hypertrophie</a>). Olympische Hebungen zählen nicht mit.</p></div>`;
+        <button type="button" class="tr-hier"${trSel ? "" : " hidden"} data-tr="hier">+ Hier einplanen</button></div>`; }).join("")}</div>${typeof coPlanCheckHTML === "function" ? coPlanCheckHTML() : ""}</div>`;
 }
 function trVerlaufHTML() {
   const ein = [...TR.einheiten].sort((a, b) => b.datum.localeCompare(a.datum) || b.id.localeCompare(a.id)).slice(0, 60);
@@ -236,8 +227,8 @@ function trVorlageHTML(pe) {
   return `<div class="tr-knoepfe tr-zurueck"><button type="button" class="btn-line" data-tr="p-fertig">← Wochenplan</button></div>
     <div class="card tr-kopf"><div class="tr-titel"><span class="label">Planvorlage · ${tage.join(", ") || "keinem Tag zugeordnet"}</span>
       ${trMenue([laeuft ? ["weiter", `Läuft bereits: ${esc(trName(laeuft))} – fortsetzen`] : ["p-start", `▶ Training starten (${trDatum(datum)})`, "primaer"], ["p-loeschen", trVerwerfen ? "Wirklich aus dem Plan löschen? Nochmal tippen" : "Aus dem Plan löschen", "gefahr"]])}</div>
-      <div class="tr-felder"><label>Name<input type="text" id="tr-p-name" maxlength="60" value="${esc(pe.name)}" placeholder="${esc(trName({ ...pe, name: "" }))}"></label>${trZielHTML(pe)}</div>
-      <p class="cap">Hier richtest du die Einheit ein – Übungen, Ziel-Wiederholungen und -Gewichte. Es wird nichts gezählt, bis du über ⋯ „Training starten“ wählst.</p></div>
+      <div class="tr-felder"><label>Name<input type="text" id="tr-p-name" maxlength="60" value="${esc(pe.name)}" placeholder="${esc(trName({ ...pe, name: "" }))}"></label><label>Uhrzeit (optional)<input type="time" id="tr-p-zeit" value="${esc(pe.zeit || "")}"></label>${trZielHTML(pe)}</div>
+      <p class="cap">Hier richtest du die Einheit ein – Übungen, Ziel-Wiederholungen und -Gewichte. Es wird nichts gezählt, bis du über ⋯ „Training starten“ wählst. Mit Uhrzeit prüft der Coach den Abstand zwischen Laufen und Krafttraining und nennt feste Einnahmezeiten für Supplemente aus deinem Stack.</p></div>
     <div id="tr-hinweise">${trHinweiseHTML(pe, true)}</div>${trEinheitHTML(pe, true)}
     <div class="tr-knoepfe"><button type="button" class="btn-primary" data-tr="p-fertig">Plan speichern</button></div>`;
 }
@@ -248,12 +239,13 @@ function renderTraining() {
   const inhalt = pe ? trVorlageHTML(pe) : sitzung ? trSitzungHTML(sitzung) : `${trMeldung ? `<div class="card tr-offen" role="status"><span>${trMeldung}</span></div>` : ""}
       ${offen ? `<div class="card tr-offen" role="status"><span><b>Läuft:</b> ${esc(trName(offen))} · ${trDatum(offen.datum)}</span><button type="button" class="btn-primary" data-tr="weiter">Fortsetzen →</button></div>` : ""}${trPlanHTML()}
       <div class="card tr-start"><h3>Ohne Plan trainieren</h3>${offen ? `<p class="cap">Erst die laufende Einheit beenden.</p>` : `<div class="tr-knoepfe">${Object.entries(TR_KACHELN).map(([k, [, , n]]) => `<button type="button" class="btn-line" data-tr="frei" data-k="${k}">${n}</button>`).join("")}</div>`}</div>
-      ${trWocheHTML()}${trVerlaufHTML()}
+      <a class="card co-teaser" href="#coach"><b>🧭 Coach</b><span>Wochenbilanz, Fortschritt mit geschätztem 1RM, Ziele mit Rückwärtsplan, Laufauswertung, Calisthenics-Stufen und Selbstexperimente – jeweils mit der Studienlage dazu.</span></a>
+      ${trVerlaufHTML()}
       <h2>Sichern</h2><div class="card tr-knoepfe"><button type="button" class="btn-line" data-tr="export">Daten exportieren (JSON)</button>
         <label class="btn-line tr-import">Daten importieren<input type="file" accept="application/json,.json" id="tr-import" hidden></label></div>
       <p class="cap">${syGet().key ? `Online-Sicherung aktiv – Plan und Tagebuch werden verschlüsselt abgeglichen (<a href="#sync">Einstellungen</a>).` : `Plan und Tagebuch liegen nur auf diesem Gerät. <a href="#sync">Online-Sicherung einrichten</a>, damit sie bei gelöschten Websitedaten erhalten bleiben und auf mehreren Geräten verfügbar sind.`}</p>`;
   trMeldung = "";
-  $("main").innerHTML = `<section class="tr">${sitzung || pe ? "" : trReiter("training")}<h1>Trainingstagebuch</h1>${sitzung || pe ? "" : `<p class="lead">Plane deine Woche mit Kacheln, richte jede Einheit vorab ein und trage beim Training nur noch ein und hake ab. Hinweise erscheinen, wenn du mehr Sätze planst, als die Studien für dein Ziel als sinnvoll belegen.</p>`}${inhalt}</section>`;
+  $("main").innerHTML = `<section class="tr">${sitzung || pe ? "" : trReiter("training")}<h1>Trainingstagebuch</h1>${sitzung || pe ? "" : `<p class="lead">Plane deine Woche mit Kacheln, richte jede Einheit vorab ein und trage beim Training nur noch ein und hake ab. Der Plan-Check und die Vorschläge für Gewichte beruhen auf der Studienlage dieser Seite; die Auswertung steht im Coach.</p>`}${inhalt}</section>`;
 }
 /* Beenden: nur abgehakte Sätze bleiben; ohne einen einzigen abgehakten Satz wird die Krafteinheit nicht gespeichert */
 function trBeenden(e) {
@@ -268,8 +260,8 @@ function trBeenden(e) {
   } else trMeldung = "Lauf gespeichert.";
   e.status = "fertig"; TR.offen = null; trPlanAnsicht = false; trAnsehen = null;
 }
-/* Reiter des Tagebuchs: Training, Supplement-Stack (Stack-Baukasten) und Online-Sicherung gehören zusammen */
-const trReiter = (akt) => `<nav class="tr-reiter" aria-label="Tagebuch">${[["training", "🏋️ Training"], ["stack", "💊 Stack"], ["sync", "☁️ Sicherung"]].map(([id, n]) => `<a href="#${id}"${id === akt ? ' aria-current="page"' : ""}>${n}</a>`).join("")}</nav>`;
+/* Reiter des Tagebuchs: Training, Coach, Supplement-Stack (Stack-Baukasten) und Online-Sicherung gehören zusammen */
+const trReiter = (akt) => `<nav class="tr-reiter" aria-label="Tagebuch">${[["training", "🏋️ Training"], ["coach", "🧭 Coach"], ["stack", "💊 Stack"], ["sync", "☁️ Sicherung"]].map(([id, n]) => `<a href="#${id}"${id === akt ? ' aria-current="page"' : ""}>${n}</a>`).join("")}</nav>`;
 const trNeuZeichnen = () => { const y = scrollY; renderTraining(); scrollTo({ top: y, behavior: "instant" }); };
 /* Einheit aus Planvorlage oder Kachel anlegen */
 function trStarten(vorlage, datum) {
@@ -425,6 +417,7 @@ document.addEventListener("change", async (ev) => {
   }
   if (t.id === "tr-datum" && t.value) e.datum = t.value;
   if (t.id === "tr-p-name") e.name = t.value.trim();
+  if (t.id === "tr-p-zeit") e.zeit = t.value || "";
   if (t.id === "tr-pause") TR.pause[e.ziel] = Math.max(0, +t.value || 0);
   if (t.dataset.l) { e.lauf = e.lauf || {}; e.lauf[t.dataset.l] = t.value === "" ? null : t.dataset.l === "notiz" ? t.value : +t.value; trSpeichern(); return trNeuZeichnen(); }
   if (t.dataset.f) {

@@ -1,7 +1,7 @@
 # Codekarte
 
 Automatisch erzeugt mit `python3 tools/codekarte.py` – nicht von Hand bearbeiten.
-Ladereihenfolge: js/frueh.js → js/grundlagen.js → js/themen.js → js/seiten.js → js/werkzeuge.js → js/diagramme.js → js/app.js (app.js zuletzt).
+Ladereihenfolge: js/frueh.js → js/grundlagen.js → js/themen.js → js/seiten.js → js/werkzeuge.js → js/training.js → js/coach.js → js/sync.js → js/diagramme.js → js/app.js (app.js zuletzt).
 
 ## js/frueh.js (11 Zeilen)
 Läuft vor dem Rendern: gespeichertes Farbschema setzen und – nur auf GitHub Pages – eine Content-Security-Policy aktivieren.
@@ -150,6 +150,118 @@ Einführung (Tour), Haftungsausschluss, „Für dich berechnet“, Glossar, Fors
 - `verunreinigungHTML()` – Z. 373
 - `loadKonsens(id)` – Z. 377
 - `loadScreening(id)` – Z. 386
+
+## js/training.js (439 Zeilen)
+Trainingstagebuch: Wochenplan mit Kacheln (Ziehen oder Antippen), vorab eingerichtete Einheiten, Einheiten mit Ziel (Kraft, Hypertrophie, Kraftausdauer) oder Lauf,
+
+- `TR_KEY` – Z. 3
+- `TR_GRUPPEN` – Z. 4
+- `TR_UEBUNGEN` – Z. 6 – Übungsbibliothek: g = Hauptmuskelgruppen (zählen je Arbeitssatz voll), kg = Körpergewicht (Gewicht = Zusatzlas
+- `TR_U` – Z. 24
+- `TR_ALIAS` – Z. 26 – Suchbegriffe je Übung (englische Namen, Abkürzungen, Umgangssprache); die Suche toleriert zusätzlich Tippfehle
+- `trLev(a, b)` – Z. 46
+- `trTokenScore(q, t)` – Z. 54
+- `trSuche(q)` – Z. 61
+- `TR_ZIELE` – Z. 72
+- `TR_PAUSE` – Z. 74 – Pausenvorgaben: Kraft > 2 min für Trainierte (Grgic et al., 2018b), Hypertrophie > 60–90 s (Singer et al., 202
+- `trLaden()` – Z. 76
+- `TR` – Z. 77
+- `trSpeichern()` – Z. 80
+- `trWoche(iso)` – Z. 85
+- `TR_TAGE` – Z. 92 – ----- Wochenplan: Kacheln per Ziehen (oder Antippen) auf Wochentage legen; der Plan wiederholt sich jede Woche
+- `TR_KACHELN` – Z. 94 – Farbklassen der Kacheln: k-kraft, k-hypertrophie, k-kraftausdauer, k-lauf
+- `trMontag(offset)` – Z. 97
+- `trEinplanen(kachel, tag)` – Z. 99
+- `trVerschieben(id, von, nach)` – Z. 103
+- `trGruppenSaetze(liste, nurOk)` – Z. 106
+- `trHinweise(e, plan)` – Z. 116 – Hinweise beim Eintragen und Planen; Texte und Schwellen aus dem Regelwerk des Coachs (data/coach.json, js/coac
+- `trLetztes(ue, ohne)` – Z. 132
+- `trSatzHTML(u, s, i, plan)` – Z. 138
+- `trEinheitHTML(e, plan)` – Z. 149 – Editor für eine Einheit (plan = Planvorlage ohne Haken und Timer)
+- `trPlanHTML()` – Z. 179
+- `trVerlaufHTML()` – Z. 196
+- `TR_PAUSE_TXT` – Z. 207
+- `trSitzungHTML(e)` – Z. 211
+- `trVorlageHTML(pe)` – Z. 225
+- `renderTraining()` – Z. 235
+- `trBeenden(e)` – Z. 251 – Beenden: nur abgehakte Sätze bleiben; ohne einen einzigen abgehakten Satz wird die Krafteinheit nicht gespeich
+- `trStarten(vorlage, datum)` – Z. 267 – Einheit aus Planvorlage oder Kachel anlegen
+- `trTimerStart(sek)` – Z. 305
+- `trTimerStopp()` – Z. 312
+- `trTimerZeigen()` – Z. 313
+- `trTimerEnde()` – Z. 325
+
+## js/coach.js (574 Zeilen)
+Coach: verbindet Trainingstagebuch und Enzyklopädie.
+
+- `CO` – Z. 7
+- `coLaden()` – Z. 8
+- `coWarum(k)` – Z. 28
+- `CO_APP` – Z. 33
+- `coD()` – Z. 36 – ----- Hilfsfunktionen -----
+- `coE1rm(s, ue)` – Z. 54
+- `coVerlauf(id)` – Z. 60
+- `coMaxVerlauf(id, mitKg)` – Z. 69 – Höchste Wiederholungs- bzw. Sekundenzahl je Einheit (Körpergewicht ohne Zusatzlast bzw. mit mindestens „mitKg“
+- `coTrend(pts, tage = 56)` – Z. 78 – Linearer Trend der letzten Wochen; x = Tage relativ zu heute (Zukunft positiv)
+- `coStatus(pts)` – Z. 85
+- `coLinie(id, pts, o = {})` – Z. 92 – ----- Diagramme (eigene, schlichte SVGs im Stil der Seite) -----
+- `coBalken(id, rows, o = {})` – Z. 110
+- `coWoche(woche)` – Z. 123 – ----- Wochenbilanz -----
+- `coSkala(n, ziel)` – Z. 135
+- `coBilanzHTML(woche)` – Z. 140
+- `coSumme(von, bis, lauf)` – Z. 156 – Summe harter Sätze bzw. Laufkilometer in einem Zeitfenster (Tage vor heute, Ende ausschließlich)
+- `coSpitze(lauf)` – Z. 161
+- `coWochenReihe(lauf)` – Z. 167
+- `coErmuedung()` – Z. 174 – ----- Ermüdung -----
+- `coErmuedungHTML()` – Z. 187
+- `coVorschlag(id, ziel)` – Z. 198 – ----- Vorschlag für die nächste Einheit -----
+- `coVorschlagHTML(id, ziel)` – Z. 207
+- `coPlanCheckHTML()` – Z. 214 – ----- Plan-Check (im Wochenplan) -----
+- `CO_VOR` – Z. 248 – ----- Tagesplan: Einheit und Stack verbinden -----
+- `CO_TAEGLICH` – Z. 249
+- `coVorherFuer(x, kg, stack, schon = new Set()` – Z. 252
+- `coVorherListe()` – Z. 266 – Für Push-Erinnerungen (sync.js): Einnahme vor geplanten Einheiten mit Uhrzeit
+- `coHeuteHTML()` – Z. 275
+- `coMeineThemen()` – Z. 305 – ----- Persönlicher Forschungs-Feed -----
+- `coFeedHTML()` – Z. 325
+- `coFortschrittHTML()` – Z. 338
+- `CO_STUFEN` – Z. 355 – Stufen: [Übung, Ziel, Art („wdh“, „sek“ oder Zusatzlast in kg)]; Kriterien sind Faustregeln der App
+- `coStufenHTML()` – Z. 362
+- `CO_ZIELARTEN` – Z. 376 – ----- Ziele mit Rückwärtsplanung -----
+- `coZielDaten(z)` – Z. 377
+- `coZielHTML(z, i)` – Z. 384
+- `coZielFormHTML()` – Z. 401
+- `coCS()` – Z. 416 – ----- Laufen -----
+- `coLaufHTML()` – Z. 423
+- `CO_EXP` – Z. 441 – ----- Selbstexperimente (A/B im Wechsel, optional verblindet) -----
+- `coExpWerte(x)` – Z. 448
+- `coExpAnalyse(x, w)` – Z. 458 – Randomisierungstest: alle Zuordnungen, die das Blockschema (je zwei Einheiten AB oder BA) erlaubt
+- `coExpHTML(x, i)` – Z. 470
+- `coExpFormHTML()` – Z. 489
+- `CO_TABS` – Z. 505
+- `renderCoach()` – Z. 506
+- `coZeichnen()` – Z. 524
+
+## js/sync.js (200 Zeilen)
+Online-Sicherung und Push-Erinnerungen über den eigenen Sync-Server (worker/, Cloudflare).
+
+- `SY_KEY` – Z. 4
+- `syGet()` – Z. 5
+- `sySet(s)` – Z. 6
+- `syApiUrl()` – Z. 8
+- `syIdb(mode, fn)` – Z. 17 – Schlüssel aus dem Passwort ableiten und nicht exportierbar in IndexedDB ablegen (das Passwort selbst wird nie 
+- `syAbleiten(pass, key)` – Z. 25
+- `syVerschluesseln(obj)` – Z. 30
+- `syEntschluesseln(blob, k)` – Z. 35
+- `syAnfrage(pfad, opt = {})` – Z. 39
+- `syPaket()` – Z. 47 – ----- Datenabgleich: zuletzt geändert gewinnt (ein Nutzer, meist ein Gerät gleichzeitig) -----
+- `syAnwenden(o)` – Z. 48
+- `syncMerken()` – Z. 56 – Von den Speicherstellen aufgerufen: Änderung merken und gebündelt hochladen
+- `syAbgleich()` – Z. 61
+- `syAbo(neu)` – Z. 78
+- `sySwInfo()` – Z. 88 – Für den Service Worker: Server-Adresse und Schlüssel, damit er beim Push den Meldungstext holen kann
+- `syPushAbgleich(force)` – Z. 89
+- `renderSync()` – Z. 108
 
 ## js/diagramme.js (169 Zeilen)
 Tooltip, Tabellen und Diagrammtypen (CHARTS)

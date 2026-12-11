@@ -112,6 +112,22 @@ for f in fk['items']:
         if not f.get(feld): fehler.append(f'fokus.json: {f.get("datum")}: Feld "{feld}" fehlt')
 if [f['datum'] for f in fk['items']] != sorted((f['datum'] for f in fk['items']), reverse=True): fehler.append('fokus.json: Einträge nicht nach Datum absteigend sortiert')
 
+# Coach-Regelwerk: jede Regel verweist auf einen vorhandenen Abschnitt, dessen Quellen und (bei "aus") auf eine vorhandene Markierung
+co = json.load(open(os.path.join(ROOT, 'data', 'coach.json')))
+for k, r in co['regeln'].items():
+    tp = os.path.join(ROOT, 'data', 'topics', r.get('thema', '') + '.json')
+    if not os.path.exists(tp): fehler.append(f'coach.json: {k}: unbekanntes Thema "{r.get("thema")}"'); continue
+    t = json.load(open(tp))
+    if r.get('var') not in {v['id'] for v in t.get('vars', [])}: fehler.append(f'coach.json: {k}: Abschnitt "{r.get("var")}" fehlt in {r["thema"]}')
+    for s in r.get('s', []):
+        if s not in t.get('sources', {}): fehler.append(f'coach.json: {k}: Quelle "{s}" fehlt in {r["thema"]}')
+    if not r.get('text'): fehler.append(f'coach.json: {k}: Text fehlt')
+    a = r.get('aus')
+    if a:
+        if 'dosis' in a: marks = (t.get('dosis') or [{}])[a['dosis']].get('marks', []) if len(t.get('dosis') or []) > a['dosis'] else []
+        else: marks = next((f['data'] for v in t.get('vars', []) for f in v.get('figs', []) if f['id'] == a.get('fig')), [])
+        if not any(m.get('art') == a.get('art') if 'art' in a else m.get('l') == a.get('l') for m in marks): fehler.append(f'coach.json: {k}: Markierung für "aus" nicht gefunden')
+
 html = open(os.path.join(ROOT, 'index.html')).read()
 JS = re.findall(r'<script src="(js/[\w-]+\.js)"></script>', html)
 for f in sorted(os.listdir(os.path.join(ROOT, 'js'))):
@@ -126,7 +142,7 @@ if m:
 
 # Ungenutzter Code: Funktionen/Konstanten, die nur deklariert, und CSS-Klassen, die nirgends verwendet werden.
 # Klassen, die per Vorlage zusammengesetzt werden (z. B. `lv${n}`, `e${x}`), stehen in DYN.
-DYN = re.compile(r'^(e[0-4m]|lv\d|chart-\w+|tag-\w+|ev-\w+)$')
+DYN = re.compile(r'^(e[0-4m]|lv\d|chart-\w+|tag-\w+|ev-\w+|co-v\d|co-z-\w+)$')
 css = open(os.path.join(ROOT, 'css', 'style.css')).read()
 rest = html + '\n' + alljs
 daten = ''.join(open(os.path.join(ROOT, 'data', 'topics', f)).read() for f in os.listdir(os.path.join(ROOT, 'data', 'topics')))

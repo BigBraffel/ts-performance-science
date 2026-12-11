@@ -696,3 +696,57 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .tr-reiter a { flex: 0 0 auto; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-2); text-decoration: none; font-weight: 600; font-size: .9rem; }
 .tr-reiter a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
 .ds h2 { font-size: 1.15rem; margin-top: 22px; }
+/* ----- Coach ----- */
+.co h2 { margin-top: 26px; }
+.co-tabs { margin: 4px 0 6px; flex-wrap: wrap; }
+.co-tipp { font-size: .9rem; color: var(--ink-2); border-left: 3px solid var(--accent-soft); padding: 2px 0 2px 10px; margin: 10px 0; }
+.co-warum { white-space: normal; font-size: .85rem; font-weight: 600; }
+.co-app { font-size: .72rem; font-weight: 600; color: var(--warn); background: var(--warn-bg); border-radius: 99px; padding: 1px 8px; margin-left: 4px; white-space: nowrap; cursor: help; }
+.co-vorschlag { color: var(--ink-2); }
+.co-zeile { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.co-zeile:last-child { border-bottom: 0; }
+.co-zk { display: flex; justify-content: space-between; gap: 10px; font-size: .9rem; }
+.co-zk b { font-size: 1rem; }
+.co .chart text { font-size: 11px; }
+.co-skala { position: relative; height: 10px; border-radius: 99px; overflow: hidden; background: var(--surface-2); margin: 4px 0; }
+.co-skala i { position: absolute; top: 0; bottom: 0; }
+.co-skala b { position: absolute; top: -2px; width: 4px; height: 14px; margin-left: -2px; background: var(--ink); border-radius: 2px; }
+.co-z-e1 { background: var(--e1); } .co-z-e2 { background: var(--e2); } .co-z-em { background: var(--em); } .co-z-e0 { background: var(--e0); }
+.co-liste { margin: 6px 0; padding-left: 20px; }
+.co-liste li { margin: 4px 0; }
+.co-liste.warn li::marker { content: "⚠ "; }
+.co-liste.ok li::marker { content: "✓ "; color: var(--good); }
+.co-liste .warn { color: var(--warn); }
+.co-check { margin-top: 14px; border-left: 4px solid var(--accent); }
+.co-check h3 { margin: 0 0 4px; }
+.co-einheit { border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; }
+.co-schlaf { display: inline-flex; flex-direction: column; gap: 4px; font-size: .85rem; margin: 6px 0; }
+.co-feed { list-style: none; padding: 0; margin: 0; }
+.co-feed li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.co-feed li:last-child { border-bottom: 0; }
+.co-teaser { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--ink); border-left: 4px solid var(--accent); margin: 18px 0; }
+.co-teaser span { color: var(--ink-2); font-size: .9rem; }
+.co-link { background: none; border: 0; padding: 0; font: inherit; font-weight: 600; color: var(--accent); cursor: pointer; text-align: left; }
+.co-ue-tab tr.akt th .co-link { color: var(--ink); text-decoration: underline; }
+.co-linie { fill: none; stroke: var(--series-1); stroke-width: 2; }
+.co-trend { stroke: var(--ink-3); stroke-width: 1.5; stroke-dasharray: 2 4; }
+.chart .co-akt { fill: var(--accent); }
+.co-stufen { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; }
+.co-linie-st h3 { margin: 0 0 6px; font-size: 1rem; }
+.co-linie-st ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.co-linie-st li { border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; }
+.co-linie-st li.ok { background: var(--good-bg); border-color: transparent; }
+.co-linie-st li.next { border: 2px solid var(--accent); }
+.co-linie-st li.zu { opacity: .55; }
+.co-prog { height: 6px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+.co-prog i { display: block; height: 100%; background: var(--accent); }
+.co-ziel h4 { margin: 14px 0 4px; }
+.co-phasen { padding-left: 20px; margin: 4px 0; }
+.co-phasen li { margin: 6px 0; }
+.co-gross b { font-size: 1.6rem; }
+.co-verteilung { display: flex; height: 30px; border-radius: 8px; overflow: hidden; gap: 2px; font-size: .78rem; font-weight: 600; }
+.co-verteilung i { font-style: normal; display: flex; align-items: center; padding: 0 8px; white-space: nowrap; overflow: hidden; min-width: 0; }
+.co-v0 { background: var(--e2); color: var(--e2-ink); } .co-v1 { background: var(--em); color: var(--em-ink); } .co-v2 { background: var(--e3); color: var(--e3-ink); }
+.co-helfer { background: var(--surface-2); border-radius: 8px; padding: 10px; font-size: .9rem; }
+.co .chart svg { max-width: 620px; }
+.co select, .co input { max-width: 100%; }

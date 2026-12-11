@@ -3,7 +3,7 @@
 Zweck: schneller Überblick, ohne die Dateien ganz lesen zu müssen. Aufruf: python3 tools/codekarte.py"""
 import os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ORDER = ['frueh', 'grundlagen', 'themen', 'seiten', 'werkzeuge', 'diagramme', 'app']
+ORDER = re.findall(r'<script src="js/([\w-]+)\.js"></script>', open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read())  # Reihenfolge wie in index.html
 out = ['# Codekarte', '', 'Automatisch erzeugt mit `python3 tools/codekarte.py` – nicht von Hand bearbeiten.',
        'Ladereihenfolge: ' + ' → '.join(f'js/{n}.js' for n in ORDER) + ' (app.js zuletzt).', '']
 for n in ORDER:

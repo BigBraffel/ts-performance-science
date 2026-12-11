@@ -144,6 +144,13 @@ Jede Wirkung in `matrix` hat `pop` (Zielgruppe der Studien: `alle`, `einsteiger`
 - `js/sync.js`: Daten werden im Browser mit dem Passwort des Nutzers verschlüsselt (PBKDF2 + AES-GCM); der Server speichert nur den verschlüsselten Block, Push-Uhrzeiten und Wochentage. Bei Aktualisierungsläufen nichts daran ändern, außer ein [Bug]-Issue betrifft es.
 - Kostenloser Tarif: höchstens 1000 Schreibvorgänge pro Tag in KV; deshalb wird gebündelt (20 s) hochgeladen und das Push-Abo nur bei Änderungen gesendet.
 
+## Coach (data/coach.json, js/coach.js)
+Der Coach im Trainingstagebuch gibt Hinweise ausschließlich aus dem Regelwerk `data/coach.json`. Jede Regel nennt `thema`, `var` (Abschnitt) und `s` (Quellenschlüssel dieses Themas), einen `text` mit Platzhaltern ({wert}, {von}, {bis}) und Zahlen. Werte mit `aus` werden beim Laden aus der Abbildung (`fig` + Markierung `art`/`l`) oder dem Dosis-Lineal (`dosis`) des Themas gelesen – sie folgen Änderungen dort automatisch. Schwellen mit `"app": true` sind Auslöser der App, keine Studienwerte; die App kennzeichnet sie.
+- Bei jeder Aktualisierung prüfen: Hat sich in einem Abschnitt, auf den eine Regel zeigt, die Kernaussage oder eine Zahl geändert, Text und Werte der Regel anpassen (Werte mit `aus` nur, wenn die Markierung umbenannt wurde). Neue Quellen in `s` nur, wenn sie im Thema stehen.
+- Neue Regeln nur mit Abschnitt und Quellen aus der Enzyklopädie; keine Empfehlung, die dort nicht steht.
+- `tools/pruefen.py` prüft Thema, Abschnitt, Quellen und `aus`-Markierungen.
+- Geschätztes 1RM: Epley mit Wiederholungen in Reserve (10 − RPE), nur Sätze bis zur Schätzgrenze (`schaetz_wdh`); Fortschritt gilt erst, wenn er den Messfehler (`messfehler`) übersteigt.
+
 ## Code sauber halten
 Aufbau: `index.html` ist nur das Gerüst; Gestaltung in `css/style.css`, Programmcode in `js/` (`grundlagen` → `themen` → `seiten` → `werkzeuge` → `diagramme` → `app`, in dieser Reihenfolge geladen; `app.js` startet die Seite und bleibt die letzte). Neue Dateien in `index.html`, `sw.js` und der Liste in `js/app.js` (`speichernAlles`) eintragen und `CACHE` in `sw.js` hochzählen.
 Graphify: Das Repository ist bei Graphify indexiert (Codegraph aus Funktionen, Aufrufen und Abhängigkeiten). Vor dem Löschen oder Umbauen einer Funktion mit `graphify_callers` bzw. `graphify_impact` prüfen, wer sie nutzt; der Graph beschreibt den Stand des angegebenen Commits, bei neueren Änderungen die Datei selbst lesen. Ist Graphify nicht verfügbar, genügt `tools/pruefen.py` plus Textsuche.
