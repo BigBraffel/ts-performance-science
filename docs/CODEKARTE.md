@@ -64,7 +64,7 @@ Navigation, Laden und Darstellung eines Themas inkl. Wirkungsübersicht und Ziel
 - `renderMx()` – Z. 356
 - `mxLegend()` – Z. 362
 
-## js/seiten.js (607 Zeilen)
+## js/seiten.js (608 Zeilen)
 Werkzeugseiten: Übersicht, Suche, Neu, Mein Ziel, Start, Vergleich, Risiken, Wechselwirkungen, Stack, Mythen, Teilen, Melden
 
 - `renderSupOverview()` – Z. 4
@@ -109,11 +109,11 @@ Werkzeugseiten: Übersicht, Suche, Neu, Mein Ziel, Start, Vergleich, Risiken, We
 - `VERDICT` – Z. 554
 - `renderMythen()` – Z. 555
 - `DISCLAIMER` – Z. 573 – --- Hinweise und Haftungsausschluss ---
-- `disclaimerHTML(short)` – Z. 578
-- `SITE` – Z. 583 – --- Teilen: feste Adresse, damit es auch aus der installierten App und der claude.ai-Fassung klappt ---
-- `REPO` – Z. 593 – --- Melden: schwebender Knopf; Meldungen werden als GitHub-Issues gesammelt und bei der nächsten Aktualisierun
-- `fabText()` – Z. 595
-- `fabOpen(open)` – Z. 599
+- `disclaimerHTML(short)` – Z. 579
+- `SITE` – Z. 584 – --- Teilen: feste Adresse, damit es auch aus der installierten App und der claude.ai-Fassung klappt ---
+- `REPO` – Z. 594 – --- Melden: schwebender Knopf; Meldungen werden als GitHub-Issues gesammelt und bei der nächsten Aktualisierun
+- `fabText()` – Z. 596
+- `fabOpen(open)` – Z. 600
 
 ## js/werkzeuge.js (401 Zeilen)
 Einführung (Tour), Haftungsausschluss, „Für dich berechnet“, Glossar, Forschungsverlauf
@@ -191,56 +191,56 @@ Trainingstagebuch: Wochenplan mit Kacheln (Ziehen oder Antippen), vorab eingeric
 - `trTimerZeigen()` – Z. 313
 - `trTimerEnde()` – Z. 325
 
-## js/coach.js (574 Zeilen)
+## js/coach.js (581 Zeilen)
 Coach: verbindet Trainingstagebuch und Enzyklopädie.
 
 - `CO` – Z. 7
 - `coLaden()` – Z. 8
 - `coWarum(k)` – Z. 28
-- `CO_APP` – Z. 33
-- `coD()` – Z. 36 – ----- Hilfsfunktionen -----
-- `coE1rm(s, ue)` – Z. 54
-- `coVerlauf(id)` – Z. 60
-- `coMaxVerlauf(id, mitKg)` – Z. 69 – Höchste Wiederholungs- bzw. Sekundenzahl je Einheit (Körpergewicht ohne Zusatzlast bzw. mit mindestens „mitKg“
-- `coTrend(pts, tage = 56)` – Z. 78 – Linearer Trend der letzten Wochen; x = Tage relativ zu heute (Zukunft positiv)
-- `coStatus(pts)` – Z. 85
-- `coLinie(id, pts, o = {})` – Z. 92 – ----- Diagramme (eigene, schlichte SVGs im Stil der Seite) -----
-- `coBalken(id, rows, o = {})` – Z. 110
-- `coWoche(woche)` – Z. 123 – ----- Wochenbilanz -----
-- `coSkala(n, ziel)` – Z. 135
-- `coBilanzHTML(woche)` – Z. 140
-- `coSumme(von, bis, lauf)` – Z. 156 – Summe harter Sätze bzw. Laufkilometer in einem Zeitfenster (Tage vor heute, Ende ausschließlich)
-- `coSpitze(lauf)` – Z. 161
-- `coWochenReihe(lauf)` – Z. 167
-- `coErmuedung()` – Z. 174 – ----- Ermüdung -----
-- `coErmuedungHTML()` – Z. 187
-- `coVorschlag(id, ziel)` – Z. 198 – ----- Vorschlag für die nächste Einheit -----
-- `coVorschlagHTML(id, ziel)` – Z. 207
-- `coPlanCheckHTML()` – Z. 214 – ----- Plan-Check (im Wochenplan) -----
-- `CO_VOR` – Z. 248 – ----- Tagesplan: Einheit und Stack verbinden -----
-- `CO_TAEGLICH` – Z. 249
-- `coVorherFuer(x, kg, stack, schon = new Set()` – Z. 252
-- `coVorherListe()` – Z. 266 – Für Push-Erinnerungen (sync.js): Einnahme vor geplanten Einheiten mit Uhrzeit
-- `coHeuteHTML()` – Z. 275
-- `coMeineThemen()` – Z. 305 – ----- Persönlicher Forschungs-Feed -----
-- `coFeedHTML()` – Z. 325
-- `coFortschrittHTML()` – Z. 338
-- `CO_STUFEN` – Z. 355 – Stufen: [Übung, Ziel, Art („wdh“, „sek“ oder Zusatzlast in kg)]; Kriterien sind Faustregeln der App
-- `coStufenHTML()` – Z. 362
-- `CO_ZIELARTEN` – Z. 376 – ----- Ziele mit Rückwärtsplanung -----
-- `coZielDaten(z)` – Z. 377
-- `coZielHTML(z, i)` – Z. 384
-- `coZielFormHTML()` – Z. 401
-- `coCS()` – Z. 416 – ----- Laufen -----
-- `coLaufHTML()` – Z. 423
-- `CO_EXP` – Z. 441 – ----- Selbstexperimente (A/B im Wechsel, optional verblindet) -----
-- `coExpWerte(x)` – Z. 448
-- `coExpAnalyse(x, w)` – Z. 458 – Randomisierungstest: alle Zuordnungen, die das Blockschema (je zwei Einheiten AB oder BA) erlaubt
-- `coExpHTML(x, i)` – Z. 470
-- `coExpFormHTML()` – Z. 489
-- `CO_TABS` – Z. 505
-- `renderCoach()` – Z. 506
-- `coZeichnen()` – Z. 524
+- `CO_APP` – Z. 35
+- `coD()` – Z. 38 – ----- Hilfsfunktionen -----
+- `coE1rm(s, ue)` – Z. 56
+- `coVerlauf(id)` – Z. 62
+- `coMaxVerlauf(id, mitKg)` – Z. 71 – Höchste Wiederholungs- bzw. Sekundenzahl je Einheit (Körpergewicht ohne Zusatzlast bzw. mit mindestens „mitKg“
+- `coTrend(pts, tage = 56)` – Z. 80 – Linearer Trend der letzten Wochen; x = Tage relativ zu heute (Zukunft positiv)
+- `coStatus(pts)` – Z. 87
+- `coLinie(id, pts, o = {})` – Z. 94 – ----- Diagramme (eigene, schlichte SVGs im Stil der Seite) -----
+- `coBalken(id, rows, o = {})` – Z. 112
+- `coWoche(woche)` – Z. 125 – ----- Wochenbilanz -----
+- `coSkala(n, ziel)` – Z. 137
+- `coBilanzHTML(woche)` – Z. 142
+- `coSumme(von, bis, lauf)` – Z. 158 – Summe harter Sätze bzw. Laufkilometer in einem Zeitfenster (Tage vor heute, Ende ausschließlich)
+- `coSpitze(lauf)` – Z. 163
+- `coWochenReihe(lauf)` – Z. 169
+- `coErmuedung()` – Z. 176 – ----- Ermüdung -----
+- `coErmuedungHTML()` – Z. 189
+- `coVorschlag(id, ziel)` – Z. 201 – ----- Vorschlag für die nächste Einheit -----
+- `coVorschlagHTML(id, ziel)` – Z. 210
+- `coPlanCheckHTML()` – Z. 217 – ----- Plan-Check (im Wochenplan) -----
+- `CO_VOR` – Z. 251 – ----- Tagesplan: Einheit und Stack verbinden -----
+- `CO_TAEGLICH` – Z. 252
+- `coVorherFuer(x, kg, stack, schon = new Set()` – Z. 255
+- `coVorherListe()` – Z. 269 – Für Push-Erinnerungen (sync.js): Einnahme vor geplanten Einheiten mit Uhrzeit
+- `coHeuteHTML()` – Z. 278
+- `coMeineThemen()` – Z. 309 – ----- Persönlicher Forschungs-Feed -----
+- `coFeedHTML()` – Z. 329
+- `coFortschrittHTML()` – Z. 342
+- `CO_STUFEN` – Z. 359 – Stufen: [Übung, Ziel, Art („wdh“, „sek“ oder Zusatzlast in kg)]; Kriterien sind Faustregeln der App
+- `coStufenHTML()` – Z. 366
+- `CO_ZIELARTEN` – Z. 380 – ----- Ziele mit Rückwärtsplanung -----
+- `coZielDaten(z)` – Z. 381
+- `coZielHTML(z, i)` – Z. 388
+- `coZielFormHTML()` – Z. 406
+- `coCS()` – Z. 421 – ----- Laufen -----
+- `coLaufHTML()` – Z. 428
+- `CO_EXP` – Z. 446 – ----- Selbstexperimente (A/B im Wechsel, optional verblindet) -----
+- `coExpWerte(x)` – Z. 453
+- `coExpAnalyse(x, w)` – Z. 463 – Randomisierungstest: alle Zuordnungen, die das Blockschema (je zwei Einheiten AB oder BA) erlaubt
+- `coExpHTML(x, i)` – Z. 475
+- `coExpFormHTML()` – Z. 494
+- `CO_TABS` – Z. 511
+- `renderCoach()` – Z. 512
+- `coZeichnen()` – Z. 531
 
 ## js/sync.js (200 Zeilen)
 Online-Sicherung und Push-Erinnerungen über den eigenen Sync-Server (worker/, Cloudflare).

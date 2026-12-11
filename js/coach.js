@@ -30,6 +30,8 @@ function coWarum(k) {
   return r.thema ? `<a class="co-warum" href="#${r.thema}" data-goto="var-${r.var}">Warum? ${v ? `${esc(t.title)}: ${v.name}${evLabel[v.ev] ? ` · ${evLabel[v.ev]}` : ""}` : "Zur Studienlage"} →</a>` : "";
 }
 const coTipp = (k, x, vorne = "") => CO && CO.regeln[k] ? `<p class="co-tipp">${vorne}${coText(k, x)} ${coWarum(k)}</p>` : "";
+/* Kurzer Hinweis auf eine Grenze der Auswertung, einheitlich gestaltet */
+const coGrenze = (txt, k) => `<p class="co-grenze"><span>ℹ Grenze</span> ${txt}${k ? " " + coWarum(k) : ""}</p>`;
 const CO_APP = ` <span class="co-app" title="Ab diesem Wert zeigt die App den Hinweis. Die Zahl stammt nicht aus Studien.">Schwelle der App</span>`;
 
 /* ----- Hilfsfunktionen ----- */
@@ -149,7 +151,7 @@ function coBilanzHTML(woche) {
     }).join("")}</div>`);
   }
   if (!zeilen.length) return `<p class="cap">In dieser Woche noch keine abgehakten Arbeitssätze.</p>`;
-  return zeilen.join("") + `<p class="cap">Harte Arbeitssätze je Hauptmuskelgruppe der Übung${w.ohneRpe ? ` (davon ${w.ohneRpe} ohne RPE-Angabe, als hart gezählt)` : ""}. Grün: Großteil des Nutzens; gelb: abnehmender Ertrag; grau: unter dem in Studien förderlichen Bereich. ${coWarum("harte_saetze")}</p>`
+  return zeilen.join("") + `<p class="cap">Harte Arbeitssätze je Hauptmuskelgruppe der Übung${w.ohneRpe ? ` (davon ${w.ohneRpe} ohne RPE-Angabe, als hart gezählt)` : ""}. Grün: Großteil des Nutzens; gelb: abnehmender Ertrag; grau: unter dem in Studien förderlichen Bereich. ${coWarum("harte_saetze")}</p>${coGrenze("Gezählt wird nur die Hauptmuskelgruppe jeder Übung, Hilfsmuskeln nicht. Sätze ohne RPE gelten als hart; die Grenzen beruhen auf Mittelwerten, dein persönlicher Bedarf kann abweichen.")}`
     + [...tipps].map(k => coTipp(k)).join("");
 }
 /* Summe harter Sätze bzw. Laufkilometer in einem Zeitfenster (Tage vor heute, Ende ausschließlich) */
@@ -191,7 +193,8 @@ function coErmuedungHTML() {
   if (e.spitze) { teile.push(`<p><b>Plötzlich mehr Volumen:</b> ${e.spitze.jetzt} harte Sätze in den letzten 7 Tagen, ${fmtK(e.spitze.q, 1)}-mal so viele wie im Mittel der Wochen davor (${fmtK(e.spitze.m, 0)}).${CO_APP}</p>`); tipps.add("belastungsspitze"); }
   if (e.laufSpitze) { teile.push(`<p><b>Plötzlich mehr Laufumfang:</b> ${fmtK(e.laufSpitze.jetzt, 1)} km in den letzten 7 Tagen, ${fmtK(e.laufSpitze.q, 1)}-mal so viel wie im Mittel davor.${CO_APP}</p>`); tipps.add("belastungsspitze"); }
   return `<h2>Ermüdung und Belastung</h2><div class="card">${teile.length ? teile.join("") + [...tipps].map(k => coTipp(k)).join("") : `<p>Keine Auffälligkeiten: Die letzten Einheiten zeigen keinen Leistungsabfall und keinen plötzlichen Belastungssprung.</p>`}
-    <p class="cap">Geprüft werden: gleiche oder geringere Last bei höherer RPE oder ein Rückgang des geschätzten 1RM über den Messfehler (${coZ(coR("messfehler").wert || 4.2)} %) in den letzten 10 Tagen, der Anteil der Sätze bis zum Versagen und plötzliche Sprünge im Wochenumfang. Gezielte Ermüdungswerte wie die Herzfrequenzvariabilität erfasst das Tagebuch nicht; als alleiniges Steuerungsinstrument ist sie ohnehin nicht ausreichend belegt (<a href="#ausdauer" data-goto="var-steuerung">Ausdauer: HRV-Steuerung</a>).</p></div>`;
+    <p class="cap">Geprüft werden: gleiche oder geringere Last bei höherer RPE oder ein Rückgang des geschätzten 1RM über den Messfehler (${coZ(coR("messfehler").wert || 4.2)} %) in den letzten 10 Tagen, der Anteil der Sätze bis zum Versagen und plötzliche Sprünge im Wochenumfang.</p>
+    ${coGrenze(`Ermüdung wird nur aus Leistung und Umfang erkannt. Schlaf, Stress, Krankheit und Herzfrequenzvariabilität erfasst das Tagebuch nicht (als alleiniges Steuerungsinstrument ist die HRV ohnehin nicht ausreichend belegt: <a href="#ausdauer" data-goto="var-steuerung">Ausdauer</a>). Die Auslöser für Versagensanteil und Umfangssprünge sind Schwellen der App.`)}</div>`;
 }
 
 /* ----- Vorschlag für die nächste Einheit ----- */
@@ -207,7 +210,7 @@ function coVorschlag(id, ziel) {
 function coVorschlagHTML(id, ziel) {
   const v = coVorschlag(id, ziel); if (!v) return "";
   const ue = trUe(id), last = ue.kg ? (v.kg > 0 ? `+${coZ(v.kg)} kg` : v.kg < 0 ? `${coZ(v.kg)} kg (Unterstützung)` : "Körpergewicht") : `${coZ(v.kg)} kg`;
-  return `<p class="cap co-vorschlag">💡 Vorschlag: ${v.wdh} Wdh. × ${last} bei RPE ${coZ(v.rpe)} · geschätztes 1RM ${fmtK(v.e1rm, 1)} kg${ue.kg ? " inkl. Körpergewicht" : ""}${v.ohneRpe ? ". Ohne RPE-Angabe nimmt die App an, dass der letzte Satz bis zum Versagen ging – mit RPE werden die Vorschläge genauer" : ""}. ${coWarum(v.k)}</p>`;
+  return `<p class="cap co-vorschlag">💡 Vorschlag (Schätzung): ${v.wdh} Wdh. × ${last} bei RPE ${coZ(v.rpe)} · geschätztes 1RM ${fmtK(v.e1rm, 1)} kg${ue.kg ? " inkl. Körpergewicht" : ""}${v.ohneRpe ? ". Ohne RPE-Angabe nimmt die App an, dass der letzte Satz bis zum Versagen ging – mit RPE werden die Vorschläge genauer" : ""}. Nur übernehmen, wenn es sich heute passend anfühlt. ${coWarum(v.k)}</p>`;
 }
 
 /* ----- Plan-Check (im Wochenplan) ----- */
@@ -241,7 +244,7 @@ function coPlanCheckHTML() {
   if (!gemeinsam && liste.some(x => x.art === "lauf") && liste.some(x => x.art === "kraft")) ok.push("Laufen und Krafttraining liegen an getrennten Tagen.");
   const neuS = liste.some(x => x.art === "kraft" && !x.uebungen.some(u => u.saetze.length));
   return `<div class="card co-check"><h3>Plan-Check</h3>${warn.length ? `<ul class="co-liste warn">${warn.map(x => `<li>${x}</li>`).join("")}</ul>` : ""}${ok.length ? `<ul class="co-liste ok">${ok.map(x => `<li>${x}</li>`).join("")}</ul>` : ""}
-    ${[...tipps].map(k => coTipp(k)).join("")}${neuS ? `<p class="cap">Einheiten ohne Ziel-Sätze werden nicht mitgezählt – öffne sie und lege Sätze an.</p>` : ""}</div>`;
+    ${[...tipps].map(k => coTipp(k)).join("")}${neuS ? `<p class="cap">Einheiten ohne Ziel-Sätze werden nicht mitgezählt – öffne sie und lege Sätze an.</p>` : ""}${coGrenze("Geprüft werden nur Satzzahlen, Verteilung und der Abstand zwischen Laufen und Kraft – nicht Übungsauswahl, Technik, Lasthöhe oder Belastung außerhalb des Plans.")}</div>`;
 }
 
 /* ----- Tagesplan: Einheit und Stack verbinden ----- */
@@ -298,7 +301,8 @@ function coHeuteHTML() {
     ${taeglich.length ? `<p><b>Täglich:</b> ${taeglich.join(" · ")} – im <a href="#stack">Stack</a> abhaken.</p>` : ""}${exp.length ? `<p>🧪 ${exp.join("<br>🧪 ")}</p>` : ""}
     ${!vorhanden && n < 7 ? `<p class="cap">Steht Koffein, Citrullin, Nitrat oder Natriumbicarbonat in deinem <a href="#stack">Stack</a>, erscheinen hier Dosis und Zeitpunkt passend zur Einheit. Mit einer Uhrzeit in der Planvorlage wird daraus eine feste Uhrzeit und optional eine Push-Erinnerung (<a href="#sync">Sicherung</a>).</p>` : ""}
     <label class="co-schlaf">Übliche Schlafenszeit<input type="time" id="co-schlaf" value="${esc(TR.coach.schlaf)}"></label>
-    ${[...tipps].map(k => coTipp(k)).join("")}<p class="cap">Dosis aus deinem Körpergewicht (${fmtK(kg, 0)} kg, änderbar im <a href="#stack">Stack</a>).</p></div>`;
+    ${[...tipps].map(k => coTipp(k)).join("")}<p class="cap">Dosis aus deinem Körpergewicht (${fmtK(kg, 0)} kg, änderbar im <a href="#stack">Stack</a>).</p>
+    ${coGrenze("Die Dosen sind Studienbereiche, keine persönliche Empfehlung. Bei Vorerkrankungen, Medikamenten, Schwangerschaft oder Empfindlichkeit (z. B. für Koffein) vorher ärztlich abklären; Risiken stehen unter <a href=\"#sicherheit\">Risiken und Gegenanzeigen</a>.")}</div>`;
 }
 
 /* ----- Persönlicher Forschungs-Feed ----- */
@@ -349,7 +353,7 @@ function coFortschrittHTML() {
   return `<h2>Fortschritt</h2><div class="card"><table class="tr-tab co-ue-tab"><thead><tr><th>Übung</th><th>1RM geschätzt</th><th>8 Wochen</th></tr></thead><tbody>${zeilen}</tbody></table>
     <h3>${esc(trUe(coUe).n)}</h3>${coFig("co-fig-ue", `Geschätztes 1RM je Einheit (bester Satz) mit Trendlinie der letzten 8 Wochen${trUe(coUe).kg ? `, inklusive Körpergewicht (${fmtK(coKg(), 0)} kg)` : ""}.`)}
     ${st && st.art !== "kurz" ? `<p>${st.art === "plus" ? `Fortschritt: etwa ${fmtK(st.prozent, 1)} % pro Woche, ${fmtK(st.gesamt, 1)} % über ${Math.round(st.span / 7)} Wochen – mehr als der typische Messfehler.` : st.art === "minus" ? `Rückgang um ${fmtK(-st.gesamt, 1)} % über ${Math.round(st.span / 7)} Wochen – mehr als der Messfehler.` : `Über ${Math.round(st.span / 7)} Wochen keine Veränderung, die über den typischen Messfehler (${coZ(coR("messfehler").wert)} %) hinausgeht.`}</p>` : ""}
-    ${coTipp("schaetz_wdh")}${coTipp("messfehler")}${[...new Set(tipps)].map(k => coTipp(k)).join("")}${coTipp("rir_fehler")}</div>`;
+    ${coGrenze(`Das 1RM ist geschätzt (Epley-Formel mit Wiederholungen in Reserve); die Formel wurde in den Studien dieser Seite nicht direkt geprüft. Es ist ein Trendwert, kein Testergebnis. Ohne RPE nimmt die App Versagen an, der Wert ist dann eher zu niedrig; Sätze über ${coR("schaetz_wdh").wert || 10} Wiederholungen zählen nicht.`, "schaetz_wdh")}${coTipp("messfehler")}${[...new Set(tipps)].map(k => coTipp(k)).join("")}${coTipp("rir_fehler")}</div>`;
 }
 /* Stufen: [Übung, Ziel, Art („wdh“, „sek“ oder Zusatzlast in kg)]; Kriterien sind Faustregeln der App */
 const CO_STUFEN = [
@@ -369,7 +373,7 @@ function coStufenHTML() {
     }).join("")}</ol></div>`;
   }).join("");
   return `<h2>Calisthenics-Stufen</h2><div class="card"><div class="co-stufen">${linien}</div>
-    <p class="cap">Erkannt wird der beste abgehakte Arbeitssatz ohne Zusatzlast (bei Stufen mit Zusatzlast: mit mindestens dieser Last). Die Reihenfolge und die Kriterien sind Faustregeln der App, keine Studienwerte.</p>${coTipp("kg_progression")}</div>`;
+    <p class="cap">Erkannt wird der beste abgehakte Arbeitssatz ohne Zusatzlast (bei Stufen mit Zusatzlast: mit mindestens dieser Last).</p>${coGrenze("Reihenfolge und Kriterien der Stufen sind Faustregeln der App, keine Studienwerte. Saubere Ausführung kann die App nicht prüfen.")}${coTipp("kg_progression")}</div>`;
 }
 
 /* ----- Ziele mit Rückwärtsplanung ----- */
@@ -394,9 +398,10 @@ function coZielHTML(z, i) {
   return `<article class="card co-ziel"><div class="tr-titel"><h3>${esc(titel)}</h3><span class="pill ${erreicht ? "oa" : aufKurs ? "oa" : "neutral"}">${erreicht ? "erreicht" : tage < 0 ? "Termin vorbei" : !tr ? "zu wenige Daten" : aufKurs ? "auf Kurs" : "nicht auf Kurs"}</span>
       <button type="button" class="tr-x" data-co="ziel-weg" data-i="${i}">${z._weg ? "Wirklich löschen?" : "Löschen"}</button></div>
     <p>Ziel bis ${trDatum(z.datum)} (${tage >= 0 ? `noch ${tage} Tage` : "vorbei"}): <b>${d.fmt(d.ziel)}</b>${z.art === "kraft" ? " geschätztes 1RM" : ""} · jetzt ${jetzt != null ? `<b>${d.fmt(jetzt)}</b>` : "noch kein Messwert"}${proj != null && tage > 0 ? ` · Trend bis zum Termin: ${d.fmt(proj)}` : ""}${proWoche != null && !erreicht && tage > 0 ? ` · nötig: ${d.plus ? "+" : ""}${z.art === "lauf" ? coZeit(Math.abs(proWoche)) + " schneller" : d.fmt(proWoche)} pro Woche` : ""}.</p>
-    ${d.pts.length >= 2 ? coFig(`co-fig-z${i}`, "Gepunktet: lineare Fortschreibung des Trends der letzten 8 Wochen bis zum Termin; gestrichelt: Ziel. Fortschritt wird mit der Zeit meist langsamer, die Fortschreibung ist daher eher optimistisch.") : ""}
+    ${d.pts.length >= 2 ? coFig(`co-fig-z${i}`, "Gepunktet: lineare Fortschreibung des Trends der letzten 8 Wochen bis zum Termin; gestrichelt: Ziel.") : ""}
+    ${d.pts.length >= 2 ? coGrenze("Die Fortschreibung ist linear. Fortschritt wird mit der Zeit meist langsamer, „auf Kurs“ ist daher eher optimistisch.") : ""}
     <h4>Rückwärtsplan</h4><ol class="co-phasen">${phasen.join("")}</ol>
-    ${z.art === "kraft" ? `<p class="cap">Das Ziel ${z.wdh} × ${coZ(z.kg)} kg entspricht einem geschätzten 1RM von ${d.fmt(d.ziel)}. ${coWarum("schaetz_wdh")}</p>` : z.art === "lauf" ? `<p class="cap">Läufe über ${fmtK(z.km * 0.75, 1)}–${fmtK(z.km * 1.25, 1)} km werden über die Pace auf die Zieldistanz hochgerechnet – eine Vereinfachung, längere Strecken laufen sich meist langsamer.</p>` : ""}</article>`;
+    ${z.art === "kraft" ? `<p class="cap">Das Ziel ${z.wdh} × ${coZ(z.kg)} kg entspricht einem geschätzten 1RM von ${d.fmt(d.ziel)}. ${coWarum("schaetz_wdh")}</p>` : z.art === "lauf" ? coGrenze(`Läufe über ${fmtK(z.km * 0.75, 1)}–${fmtK(z.km * 1.25, 1)} km werden über die Pace auf die Zieldistanz hochgerechnet – eine Vereinfachung, längere Strecken laufen sich meist langsamer.`) : ""}</article>`;
 }
 function coZielFormHTML() {
   const ues = Object.entries({ ...TR_U, ...TR.eigene }), opt = (f) => ues.filter(([, u]) => f(u)).map(([id, u]) => `<option value="${esc(id)}">${esc(u.n)}</option>`).join("");
@@ -431,9 +436,9 @@ function coLaufHTML() {
     <div class="tr-felder"><label>Datum<input type="date" id="co-lt-datum" value="${h}"></label><label>Distanz (m)<input type="number" inputmode="numeric" min="100" step="100" id="co-lt-m" placeholder="z. B. 1200"></label><label>Zeit (mm:ss)<input type="text" id="co-lt-zeit" placeholder="z. B. 4:30"></label></div>
     <div class="tr-knoepfe"><button type="button" class="btn-line" data-co="lt-neu">Zeitlauf eintragen</button></div>
     ${TR.lauftests.length ? `<table class="tr-tab">${[...TR.lauftests].sort((a, b) => b.datum.localeCompare(a.datum)).map(x => `<tr><th>${trDatum(x.datum)}</th><td class="num">${fmtK(x.m, 0)} m in ${coZeit(x.s / 60)}</td><td><button type="button" class="tr-x" data-co="lt-weg" data-id="${esc(x.id)}">×</button></td></tr>`).join("")}</table>` : ""}
-    ${coTipp("critical_speed")}${coTipp("schwellen_zonen")}</div>
+    ${coTipp("critical_speed")}${coTipp("schwellen_zonen")}${coGrenze("Critical Speed aus Feldläufen ist eine Schätzung: Tagesform, Strecke, Wetter und Pacing verändern sie. Nur Läufe, die wirklich so schnell wie möglich waren, eintragen.")}</div>
     <h2>Intensitätsverteilung (4 Wochen)</h2><div class="card">${sum ? `<div class="co-verteilung">${Object.entries(z).map(([k, m], i) => m ? `<i class="co-v${i}" style="width:${100 * m / sum}%" title="${k}: ${fmtK(m, 0)} min">${k} ${fmtK(100 * m / sum, 0)} %</i>` : "").join("")}</div>
-      <p class="cap">${fmtK(sum, 0)} Minuten mit Zonenangabe${ohne ? `; ${ohne} Läufe ohne Zone nicht berücksichtigt` : ""}.</p>` : `<p>Noch keine Läufe mit Zone und Dauer in den letzten vier Wochen.</p>`}${coTipp("verteilung")}</div>
+      <p class="cap">${fmtK(sum, 0)} Minuten mit Zonenangabe${ohne ? `; ${ohne} Läufe ohne Zone nicht berücksichtigt` : ""}.</p>${coGrenze("Die Zonen trägst du selbst ein; ob sie stimmen, hängt davon ab, wie sie bestimmt wurden (Puls, Gefühl, Test).")}` : `<p>Noch keine Läufe mit Zone und Dauer in den letzten vier Wochen.</p>`}${coTipp("verteilung")}</div>
     <h2>Laufumfang</h2><div class="card">${reihe.some(x => x.v) ? coFig("co-fig-km", "Kilometer je Kalenderwoche (abgeschlossene Läufe); die aktuelle Woche ist hervorgehoben.") : `<p>Noch keine Läufe eingetragen.</p>`}</div>`;
 }
 
@@ -484,7 +489,7 @@ function coExpHTML(x, i) {
     ${urteil}
     <div class="tr-knoepfe">${x.blind && !x.aufgedeckt ? `<button type="button" class="btn-line" data-co="exp-helfer" data-i="${i}">${coHelfer === i ? "Reihenfolge verbergen" : "Reihenfolge für die Helferperson zeigen"}</button>${fertig ? `<button type="button" class="btn-primary" data-co="exp-auf" data-i="${i}">Verblindung auflösen</button>` : ""}` : ""}</div>
     ${coHelfer === i ? `<p class="co-helfer">${x.folge.map((b, k) => `${k + 1}: <b>${b === "A" ? esc(x.a) : esc(x.b)}</b>`).join(" · ")}</p>` : ""}
-    ${x.blind ? "" : coTipp("placebo", {}, "⚠ ")}</article>`;
+    ${x.blind ? "" : coTipp("placebo", {}, "⚠ ")}${fertig && zeig ? coGrenze("Gilt nur für dich und für diese Messgröße; ein einzelnes Experiment kann Zufall nicht ganz ausschließen.") : ""}</article>`;
 }
 function coExpFormHTML() {
   const ues = Object.entries({ ...TR_U, ...TR.eigene }).filter(([, u]) => !u.s);
@@ -497,6 +502,7 @@ function coExpFormHTML() {
     <label class="tr-cb"><input type="checkbox" id="co-x-blind" checked> Verblindet (eine Helferperson bereitet gleich aussehende Portionen vor)</label></div>
     <div class="tr-knoepfe"><button type="button" class="btn-primary" data-co="exp-neu">Experiment starten</button></div>
     <p class="cap">Die App lost die Reihenfolge in Zweierblöcken (AB oder BA) aus, damit beide Bedingungen gleichmäßig über die Zeit verteilt sind. Ausgewertet wird mit einem Randomisierungstest über alle möglichen Auslosungen; erst ab 12 Einheiten kann ein Unterschied überhaupt die übliche Grenze p &lt; 0,05 erreichen. Bei Koffein am Abend die Schlafregel beachten.</p>
+    ${coGrenze("Ein Ergebnis gilt nur für dich und nur unter deinen Bedingungen. Ohne Verblindung misst es deine Erwartung mit; mit weniger als 12 Einheiten ist es nicht aussagekräftig.")}
     ${coTipp("placebo")}${coTipp("probelauf")}${coTipp("messfehler_mitteln")}</div>`;
 }
 
@@ -516,6 +522,7 @@ async function renderCoach() {
   if (coTab === "experimente") inhalt = `<h2>Selbstexperimente</h2>${TR.experimente.map((x, i) => coExpHTML(x, i)).join("") || `<p class="cap">Noch kein Experiment angelegt.</p>`}${coExpFormHTML()}`;
   $("main").innerHTML = `<section class="tr co">${trReiter("coach")}<h1>Coach</h1>
     <p class="lead">Wertet dein Tagebuch mit den Studien dieser Seite aus. Jeder Hinweis hat einen „Warum?“-Link zum passenden Abschnitt mit Evidenzstufe; ändert sich dort die Studienlage, ändern sich die Hinweise mit.</p>
+    ${coGrenze("Der Coach ersetzt keine Trainer- oder ärztliche Beratung. Er wertet nur aus, was du einträgst, und überträgt Mittelwerte aus Studien auf dich – einzelne Menschen reagieren unterschiedlich.")}
     <nav class="filters co-tabs" aria-label="Bereiche">${CO_TABS.map(([k, n]) => `<button type="button" data-co="tab" data-t="${k}" aria-pressed="${coTab === k}">${n}</button>`).join("")}</nav>${coMeld ? `<div class="card tr-offen" role="status"><span>${coMeld}</span></div>` : ""}${inhalt}</section>`;
   coMeld = "";
   coZeichnen();

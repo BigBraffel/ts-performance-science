@@ -750,3 +750,5 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .co-helfer { background: var(--surface-2); border-radius: 8px; padding: 10px; font-size: .9rem; }
 .co .chart svg { max-width: 620px; }
 .co select, .co input { max-width: 100%; }
+.co-grenze { font-size: .8rem; line-height: 1.45; color: var(--ink-3); background: var(--surface-2); border-radius: 8px; padding: 6px 10px; margin: 10px 0; }
+.co-grenze > span { font-weight: 700; color: var(--ink-2); margin-right: 4px; white-space: nowrap; }
