@@ -15,8 +15,10 @@ function navItem(it, cur) {
   return `<li><a href="#${it.id}" class="${it.id === cur ? "active" : ""}${ok ? "" : " planned"}"${it.id === cur ? ' aria-current="page"' : ""}>${it.title}${ok ? "" : " <em>geplant</em>"}</a></li>`;
 }
 function renderNav(cur) {
-  $("nav-tools").innerHTML = TOOLS.map(t => `<a href="#${t.id}"${t.id === cur ? ' class="active" aria-current="page"' : ""}>${t.title}</a>`).join("")
-    + `<button type="button" class="help" data-tour>? Hilfe</button><button type="button" class="help" data-share>↗ Teilen</button>`;
+  /* Werkzeuge im Menü: wenige Kacheln; Coach, Stack und Sicherung sind Reiter im Tagebuch, Start und Mein Ziel stehen auf dem Handy in der unteren Leiste */
+  const akt = (id) => id === cur || (id === "training" && ["coach", "stack", "sync"].includes(cur));
+  $("nav-tools").innerHTML = `<div class="tool-grid">${NAV_WERKZEUGE.map(([id, ic, t, breit]) => `<a href="#${id}" class="${breit ? "nur-breit" : ""}${akt(id) ? " active" : ""}"${akt(id) ? ' aria-current="page"' : ""}><span aria-hidden="true">${ic}</span>${t}</a>`).join("")}</div>
+    <div class="tool-meta"><a href="#arbeitsweise"${cur === "arbeitsweise" ? ' aria-current="page"' : ""}>So arbeiten wir</a><button type="button" data-tour>Hilfe</button><button type="button" data-share>Teilen</button></div>`;
   $("nav-topics").innerHTML = NAV.map(g => `<h4>${g.group}</h4><ul class="topics">${g.items.map(it => {
     if (!it.children) return navItem(it, cur);
     const open = it.children.some(c => c.id === cur);

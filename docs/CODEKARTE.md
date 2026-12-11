@@ -7,62 +7,63 @@ Ladereihenfolge: js/frueh.js → js/grundlagen.js → js/themen.js → js/seiten
 Läuft vor dem Rendern: gespeichertes Farbschema setzen und – nur auf GitHub Pages – eine Content-Security-Policy aktivieren.
 
 
-## js/grundlagen.js (176 Zeilen)
+## js/grundlagen.js (178 Zeilen)
 Konfiguration (Navigation, Themenliste), Hilfsfunktionen und globaler Zustand
 
 - `NAV` – Z. 3 – ===== Themenverzeichnis: neue Themen hier eintragen (Datei data/topics/<id>.json, Register data/screening/<id>
-- `TOOLS` – Z. 157 – Werkzeuge: als kompakte Leiste unter der Suche
-- `AVAILABLE` – Z. 159
-- `PAGES` – Z. 161
-- `SUPPS` – Z. 162
-- `TAGS` – Z. 166
+- `NAV_WERKZEUGE` – Z. 157 – Werkzeuge im Menü: [Seite, Symbol, Name, nur auf breiten Bildschirmen (auf dem Handy in der unteren Leiste)]
+- `TOOLS` – Z. 159 – Alle Seiten ohne Themendatei (für die Suche)
+- `AVAILABLE` – Z. 161
+- `PAGES` – Z. 163
+- `SUPPS` – Z. 164
+- `TAGS` – Z. 168
 
-## js/themen.js (382 Zeilen)
+## js/themen.js (384 Zeilen)
 Navigation, Laden und Darstellung eines Themas inkl. Wirkungsübersicht und Zielgruppen
 
 - `routeOf(hash)` – Z. 3 – ----- Navigation -----
 - `navItem(it, cur)` – Z. 12
 - `renderNav(cur)` – Z. 17
-- `scrollToId(id)` – Z. 26
-- `WIDE` – Z. 35 – Inhaltsverzeichnis: ab 1400 px als rechte Spalte, sonst in der Seitenleiste; der aktuelle Abschnitt wird marki
-- `placeToc()` – Z. 36
-- `tocSpy()` – Z. 39
-- `spyUpdate()` – Z. 40
-- `load()` – Z. 49 – ----- Laden -----
-- `setMenu(open)` – Z. 74
-- `findTitle(id)` – Z. 76
-- `renderPlanned(id)` – Z. 77
-- `citeList(keys)` – Z. 83 – ----- Thema rendern -----
-- `LV_NAMES` – Z. 84
-- `srcLevel(type)` – Z. 85
-- `rankFindings(v, t)` – Z. 93
-- `DOS_ART` – Z. 108 – Dosierung: Mindestdosis, Obergrenze des Nutzens, Nebenwirkungen, Sicherheitsgrenze – nur Werte aus den zitiert
-- `dosisHTML(t)` – Z. 109
-- `kernFigs(t)` – Z. 120 – Wichtigste Abbildungen eines Themas (Feld kern: Abbildungs-IDs aus vars) – erscheinen zusätzlich im Kurzfazit
-- `kernHTML(t)` – Z. 121
-- `renderTopic(t)` – Z. 130
-- `LT_TEXT` – Z. 248 – ----- Wirkungsübersicht -----
-- `evLetter(it, sources)` – Z. 249
-- `EFF_TEXT` – Z. 259
-- `effClass(it)` – Z. 260
-- `ltHTML(it, sources, small)` – Z. 267
-- `AREAS` – Z. 272
-- `KAT` – Z. 273
-- `ICON_DOC` – Z. 277
-- `ICON_PERS` – Z. 278
-- `effLabel(it)` – Z. 279
-- `effGlyph(it)` – Z. 287
-- `newestYear(keys, sources)` – Z. 297
-- `oldNote(keys, sources)` – Z. 298
-- `ZG` – Z. 306
-- `ZG_KURZ` – Z. 307
-- `zgButtons(id)` – Z. 312
-- `mergeRows(items, sources, kat)` – Z. 316
-- `mxRow(it, opt)` – Z. 338
-- `mxGroup(title, sub, items, opt, open = true)` – Z. 348
-- `MX_COLS` – Z. 355
-- `renderMx()` – Z. 356
-- `mxLegend()` – Z. 362
+- `scrollToId(id)` – Z. 28
+- `WIDE` – Z. 37 – Inhaltsverzeichnis: ab 1400 px als rechte Spalte, sonst in der Seitenleiste; der aktuelle Abschnitt wird marki
+- `placeToc()` – Z. 38
+- `tocSpy()` – Z. 41
+- `spyUpdate()` – Z. 42
+- `load()` – Z. 51 – ----- Laden -----
+- `setMenu(open)` – Z. 76
+- `findTitle(id)` – Z. 78
+- `renderPlanned(id)` – Z. 79
+- `citeList(keys)` – Z. 85 – ----- Thema rendern -----
+- `LV_NAMES` – Z. 86
+- `srcLevel(type)` – Z. 87
+- `rankFindings(v, t)` – Z. 95
+- `DOS_ART` – Z. 110 – Dosierung: Mindestdosis, Obergrenze des Nutzens, Nebenwirkungen, Sicherheitsgrenze – nur Werte aus den zitiert
+- `dosisHTML(t)` – Z. 111
+- `kernFigs(t)` – Z. 122 – Wichtigste Abbildungen eines Themas (Feld kern: Abbildungs-IDs aus vars) – erscheinen zusätzlich im Kurzfazit
+- `kernHTML(t)` – Z. 123
+- `renderTopic(t)` – Z. 132
+- `LT_TEXT` – Z. 250 – ----- Wirkungsübersicht -----
+- `evLetter(it, sources)` – Z. 251
+- `EFF_TEXT` – Z. 261
+- `effClass(it)` – Z. 262
+- `ltHTML(it, sources, small)` – Z. 269
+- `AREAS` – Z. 274
+- `KAT` – Z. 275
+- `ICON_DOC` – Z. 279
+- `ICON_PERS` – Z. 280
+- `effLabel(it)` – Z. 281
+- `effGlyph(it)` – Z. 289
+- `newestYear(keys, sources)` – Z. 299
+- `oldNote(keys, sources)` – Z. 300
+- `ZG` – Z. 308
+- `ZG_KURZ` – Z. 309
+- `zgButtons(id)` – Z. 314
+- `mergeRows(items, sources, kat)` – Z. 318
+- `mxRow(it, opt)` – Z. 340
+- `mxGroup(title, sub, items, opt, open = true)` – Z. 350
+- `MX_COLS` – Z. 357
+- `renderMx()` – Z. 358
+- `mxLegend()` – Z. 364
 
 ## js/seiten.js (608 Zeilen)
 Werkzeugseiten: Übersicht, Suche, Neu, Mein Ziel, Start, Vergleich, Risiken, Wechselwirkungen, Stack, Mythen, Teilen, Melden

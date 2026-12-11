@@ -234,10 +234,16 @@ html { scroll-behavior: smooth; }
 .grp > summary .n { margin-left: auto; font-size: .72rem; color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .topics li.zone a { font-size: .82rem; padding: 4px 10px 4px 22px; color: var(--ink-3); }
 .side nav + nav h4, #nav-topics h4 + ul + h4 { margin-top: 14px; }
-.tools { display: flex; flex-wrap: wrap; gap: 6px; }
-.tools a { font-size: .8rem; text-decoration: none; color: var(--ink-2); border: 1px solid var(--line); border-radius: 99px; padding: 4px 10px; }
-.tools a:hover { background: var(--surface-2); }
-.tools a.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+.tools { display: flex; flex-direction: column; gap: 8px; }
+.tool-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.tool-grid a { display: flex; align-items: center; gap: 8px; font-size: .85rem; font-weight: 600; text-decoration: none; color: var(--ink); background: var(--surface-2); border: 1px solid transparent; border-radius: 10px; padding: 8px 10px; }
+.tool-grid a span { font-size: 1rem; }
+.tool-grid a:hover { border-color: var(--line); }
+.tool-grid a.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+.tool-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .78rem; }
+.tool-meta a, .tool-meta button { font: inherit; color: var(--ink-3); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.tool-meta a:hover, .tool-meta button:hover { color: var(--accent); }
+@media (max-width: 860px) { .tool-grid .nur-breit { display: none; } }
 .side-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
 .app-box { display: flex; flex-direction: column; gap: 6px; }
 .app-box .btn-primary { font-size: .85rem; padding: 8px 12px; }
@@ -288,7 +294,6 @@ table.cmp td { vertical-align: top; width: 41%; }
 .verdict.e0 { background: var(--e0); } .verdict.em { background: var(--em); color: #2a2410; }
 .ww-sub { font-weight: 600; margin-top: -4px; } .ww-rat { background: var(--surface-2, rgba(127,127,127,.08)); border-radius: 8px; padding: 8px 10px; }
 .st-l { margin: 0; } .ww-src summary { cursor: pointer; font-size: .85rem; color: var(--accent); } .ww-src li { font-size: .85rem; margin: 6px 0; }
-.tools .help { font: inherit; font-size: .8rem; color: var(--accent); background: none; border: 1px dashed var(--accent); border-radius: 99px; padding: 4px 10px; cursor: pointer; }
 .tour { position: fixed; inset: 0; z-index: 1000; }
 .tour[hidden] { display: none; }
 .tour-spot { position: fixed; border-radius: 10px; box-shadow: 0 0 0 9999px rgba(0, 0, 0, .62); outline: 2px solid var(--accent); transition: all .25s ease; pointer-events: none; }
@@ -556,7 +561,7 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 
 /* ----- Tippflächen auf Touch-Geräten: mindestens 44 px (WCAG 2.5.5) ----- */
 @media (pointer: coarse) {
-  .tools a, .tools .help, .filters button, .area-chips a, .theme-btn, .btn-line, .btn-primary, .toc button, .topics li a, .grp > summary, .suggest li { min-height: 44px; display: inline-flex; align-items: center; }
+  .tool-grid a, .tool-meta a, .tool-meta button, .filters button, .area-chips a, .theme-btn, .btn-line, .btn-primary, .toc button, .topics li a, .grp > summary, .suggest li { min-height: 44px; display: inline-flex; align-items: center; }
   .topics li a, .grp > summary, .toc button, .suggest li { display: flex; }
   .suggest li { flex-direction: column; align-items: flex-start; justify-content: center; }
   .tools, .area-chips, .filters { gap: 8px; }
@@ -752,3 +757,4 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .co select, .co input { max-width: 100%; }
 .co-grenze { font-size: .8rem; line-height: 1.45; color: var(--ink-3); background: var(--surface-2); border-radius: 8px; padding: 6px 10px; margin: 10px 0; }
 .co-grenze > span { font-weight: 700; color: var(--ink-2); margin-right: 4px; white-space: nowrap; }
+@media (min-width: 861px) { .tool-grid { grid-template-columns: 1fr; gap: 2px; } .tool-grid a { background: none; padding: 6px 10px; font-weight: 500; } .tool-grid a:hover { background: var(--surface-2); } }
