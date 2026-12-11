@@ -120,11 +120,11 @@ async function renderArbeitsweise() {
   $("main").innerHTML = `<section id="aw-start">
     <h1>So arbeiten wir</h1>
     <p class="kurz"><span class="label">Kurz gesagt</span>Jede Aussage beruht auf wissenschaftlichen Studien, vor allem auf Metaanalysen; sie wird kritisch eingeordnet, mit Quelle belegt und jede Woche automatisch gegen neue Forschung geprüft.</p>
-    <div class="aw-zahlen"><div class="card"><b class="num">${tops.length}</b><span>Themen</span></div><div class="card"><b class="num">${fmtK(nS)}</b><span>zitierte Quellen</span></div><div class="card"><b class="num" id="aw-reg">…</b><span>gesichtete PubMed-Einträge</span></div><div class="card"><b class="num">14</b><span>Tage zwischen zwei Aktualisierungen</span></div></div>
+    <div class="aw-zahlen"><div class="card"><b class="num">${tops.length}</b><span>Themen</span></div><div class="card"><b class="num">${fmtK(nS)}</b><span>zitierte Quellen</span></div><div class="card"><b class="num" id="aw-reg">…</b><span>gesichtete Einträge</span><small class="cap" id="aw-reg-teile"></small></div><div class="card"><b class="num">7</b><span>Tage zwischen zwei Aktualisierungen</span></div></div>
   </section>
   <section id="aw-grundsaetze"><h2>Grundsätze</h2>
     <ul class="aw-list">
-      <li><b>Nur wissenschaftliche Quellen.</b> Grundlage sind Studien aus PubMed und Positionspapiere von Fachgesellschaften. Ist nur der Abstract frei verfügbar, wird er genutzt und als „Abstract“ gekennzeichnet.</li>
+      <li><b>Nur wissenschaftliche Quellen.</b> Grundlage sind Studien aus PubMed, ergänzt um Übersichtsarbeiten aus OpenAlex (Zitations-Radar), Volltexte über Europe PMC sowie Positionspapiere von Fachgesellschaften und Behörden (z. B. EFSA). Ist nur der Abstract frei verfügbar, wird er genutzt und als „Abstract“ gekennzeichnet.</li>
       <li><b>Zusammenfassung vor Einzelstudie.</b> Wo es Metaanalysen gibt, haben sie Vorrang. Widerspricht eine Einzelstudie einer Metaanalyse, gilt in der Regel die Metaanalyse – mit Begründung.</li>
       <li><b>Kritisch statt werblich.</b> Zu jedem Abschnitt gehört eine Einordnung: Studienqualität, Studienzahl, Population, Interessenkonflikte, widersprüchliche Befunde.</li>
       <li><b>Praxis ableiten.</b> Aus den Befunden folgen konkrete Ableitungen für Training und Ernährung – nur so weit, wie die Studien es tragen.</li>
@@ -178,7 +178,12 @@ async function renderArbeitsweise() {
     .map(([i, l]) => `<li><button type="button" data-scroll="${i}">${l}</button></li>`).join("");
   tocSpy(); applyGlossar($("main")); window.scrollTo(0, 0);
   const regs = await Promise.all(AVAILABLE.map(id => fetch(`data/screening/${id}.json`).then(r => r.json()).catch(() => null)));
-  if ($("aw-reg")) $("aw-reg").textContent = fmtK(new Set(regs.filter(Boolean).flatMap(r => Object.keys(r.r))).size);
+  /* Gesichtet = PubMed-Register aller Themen + Zitations-Radar (OpenAlex) + zitierte Quellen ohne PubMed-Eintrag (z. B. EFSA, Preprints) */
+  const pm = new Set(regs.filter(Boolean).flatMap(r => Object.keys(r.r)));
+  const qc = await fetch("data/quellencheck_stand.json").then(r => r.json()).catch(() => null), radar = qc && qc.gesichtet ? Object.keys(qc.gesichtet.radar || {}).length : 0;
+  const ohne = new Set(tops.flatMap(t => Object.values(t.sources).filter(x => !x.pmid).map(x => x.doi || x.apa))).size;
+  if ($("aw-reg")) $("aw-reg").textContent = fmtK(pm.size + radar + ohne);
+  if ($("aw-reg-teile")) $("aw-reg-teile").textContent = `PubMed ${fmtK(pm.size)}${radar ? ` · OpenAlex-Radar ${fmtK(radar)}` : ""} · weitere Quellen ${fmtK(ohne)}`;
 }
 
 /* --- Farbschema: automatisch (Systemeinstellung), hell oder dunkel --- */

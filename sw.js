@@ -4,7 +4,7 @@
    Offline: aus dem Speicher.
    Zwei Speicher: APP (Programmdateien, mit jeder Version neu) und DATEN (Themen und Register, bleiben über Updates erhalten).
    Die Seite lässt alle Daten einmal täglich automatisch im Hintergrund speichern (Nachricht „alles-speichern“). */
-const APP = "fs-app-v41";
+const APP = "fs-app-v42";
 const DATEN = "fs-daten";
 const SHELL = ["./", "index.html", "css/style.css", "css/fonts.css", "js/frueh.js", "js/grundlagen.js", "js/themen.js", "js/seiten.js", "js/werkzeuge.js", "js/training.js", "js/coach.js", "js/sync.js", "js/diagramme.js", "js/app.js",
   "manifest.webmanifest", "icon-192.png", "icon-512.png", "logo-ts.png", "favicon-ts.png", "favicon.ico"];
