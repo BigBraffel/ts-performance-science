@@ -1,9 +1,9 @@
 {
  "id": "energiebilanz",
  "title": "Energiebilanz und Abnehmen",
- "stand": "2026-12-04",
+ "stand": "2026-12-13",
  "lead": "Wie verliert man Fett, ohne Muskeln und Leistung zu opfern? Zusammengefasst aus Metaanalysen und Positionspapieren zu Defizitgröße, Fastenformen, Abnehmtempo, Training und geringer Energieverfügbarkeit (RED-S).",
- "kurz": "Training schützt die Muskulatur in der Diät, Fasten ist nicht besser als normale Kalorienreduktion, und Training allein senkt das Gewicht nur wenig.",
+ "kurz": "Training schützt die Muskulatur in der Diät, und die Kraft steigt auch im Defizit weiter; ein großer Kalorienüberschuss bringt vor allem Fett. Fasten ist nicht besser als normale Kalorienreduktion, und Training allein senkt das Gewicht nur wenig.",
  "rxtitle": "Ableitungen für Ernährung und Training",
  "rxlead": "Für gesunde Erwachsene und Sportler, die Körperfett reduzieren wollen. Viele Daten stammen aus Studien mit Übergewicht; für schlanke Trainierte ist die Evidenz dünner.",
  "rx": [
@@ -12,6 +12,18 @@
    "value": "moderat, etwa bis 500 kcal pro Tag",
    "text": "Ab einem Defizit von rund 500 kcal pro Tag blieb der Magermassezuwachs durch Krafttraining aus; wer Muskeln erhalten will, sollte größere Defizite vermeiden.",
    "cite": "Murphy &amp; Koehler 2022"
+  },
+  {
+   "label": "Muskelaufbau",
+   "value": "kleiner Überschuss statt großem",
+   "text": "Ein Überschuss von 15 % brachte gegenüber 5 % oder Erhaltung kaum mehr Muskeln oder Kraft, aber mehr Fett; im Mittel entsprach eine Zunahme um etwa 0,5 % des Körpergewichts pro Woche reinem Zuwachs an fettfreier Masse (kleine Studie).",
+   "cite": "Helms et al. 2023; Garthe et al. 2013; Smith et al. 2021"
+  },
+  {
+   "label": "Ausdauer",
+   "value": "nicht mit geringer Energieverfügbarkeit trainieren",
+   "text": "Geringe Energieverfügbarkeit senkte die Ausdauerleistung und die Trainingsanpassung, teils über die Diätphase hinaus; Diäten in Phasen mit wichtigen Wettkämpfen vermeiden.",
+   "cite": "Gallant et al. 2025; Jeppesen et al. 2024"
   },
   {
    "label": "Krafttraining",
@@ -49,6 +61,16 @@
     "deller2026",
     "ballor1994",
     "anyiam2024"
+   ]
+  },
+  {
+   "t": "Kraft steigt auch im Defizit, ein großer Überschuss bringt vor allem Fett",
+   "ev": "moderat",
+   "p": "Im Defizit wuchs die Kraft mit Krafttraining ähnlich wie ohne, nur die Magermasse weniger; 15 % statt 5 % Überschuss brachten kaum mehr Muskeln oder Kraft, aber mehr Fett.",
+   "s": [
+    "murphyc2022",
+    "helms2023",
+    "garthe2013"
    ]
   },
   {
@@ -180,6 +202,247 @@
     "roth2022",
     "helms2014",
     "eun2026"
+   ]
+  },
+  {
+   "id": "zustand",
+   "name": "Defizit, Erhaltung, Überschuss: Muskeln, Kraft, Ausdauer",
+   "q": "Was passiert in Defizit, Erhaltung und Überschuss mit Muskeln, Kraft und Ausdauer?",
+   "ev": "moderat",
+   "key": [
+    "Metaanalyse: Im Energiedefizit nahm die Magermasse mit Krafttraining weniger zu (ES −0,57), die Kraft dagegen vergleichbar (ES −0,31; nicht signifikant); ab etwa 500 kcal Defizit pro Tag blieb der Magermassezuwachs aus (Murphy &amp; Koehler, 2022).",
+    "21 Trainierte (17 bis zum Ende), 8 Wochen, Erhaltung vs. 5 % vs. 15 % Überschuss: Muskeldicke und Kniebeuge-1RM unterschieden sich nicht; Bankdrücken-1RM stieg bei 15 % stärker. Schnellere Gewichtszunahme bedeutete vor allem mehr Hautfaltendicke, also Fett (Helms et al., 2023).",
+    "Eliteathleten, 8–12 Wochen Krafttraining: Mit Ernährungsplan (+506 kcal pro Tag) stieg das Körpergewicht um 4,3 % statt 1,0 % und die Magermasse um 2,8 % (ohne Plan unverändert), nach 12 Monaten um 4,4 % (Garthe et al., 2011).",
+    "39 Eliteathleten: Mit Ernährungsplan stieg das Körpergewicht stärker (3,9 % statt 1,5 %), die Fettmasse um 15 % statt 3 %, die Magermasse aber nicht stärker; das 1RM verbesserte sich in beiden Gruppen um 6–12 % (Garthe et al., 2013).",
+    "21 Trainierte, 6 Wochen bewusster Überschuss: Im Mittel entsprach eine Gewichtszunahme von etwa 0,55 % pro Woche einem Zuwachs ausschließlich an fettfreier Masse – mit großen Unterschieden zwischen Personen; für den Einzelnen ließ sich das Ergebnis kaum vorhersagen (Smith et al., 2021).",
+    "Ohne Training, 6 Wochen: Ein Überschuss von 40 % (mit viel Protein) erhöhte die Körperproteinmasse um 0,44 kg [0,21; 0,67], ein Überschuss von 10 % allein aus Protein nicht; der Zuwachs ging mit Fettzunahme einher (r = 0,82) (Hatamoto et al., 2024). Bei rund 950 kcal Überschuss pro Tag machte Fett 50 bis über 90 % der gespeicherten Energie aus (Bray et al., 2012).",
+    "Übliche Empfehlung von +300–500 kcal pro Tag für rund 0,45 kg Zunahme pro Woche: kaum durch Studien gedeckt und für manche Sportler schwer erreichbar (Larson-Meyer et al., 2022); die Überschussempfehlungen wurden bei Kraftsportlern nie überprüft (Slater et al., 2019).",
+    "73 Positionspapiere und Konsensus-Erklärungen: empfohlen werden meist ein Überschuss von 500–1000 kcal oder ein Defizit von 250–1000 kcal pro Tag, eine Energieverfügbarkeit über 30 kcal pro kg fettfreie Masse und 1,6–2,4 g Protein pro kg; die Formulierungen sind oft vage (Delany et al., 2025).",
+    "59 Studien: 44,7 % der Sportler hatten eine geringe Energieverfügbarkeit; sie zeigten schlechtere Lauf- und Ausdauerleistung, schwächere Trainingsanpassung, Kraft-Schnellkraft und Koordination (Gallant et al., 2025).",
+    "Randomisierte Crossover-Studie, 12 Ausdauerathletinnen: 14 Tage geringe Energieverfügbarkeit (22 statt 52 kcal pro kg fettfreie Masse) senkten die Leistung in beiden Tests; das Zeitfahren blieb auch nach 3 Tagen Auffüllen schlechter (Jeppesen et al., 2024).",
+    "11 Studien bei Übergewicht und Typ-2-Diabetes: Training zusätzlich zur Diät änderte Gewicht und fettfreie Masse kaum, steigerte aber die VO₂max (nur 2 Studien) (Memelink et al., 2023).",
+    "Rekomposition (Muskelaufbau bei gleichzeitigem Fettabbau): mit Krafttraining, 1,6–2,4 g Protein pro kg und moderatem Defizit möglich, am deutlichsten bei Untrainierten und höherem Körperfett, bei schlanken Trainierten klein (Naddafha et al., 2026)."
+   ],
+   "critic": "Für das Defizit gibt es eine Metaanalyse (Murphy &amp; Koehler, 2022), für den Überschuss nur wenige kleine randomisierte Studien (Helms et al., 2023: 17 Auswertbare; Garthe et al.: Eliteathleten) und Reviews ohne eigene Daten – daher moderat. Übereinstimmend zeigt sich: Ein größerer Überschuss bringt vor allem Fett, kaum zusätzliche Muskeln oder Kraft; die Kraft steigt auch im Defizit weiter. Magermasse ist ein grobes Maß (enthält Wasser und Glykogen). Die 500-kcal-Schwelle stammt aus einer einzelnen Metaregression. „Geringe Energieverfügbarkeit“ ist nicht dasselbe wie ein Defizit: Sie bezieht die Zufuhr auf die fettfreie Masse nach Abzug des Trainingsverbrauchs; die Leistungsdaten stammen überwiegend aus Beobachtungsstudien. Zur Ausdauerleistung im moderaten Defizit bei Normalgewicht und im Überschuss fehlen Studien. Die 0,55 %-pro-Woche-Angabe stammt aus einer kleinen Studie ohne Kontrollgruppe. Die von Expertengruppen empfohlenen 500–1000 kcal Überschuss (Delany et al., 2025) liegen über dem, was die wenigen Studien als sinnvoll nahelegen (Helms et al., 2023).",
+   "figs": [
+    {
+     "id": "eb-zustand",
+     "title": "Defizit, Erhaltung, Überschuss: Was passiert bei Krafttraining?",
+     "type": "richtung",
+     "cap": "Richtung der Veränderung bei regelmäßigem Training, jeweils verglichen mit Training bei Energieerhaltung. Grün: günstig, gelb: abgeschwächt, rot: ungünstig, grau: unklar oder kaum untersucht. Kraft wurde nicht nach Größe des Defizits getrennt untersucht. Für Beleg und Zahlen auf eine Zelle tippen.",
+     "data": [
+      {
+       "l": "Muskelmasse",
+       "c": [
+        {
+         "a": "→",
+         "z": "e3",
+         "t": [
+          "kein Zuwachs,",
+          "Erhalt mit",
+          "Training"
+         ],
+         "tip": "Ab etwa 500 kcal Defizit pro Tag blieb der Magermassezuwachs aus (Murphy &amp; Koehler, 2022); mit hohem Trainingsumfang verloren Trainierte wenig oder keine Magermasse (Roth et al., 2022)."
+        },
+        {
+         "a": "↗",
+         "z": "em",
+         "t": [
+          "weniger",
+          "Zuwachs"
+         ],
+         "tip": "Im Defizit nahm die Magermasse im Mittel weniger zu als ohne Defizit (ES −0,57) (Murphy &amp; Koehler, 2022)."
+        },
+        {
+         "a": "↗",
+         "z": "e2",
+         "t": [
+          "Zuwachs"
+         ],
+         "tip": "Vergleichsmaßstab: Krafttraining ohne Energiedefizit."
+        },
+        {
+         "a": "↗",
+         "z": "e2",
+         "t": [
+          "Zuwachs, kaum",
+          "mehr als bei",
+          "Erhaltung"
+         ],
+         "tip": "5 % oder 15 % Überschuss brachten bei Trainierten keine messbar dickeren Muskeln als Erhaltung (Helms et al., 2023); bei Eliteathleten mit Ernährungsplan einmal mehr (Garthe et al., 2011), einmal nicht mehr Magermasse (Garthe et al., 2013)."
+        }
+       ]
+      },
+      {
+       "l": "Kraft",
+       "c": [
+        {
+         "a": "↗",
+         "z": "e2",
+         "t": [
+          "Zuwachs wie",
+          "ohne Defizit"
+         ],
+         "tip": "Der Kraftzuwachs war im Defizit vergleichbar (ES −0,31; nicht signifikant); nach Größe des Defizits wurde nicht getrennt (Murphy &amp; Koehler, 2022)."
+        },
+        {
+         "a": "↗",
+         "z": "e2",
+         "t": [
+          "Zuwachs wie",
+          "ohne Defizit"
+         ],
+         "tip": "Der Kraftzuwachs war im Defizit vergleichbar (ES −0,31; nicht signifikant) (Murphy &amp; Koehler, 2022)."
+        },
+        {
+         "a": "↗",
+         "z": "e2",
+         "t": [
+          "Zuwachs"
+         ],
+         "tip": "Vergleichsmaßstab: Krafttraining ohne Energiedefizit."
+        },
+        {
+         "a": "↗",
+         "z": "e2",
+         "t": [
+          "Zuwachs, meist",
+          "kein Vorteil"
+         ],
+         "tip": "Kniebeuge-1RM unabhängig vom Überschuss, Bankdrücken-1RM bei 15 % Überschuss stärker (Helms et al., 2023); 1RM mit und ohne Ernährungsplan gleich (+6–12 %) (Garthe et al., 2013)."
+        }
+       ]
+      },
+      {
+       "l": "Ausdauer",
+       "c": [
+        {
+         "a": "↘",
+         "z": "e4",
+         "t": [
+          "Leistung",
+          "sinkt"
+         ],
+         "tip": "Geringe Energieverfügbarkeit ging mit schlechterer Lauf- und Ausdauerleistung und schwächerer Trainingsanpassung einher (Gallant et al., 2025); 14 Tage bei Ausdauerathletinnen senkten die Leistung, auch nach 3 Tagen Auffüllen noch (Jeppesen et al., 2024)."
+        },
+        {
+         "a": "↗",
+         "z": "e0",
+         "t": [
+          "mit Training",
+          "besser",
+          "(wenige Daten)"
+         ],
+         "tip": "Bei Übergewicht und Typ-2-Diabetes stieg die VO₂max, wenn zur Diät Training kam – nur 2 Studien (Memelink et al., 2023). Für normalgewichtige Sportler fehlen vergleichbare Daten."
+        },
+        {
+         "a": "↗",
+         "z": "e2",
+         "t": [
+          "Zuwachs"
+         ],
+         "tip": "Vergleichsmaßstab: Ausdauertraining bei ausreichender Energiezufuhr."
+        },
+        {
+         "a": "?",
+         "z": "e0",
+         "t": [
+          "keine Studien",
+          "gefunden"
+         ],
+         "tip": "Zur Ausdauerleistung im gezielten Energieüberschuss fand die Sichtung keine Studie."
+        }
+       ]
+      },
+      {
+       "l": "Körperfett",
+       "c": [
+        {
+         "a": "↘",
+         "z": "e1",
+         "t": [
+          "sinkt"
+         ],
+         "tip": "Ziel einer Diät; langsames Abnehmen brachte bei gleichem Gewichtsverlust etwa 1 kg mehr Fettverlust (Ashtary-Larky et al., 2020)."
+        },
+        {
+         "a": "↘",
+         "z": "e1",
+         "t": [
+          "sinkt"
+         ],
+         "tip": "Ziel einer Diät; die fettfreie Masse bleibt mit Training und Protein besser erhalten (Deller et al., 2026)."
+        },
+        {
+         "a": "→",
+         "z": "e2",
+         "t": [
+          "gleich oder",
+          "leicht sinkend"
+         ],
+         "tip": "Gleichzeitiger Muskelaufbau und Fettabbau (Rekomposition) ist möglich, am deutlichsten bei Untrainierten und höherem Körperfett, bei schlanken Trainierten klein (Naddafha et al., 2026)."
+        },
+        {
+         "a": "↗",
+         "z": "e3",
+         "t": [
+          "steigt, mehr",
+          "bei größerem",
+          "Überschuss"
+         ],
+         "tip": "Schnellere Gewichtszunahme bedeutete vor allem mehr Fett (Helms et al., 2023); mit Ernährungsplan +15 % statt +3 % Fettmasse (Garthe et al., 2013)."
+        }
+       ]
+      }
+     ],
+     "opts": {
+      "cols": [
+       {
+        "t": [
+         "Großes",
+         "Defizit"
+        ],
+        "u": "ab ~500 kcal/Tag"
+       },
+       {
+        "t": [
+         "Moderates",
+         "Defizit"
+        ]
+       },
+       {
+        "t": [
+         "Erhaltung"
+        ]
+       },
+       {
+        "t": [
+         "Überschuss"
+        ]
+       }
+      ],
+      "aria": "Richtung von Muskelmasse, Kraft, Ausdauer und Körperfett je Energiezustand"
+     }
+    }
+   ],
+   "s": [
+    "murphyc2022",
+    "helms2023",
+    "garthe2011",
+    "garthe2013",
+    "smith2021",
+    "larsonmeyer2022",
+    "slater2019",
+    "gallant2025",
+    "jeppesen2024",
+    "memelink2023",
+    "naddafha2026",
+    "roth2022",
+    "ashtarylarky2020",
+    "deller2026",
+    "hatamoto2024",
+    "bray2012",
+    "delany2025"
    ]
   },
   {
@@ -479,6 +742,20 @@
    "s": "thorogood2011"
   },
   {
+   "y": 2011,
+   "t": "Überschuss mit Ernährungsplan",
+   "p": "Eliteathleten nahmen mit +500 kcal mehr Magermasse zu als ohne Plan.",
+   "tag": "neu",
+   "s": "garthe2011"
+  },
+  {
+   "y": 2013,
+   "t": "Mehr Gewicht, aber vor allem Fett",
+   "p": "Mit Ernährungsplan mehr Fettmasse, nicht mehr Magermasse oder Kraft.",
+   "tag": "contra",
+   "s": "garthe2013"
+  },
+  {
    "y": 2014,
    "t": "Mehr Protein für schlanke Athleten",
    "p": "2,3–3,1 g/kg fettfreie Masse vorgeschlagen.",
@@ -577,6 +854,13 @@
    "s": "martinezaranda2023"
   },
   {
+   "y": 2023,
+   "t": "Großer Überschuss bringt vor allem Fett",
+   "p": "15 % statt 5 % Überschuss: kaum mehr Muskeln oder Kraft.",
+   "tag": "conf",
+   "s": "helms2023"
+  },
+  {
    "y": 2024,
    "t": "Fasten gleichwertig zur Kalorienreduktion",
    "p": "Gewicht und Fett ohne Unterschied.",
@@ -610,6 +894,13 @@
    "p": "Gewicht und fettfreie Masse werden wieder erreicht.",
    "tag": "neu",
    "s": "bagot2024"
+  },
+  {
+   "y": 2024,
+   "t": "Geringe Energieverfügbarkeit senkt Ausdauerleistung",
+   "p": "Randomisierte Crossover-Studie: Leistung auch nach Auffüllen noch schlechter.",
+   "tag": "conf",
+   "s": "jeppesen2024"
   },
   {
    "y": 2025,
@@ -669,6 +960,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "13.12.2026",
+   "t": "Neuer Abschnitt „Defizit, Erhaltung, Überschuss: Muskeln, Kraft, Ausdauer“ mit Übersichtsgrafik: Energieüberschuss (Helms et al., 2023; Garthe et al., 2011, 2013; Smith et al., 2021; Larson-Meyer et al., 2022; Slater et al., 2019), Ausdauerleistung bei geringer Energieverfügbarkeit (Jeppesen et al., 2024) und im Defizit mit Training (Memelink et al., 2023), Rekomposition (Naddafha et al., 2026), Überschuss ohne Training (Hatamoto et al., 2024; Bray et al., 2012) und Empfehlungen von Expertengruppen (Delany et al., 2025). Kurzfazit und Ableitungen ergänzt."
+  },
   {
    "d": "04.12.2026",
    "t": "PubMed: 5 neue Einträge gesichtet, 1 aufgenommen. Neu: Metaanalyse zur Qualität des Gewichtsverlusts (Eun &amp; Yoo, 2026) bestätigt den Erhalt der Magermasse durch Training."
@@ -1237,6 +1532,117 @@
    "apa": "Eun, H. B. &amp; Yoo, S. K. (2026). Structural and functional quality of weight loss: A systematic review and meta-analysis of lean mass, strength, physical function, and cardiorespiratory fitness. <em>Nutrients, 18</em>(22), Artikel 3878.",
    "doi": "10.3390/nu18223878",
    "pmcid": "PMC13806486"
+  },
+  "helms2023": {
+   "short": "Helms et al., 2023",
+   "year": 2023,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "37914977",
+   "apa": "Helms, E. R., Spence, A. J., Sousa, C., Kreiger, J., Taylor, S., Oranchuk, D. J., Dieter, B. P. &amp; Watkins, C. M. (2023). Effect of small and large energy surpluses on strength, muscle, and skinfold thickness in resistance-trained individuals: A parallel groups design. <em>Sports Medicine – Open, 9</em>(1), 102.",
+   "doi": "10.1186/s40798-023-00651-y"
+  },
+  "garthe2011": {
+   "short": "Garthe et al., 2011",
+   "year": 2011,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "21851204",
+   "apa": "Garthe, I., Raastad, T. &amp; Sundgot-Borgen, J. (2011). Long-term effect of nutritional counselling on desired gain in body mass and lean body mass in elite athletes. <em>Applied Physiology, Nutrition, and Metabolism, 36</em>(4), 547–554.",
+   "doi": "10.1139/h11-051"
+  },
+  "garthe2013": {
+   "short": "Garthe et al., 2013",
+   "year": 2013,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "23679146",
+   "apa": "Garthe, I., Raastad, T., Refsnes, P. E. &amp; Sundgot-Borgen, J. (2013). Effect of nutritional intervention on body composition and performance in elite athletes. <em>European Journal of Sport Science, 13</em>(3), 295–303.",
+   "doi": "10.1080/17461391.2011.643923"
+  },
+  "smith2021": {
+   "short": "Smith et al., 2021",
+   "year": 2021,
+   "type": "Einzelstudie",
+   "basis": "Abstract",
+   "pmid": "33919267",
+   "apa": "Smith, R. W., Harty, P. S., Stratton, M. T., Rafi, Z., Rodriguez, C., Dellinger, J. R., Benavides, M. L., Johnson, B. A., White, S. J., Williams, A. D. &amp; Tinsley, G. M. (2021). Predicting adaptations to resistance training plus overfeeding using Bayesian regression: A preliminary investigation. <em>Journal of Functional Morphology and Kinesiology, 6</em>(2), 36.",
+   "doi": "10.3390/jfmk6020036"
+  },
+  "larsonmeyer2022": {
+   "short": "Larson-Meyer et al., 2022",
+   "year": 2022,
+   "type": "Kritischer Review",
+   "basis": "Abstract",
+   "pmid": "35233712",
+   "apa": "Larson-Meyer, D. E., Krason, R. K. &amp; Meyer, L. M. (2022). Weight gain recommendations for athletes and military personnel: A critical review of the evidence. <em>Current Nutrition Reports, 11</em>(2), 225–239 (Korrektur veröffentlicht 2022, <em>Current Nutrition Reports, 11</em>(2), 240).",
+   "doi": "10.1007/s13668-022-00395-3"
+  },
+  "jeppesen2024": {
+   "short": "Jeppesen et al., 2024",
+   "year": 2024,
+   "type": "RCT (Crossover)",
+   "basis": "Abstract",
+   "pmid": "38936255",
+   "apa": "Jeppesen, J. S., Caldwell, H. G., Lossius, L. O., Melin, A. K., Gliemann, L., Bangsbo, J. &amp; Hellsten, Y. (2024). Low energy availability increases immune cell formation of reactive oxygen species and impairs exercise performance in female endurance athletes. <em>Redox Biology, 75</em>, 103250.",
+   "doi": "10.1016/j.redox.2024.103250"
+  },
+  "memelink2023": {
+   "short": "Memelink et al., 2023",
+   "year": 2023,
+   "type": "Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "36997475",
+   "apa": "Memelink, R. G., Hummel, M., Hijlkema, A., Streppel, M. T., Bautmans, I., Weijs, P. J. M., Berk, K. A. &amp; Tieland, M. (2023). Additional effects of exercise to hypocaloric diet on body weight, body composition, glycaemic control and cardio-respiratory fitness in adults with overweight or obesity and type 2 diabetes: A systematic review and meta-analysis. <em>Diabetic Medicine, 40</em>(7), e15096.",
+   "doi": "10.1111/dme.15096"
+  },
+  "naddafha2026": {
+   "short": "Naddafha et al., 2026",
+   "year": 2026,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "43007655",
+   "apa": "Naddafha, S., Schoenfeld, B. J., Antonio, J. &amp; Stout, J. R. (2026). Body recomposition in adults: Mechanisms, modulators, and practical algorithms for simultaneous skeletal muscle mass gain and fat mass loss. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), 2743880.",
+   "doi": "10.1080/15502783.2026.2743880"
+  },
+  "slater2019": {
+   "short": "Slater et al., 2019",
+   "year": 2019,
+   "type": "Narrativer Review",
+   "basis": "Abstract",
+   "pmid": "31482093",
+   "apa": "Slater, G. J., Dieter, B. P., Marsh, D. J., Helms, E. R., Shaw, G. &amp; Iraki, J. (2019). Is an energy surplus required to maximize skeletal muscle hypertrophy associated with resistance training. <em>Frontiers in Nutrition, 6</em>, 131.",
+   "doi": "10.3389/fnut.2019.00131"
+  },
+  "hatamoto2024": {
+   "short": "Hatamoto et al., 2024",
+   "year": 2024,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "39423761",
+   "apa": "Hatamoto, Y., Tanoue, Y., Tagawa, R., Yasukata, J., Shiose, K., Kose, Y., Watanabe, D., Tanaka, S., Chen, K. Y., Ebine, N., Ueda, K., Uehara, Y., Higaki, Y., Sanbongi, C. &amp; Kawanaka, K. (2024). Greater energy surplus promotes body protein accretion in healthy young men: A randomized clinical trial. <em>Clinical Nutrition, 43</em>(12), 48–60.",
+   "doi": "10.1016/j.clnu.2024.09.035"
+  },
+  "bray2012": {
+   "short": "Bray et al., 2012",
+   "year": 2012,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "22215165",
+   "apa": "Bray, G. A., Smith, S. R., de Jonge, L., Xie, H., Rood, J., Martin, C. K., Most, M., Brock, C., Mancuso, S. &amp; Redman, L. M. (2012). Effect of dietary protein content on weight gain, energy expenditure, and body composition during overeating: A randomized controlled trial. <em>JAMA, 307</em>(1), 47–55.",
+   "doi": "10.1001/jama.2011.1918"
+  },
+  "delany2025": {
+   "short": "Delany et al., 2025",
+   "year": 2025,
+   "type": "Scoping Review",
+   "basis": "Abstract",
+   "pmid": "40841871",
+   "apa": "Delany, L. V., Costello, N., Jones, B. &amp; Backhouse, S. H. (2025). Dietary recommendations for body mass and composition manipulation in male and female athletes: A scoping review of consensus statements, position stands and practice guidelines from international expert groups. <em>Sports Medicine, 55</em>(10), 2445–2487.",
+   "doi": "10.1007/s40279-025-02285-4"
   }
- }
+ },
+ "kern": [
+  "eb-zustand"
+ ]
 }

@@ -589,7 +589,7 @@
     "11 Studien: Training morgens oder abends führte zu gleichem Muskelwachstum und gleichem Kraftzuwachs (Grgic et al., 2019).",
     "570 Hypertrophiestudien: 72,2 % nur mit Männern, 11,0 % nur mit Frauen, 16,8 % mit beiden; nur 8,9 % der Studien mit Frauen berichteten oder berücksichtigten die Zyklusphase; seit 2020 leichte Verbesserung (Dias et al., 2026)."
    ],
-   "critic": "Fettfreie Masse ist ein grobes Maß (enthält Wasser und Glykogen), daher moderat. Zwei Analysen (Roberts et al., 2020; Refalo et al., 2025) zeigen: Relativ wachsen Frauen und Männer gleich, absolut Männer etwas mehr. Trainingsempfehlungen müssen sich daher nicht grundsätzlich unterscheiden. Die Tageszeit spielt für das Wachstum keine Rolle; sie kann nach Alltag gewählt werden. Einschränkend stammen die meisten Hypertrophiedaten von Männern (Dias et al., 2026); Aussagen für Frauen stützen sich auf deutlich weniger Studien.",
+   "critic": "Fettfreie Masse ist ein grobes Maß (enthält Wasser und Glykogen), daher moderat. Zwei Analysen (Roberts et al., 2020; Refalo et al., 2025) zeigen: Relativ wachsen Frauen und Männer gleich, absolut Männer etwas mehr. Trainingsempfehlungen müssen sich daher nicht grundsätzlich unterscheiden. Die Tageszeit spielt für das Wachstum keine Rolle; sie kann nach Alltag gewählt werden. Einschränkend stammen die meisten Hypertrophiedaten von Männern (Dias et al., 2026); Aussagen für Frauen stützen sich auf deutlich weniger Studien. Was ein Energieüberschuss oder ein Defizit für Muskeln, Kraft und Ausdauer bedeutet, fasst das Thema <a href=\"#energiebilanz\" data-goto=\"var-zustand\">Energiebilanz</a> zusammen.",
    "figs": [
     {
      "id": "h-rahmen",
@@ -1037,6 +1037,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "13.12.2026",
+   "t": "Verweis auf den neuen Abschnitt zu Defizit, Erhaltung und Überschuss im Thema Energiebilanz ergänzt."
+  },
   {
    "d": "10.12.2026",
    "t": "Abbildung zur Periodisierung vereinheitlicht: Sie ist jetzt identisch mit der im Thema Periodisierung und enthält zusätzlich Grgic et al. (2017)."

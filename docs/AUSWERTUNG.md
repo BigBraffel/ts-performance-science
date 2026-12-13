@@ -10,7 +10,7 @@ Diese Regeln gelten für jeden Aktualisierungslauf, ob automatisch oder von Hand
 - `kurz`: ein Satz „Kurz gesagt“ ganz oben auf der Themenseite. Er fasst nur zusammen, was die `takeaways` belegen (keine neuen Aussagen, keine Zahlen ohne Quelle). Ändert sich eine Kernaussage, `kurz` mit anpassen.
 - `takeaways`: t, ev (hoch/moderat/niedrig), p, s. `s` ist eine Liste von Quellenschlüsseln.
 - `vars`: id, name, q, ev, key[], critic, figs[], s[].
-- `figs`: id, title, cap, type (forest, bars, lineci, dots, tiers), data, opts. Bei Verhältnismaßen (RR, OR) gilt `opts.ref = 1`. Die genauen Formate stehen im Kommentar „Diagrammtypen“ in `js/diagramme.js`.
+- `figs`: id, title, cap, type (forest, bars, lineci, dots, tiers, richtung), data, opts. `richtung` ist eine Richtungstabelle (z. B. Defizit/Erhaltung/Überschuss × Muskeln/Kraft/Ausdauer) mit Pfeil, Kurztext und Beleg im Tooltip je Zelle. Bei Verhältnismaßen (RR, OR) gilt `opts.ref = 1`. Die genauen Formate stehen im Kommentar „Diagrammtypen“ in `js/diagramme.js`.
 - `sources`: Schlüssel → short, year, type, basis („Abstract“/„Volltext“), pmid, doi, apa, optional flag.
 - `timeline`: y, t, p, tag (neu/conf/rel/contra), s.
 - `changelog`: d (TT.MM.JJJJ), t. Der neueste Eintrag steht zuerst.

@@ -758,3 +758,4 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .co-grenze { font-size: .8rem; line-height: 1.45; color: var(--ink-3); background: var(--surface-2); border-radius: 8px; padding: 6px 10px; margin: 10px 0; }
 .co-grenze > span { font-weight: 700; color: var(--ink-2); margin-right: 4px; white-space: nowrap; }
 @media (min-width: 861px) { .tool-grid { grid-template-columns: 1fr; gap: 2px; } .tool-grid a { background: none; padding: 6px 10px; font-weight: 500; } .tool-grid a:hover { background: var(--surface-2); } }
+.chart svg.richtung { max-width: 560px; }

@@ -40,6 +40,11 @@ for sub in ('topics', 'screening', 'kandidaten'):
         for k, s in src.items():
             if not s.get('apa'):
                 fehler.append(f'{sub}/{f}: Quelle "{k}" ohne APA-Angabe')
+        for e in j.get('timeline', []):
+            if e.get('tag') not in ('neu', 'conf', 'rel', 'contra'): fehler.append(f'{sub}/{f}: Forschungsverlauf {e.get("y")} mit unbekanntem Tag "{e.get("tag")}"')
+        for v in j.get('vars', []):
+            for fg in v.get('figs', []):
+                if fg.get('type') not in ('trend', 'forest', 'dots', 'bars', 'lineci', 'tiers', 'dosis', 'richtung'): fehler.append(f'{sub}/{f}: Abbildung "{fg.get("id")}" mit unbekanntem Typ "{fg.get("type")}"')
         for fg in j.get('trend', []):
             for pt in fg.get('data', []):
                 if pt.get('s') not in src: fehler.append(f'{sub}/{f}: Verlaufsdiagramm "{fg.get("id")}" zitiert fehlende Quelle "{pt.get("s")}"')

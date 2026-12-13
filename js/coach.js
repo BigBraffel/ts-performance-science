@@ -35,7 +35,7 @@ const coGrenze = (txt, k) => `<p class="co-grenze"><span>ℹ Grenze</span> ${txt
 const CO_APP = ` <span class="co-app" title="Ab diesem Wert zeigt die App den Hinweis. Die Zahl stammt nicht aus Studien.">Schwelle der App</span>`;
 
 /* ----- Hilfsfunktionen ----- */
-function coD() { TR.coach = Object.assign({ schlaf: "23:00", feed: "" }, TR.coach || {}); ["ziele", "experimente", "lauftests"].forEach(k => { if (!Array.isArray(TR[k])) TR[k] = []; }); return TR; }
+function coD() { TR.coach = Object.assign({ schlaf: "23:00", feed: "", phase: "" }, TR.coach || {}); ["ziele", "experimente", "lauftests"].forEach(k => { if (!Array.isArray(TR[k])) TR[k] = []; }); return TR; }
 const coKg = () => { try { return +localStorage.getItem("fs-kg") || 75; } catch (e) { return 75; } };
 const coStack = () => { try { return JSON.parse(localStorage.getItem("fs-stack") || "[]"); } catch (e) { return []; } };
 const coFertig = () => TR.einheiten.filter(e => e.status === "fertig").sort((a, b) => a.datum.localeCompare(b.datum));
@@ -191,6 +191,7 @@ function coErmuedungHTML() {
   if (e.funde.length) { teile.push(`<p><b>Leistung bei ${e.funde.length} Übung${e.funde.length > 1 ? "en" : ""} gesunken:</b> ${e.funde.map(f => `${esc(trUe(f.id).n)} (${f.d <= 0 ? fmtK(f.d, 1) + " % geschätztes 1RM" : "gleiche Last, höhere RPE"}, ${coKurz(f.a.datum)} → ${coKurz(f.b.datum)})`).join("; ")}. Ein einzelner schwacher Tag liegt oft im Messfehler; mehrere Übungen gleichzeitig sprechen eher für Ermüdung, Schlafmangel oder Stress.</p>`); tipps.add("autoregulation"); tipps.add("messfehler"); }
   if (e.versagen != null && e.versagen >= (coR("versagen_erholung").wert || 30)) { teile.push(`<p><b>${fmtK(e.versagen, 0)} % deiner Sätze der letzten 14 Tage mit RPE 10</b> (bis zum Versagen).${CO_APP}</p>`); tipps.add("versagen_erholung"); }
   if (e.spitze) { teile.push(`<p><b>Plötzlich mehr Volumen:</b> ${e.spitze.jetzt} harte Sätze in den letzten 7 Tagen, ${fmtK(e.spitze.q, 1)}-mal so viele wie im Mittel der Wochen davor (${fmtK(e.spitze.m, 0)}).${CO_APP}</p>`); tipps.add("belastungsspitze"); }
+  if (coD().coach.phase === "diaet" && (e.funde.length || e.laufSpitze)) tipps.add("lea_leistung");
   if (e.laufSpitze) { teile.push(`<p><b>Plötzlich mehr Laufumfang:</b> ${fmtK(e.laufSpitze.jetzt, 1)} km in den letzten 7 Tagen, ${fmtK(e.laufSpitze.q, 1)}-mal so viel wie im Mittel davor.${CO_APP}</p>`); tipps.add("belastungsspitze"); }
   return `<h2>Ermüdung und Belastung</h2><div class="card">${teile.length ? teile.join("") + [...tipps].map(k => coTipp(k)).join("") : `<p>Keine Auffälligkeiten: Die letzten Einheiten zeigen keinen Leistungsabfall und keinen plötzlichen Belastungssprung.</p>`}
     <p class="cap">Geprüft werden: gleiche oder geringere Last bei höherer RPE oder ein Rückgang des geschätzten 1RM über den Messfehler (${coZ(coR("messfehler").wert || 4.2)} %) in den letzten 10 Tagen, der Anteil der Sätze bis zum Versagen und plötzliche Sprünge im Wochenumfang.</p>
@@ -305,6 +306,19 @@ function coHeuteHTML() {
     ${coGrenze("Die Dosen sind Studienbereiche, keine persönliche Empfehlung. Bei Vorerkrankungen, Medikamenten, Schwangerschaft oder Empfindlichkeit (z. B. für Koffein) vorher ärztlich abklären; Risiken stehen unter <a href=\"#sicherheit\">Risiken und Gegenanzeigen</a>.")}</div>`;
 }
 
+/* ----- Ernährungsphase: Diät, Erhaltung oder Aufbau verändert die Erwartung an Muskeln, Kraft und Ausdauer ----- */
+const CO_PHASEN = [["diaet", "Diät (Defizit)"], ["erhalt", "Erhaltung"], ["aufbau", "Aufbau (Überschuss)"]];
+function coPhaseTipps() {
+  const ph = coD().coach.phase, lauf = [...trPlanListe(), ...TR.einheiten.filter(e => coTage(e.datum, heute()) <= 28)].some(e => e.art === "lauf");
+  return ph === "diaet" ? ["defizit_kraft"].concat(lauf ? ["lea_leistung"] : []) : ph === "aufbau" ? ["ueberschuss"] : [];
+}
+function coPhaseHTML() {
+  const ph = coD().coach.phase;
+  return `<h2>Ernährungsphase</h2><div class="card"><nav class="filters" aria-label="Ernährungsphase">${CO_PHASEN.map(([k, n]) => `<button type="button" data-co="phase" data-p="${k}" aria-pressed="${ph === k}">${n}</button>`).join("")}</nav>
+    ${ph ? coPhaseTipps().map(k => coTipp(k)).join("") || `<p class="cap">Bei Energieerhaltung gelten die üblichen Erwartungen an Muskel- und Kraftzuwachs.</p>` : `<p class="cap">Wähle deine aktuelle Phase: Der Coach ordnet Fortschritt und Ermüdung dann passend ein. Übersicht: <a href="#energiebilanz" data-goto="var-zustand">Defizit, Erhaltung, Überschuss</a>.</p>`}
+    ${ph ? coGrenze("Die Phase trägst du selbst ein; das Tagebuch kennt deine tatsächliche Energiezufuhr nicht.") : ""}</div>`;
+}
+
 /* ----- Persönlicher Forschungs-Feed ----- */
 function coMeineThemen() {
   coD();
@@ -321,6 +335,7 @@ function coMeineThemen() {
   if (kraft) { add("regeneration", "du Krafttraining machst"); add("kraftdiagnostik", "der Coach dein 1RM schätzt"); }
   if (TR.ziele.length) { add("tapering", "du ein Ziel mit Termin hast"); add("periodisierung", "du auf ein Ziel hin planst"); }
   if (TR.lauftests.length) add("ausdauerdiagnostik", "du Lauftests einträgst");
+  if (TR.coach.phase === "diaet" || TR.coach.phase === "aufbau") add("energiebilanz", `du in einer ${TR.coach.phase === "diaet" ? "Diät" : "Aufbauphase"} bist`);
   coStack().forEach(id => add(id, "es in deinem Stack ist"));
   TR.experimente.forEach(x => x.thema && add(x.thema, "du dazu ein Selbstexperiment machst"));
   add("schlaf", "Schlaf jede Trainingsform betrifft");
@@ -347,8 +362,10 @@ function coFortschrittHTML() {
     const lab = !st ? "zu wenige Daten" : st.art === "kurz" ? "unter 4 Wochen Daten" : st.art === "plus" ? `▲ ${fmtK(st.gesamt, 1)} %` : st.art === "minus" ? `▼ ${fmtK(st.gesamt, 1)} %` : "→ im Messfehler";
     return `<tr${id === coUe ? ' class="akt"' : ""}><th><button type="button" class="co-link" data-co="ue" data-id="${esc(id)}">${esc(trUe(id).n)}</button></th><td class="num">${fmtK(v[v.length - 1].v, 1)} kg</td><td>${lab}</td></tr>`; }).join("");
   const v = coVerlauf(coUe), st = coStatus(v), ziel = (v[v.length - 1] || {}).ziel, tipps = [];
-  if (st && st.art === "flach") { tipps.push("variation", "autoregulation"); tipps.push(ziel === "kraft" ? "kraft_volumen" : "hyp_volumen"); if (ziel === "hypertrophie") tipps.push("defizit"); }
-  if (st && st.art === "minus") tipps.push("versagen_erholung", "autoregulation");
+  const ph = TR.coach.phase;
+  if (st && st.art === "flach") { if (ph === "diaet") tipps.push(ziel === "hypertrophie" ? "defizit" : "defizit_kraft"); tipps.push("variation", "autoregulation"); tipps.push(ziel === "kraft" ? "kraft_volumen" : "hyp_volumen"); if (ziel === "hypertrophie" && ph !== "diaet") tipps.push("defizit"); }
+  if (st && st.art === "plus" && ph === "aufbau") tipps.push("ueberschuss");
+  if (st && st.art === "minus") { if (ph === "diaet") tipps.push("defizit_kraft"); tipps.push("versagen_erholung", "autoregulation"); }
   if (st && ziel === "hypertrophie" && st.span < 7 * (coR("hyp_geduld").wert || 8)) tipps.push("hyp_geduld");
   return `<h2>Fortschritt</h2><div class="card"><table class="tr-tab co-ue-tab"><thead><tr><th>Übung</th><th>1RM geschätzt</th><th>8 Wochen</th></tr></thead><tbody>${zeilen}</tbody></table>
     <h3>${esc(trUe(coUe).n)}</h3>${coFig("co-fig-ue", `Geschätztes 1RM je Einheit (bester Satz) mit Trendlinie der letzten 8 Wochen${trUe(coUe).kg ? `, inklusive Körpergewicht (${fmtK(coKg(), 0)} kg)` : ""}.`)}
@@ -515,7 +532,7 @@ async function renderCoach() {
   try { await coLaden(); } catch (e) { $("main").querySelector(".cap").textContent = "Das Regelwerk konnte nicht geladen werden. Bitte später erneut versuchen."; return; }
   coD();
   let inhalt = "";
-  if (coTab === "woche") inhalt = coHeuteHTML() + `<h2>Wochenbilanz · KW ${trWoche(heute()).slice(-2)}</h2><div class="card">${coBilanzHTML(trWoche(heute()))}${coWochenReihe(false).some(x => x.v) ? coFig("co-fig-saetze", "Harte Arbeitssätze je Kalenderwoche (alle Ziele); die aktuelle Woche ist hervorgehoben.") : ""}</div>` + coErmuedungHTML() + await coFeedHTML();
+  if (coTab === "woche") inhalt = coHeuteHTML() + coPhaseHTML() + `<h2>Wochenbilanz · KW ${trWoche(heute()).slice(-2)}</h2><div class="card">${coBilanzHTML(trWoche(heute()))}${coWochenReihe(false).some(x => x.v) ? coFig("co-fig-saetze", "Harte Arbeitssätze je Kalenderwoche (alle Ziele); die aktuelle Woche ist hervorgehoben.") : ""}</div>` + coErmuedungHTML() + await coFeedHTML();
   if (coTab === "fortschritt") inhalt = coFortschrittHTML() + coStufenHTML();
   if (coTab === "ziele") inhalt = `<h2>Ziele</h2>${TR.ziele.map((z, i) => coZielHTML(z, i)).join("") || `<p class="cap">Noch kein Ziel angelegt.</p>`}${coZielFormHTML()}`;
   if (coTab === "laufen") inhalt = coLaufHTML();
@@ -541,6 +558,7 @@ document.addEventListener("click", (ev) => {
   if (a === "tab") { coTab = b.dataset.t; coHelfer = null; return renderCoach(); }
   if (a === "ue") { coUe = b.dataset.id; return coNeu(); }
   if (a === "feed-gelesen") TR.coach.feed = heute();
+  else if (a === "phase") TR.coach.phase = TR.coach.phase === b.dataset.p ? "" : b.dataset.p;
   else if (a === "ziel-neu") {
     const art = $("co-z-art").value, z = { id: trId(), art, datum: $("co-z-datum").value, name: $("co-z-name").value.trim(), erstellt: heute() };
     if (art === "lauf") { z.km = +$("co-z-km").value; z.min = coZeitLesen($("co-z-zeit").value); if (!(z.km > 0) || !(z.min > 0)) { coMeld = "Bitte Distanz und Zielzeit angeben."; return coNeu(); } }

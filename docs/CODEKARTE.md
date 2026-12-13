@@ -116,7 +116,7 @@ Werkzeugseiten: Übersicht, Suche, Neu, Mein Ziel, Start, Vergleich, Risiken, We
 - `fabText()` – Z. 596
 - `fabOpen(open)` – Z. 600
 
-## js/werkzeuge.js (401 Zeilen)
+## js/werkzeuge.js (406 Zeilen)
 Einführung (Tour), Haftungsausschluss, „Für dich berechnet“, Glossar, Forschungsverlauf
 
 - `TOUR_KEY` – Z. 2 – Einführung (Tour), Haftungsausschluss, „Für dich berechnet“, Glossar, Forschungsverlauf
@@ -129,28 +129,28 @@ Einführung (Tour), Haftungsausschluss, „Für dich berechnet“, Glossar, Fors
 - `renderHinweis()` – Z. 87
 - `renderDatenschutz()` – Z. 94 – Datenschutzhinweis (DSGVO, TDDDG). Stand bei Änderungen an Diensten oder Speicherung anpassen.
 - `renderArbeitsweise()` – Z. 114 – --- So arbeiten wir: Methodik der ganzen Seite ---
-- `THEMES` – Z. 185 – --- Farbschema: automatisch (Systemeinstellung), hell oder dunkel ---
-- `themeSet(v, save)` – Z. 188
-- `DOSIS` – Z. 204
-- `TESTS` – Z. 223 – Testauswertung: nur Formeln, die wörtlich im Abstract der zitierten Quelle stehen
-- `drawTests(kg)` – Z. 237
-- `selbstHTML(t)` – Z. 255
-- `mountSelbst(t)` – Z. 267
-- `GLOSSAR` – Z. 280 – --- Glossar ---
-- `SKIP` – Z. 305
-- `applyGlossar(root)` – Z. 306
-- `GL_MAP` – Z. 327
-- `showGl(el)` – Z. 328
-- `renderGlossar()` – Z. 341
-- `renderTimeline()` – Z. 350
-- `KONSENS` – Z. 360 – ----- Abgleich mit Expertenkonsens und Verunreinigung (data/konsens.json) -----
-- `ABGLEICH` – Z. 361
-- `loadKonsensData()` – Z. 362
-- `EU_ART` – Z. 365 – Zugelassene Gesundheitsangaben der EU (Verordnung 432/2012)
-- `euHTML(e)` – Z. 366
-- `verunreinigungHTML()` – Z. 373
-- `loadKonsens(id)` – Z. 377
-- `loadScreening(id)` – Z. 386
+- `THEMES` – Z. 190 – --- Farbschema: automatisch (Systemeinstellung), hell oder dunkel ---
+- `themeSet(v, save)` – Z. 193
+- `DOSIS` – Z. 209
+- `TESTS` – Z. 228 – Testauswertung: nur Formeln, die wörtlich im Abstract der zitierten Quelle stehen
+- `drawTests(kg)` – Z. 242
+- `selbstHTML(t)` – Z. 260
+- `mountSelbst(t)` – Z. 272
+- `GLOSSAR` – Z. 285 – --- Glossar ---
+- `SKIP` – Z. 310
+- `applyGlossar(root)` – Z. 311
+- `GL_MAP` – Z. 332
+- `showGl(el)` – Z. 333
+- `renderGlossar()` – Z. 346
+- `renderTimeline()` – Z. 355
+- `KONSENS` – Z. 365 – ----- Abgleich mit Expertenkonsens und Verunreinigung (data/konsens.json) -----
+- `ABGLEICH` – Z. 366
+- `loadKonsensData()` – Z. 367
+- `EU_ART` – Z. 370 – Zugelassene Gesundheitsangaben der EU (Verordnung 432/2012)
+- `euHTML(e)` – Z. 371
+- `verunreinigungHTML()` – Z. 378
+- `loadKonsens(id)` – Z. 382
+- `loadScreening(id)` – Z. 391
 
 ## js/training.js (439 Zeilen)
 Trainingstagebuch: Wochenplan mit Kacheln (Ziehen oder Antippen), vorab eingerichtete Einheiten, Einheiten mit Ziel (Kraft, Hypertrophie, Kraftausdauer) oder Lauf,
@@ -192,7 +192,7 @@ Trainingstagebuch: Wochenplan mit Kacheln (Ziehen oder Antippen), vorab eingeric
 - `trTimerZeigen()` – Z. 313
 - `trTimerEnde()` – Z. 325
 
-## js/coach.js (581 Zeilen)
+## js/coach.js (599 Zeilen)
 Coach: verbindet Trainingstagebuch und Enzyklopädie.
 
 - `CO` – Z. 7
@@ -215,33 +215,36 @@ Coach: verbindet Trainingstagebuch und Enzyklopädie.
 - `coWochenReihe(lauf)` – Z. 169
 - `coErmuedung()` – Z. 176 – ----- Ermüdung -----
 - `coErmuedungHTML()` – Z. 189
-- `coVorschlag(id, ziel)` – Z. 201 – ----- Vorschlag für die nächste Einheit -----
-- `coVorschlagHTML(id, ziel)` – Z. 210
-- `coPlanCheckHTML()` – Z. 217 – ----- Plan-Check (im Wochenplan) -----
-- `CO_VOR` – Z. 251 – ----- Tagesplan: Einheit und Stack verbinden -----
-- `CO_TAEGLICH` – Z. 252
-- `coVorherFuer(x, kg, stack, schon = new Set()` – Z. 255
-- `coVorherListe()` – Z. 269 – Für Push-Erinnerungen (sync.js): Einnahme vor geplanten Einheiten mit Uhrzeit
-- `coHeuteHTML()` – Z. 278
-- `coMeineThemen()` – Z. 309 – ----- Persönlicher Forschungs-Feed -----
-- `coFeedHTML()` – Z. 329
-- `coFortschrittHTML()` – Z. 342
-- `CO_STUFEN` – Z. 359 – Stufen: [Übung, Ziel, Art („wdh“, „sek“ oder Zusatzlast in kg)]; Kriterien sind Faustregeln der App
-- `coStufenHTML()` – Z. 366
-- `CO_ZIELARTEN` – Z. 380 – ----- Ziele mit Rückwärtsplanung -----
-- `coZielDaten(z)` – Z. 381
-- `coZielHTML(z, i)` – Z. 388
-- `coZielFormHTML()` – Z. 406
-- `coCS()` – Z. 421 – ----- Laufen -----
-- `coLaufHTML()` – Z. 428
-- `CO_EXP` – Z. 446 – ----- Selbstexperimente (A/B im Wechsel, optional verblindet) -----
-- `coExpWerte(x)` – Z. 453
-- `coExpAnalyse(x, w)` – Z. 463 – Randomisierungstest: alle Zuordnungen, die das Blockschema (je zwei Einheiten AB oder BA) erlaubt
-- `coExpHTML(x, i)` – Z. 475
-- `coExpFormHTML()` – Z. 494
-- `CO_TABS` – Z. 511
-- `renderCoach()` – Z. 512
-- `coZeichnen()` – Z. 531
+- `coVorschlag(id, ziel)` – Z. 202 – ----- Vorschlag für die nächste Einheit -----
+- `coVorschlagHTML(id, ziel)` – Z. 211
+- `coPlanCheckHTML()` – Z. 218 – ----- Plan-Check (im Wochenplan) -----
+- `CO_VOR` – Z. 252 – ----- Tagesplan: Einheit und Stack verbinden -----
+- `CO_TAEGLICH` – Z. 253
+- `coVorherFuer(x, kg, stack, schon = new Set()` – Z. 256
+- `coVorherListe()` – Z. 270 – Für Push-Erinnerungen (sync.js): Einnahme vor geplanten Einheiten mit Uhrzeit
+- `coHeuteHTML()` – Z. 279
+- `CO_PHASEN` – Z. 310 – ----- Ernährungsphase: Diät, Erhaltung oder Aufbau verändert die Erwartung an Muskeln, Kraft und Ausdauer ----
+- `coPhaseTipps()` – Z. 311
+- `coPhaseHTML()` – Z. 315
+- `coMeineThemen()` – Z. 323 – ----- Persönlicher Forschungs-Feed -----
+- `coFeedHTML()` – Z. 344
+- `coFortschrittHTML()` – Z. 357
+- `CO_STUFEN` – Z. 376 – Stufen: [Übung, Ziel, Art („wdh“, „sek“ oder Zusatzlast in kg)]; Kriterien sind Faustregeln der App
+- `coStufenHTML()` – Z. 383
+- `CO_ZIELARTEN` – Z. 397 – ----- Ziele mit Rückwärtsplanung -----
+- `coZielDaten(z)` – Z. 398
+- `coZielHTML(z, i)` – Z. 405
+- `coZielFormHTML()` – Z. 423
+- `coCS()` – Z. 438 – ----- Laufen -----
+- `coLaufHTML()` – Z. 445
+- `CO_EXP` – Z. 463 – ----- Selbstexperimente (A/B im Wechsel, optional verblindet) -----
+- `coExpWerte(x)` – Z. 470
+- `coExpAnalyse(x, w)` – Z. 480 – Randomisierungstest: alle Zuordnungen, die das Blockschema (je zwei Einheiten AB oder BA) erlaubt
+- `coExpHTML(x, i)` – Z. 492
+- `coExpFormHTML()` – Z. 511
+- `CO_TABS` – Z. 528
+- `renderCoach()` – Z. 529
+- `coZeichnen()` – Z. 548
 
 ## js/sync.js (200 Zeilen)
 Online-Sicherung und Push-Erinnerungen über den eigenen Sync-Server (worker/, Cloudflare).
@@ -264,13 +267,13 @@ Online-Sicherung und Push-Erinnerungen über den eigenen Sync-Server (worker/, C
 - `syPushAbgleich(force)` – Z. 89
 - `renderSync()` – Z. 108
 
-## js/diagramme.js (169 Zeilen)
+## js/diagramme.js (191 Zeilen)
 Tooltip, Tabellen und Diagrammtypen (CHARTS)
 
 - `showTip(evt, html)` – Z. 5
 - `hideTip()` – Z. 12
 - `mount(id, svg, tbl)` – Z. 13
-- `CHARTS` – Z. 34
+- `CHARTS` – Z. 36
 
 ## js/app.js (46 Zeilen)
 App (PWA, Offline) und Start der Seite – muss als letzte Datei geladen werden

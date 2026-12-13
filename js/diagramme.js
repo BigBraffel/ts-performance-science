@@ -30,7 +30,9 @@ const bar = (x0, y0, w, yb) => `M${x0},${yb} V${y0 + 4} Q${x0},${y0} ${x0 + 4},$
    bars:   Kategorien {l, es}; opts {max, ticks, xlab, src, unit?, dec? (eine Nachkommastelle)}
    lineci: Kategorien {l, es?, lo?, hi?}; opts {max, ticks, xlab, src, unit?, min?}
    tiers:  Kategorien {l, v (null = kein Nutzen, 0 = bereits wirksam), txt}; opts {max, ticks, xlab, src}
-   trend:  Punkte {y (Jahr), es, lo?, hi?, l, sub}; opts {min, max, ticks, ref?, ylab} – Schätzer im Zeitverlauf */
+   trend:  Punkte {y (Jahr), es, lo?, hi?, l, sub}; opts {min, max, ticks, ref?, ylab} – Schätzer im Zeitverlauf
+   richtung: Zeilen {l, c: [{a: Pfeil, z: Farbklasse e0–e4/em, t: [Kurztext-Zeilen], tip}]}; opts {cols: [{t: [Titelzeilen], u?: Untertitel}], aria}
+*/
 const CHARTS = {
   trend(id, pts, o) {
     const W = 900, H = 300, l = 60, r = 30, t = 18, b = 44, ref = o.ref != null ? o.ref : 0;
@@ -146,6 +148,26 @@ const CHARTS = {
     });
     s += `<text class="muted" x="${l + (W - l - r) / 2}" y="${H - 6}" text-anchor="middle">${o.xlab || ""}</text></svg>`;
     mount(id, s, table(["Kategorie", o.unit || "Wert", "Intervall"], rows.filter(d => d.es != null).map(d => [d.l, fmtN(d.es), d.lo != null ? `${fmtN(d.lo)} bis ${fmtN(d.hi)}` : "–"])));
+  },
+  /* Richtungstabelle: Zeilen = Zielgrößen, Spalten = Zustände; jede Zelle mit Pfeil, Kurztext, Farbe (z) und Tooltip mit Beleg */
+  richtung(id, rows, o) {
+    const W = 360, lw = 74, hh = 50, rh = 66, cw = (W - lw) / o.cols.length, H = hh + rh * rows.length + 4, kopf = c => c.t.concat(c.u ? [c.u] : []).join(" ");
+    let s = `<svg class="richtung" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.aria || "Richtung der Veränderung")}">`;
+    o.cols.forEach((c, j) => { const x = lw + cw * j + cw / 2, y0 = hh - 8 - (c.t.length - 1) * 12 - (c.u ? 11 : 0);
+      c.t.forEach((z, k) => { s += `<text x="${x}" y="${y0 + k * 12}" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:var(--ink)">${z}</text>`; });
+      if (c.u) s += `<text x="${x}" y="${y0 + c.t.length * 12 - 1}" text-anchor="middle" style="font-size:9px;fill:var(--ink-3)">${c.u}</text>`; });
+    rows.forEach((r, i) => {
+      const y0 = hh + rh * i;
+      s += `<text x="0" y="${y0 + rh / 2 + 4}" style="font-size:10.5px;font-weight:700;fill:var(--ink)">${r.l}</text>`;
+      r.c.forEach((c, j) => {
+        const x0 = lw + cw * j + 2, w = cw - 4, h = rh - 4;
+        s += `<g class="row" tabindex="0" data-tip="${esc(`<b>${r.l} · ${kopf(o.cols[j])}</b><br>${c.tip}`)}"><rect x="${x0}" y="${y0 + 2}" width="${w}" height="${h}" rx="6" style="fill:var(--${c.z})"/>
+          <text x="${x0 + w / 2}" y="${y0 + 19}" text-anchor="middle" style="font-size:14px;font-weight:700;fill:var(--${c.z}-ink)">${c.a}</text>
+          ${c.t.map((t, k) => `<text x="${x0 + w / 2}" y="${y0 + 33 + k * 11}" text-anchor="middle" style="font-size:9.5px;fill:var(--${c.z}-ink)">${t}</text>`).join("")}</g>`;
+      });
+    });
+    s += `</svg>`;
+    mount(id, s, table(["Zielgröße"].concat(o.cols.map(kopf)), rows.map(r => [r.l].concat(r.c.map(c => `${c.a} ${c.t.join(" ")}`)))));
   },
   tiers(id, rows, o) {
     const W = 440, H = 270, l = 44, r = 14, t = 14, b = 46;
