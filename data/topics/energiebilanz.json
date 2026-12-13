@@ -1540,7 +1540,8 @@
    "basis": "Abstract",
    "pmid": "37914977",
    "apa": "Helms, E. R., Spence, A. J., Sousa, C., Kreiger, J., Taylor, S., Oranchuk, D. J., Dieter, B. P. &amp; Watkins, C. M. (2023). Effect of small and large energy surpluses on strength, muscle, and skinfold thickness in resistance-trained individuals: A parallel groups design. <em>Sports Medicine – Open, 9</em>(1), 102.",
-   "doi": "10.1186/s40798-023-00651-y"
+   "doi": "10.1186/s40798-023-00651-y",
+   "pmcid": "PMC10620361"
   },
   "garthe2011": {
    "short": "Garthe et al., 2011",
@@ -1567,7 +1568,8 @@
    "basis": "Abstract",
    "pmid": "33919267",
    "apa": "Smith, R. W., Harty, P. S., Stratton, M. T., Rafi, Z., Rodriguez, C., Dellinger, J. R., Benavides, M. L., Johnson, B. A., White, S. J., Williams, A. D. &amp; Tinsley, G. M. (2021). Predicting adaptations to resistance training plus overfeeding using Bayesian regression: A preliminary investigation. <em>Journal of Functional Morphology and Kinesiology, 6</em>(2), 36.",
-   "doi": "10.3390/jfmk6020036"
+   "doi": "10.3390/jfmk6020036",
+   "pmcid": "PMC8167794"
   },
   "larsonmeyer2022": {
    "short": "Larson-Meyer et al., 2022",
@@ -1585,7 +1587,8 @@
    "basis": "Abstract",
    "pmid": "38936255",
    "apa": "Jeppesen, J. S., Caldwell, H. G., Lossius, L. O., Melin, A. K., Gliemann, L., Bangsbo, J. &amp; Hellsten, Y. (2024). Low energy availability increases immune cell formation of reactive oxygen species and impairs exercise performance in female endurance athletes. <em>Redox Biology, 75</em>, 103250.",
-   "doi": "10.1016/j.redox.2024.103250"
+   "doi": "10.1016/j.redox.2024.103250",
+   "pmcid": "PMC11260862"
   },
   "memelink2023": {
    "short": "Memelink et al., 2023",
@@ -1603,7 +1606,8 @@
    "basis": "Abstract",
    "pmid": "43007655",
    "apa": "Naddafha, S., Schoenfeld, B. J., Antonio, J. &amp; Stout, J. R. (2026). Body recomposition in adults: Mechanisms, modulators, and practical algorithms for simultaneous skeletal muscle mass gain and fat mass loss. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), 2743880.",
-   "doi": "10.1080/15502783.2026.2743880"
+   "doi": "10.1080/15502783.2026.2743880",
+   "pmcid": "PMC13757920"
   },
   "slater2019": {
    "short": "Slater et al., 2019",
@@ -1612,7 +1616,8 @@
    "basis": "Abstract",
    "pmid": "31482093",
    "apa": "Slater, G. J., Dieter, B. P., Marsh, D. J., Helms, E. R., Shaw, G. &amp; Iraki, J. (2019). Is an energy surplus required to maximize skeletal muscle hypertrophy associated with resistance training. <em>Frontiers in Nutrition, 6</em>, 131.",
-   "doi": "10.3389/fnut.2019.00131"
+   "doi": "10.3389/fnut.2019.00131",
+   "pmcid": "PMC6710320"
   },
   "hatamoto2024": {
    "short": "Hatamoto et al., 2024",
@@ -1630,7 +1635,8 @@
    "basis": "Abstract",
    "pmid": "22215165",
    "apa": "Bray, G. A., Smith, S. R., de Jonge, L., Xie, H., Rood, J., Martin, C. K., Most, M., Brock, C., Mancuso, S. &amp; Redman, L. M. (2012). Effect of dietary protein content on weight gain, energy expenditure, and body composition during overeating: A randomized controlled trial. <em>JAMA, 307</em>(1), 47–55.",
-   "doi": "10.1001/jama.2011.1918"
+   "doi": "10.1001/jama.2011.1918",
+   "pmcid": "PMC3777747"
   },
   "delany2025": {
    "short": "Delany et al., 2025",
@@ -1639,7 +1645,8 @@
    "basis": "Abstract",
    "pmid": "40841871",
    "apa": "Delany, L. V., Costello, N., Jones, B. &amp; Backhouse, S. H. (2025). Dietary recommendations for body mass and composition manipulation in male and female athletes: A scoping review of consensus statements, position stands and practice guidelines from international expert groups. <em>Sports Medicine, 55</em>(10), 2445–2487.",
-   "doi": "10.1007/s40279-025-02285-4"
+   "doi": "10.1007/s40279-025-02285-4",
+   "pmcid": "PMC12513969"
   }
  },
  "kern": [

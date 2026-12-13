@@ -111,7 +111,8 @@
    "basis": "Abstract",
    "pmid": "27045603",
    "apa": "Jin, X., Ruiz Beguerie, J., Sze, D. M. &amp; Chan, G. C. (2016). Ganoderma lucidum (Reishi mushroom) for cancer treatment. <em>Cochrane Database of Systematic Reviews, 4</em>(4), CD007731.",
-   "doi": "10.1002/14651858.CD007731.pub3"
+   "doi": "10.1002/14651858.CD007731.pub3",
+   "pmcid": "PMC6353236"
   },
   "klupp2015": {
    "short": "Klupp et al., 2015",
@@ -120,7 +121,8 @@
    "basis": "Abstract",
    "pmid": "25686270",
    "apa": "Klupp, N. L., Chang, D., Hawke, F., Kiat, H., Cao, H., Grant, S. J. &amp; Bensoussan, A. (2015). Ganoderma lucidum mushroom for the treatment of cardiovascular risk factors. <em>Cochrane Database of Systematic Reviews, 2015</em>(2), CD007259.",
-   "doi": "10.1002/14651858.CD007259.pub2"
+   "doi": "10.1002/14651858.CD007259.pub2",
+   "pmcid": "PMC6486141"
   }
  }
 }

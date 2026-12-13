@@ -1,41 +1,34 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
- "neu_manuell": [
-  {
-   "pmid": "42982141",
-   "t": "Vitamin D insufficiency as a nutritional stress amplifier: an evidence-weighted framework for adaptive reserve under exercise and energy-deficit stress.",
-   "y": "2027",
-   "j": "J Nutr Biochem",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1016/j.jnutbio.2026.110533"
-  }
- ],
+ "neu_manuell": [],
  "neu_regel": {
-  "43127573": "P",
-  "43123482": "P",
-  "43120554": "P",
-  "43114255": "P",
-  "43112063": "S",
-  "43108917": "S",
-  "43107940": "S",
-  "43102266": "S",
-  "43094318": "S",
-  "43073047": "P",
-  "43069032": "P",
-  "43064838": "P",
-  "42902856": "S",
-  "42823357": "P",
-  "42821755": "P",
-  "42660528": "S"
+  "43162880": "P",
+  "43155701": "P",
+  "43155609": "P",
+  "43009114": "P",
+  "42976756": "S",
+  "42951778": "S",
+  "42800565": "S",
+  "42759839": "P",
+  "42683581": "P",
+  "42658808": "C",
+  "42484601": "S",
+  "42308151": "P",
+  "42190730": "S"
  },
  "geaendert": [],
- "vormerkungen": [],
- "bearbeitet": true,
+ "vormerkungen": [
+  {
+   "pmid": "42248743",
+   "t": "How much sleep do you need: A 10-year systematic review of National Sleep Foundation's sleep duration recommendations and examination of sex differences.",
+   "y": "2026",
+   "j": "Sleep Health",
+   "n": "Radar 10.12.2026"
+  }
+ ],
+ "bearbeitet": false,
  "thema": "schlaf"
 }

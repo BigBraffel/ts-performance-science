@@ -1,0 +1,26 @@
+{
+ "abfrage": {
+  "von": "2026/12/08",
+  "bis": "2026/12/13"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43158776",
+   "t": "Maca (Lepidium meyenii Walp.): Nutritional Composition, Phytochemical Profile, Processing Technologies, Health-Promoting Properties, and Applications in Functional Foods.",
+   "y": "2026",
+   "j": "Plant Foods Hum Nutr",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1007/s11130-026-01592-z"
+  }
+ ],
+ "neu_regel": {
+  "42868949": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "maca"
+}

@@ -1,32 +1,27 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
  "neu_manuell": [
   {
-   "pmid": "42982141",
-   "t": "Vitamin D insufficiency as a nutritional stress amplifier: an evidence-weighted framework for adaptive reserve under exercise and energy-deficit stress.",
-   "y": "2027",
-   "j": "J Nutr Biochem",
+   "pmid": "43151036",
+   "t": "Physical activity plays a direct role in the regulation of vitamin D metabolism and status.",
+   "y": "2026",
+   "j": "Front Endocrinol (Lausanne)",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.1016/j.jnutbio.2026.110533"
+   "doi": "10.3389/fendo.2026.2023205"
   }
  ],
  "neu_regel": {
-  "43129070": "P",
-  "43092860": "S",
-  "43077409": "P",
-  "43071814": "P",
-  "42858811": "P",
-  "42804367": "P",
-  "42383884": "P"
+  "42906854": "S",
+  "42906703": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "vitamin-d-k2"
 }

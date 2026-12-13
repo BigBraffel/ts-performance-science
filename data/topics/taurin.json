@@ -302,7 +302,8 @@
    "basis": "Abstract",
    "pmid": "41032459",
    "apa": "Deng, H., Wang, L., Liu, P., Bin Naharudin, M. N. &amp; Fan, X. (2025). Caffeine and taurine: a systematic review and network meta-analysis of their individual and combined effects on physical capacity, cognitive function, and physiological markers. <em>Journal of the International Society of Sports Nutrition, 22</em>(1), 2566371.",
-   "doi": "10.1080/15502783.2025.2566371"
+   "doi": "10.1080/15502783.2025.2566371",
+   "pmcid": "PMC12490369"
   },
   "tzang2024": {
    "short": "Tzang et al., 2024",
@@ -311,7 +312,8 @@
    "basis": "Abstract",
    "pmid": "39148075",
    "apa": "Tzang, C. C., Lin, W. C., Lin, L. H., Lin, T. Y., Chang, K. V., Wu, W. T. &amp; Özçakar, L. (2024). Insights into the cardiovascular benefits of taurine: a systematic review and meta-analysis. <em>Nutrition Journal, 23</em>(1), 93.",
-   "doi": "10.1186/s12937-024-00995-5"
+   "doi": "10.1186/s12937-024-00995-5",
+   "pmcid": "PMC11325608"
   },
   "lopeztorres2022": {
    "short": "López-Torres et al., 2022",
@@ -320,7 +322,8 @@
    "basis": "Abstract",
    "pmid": "36615738",
    "apa": "López-Torres, O., Rodríguez-Longobardo, C., Capel-Escoriza, R. &amp; Fernández-Elías, V. E. (2022). Ergogenic aids to improve physical performance in female athletes: A systematic review with meta-analysis. <em>Nutrients, 15</em>(1), 81.",
-   "doi": "10.3390/nu15010081"
+   "doi": "10.3390/nu15010081",
+   "pmcid": "PMC9823656"
   },
   "sun2024": {
    "short": "Sun et al., 2024",
@@ -329,7 +332,8 @@
    "basis": "Abstract",
    "pmid": "39796489",
    "apa": "Sun, Q., Wang, J., Wang, H., Yu, H., Wan, K., Ma, F. &amp; Wang, R. (2024). Effect of long-term taurine supplementation on the lipid and glycaemic profile in adults with overweight or obesity: A systematic review and meta-analysis. <em>Nutrients, 17</em>(1), 55.",
-   "doi": "10.3390/nu17010055"
+   "doi": "10.3390/nu17010055",
+   "pmcid": "PMC11722866"
   }
  }
 }

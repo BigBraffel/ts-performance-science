@@ -1,0 +1,16 @@
+{
+ "abfrage": {
+  "von": "2026/12/09",
+  "bis": "2026/12/13"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43165102": "P",
+  "43003254": "P",
+  "42801566": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "urolithin"
+}

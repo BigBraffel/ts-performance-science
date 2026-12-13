@@ -1,0 +1,28 @@
+{
+ "abfrage": {
+  "von": "2026/12/08",
+  "bis": "2026/12/13"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43167851",
+   "t": "Effect of carnitine supplementation on quality of life: a GRADE-assessed systematic review and meta-analysis of randomized controlled trials.",
+   "y": "2026",
+   "j": "Health Qual Life Outcomes",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1186/s12955-026-02643-4"
+  }
+ ],
+ "neu_regel": {
+  "43162019": "S"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "carnitin"
+}

@@ -1,0 +1,39 @@
+{
+ "abfrage": {
+  "von": "2026/12/08",
+  "bis": "2026/12/13"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43162766",
+   "t": "The CD38-NAD(+) axis in chronic endometritis: a putative immunometabolic link to impaired endometrial receptivity.",
+   "y": "2026",
+   "j": "Front Immunol",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3389/fimmu.2026.1909530"
+  },
+  {
+   "pmid": "43160852",
+   "t": "Structural biology of the axon degeneration executioner SARM1: Insights into enzymology, regulation and inhibition.",
+   "y": "2026",
+   "j": "Methods Enzymol",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/bs.mie.2026.10.038"
+  }
+ ],
+ "neu_regel": {
+  "43150239": "S",
+  "43150163": "P",
+  "43070418": "S"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "nad"
+}

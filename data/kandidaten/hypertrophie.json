@@ -1,53 +1,58 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
  "neu_manuell": [
   {
-   "pmid": "43081354",
-   "t": "Resistance Training for Hypertrophy in Trained Populations: A Narrative Review and Fatigue-Management Framework (2020-2026).",
+   "pmid": "43163788",
+   "t": "Weight management strategies and aeromedical support for military pilots: a narrative review of interventions and regulatory practices.",
    "y": "2026",
-   "j": "J Funct Morphol Kinesiol",
+   "j": "Front Public Health",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.3390/jfmk11040454"
+   "doi": "10.3389/fpubh.2026.2012332"
   },
   {
-   "pmid": "42879811",
-   "t": "Where are the female participants in resistance training and muscle hypertrophy research? A review of gender/sex representation.",
-   "y": "2026",
-   "j": "Appl Physiol Nutr Metab",
+   "pmid": "42977036",
+   "t": "Evidence for spermine oxidase (SMOX) as a regulator of skeletal muscle mass throughout the lifespan.",
+   "y": "2027",
+   "j": "Ageing Res Rev",
    "pt": [
     "Journal Article",
-    "Systematic Review",
     "Review"
    ],
-   "doi": "10.1139/apnm-2026-0087"
+   "doi": "10.1016/j.arr.2026.103437"
   }
  ],
  "neu_regel": {
-  "43129731": "S",
-  "43129335": "S",
-  "43120668": "E",
-  "43116611": "P",
-  "43107713": "P",
-  "43092945": "P",
-  "43092893": "E",
-  "43092857": "E",
-  "43091765": "P",
-  "43091535": "P",
-  "43091526": "P",
-  "43084587": "P",
-  "43082480": "P",
-  "43069040": "P",
-  "42782142": "P",
-  "42392615": "S"
+  "43165046": "P",
+  "43165032": "P",
+  "43155985": "P",
+  "43140130": "P",
+  "43139977": "P",
+  "43139663": "P",
+  "43138195": "P",
+  "42952307": "P",
+  "42906854": "P",
+  "42858901": "E",
+  "42832309": "E",
+  "42611363": "P",
+  "42349518": "P",
+  "41985475": "S"
  },
  "geaendert": [],
- "vormerkungen": [],
- "bearbeitet": true,
+ "vormerkungen": [
+  {
+   "pmid": "43090668",
+   "t": "Acute Fatigue and Chronic Adaptations with Set-Termination and Intra-Set Rest Strategies in Resistance Training: An Umbrella Review.",
+   "y": "2026",
+   "j": "Life (Basel)",
+   "n": "Radar 10.12.2026"
+  }
+ ],
+ "bearbeitet": false,
  "thema": "hypertrophie"
 }

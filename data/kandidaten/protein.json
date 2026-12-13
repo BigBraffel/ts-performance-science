@@ -1,36 +1,72 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
  "neu_manuell": [
   {
-   "pmid": "42954406",
-   "t": "Research progress on cereal-derived bioactive factors for improving muscle function and counteracting sarcopenia.",
+   "pmid": "43151679",
+   "t": "Leucine-enriched whey protein, creatine, and exercise in sarcopenia: an integrative view of the aging muscle-immune-brain axis.",
    "y": "2026",
-   "j": "Food Funct",
+   "j": "Front Immunol",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.1039/d6fo03345h"
+   "doi": "10.3389/fimmu.2026.1989569"
+  },
+  {
+   "pmid": "42897091",
+   "t": "Weight Regain After Incretin Treatment: The Lean Mass Deficit Hypothesis and a Role for Testosterone Combination Therapy in Men.",
+   "y": "2027",
+   "j": "Diabetes Obes Metab",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1111/dom.71384"
+  },
+  {
+   "pmid": "42858901",
+   "t": "An Evolutionary Perspective on Sports Nutrition: Strengths, Vulnerabilities, and Targeted Interventions in Homo sapiens.",
+   "y": "2026",
+   "j": "J Nutr",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.tjnut.2026.101884"
+  },
+  {
+   "pmid": "42839755",
+   "t": "Weight Loss or Muscle Loss? Cellular Mechanisms and Clinical Strategies for Preserving Lean Mass During GLP-1-Based Therapy.",
+   "y": "2027",
+   "j": "Diabetes Obes Metab",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1111/dom.71422"
   }
  ],
  "neu_regel": {
-  "43113353": "P",
-  "43105617": "P",
-  "43103334": "P",
-  "43091765": "P",
-  "43073207": "S",
-  "42918558": "S",
-  "42823936": "P",
-  "42804367": "P",
-  "42804080": "S",
-  "42764392": "P",
-  "42383884": "P"
+  "43145663": "P",
+  "43038853": "P",
+  "43025464": "P",
+  "42952307": "P",
+  "42933646": "S",
+  "42906854": "S"
  },
  "geaendert": [],
- "vormerkungen": [],
- "bearbeitet": true,
+ "vormerkungen": [
+  {
+   "pmid": "42847018",
+   "t": "Effects of time-restricted eating on body composition and performance in athletes: a systematic review and meta-analysis.",
+   "y": "2026",
+   "j": "Front Nutr",
+   "n": "Radar 10.12.2026"
+  }
+ ],
+ "bearbeitet": false,
  "thema": "protein"
 }

@@ -1,14 +1,17 @@
 {
  "abfrage": {
-  "von": "2026/11/17",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
  "neu_manuell": [],
  "neu_regel": {
-  "43091765": "P"
+  "43162011": "P",
+  "42933646": "S",
+  "42906854": "S",
+  "42801617": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "aminosaeuren"
 }

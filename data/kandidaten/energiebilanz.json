@@ -1,85 +1,87 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
  "neu_manuell": [
   {
-   "pmid": "43108592",
-   "t": "Exercise Remodels the Muscle-Adipose Axis: Dual-Layer Synergistic Regulation by Myokines and Skeletal Muscle Derived Exosomal miRNAs.",
+   "pmid": "43163788",
+   "t": "Weight management strategies and aeromedical support for military pilots: a narrative review of interventions and regulatory practices.",
    "y": "2026",
-   "j": "FASEB J",
+   "j": "Front Public Health",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.1096/fj.202604793R"
+   "doi": "10.3389/fpubh.2026.2012332"
   },
   {
-   "pmid": "43092995",
-   "t": "Structural and Functional Quality of Weight Loss: A Systematic Review and Meta-Analysis of Lean Mass, Strength, Physical Function, and Cardiorespiratory Fitness.",
+   "pmid": "43111714",
+   "t": "Cognitive dietary restraint and hormonal variations in women of reproductive age: a systematic review.",
    "y": "2026",
-   "j": "Nutrients",
+   "j": "J Endocrinol Invest",
    "pt": [
     "Journal Article",
-    "Meta-Analysis",
-    "Systematic Review"
-   ],
-   "doi": "10.3390/nu18223878"
-  },
-  {
-   "pmid": "43081384",
-   "t": "Performance-Centred Weight Management: A Harm-Reduction Framework for Emerging Body Mass Interventions in Sport.",
-   "y": "2026",
-   "j": "J Funct Morphol Kinesiol",
-   "pt": [
-    "Journal Article",
+    "Systematic Review",
     "Review"
    ],
-   "doi": "10.3390/jfmk11040484"
+   "doi": "10.1007/s40618-026-03013-z"
   },
   {
-   "pmid": "43062701",
-   "t": "Nutrition, metabolism, and cardiovascular longevity-what is established, what is hypothesis?",
-   "y": "2026",
-   "j": "Herz",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1007/s00059-026-05400-x"
-  },
-  {
-   "pmid": "42982141",
-   "t": "Vitamin D insufficiency as a nutritional stress amplifier: an evidence-weighted framework for adaptive reserve under exercise and energy-deficit stress.",
+   "pmid": "42841769",
+   "t": "Exogenous Carbohydrate Metabolism Under Energy Deficit and Environmental Stress.",
    "y": "2027",
-   "j": "J Nutr Biochem",
+   "j": "Exerc Sport Sci Rev",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.1016/j.jnutbio.2026.110533"
+   "doi": "10.1249/JES.0000000000000397"
+  },
+  {
+   "pmid": "42839755",
+   "t": "Weight Loss or Muscle Loss? Cellular Mechanisms and Clinical Strategies for Preserving Lean Mass During GLP-1-Based Therapy.",
+   "y": "2027",
+   "j": "Diabetes Obes Metab",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1111/dom.71422"
+  },
+  {
+   "pmid": "42701941",
+   "t": "Lean Mass Reduction During Glucagon-like Peptide-1 Receptor Agonists-Induced Weight Loss: Rethinking Its Clinical Significance.",
+   "y": "2026",
+   "j": "High Blood Press Cardiovasc Prev",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1007/s40292-026-00819-z"
+  },
+  {
+   "pmid": "42478220",
+   "t": "Effects of time-restricted feeding on health outcomes: lessons from model organisms.",
+   "y": "2026",
+   "j": "Proc Nutr Soc",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1017/S0029665125100086"
   }
  ],
  "neu_regel": {
-  "43119536": "P",
-  "43109688": "P",
-  "43105617": "P",
-  "43103334": "P",
-  "43094318": "S",
-  "43080012": "P",
-  "43075328": "P",
-  "43074461": "S",
-  "43062938": "C",
-  "42976484": "P",
-  "42950885": "S",
-  "42878727": "P",
-  "42863213": "S",
-  "42833305": "P",
-  "42642023": "P"
+  "43171368": "P",
+  "42975544": "P",
+  "42833877": "P",
+  "42509056": "S",
+  "42190730": "S",
+  "41894735": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "energiebilanz"
 }

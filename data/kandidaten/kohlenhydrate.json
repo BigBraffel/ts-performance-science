@@ -1,19 +1,55 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43163788",
+   "t": "Weight management strategies and aeromedical support for military pilots: a narrative review of interventions and regulatory practices.",
+   "y": "2026",
+   "j": "Front Public Health",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3389/fpubh.2026.2012332"
+  },
+  {
+   "pmid": "42841769",
+   "t": "Exogenous Carbohydrate Metabolism Under Energy Deficit and Environmental Stress.",
+   "y": "2027",
+   "j": "Exerc Sport Sci Rev",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1249/JES.0000000000000397"
+  },
+  {
+   "pmid": "42829185",
+   "t": "Effects of corn-derived dietary fibers on cardiometabolic risk factors: a systematic review and meta-analysis of randomized controlled trials.",
+   "y": "2026",
+   "j": "Diabetes Res Clin Pract",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1016/j.diabres.2026.113588"
+  }
+ ],
  "neu_regel": {
-  "43114995": "C",
-  "43081385": "P",
-  "42932890": "S",
-  "42926118": "P",
-  "42874349": "P",
-  "42642023": "P"
+  "43157169": "P",
+  "43148980": "M",
+  "42816448": "P",
+  "42668317": "S",
+  "42554955": "P",
+  "42390769": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "kohlenhydrate"
 }

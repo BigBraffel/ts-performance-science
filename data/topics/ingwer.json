@@ -204,7 +204,8 @@
    "basis": "Abstract",
    "pmid": "42186281",
    "apa": "O'Connor, P. J. (2026). Influence of ginger on exercise-induced muscle pain. <em>Nutrition Reviews, 84</em>(Supplement_1), 25–28.",
-   "doi": "10.1093/nutrit/nuaf309"
+   "doi": "10.1093/nutrit/nuaf309",
+   "pmcid": "PMC13201874"
   },
   "wilson2015": {
    "short": "Wilson, 2015",
@@ -231,7 +232,8 @@
    "basis": "Abstract",
    "pmid": "40732990",
    "apa": "Broeckel, J., Estes, L., Leonard, M., Dickerson, B. L., Gonzalez, D. E., Purpura, M., Jäger, R., Sowinski, R. J., Rasmussen, C. J. &amp; Kreider, R. B. (2025). Effects of ginger supplementation on markers of inflammation and functional capacity in individuals with mild to moderate joint pain. <em>Nutrients, 17</em>(14), 2365.",
-   "doi": "10.3390/nu17142365"
+   "doi": "10.3390/nu17142365",
+   "pmcid": "PMC12297875"
   },
   "crichton2022": {
    "short": "Crichton et al., 2022",
@@ -240,7 +242,8 @@
    "basis": "Abstract",
    "pmid": "35147170",
    "apa": "Crichton, M., Davidson, A. R., Innerarity, C., Marx, W., Lohning, A., Isenring, E. &amp; Marshall, S. (2022). Orally consumed ginger and human health: An umbrella review. <em>The American Journal of Clinical Nutrition, 115</em>(6), 1511–1527.",
-   "doi": "10.1093/ajcn/nqac035"
+   "doi": "10.1093/ajcn/nqac035",
+   "pmcid": "PMC9170469"
   }
  }
 }

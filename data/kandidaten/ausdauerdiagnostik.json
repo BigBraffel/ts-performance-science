@@ -1,16 +1,16 @@
 {
  "abfrage": {
-  "von": "2026/11/21",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
  "neu_manuell": [],
  "neu_regel": {
-  "43129357": "S",
-  "43050711": "S",
-  "42033297": "P"
+  "43004918": "P",
+  "42811472": "S",
+  "41874536": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "ausdauerdiagnostik"
 }

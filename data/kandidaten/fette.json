@@ -1,19 +1,50 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43163788",
+   "t": "Weight management strategies and aeromedical support for military pilots: a narrative review of interventions and regulatory practices.",
+   "y": "2026",
+   "j": "Front Public Health",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3389/fpubh.2026.2012332"
+  },
+  {
+   "pmid": "43137205",
+   "t": "Abstract Supplement: Basic Science and Pathogenesis.",
+   "y": "2026",
+   "j": "Alzheimers Dement",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1002/alz71965_009432"
+  },
+  {
+   "pmid": "43044997",
+   "t": "Effect of eicosapentaenoic acid supplementation on endothelial dysfunction in subjects with moderate-to-high cardiovascular risk: A systematic review and meta-analysis.",
+   "y": "2026",
+   "j": "Vascul Pharmacol",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis"
+   ],
+   "doi": "10.1016/j.vph.2026.107724"
+  }
+ ],
  "neu_regel": {
-  "43122940": "S",
-  "43081343": "S",
-  "43069227": "P",
-  "43064993": "P",
-  "43013896": "S",
-  "42892420": "P"
+  "43143547": "S",
+  "43046720": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "fette"
 }

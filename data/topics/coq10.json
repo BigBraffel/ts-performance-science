@@ -256,7 +256,8 @@
    "basis": "Abstract",
    "pmid": "36091835",
    "apa": "Tsai, I. C., Hsu, C. W., Chang, C. H., Tseng, P. T. &amp; Chang, K. V. (2022). Effectiveness of coenzyme Q10 supplementation for reducing fatigue: A systematic review and meta-analysis of randomized controlled trials. <em>Frontiers in Pharmacology, 13</em>, 883251.",
-   "doi": "10.3389/fphar.2022.883251"
+   "doi": "10.3389/fphar.2022.883251",
+   "pmcid": "PMC9449413"
   },
   "ho2016": {
    "short": "Ho et al., 2016",
@@ -265,7 +266,8 @@
    "basis": "Abstract",
    "pmid": "26935713",
    "apa": "Ho, M. J., Li, E. C. &amp; Wright, J. M. (2016). Blood pressure lowering efficacy of coenzyme Q10 for primary hypertension. <em>Cochrane Database of Systematic Reviews, 3</em>(3), CD007435.",
-   "doi": "10.1002/14651858.CD007435.pub3"
+   "doi": "10.1002/14651858.CD007435.pub3",
+   "pmcid": "PMC6486033"
   },
   "kovacic2025": {
    "short": "Kovacic et al., 2025",
@@ -274,7 +276,8 @@
    "basis": "Abstract",
    "pmid": "41158831",
    "apa": "Kovacic, S., Habicht, S. D. &amp; Eckert, G. P. (2025). Effects of coenzyme Q10 supplementation on myopathy in statin-treated patients: a systematic review and meta-analysis. <em>Journal of Nutritional Science, 14</em>, e72.",
-   "doi": "10.1017/jns.2025.10043"
+   "doi": "10.1017/jns.2025.10043",
+   "pmcid": "PMC12554813"
   }
  }
 }

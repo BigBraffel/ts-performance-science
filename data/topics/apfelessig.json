@@ -223,7 +223,8 @@
    "basis": "Abstract",
    "pmid": "41010525",
    "apa": "Castagna, A., Ferro, Y., Noto, F. R., Bruno, R., Aragao Guimaraes, A., Pujia, C., Mazza, E., Maurotti, S., Montalcini, T. &amp; Pujia, A. (2025). Effect of apple cider vinegar intake on body composition in humans with Type 2 diabetes and/or overweight: A systematic review and meta-analysis of randomized controlled trials. <em>Nutrients, 17</em>(18), 3000.",
-   "doi": "10.3390/nu17183000"
+   "doi": "10.3390/nu17183000",
+   "pmcid": "PMC12472926"
   },
   "tehrani2025": {
    "short": "Tehrani et al., 2025",
@@ -241,7 +242,8 @@
    "basis": "Abstract",
    "pmid": "34187442",
    "apa": "Hadi, A., Pourmasoumi, M., Najafgholizadeh, A., Clark, C. C. T. &amp; Esmaillzadeh, A. (2021). The effect of apple cider vinegar on lipid profiles and glycemic parameters: a systematic review and meta-analysis of randomized clinical trials. <em>BMC Complementary Medicine and Therapies, 21</em>(1), 179.",
-   "doi": "10.1186/s12906-021-03351-w"
+   "doi": "10.1186/s12906-021-03351-w",
+   "pmcid": "PMC8243436"
   },
   "shishehbor2017": {
    "short": "Shishehbor et al., 2017",
@@ -260,7 +262,8 @@
    "pmid": "38966098",
    "apa": "Abou-Khalil, R., Andary, J. &amp; El-Hayek, E. (2024). Apple cider vinegar for weight management in Lebanese adolescents and young adults with overweight and obesity: a randomised, double-blind, placebo-controlled study. <em>BMJ Nutrition, Prevention &amp; Health, 7</em>(1), 61–67. (Rückzug veröffentlicht 2025, <em>BMJ Nutrition, Prevention &amp; Health, 8</em>(2), 693)",
    "doi": "10.1136/bmjnph-2023-000823",
-   "flag": "zurückgezogen"
+   "flag": "zurückgezogen",
+   "pmcid": "PMC11221284"
   }
  }
 }

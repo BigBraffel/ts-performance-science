@@ -299,7 +299,8 @@
    "basis": "Abstract",
    "pmid": "38931273",
    "apa": "Arisi, T. O. P., da Silva, D. S., Stein, E., Weschenfelder, C., de Oliveira, P. C., Marcadenti, A., Lehnen, A. M. &amp; Waclawovsky, G. (2024). Effects of cocoa consumption on cardiometabolic risk markers: Meta-analysis of randomized controlled trials. <em>Nutrients, 16</em>(12), 1919.",
-   "doi": "10.3390/nu16121919"
+   "doi": "10.3390/nu16121919",
+   "pmcid": "PMC11206597"
   },
   "sesso2022": {
    "short": "Sesso et al., 2022",
@@ -308,7 +309,8 @@
    "basis": "Abstract",
    "pmid": "35294962",
    "apa": "Sesso, H. D., Manson, J. E., Aragaki, A. K., Rist, P. M., Johnson, L. G., Friedenberg, G., Copeland, T., Clar, A., Mora, S., Moorthy, M. V., Sarkissian, A., Carrick, W. R., Anderson, G. L. &amp; COSMOS Research Group (2022). Effect of cocoa flavanol supplementation for the prevention of cardiovascular disease events: The COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial. <em>The American Journal of Clinical Nutrition, 115</em>(6), 1490–1500.",
-   "doi": "10.1093/ajcn/nqac055"
+   "doi": "10.1093/ajcn/nqac055",
+   "pmcid": "PMC9170467"
   },
   "baker2023": {
    "short": "Baker et al., 2023",
@@ -317,7 +319,8 @@
    "basis": "Abstract",
    "pmid": "36102337",
    "apa": "Baker, L. D., Manson, J. E., Rapp, S. R., Sesso, H. D., Gaussoin, S. A., Shumaker, S. A. &amp; Espeland, M. A. (2023). Effects of cocoa extract and a multivitamin on cognitive function: A randomized clinical trial. <em>Alzheimer's &amp; Dementia, 19</em>(4), 1308–1319.",
-   "doi": "10.1002/alz.12767"
+   "doi": "10.1002/alz.12767",
+   "pmcid": "PMC10011015"
   },
   "martin2020": {
    "short": "Martín et al., 2020",
@@ -326,7 +329,8 @@
    "basis": "Abstract",
    "pmid": "33265948",
    "apa": "Martín, M. A., Goya, L. &amp; de Pascual-Teresa, S. (2020). Effect of cocoa and cocoa products on cognitive performance in young adults. <em>Nutrients, 12</em>(12), 3691.",
-   "doi": "10.3390/nu12123691"
+   "doi": "10.3390/nu12123691",
+   "pmcid": "PMC7760676"
   }
  }
 }

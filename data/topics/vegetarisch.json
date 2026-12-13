@@ -1028,7 +1028,8 @@
    "basis": "Abstract",
    "pmid": "36912094",
    "apa": "Eveleigh, E. R., Coneyworth, L. &amp; Welham, S. J. M. (2023). Systematic review and meta-analysis of iodine nutrition in modern vegan and vegetarian diets. <em>British Journal of Nutrition, 130</em>(9), 1580–1594.",
-   "doi": "10.1017/S000711452300051X"
+   "doi": "10.1017/S000711452300051X",
+   "pmcid": "PMC10551477"
   },
   "craddock2017": {
    "short": "Craddock et al., 2017",
@@ -1101,7 +1102,8 @@
    "basis": "Abstract",
    "pmid": "26138004",
    "apa": "Huang, R. Y., Huang, C. C., Hu, F. B. &amp; Chavarro, J. E. (2016). Vegetarian diets and weight reduction: A meta-analysis of randomized controlled trials. <em>Journal of General Internal Medicine, 31</em>(1), 109–16.",
-   "doi": "10.1007/s11606-015-3390-7"
+   "doi": "10.1007/s11606-015-3390-7",
+   "pmcid": "PMC4699995"
   },
   "koch2023": {
    "short": "Koch et al., 2023",
@@ -1139,7 +1141,8 @@
    "basis": "Abstract",
    "pmid": "28613258",
    "apa": "Lee, Y. &amp; Park, K. (2017). Adherence to a vegetarian diet and diabetes risk: A systematic review and meta-analysis of observational studies. <em>Nutrients, 9</em>(6), 603.",
-   "doi": "10.3390/nu9060603"
+   "doi": "10.3390/nu9060603",
+   "pmcid": "PMC5490582"
   },
   "aune2026": {
    "short": "Aune et al., 2026",
@@ -1185,7 +1188,8 @@
    "basis": "Abstract",
    "pmid": "42415481",
    "apa": "Díaz-Goñi, V., Mesas, A. E., Jiménez-López, E., Olivo-Martins-de-Passos, T., Peral-Martínez, F., Peraile-Huerta, A. M., Visier-Alfonso, M. E., Garrido-Miguel, M. &amp; Bizzozero-Peroni, B. (2026a). Are vegetarian and vegan diets associated with eating disorder symptoms? A systematic review and meta-analysis. <em>International Journal of Eating Disorders, 59</em>(11), 2347–2363.",
-   "doi": "10.1002/eat.70158"
+   "doi": "10.1002/eat.70158",
+   "pmcid": "PMC13726445"
   },
   "diazgoni2026b": {
    "short": "Díaz-Goñi et al., 2026b",
@@ -1194,7 +1198,8 @@
    "basis": "Abstract",
    "pmid": "41230622",
    "apa": "Díaz-Goñi, V., Bizzozero-Peroni, B., Visier-Alfonso, M. E., Jiménez-López, E., Fernández-Rodríguez, R., López-Gil, J. F., Martins-de-Passos, T. O., González, A. D., Martínez-Vizcaíno, V. &amp; Mesas, A. E. (2026b). The associations between vegetarian and vegan diets and orthorexia nervosa symptoms in adults: A systematic review and meta-analysis. <em>International Journal of Eating Disorders, 59</em>(3), 409–423.",
-   "doi": "10.1002/eat.24596"
+   "doi": "10.1002/eat.24596",
+   "pmcid": "PMC12979968"
   }
  }
 }

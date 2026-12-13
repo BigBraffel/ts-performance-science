@@ -1,54 +1,56 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
  "neu_manuell": [
   {
-   "pmid": "42660526",
-   "t": "Strength and Conditioning Practices in Tennis: A Narrative Review of Contemporary Evidence.",
+   "pmid": "42274465",
+   "t": "A Comprehensive Systematic Review and Meta-Analysis of Isoinertial Flywheel vs. Traditional Resistance Training on Strength, Power, Speed, and Agility in Team Sports.",
    "y": "2026",
-   "j": "Int J Sports Physiol Perform",
+   "j": "Res Q Exerc Sport",
    "pt": [
     "Journal Article",
-    "Review"
+    "Systematic Review",
+    "Meta-Analysis"
    ],
-   "doi": "10.1123/ijspp.2026-0148"
+   "doi": "10.1080/02701367.2026.2662550"
   }
  ],
  "neu_regel": {
-  "43129773": "S",
-  "43129763": "K",
-  "43129759": "S",
-  "43129752": "K",
-  "43129750": "M",
-  "43129731": "S",
-  "43129335": "S",
-  "43129303": "S",
-  "43114992": "P",
-  "43112096": "P",
-  "43107954": "P",
-  "43107219": "S",
-  "43106617": "P",
-  "43095819": "P",
-  "43092945": "P",
-  "43092893": "E",
-  "43084587": "P",
-  "43082480": "P",
-  "43069214": "P",
-  "43063121": "P",
-  "43059575": "P",
-  "43034269": "S",
-  "42893671": "P",
-  "42413900": "C",
-  "42392615": "S",
-  "42351393": "S",
-  "42189432": "S",
-  "42015842": "P",
-  "41518410": "P"
+  "43167868": "P",
+  "43165046": "P",
+  "43165032": "P",
+  "43156813": "S",
+  "43139977": "P",
+  "42998781": "P",
+  "42956927": "S",
+  "42933646": "P",
+  "42664763": "S",
+  "42349518": "P",
+  "42283734": "P",
+  "42246228": "P",
+  "42223147": "P",
+  "42007990": "P",
+  "41996598": "M"
  },
  "geaendert": [],
- "vormerkungen": [],
- "bearbeitet": true,
+ "vormerkungen": [
+  {
+   "pmid": "43090668",
+   "t": "Acute Fatigue and Chronic Adaptations with Set-Termination and Intra-Set Rest Strategies in Resistance Training: An Umbrella Review.",
+   "y": "2026",
+   "j": "Life (Basel)",
+   "n": "Radar 10.12.2026"
+  },
+  {
+   "pmid": "42903080",
+   "t": "Effects of different velocity loss thresholds during resistance training on jump and sprint performance in trained populations: a systematic review and three-level meta-analysis.",
+   "y": "2026",
+   "j": "Front Physiol",
+   "n": "Radar 10.12.2026"
+  }
+ ],
+ "bearbeitet": false,
  "thema": "maximalkraft"
 }

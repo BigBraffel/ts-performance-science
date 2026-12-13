@@ -1,15 +1,39 @@
 {
  "abfrage": {
-  "von": "2026/11/17",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "42958870",
+   "t": "Rusfertide for the treatment of polycythemia vera.",
+   "y": "2026",
+   "j": "Expert Opin Pharmacother",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1080/14656566.2026.2757984"
+  },
+  {
+   "pmid": "42642713",
+   "t": "Can Herbal Supplement Be a Suitable Alternative of Ferrous Iron Oral Therapy to Bypass Gastrointestinal Side Effects.",
+   "y": "2026",
+   "j": "Phytochem Anal",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1002/pca.70088"
+  }
+ ],
  "neu_regel": {
-  "43046246": "P",
-  "42302296": "P"
+  "43170824": "S",
+  "42744242": "S",
+  "42509057": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "eisen"
 }

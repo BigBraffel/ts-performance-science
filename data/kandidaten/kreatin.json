@@ -1,70 +1,52 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
  "neu_manuell": [
   {
-   "pmid": "43092893",
-   "t": "Creatine Supplementation Across Health and Performance Outcomes: An Umbrella Review of Systematic Reviews and Meta-Analyses.",
+   "pmid": "43151679",
+   "t": "Leucine-enriched whey protein, creatine, and exercise in sarcopenia: an integrative view of the aging muscle-immune-brain axis.",
    "y": "2026",
-   "j": "Nutrients",
-   "pt": [
-    "Journal Article",
-    "Systematic Review"
-   ],
-   "doi": "10.3390/nu18223776"
-  },
-  {
-   "pmid": "43092857",
-   "t": "Creatine Beyond Muscle: Pleiotropic Effects with and Without Exercise-A Critical Narrative Review.",
-   "y": "2026",
-   "j": "Nutrients",
+   "j": "Front Immunol",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.3390/nu18223741"
+   "doi": "10.3389/fimmu.2026.1989569"
   },
   {
-   "pmid": "43014553",
-   "t": "Theraphosid (tarantula) bite envenomation in humans: A systematic review of the reported epidemiology.",
+   "pmid": "42858901",
+   "t": "An Evolutionary Perspective on Sports Nutrition: Strengths, Vulnerabilities, and Targeted Interventions in Homo sapiens.",
+   "y": "2026",
+   "j": "J Nutr",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.tjnut.2026.101884"
+  },
+  {
+   "pmid": "42832309",
+   "t": "Exercise combined with creatine supplementation for skeletal muscle hypertrophy: mechanistic basis, nutritional context, and applications.",
    "y": "2027",
-   "j": "Toxicon",
+   "j": "Crit Rev Food Sci Nutr",
    "pt": [
     "Journal Article",
-    "Systematic Review",
     "Review"
    ],
-   "doi": "10.1016/j.toxicon.2026.109358"
-  },
-  {
-   "pmid": "42958814",
-   "t": "Effects of exogenous ketones on post-exercise recovery: A systematic review and meta-analysis.",
-   "y": "2026",
-   "j": "J Sports Sci",
-   "pt": [
-    "Systematic Review",
-    "Journal Article",
-    "Meta-Analysis",
-    "Review"
-   ],
-   "doi": "10.1080/02640414.2026.2750608"
+   "doi": "10.1080/10408398.2026.2742761"
   }
  ],
  "neu_regel": {
-  "43129070": "P",
-  "43106113": "S",
-  "43009076": "S",
-  "42952382": "P",
-  "42934368": "P",
-  "42896220": "S",
-  "42858810": "S",
-  "42804367": "P",
-  "42111070": "P"
+  "43168414": "S",
+  "43158818": "K",
+  "43152455": "P",
+  "43150884": "P",
+  "43143598": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "kreatin"
 }

@@ -1,17 +1,27 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43148541",
+   "t": "THE PSYCHOLOGICAL DIMENSION OF GLENOHUMERAL INTERNAL ROTATION DEFICIT IN OVERHEAD ATHLETES: PAIN CATASTROPHIZING, FEAR-AVOIDANCE, AND REHABILITATION ADHERENCE - A GAP-MAPPING, HYPOTHESIS-GENERATING NARRATIVE REVIEW.",
+   "y": "2026",
+   "j": "Georgian Med News",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": null
+  }
+ ],
  "neu_regel": {
-  "43129763": "S",
-  "43129427": "S",
-  "43105491": "P",
-  "43079113": "P"
+  "43139663": "P",
+  "42811472": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "dehnen"
 }

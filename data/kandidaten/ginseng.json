@@ -1,0 +1,24 @@
+{
+ "abfrage": {
+  "von": "2026/12/09",
+  "bis": "2026/12/13"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43157223",
+   "t": "Tryptophan and ginseng metabolism in the context of exercise: a new perspective on the bacteria-host muscle-brain interactions.",
+   "y": "2026",
+   "j": "Front Cell Infect Microbiol",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3389/fcimb.2026.1956263"
+  }
+ ],
+ "neu_regel": {},
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "ginseng"
+}

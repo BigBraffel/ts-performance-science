@@ -1,0 +1,16 @@
+{
+ "abfrage": {
+  "von": "2026/12/09",
+  "bis": "2026/12/13"
+ },
+ "neu_manuell": [],
+ "neu_regel": {
+  "43055146": "S",
+  "42988152": "P",
+  "42658808": "C"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "ketone"
+}

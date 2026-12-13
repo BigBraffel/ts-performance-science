@@ -1,0 +1,26 @@
+{
+ "abfrage": {
+  "von": "2026/12/09",
+  "bis": "2026/12/13"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43162154",
+   "t": "Boron-Based Heterocycles in Drug Design: A Way Forward for Drug Development and Human Therapeutics.",
+   "y": "2026",
+   "j": "ChemMedChem",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1002/cmdc.70609"
+  }
+ ],
+ "neu_regel": {
+  "42843232": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "bor"
+}

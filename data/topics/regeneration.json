@@ -958,7 +958,8 @@
    "basis": "Abstract",
    "pmid": "42816732",
    "apa": "Berjisian, E., Miraftabi, H., Ihsan, M., Homer, K. A., Kendall, K., Roberts, L. &amp; Abbiss, C. (2026). Strategic application of post-exercise cold-water immersion to enhance performance recovery and adaptation: An umbrella review of 15 published systematic reviews with meta-analysis. <em>Sports Medicine – Open, 12</em>(1), 145.",
-   "doi": "10.1186/s40798-026-01116-8"
+   "doi": "10.1186/s40798-026-01116-8",
+   "pmcid": "PMC13627639"
   },
   "liang2026": {
    "short": "Liang et al., 2026",
@@ -967,7 +968,8 @@
    "basis": "Abstract",
    "pmid": "42909756",
    "apa": "Liang, W., Ma, X., Sun, G., Liu, C. &amp; Yan, X. (2026). Cold-water immersion for post-exercise recovery: An overlap-aware umbrella review. <em>Sports Medicine – Open, 12</em>(1), 159.",
-   "doi": "10.1186/s40798-026-01132-8"
+   "doi": "10.1186/s40798-026-01132-8",
+   "pmcid": "PMC13694667"
   },
   "zhu2026": {
    "short": "Zhu et al., 2026",
@@ -976,7 +978,8 @@
    "basis": "Abstract",
    "pmid": "42473449",
    "apa": "Zhu, Y., Yang, L., Liu, T., Yao, F., Wang, Q. &amp; Yi, Z. (2026). Temporal dynamics of muscle strength recovery following acute cold-water immersion: A systematic review and meta-analysis. <em>PeerJ, 14</em>, e21537.",
-   "doi": "10.7717/peerj.21537"
+   "doi": "10.7717/peerj.21537",
+   "pmcid": "PMC13380888"
   }
  },
  "def": {

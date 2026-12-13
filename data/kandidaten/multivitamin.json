@@ -1,26 +1,12 @@
 {
  "abfrage": {
-  "von": "2026/11/17",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
- "neu_manuell": [
-  {
-   "pmid": "43091399",
-   "t": "Efficacy of Pentoxifylline in Managing Oral Submucous Fibrosis: A Systematic Review and Network Analysis.",
-   "y": "2026",
-   "j": "Med Sci (Basel)",
-   "pt": [
-    "Journal Article",
-    "Systematic Review",
-    "Network Meta-Analysis",
-    "Review"
-   ],
-   "doi": "10.3390/medsci14070761"
-  }
- ],
+ "neu_manuell": [],
  "neu_regel": {},
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "multivitamin"
 }

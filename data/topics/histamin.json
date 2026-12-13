@@ -589,7 +589,8 @@
    "basis": "Abstract",
    "pmid": "41009760",
    "apa": "Jackson, K., Busse, W., Gálvez-Martín, P., Terradillos, A. &amp; Martínez-Puig, D. (2025). Evidence for dietary management of histamine intolerance. <em>International Journal of Molecular Sciences, 26</em>(18), 9198.",
-   "doi": "10.3390/ijms26189198"
+   "doi": "10.3390/ijms26189198",
+   "pmcid": "PMC12470264"
   },
   "bent2023": {
    "short": "Bent et al., 2023",
@@ -642,7 +643,8 @@
    "basis": "Abstract",
    "pmid": "38769188",
    "apa": "Rentzos, G., Weisheit, A., Ekerljung, L. &amp; van Odijk, J. (2024). Measurement of diamine oxidase (DAO) during low-histamine or ordinary diet in patients with histamine intolerance. <em>European Journal of Clinical Nutrition, 78</em>(8), 726–731.",
-   "doi": "10.1038/s41430-024-01448-2"
+   "doi": "10.1038/s41430-024-01448-2",
+   "pmcid": "PMC11300302"
   },
   "lackner2019": {
    "short": "Lackner et al., 2019",
@@ -678,7 +680,8 @@
    "basis": "Abstract",
    "pmid": "33919293",
    "apa": "Sánchez-Pérez, S., Comas-Basté, O., Veciana-Nogués, M. T., Latorre-Moratalla, M. L. &amp; Vidal-Carou, M. C. (2021). Low-histamine diets: Is the exclusion of foods justified by their histamine content?. <em>Nutrients, 13</em>(5), 1395.",
-   "doi": "10.3390/nu13051395"
+   "doi": "10.3390/nu13051395",
+   "pmcid": "PMC8143338"
   },
   "duelo2024": {
    "short": "Duelo et al., 2024",
@@ -687,7 +690,8 @@
    "basis": "Abstract",
    "pmid": "39796463",
    "apa": "Duelo, A., Sánchez-Pérez, S., Ruiz-Leon, A. M., Casanovas-Garriga, F., Pellicer-Roca, S., Iduriaga-Platero, I., Costa-Catala, J., Veciana-Nogués, M. T., Fernández-Solà, J., Muñoz-Cano, R. M., Bartra, J., Combalia, A., Comas-Basté, O., Casas, R., Latorre-Moratalla, M. L., Estruch, R. &amp; Vidal-Carou, M. C. (2024). Study protocol for a prospective, unicentric, double-blind, randomized, and placebo-controlled trial on the efficacy of a low-histamine diet and DAO enzyme supplementation in patients with histamine intolerance. <em>Nutrients, 17</em>(1), 29.",
-   "doi": "10.3390/nu17010029"
+   "doi": "10.3390/nu17010029",
+   "pmcid": "PMC11723128"
   },
   "kanny2001": {
    "short": "Kanny et al., 2001",
@@ -705,7 +709,8 @@
    "basis": "Abstract",
    "pmid": "31807350",
    "apa": "Schnedl, W. J., Schenk, M., Lackner, S., Enko, D., Mangge, H. &amp; Forster, F. (2019). Diamine oxidase supplementation improves symptoms in patients with histamine intolerance. <em>Food Science and Biotechnology, 28</em>(6), 1779–1784.",
-   "doi": "10.1007/s10068-019-00627-3"
+   "doi": "10.1007/s10068-019-00627-3",
+   "pmcid": "PMC6859183"
   },
   "yacoub2018": {
    "short": "Yacoub et al., 2018",
@@ -732,7 +737,8 @@
    "basis": "Abstract",
    "pmid": "33853781",
    "apa": "Van der Stede, T., Blancquaert, L., Stassen, F., Everaert, I., Van Thienen, R., Vervaet, C., Gliemann, L., Hellsten, Y. &amp; Derave, W. (2021). Histamine H1 and H2 receptors are essential transducers of the integrative exercise training response in humans. <em>Science Advances, 7</em>(16), eabf2856.",
-   "doi": "10.1126/sciadv.abf2856"
+   "doi": "10.1126/sciadv.abf2856",
+   "pmcid": "PMC8046361"
   },
   "sieck2025": {
    "short": "Sieck et al., 2025",
@@ -741,7 +747,8 @@
    "basis": "Abstract",
    "pmid": "40372922",
    "apa": "Sieck, D. C., Kobak, S. H., Larson, E. A., Dreyer, H. C., Fogarty, M. J., Sieck, G. C., Minson, C. T. &amp; Halliwill, J. R. (2025). Histamine is a molecular transducer of adaptation to endurance exercise training in humans. <em>Journal of Applied Physiology, 138</em>(6), 1398–1410.",
-   "doi": "10.1152/japplphysiol.00687.2024"
+   "doi": "10.1152/japplphysiol.00687.2024",
+   "pmcid": "PMC12175747"
   },
   "vandeloock2025": {
    "short": "Van de Loock et al., 2025",
@@ -759,7 +766,8 @@
    "basis": "Abstract",
    "pmid": "30694974",
    "apa": "Ely, M. R., Sieck, D. C., Mangum, J. E., Larson, E. A., Brito, L. C., Minson, C. T. &amp; Halliwill, J. R. (2019). Histamine-receptor antagonists slow 10-km cycling performance in competitive cyclists. <em>Medicine &amp; Science in Sports &amp; Exercise, 51</em>(7), 1487–1497.",
-   "doi": "10.1249/MSS.0000000000001911"
+   "doi": "10.1249/MSS.0000000000001911",
+   "pmcid": "PMC6579648"
   },
   "vanderstede2025": {
    "short": "Van der Stede et al., 2025",
@@ -777,7 +785,8 @@
    "basis": "Abstract",
    "pmid": "27741023",
    "apa": "Luttrell, M. J. &amp; Halliwill, J. R. (2017). The intriguing role of histamine in exercise responses. <em>Exercise and Sport Sciences Reviews, 45</em>(1), 16–23.",
-   "doi": "10.1249/JES.0000000000000093"
+   "doi": "10.1249/JES.0000000000000093",
+   "pmcid": "PMC5161583"
   }
  }
 }

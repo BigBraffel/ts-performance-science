@@ -1,17 +1,26 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "42858901",
+   "t": "An Evolutionary Perspective on Sports Nutrition: Strengths, Vulnerabilities, and Targeted Interventions in Homo sapiens.",
+   "y": "2026",
+   "j": "J Nutr",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.tjnut.2026.101884"
+  }
+ ],
  "neu_regel": {
-  "43113692": "S",
-  "43100944": "P",
-  "43099375": "P",
-  "42977244": "P"
+  "42639923": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "natriumbicarbonat"
 }

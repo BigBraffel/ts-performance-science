@@ -1,0 +1,26 @@
+{
+ "abfrage": {
+  "von": "2026/12/08",
+  "bis": "2026/12/13"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "42715777",
+   "t": "Omega-3 fatty acids in vegetarian and vegan diets: Translating evidence into practice.",
+   "y": "2026",
+   "j": "Prostaglandins Leukot Essent Fatty Acids",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.plefa.2026.102769"
+  }
+ ],
+ "neu_regel": {
+  "42557381": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "vegetarisch"
+}

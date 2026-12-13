@@ -1,0 +1,32 @@
+{
+ "abfrage": {
+  "von": "2026/12/08",
+  "bis": "2026/12/13"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "42843464",
+   "t": "Is there a role for senotherapeutics in the treatment of giant cell arteritis?",
+   "y": "2027",
+   "j": "Ageing Res Rev",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.arr.2026.103391"
+  }
+ ],
+ "neu_regel": {
+  "43150140": "P",
+  "43125302": "S",
+  "43067033": "S",
+  "43063013": "P",
+  "43056808": "S",
+  "43050798": "S",
+  "43012450": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "gruentee"
+}

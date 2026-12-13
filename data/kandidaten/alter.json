@@ -1,38 +1,55 @@
 {
  "abfrage": {
-  "von": "2026/11/21",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "42977036",
+   "t": "Evidence for spermine oxidase (SMOX) as a regulator of skeletal muscle mass throughout the lifespan.",
+   "y": "2027",
+   "j": "Ageing Res Rev",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.arr.2026.103437"
+  },
+  {
+   "pmid": "42839755",
+   "t": "Weight Loss or Muscle Loss? Cellular Mechanisms and Clinical Strategies for Preserving Lean Mass During GLP-1-Based Therapy.",
+   "y": "2027",
+   "j": "Diabetes Obes Metab",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1111/dom.71422"
+  }
+ ],
  "neu_regel": {
-  "43120668": "E",
-  "43116611": "P",
-  "43112096": "P",
-  "43109688": "P",
-  "43105617": "P",
-  "43099855": "P",
-  "43095819": "P",
-  "43092996": "P",
-  "43092945": "P",
-  "43091765": "P",
-  "43091438": "P",
-  "43091373": "P",
-  "43086661": "P",
-  "43084587": "P",
-  "43073047": "P",
-  "43071282": "P",
-  "43069040": "P",
-  "42892445": "P",
-  "42874821": "P",
-  "42804367": "P",
-  "42804080": "P",
-  "42015842": "P",
-  "41672050": "P",
-  "41633346": "P",
-  "41518410": "P"
+  "43155985": "P",
+  "43145663": "P",
+  "43139663": "P",
+  "43135101": "P",
+  "43133791": "S",
+  "43038853": "P",
+  "42952307": "P",
+  "42906854": "P",
+  "42892668": "P",
+  "42246228": "P",
+  "42223147": "P"
  },
  "geaendert": [],
- "vormerkungen": [],
- "bearbeitet": true,
+ "vormerkungen": [
+  {
+   "pmid": "42716561",
+   "t": "Effect of exercise on bone health in middle aged and older adults: hierarchical network meta-analysis of randomised trials.",
+   "y": "2026",
+   "j": "BMJ",
+   "n": "Radar 10.12.2026"
+  }
+ ],
+ "bearbeitet": false,
  "thema": "alter"
 }

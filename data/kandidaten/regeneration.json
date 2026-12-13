@@ -1,86 +1,36 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
  "neu_manuell": [
   {
-   "pmid": "43102359",
-   "t": "Efficacy of Physical Activity Interventions in Athletic Rehabilitation for Musculoskeletal Injuries: A Systematic Review.",
+   "pmid": "43163788",
+   "t": "Weight management strategies and aeromedical support for military pilots: a narrative review of interventions and regulatory practices.",
    "y": "2026",
-   "j": "J Vis Exp",
-   "pt": [
-    "Journal Article",
-    "Systematic Review",
-    "Video-Audio Media"
-   ],
-   "doi": "10.3791/70776"
-  },
-  {
-   "pmid": "43092893",
-   "t": "Creatine Supplementation Across Health and Performance Outcomes: An Umbrella Review of Systematic Reviews and Meta-Analyses.",
-   "y": "2026",
-   "j": "Nutrients",
-   "pt": [
-    "Journal Article",
-    "Systematic Review"
-   ],
-   "doi": "10.3390/nu18223776"
-  },
-  {
-   "pmid": "43092857",
-   "t": "Creatine Beyond Muscle: Pleiotropic Effects with and Without Exercise-A Critical Narrative Review.",
-   "y": "2026",
-   "j": "Nutrients",
+   "j": "Front Public Health",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.3390/nu18223741"
-  },
-  {
-   "pmid": "42901859",
-   "t": "Relative efficacy of exercise prehabilitation interventions and their components: a systematic review and network meta-analysis of randomised controlled trials.",
-   "y": "2026",
-   "j": "Br J Anaesth",
-   "pt": [
-    "Systematic Review",
-    "Journal Article",
-    "Network Meta-Analysis"
-   ],
-   "doi": "10.1016/j.bja.2026.08.052"
+   "doi": "10.3389/fpubh.2026.2012332"
   }
  ],
  "neu_regel": {
-  "43129731": "S",
-  "43111213": "P",
-  "43107713": "P",
-  "43084587": "P",
-  "43079341": "P",
-  "43062881": "P",
-  "43061232": "C",
-  "42893671": "P",
-  "41868482": "P"
+  "43145663": "P",
+  "43130890": "S",
+  "43124692": "S"
  },
- "geaendert": [
+ "geaendert": [],
+ "vormerkungen": [
   {
-   "pmid": "36825876",
-   "status": "S",
-   "markiert": [
-    "Retracted Publication"
-   ],
-   "titel_alt": null,
-   "t": "Effects of far-infrared radiation lamp therapy on recovery from muscle damage induced by eccentric exercise.",
-   "y": "2023",
-   "j": "Eur J Sport Sci",
-   "pt": [
-    "Journal Article",
-    "Retracted Publication"
-   ],
-   "doi": "10.1080/17461391.2023.2185163"
+   "pmid": "43005223",
+   "t": "Effects of different recovery and regeneration modalities on delayed-onset muscle soreness and post-exercise muscle damage markers: a systematic review and network meta-analysis.",
+   "y": "2026",
+   "j": "Front Bioeng Biotechnol",
+   "n": "Radar 10.12.2026"
   }
  ],
- "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "regeneration"
 }

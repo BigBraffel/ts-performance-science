@@ -1,60 +1,56 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
  "neu_manuell": [
   {
-   "pmid": "43086933",
-   "t": "Probiotics for the prevention and treatment of oral candidiasis: a systematic review and meta-analysis.",
+   "pmid": "43163777",
+   "t": "Gut Microbiota Genera Linked to Dyslipidemia Reduction via Probiotic and Prebiotic Interventions: A Pilot Review.",
    "y": "2026",
-   "j": "BMC Oral Health",
-   "pt": [
-    "Systematic Review",
-    "Journal Article",
-    "Meta-Analysis"
-   ],
-   "doi": "10.1186/s12903-026-09750-0"
-  },
-  {
-   "pmid": "42262444",
-   "t": "Probiotics and the Gut Microbiome in Combat Sports: A Narrative Review of Performance, Recovery, and Health Pathways.",
-   "y": "2026",
-   "j": "Probiotics Antimicrob Proteins",
+   "j": "Vasc Health Risk Manag",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.1007/s12602-026-11087-7"
+   "doi": "10.2147/VHRM.S643851"
   },
   {
-   "pmid": "42234392",
-   "t": "Lactobacillus Vaginal Tablets in Preventing Recurrence of Bacterial Vaginosis: A Systematic Review and Meta-Analysis.",
+   "pmid": "43133272",
+   "t": "Efficacy and safety of probiotics combined with P-CAB-containing dual therapy for Helicobacter pylori eradication: a meta-analysis.",
    "y": "2026",
-   "j": "Probiotics Antimicrob Proteins",
+   "j": "BMC Gastroenterol",
    "pt": [
     "Journal Article",
-    "Systematic Review",
     "Meta-Analysis",
-    "Review"
+    "Systematic Review"
    ],
-   "doi": "10.1007/s12602-026-11026-6"
+   "doi": "10.1186/s12876-026-05310-6"
+  },
+  {
+   "pmid": "42658561",
+   "t": "Evidence Synthesis of Probiotic Supplementation for Allergic Rhinitis in Adults: A Systematic Review and Network Meta-Analysis.",
+   "y": "2027",
+   "j": "Am J Rhinol Allergy",
+   "pt": [
+    "Journal Article",
+    "Network Meta-Analysis",
+    "Systematic Review"
+   ],
+   "doi": "10.1177/19458924261461323"
   }
  ],
  "neu_regel": {
-  "43114263": "S",
-  "43102633": "P",
-  "43094186": "P",
-  "43086490": "P",
-  "43075194": "P",
-  "43071416": "S",
-  "43069227": "P",
-  "43019878": "P",
-  "42887466": "P",
-  "42440737": "P"
+  "43171024": "P",
+  "43171009": "P",
+  "43168001": "P",
+  "43137364": "S",
+  "42647083": "P",
+  "42518167": "P",
+  "42509056": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "probiotika"
 }

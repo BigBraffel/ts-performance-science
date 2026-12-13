@@ -139,7 +139,8 @@
    "basis": "Abstract",
    "pmid": "33827515",
    "apa": "Wieland, L. S., Piechotta, V., Feinberg, T., Ludeman, E., Hutton, B., Kanji, S., Seely, D. &amp; Garritty, C. (2021). Elderberry for prevention and treatment of viral respiratory illnesses: A systematic review. <em>BMC Complementary Medicine and Therapies, 21</em>(1), 112.",
-   "doi": "10.1186/s12906-021-03283-5"
+   "doi": "10.1186/s12906-021-03283-5",
+   "pmcid": "PMC8026097"
   },
   "hawkins2019": {
    "short": "Hawkins et al., 2019",
@@ -157,7 +158,8 @@
    "basis": "Abstract",
    "pmid": "27023596",
    "apa": "Tiralongo, E., Wee, S. S. &amp; Lea, R. A. (2016). Elderberry supplementation reduces cold duration and symptoms in air-travellers: A randomized, double-blind placebo-controlled clinical trial. <em>Nutrients, 8</em>(4), 182.",
-   "doi": "10.3390/nu8040182"
+   "doi": "10.3390/nu8040182",
+   "pmcid": "PMC4848651"
   }
  }
 }

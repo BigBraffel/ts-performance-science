@@ -1,27 +1,28 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
  "neu_manuell": [
   {
-   "pmid": "43062701",
-   "t": "Nutrition, metabolism, and cardiovascular longevity-what is established, what is hypothesis?",
+   "pmid": "43163788",
+   "t": "Weight management strategies and aeromedical support for military pilots: a narrative review of interventions and regulatory practices.",
    "y": "2026",
-   "j": "Herz",
+   "j": "Front Public Health",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.1007/s00059-026-05400-x"
+   "doi": "10.3389/fpubh.2026.2012332"
   }
  ],
  "neu_regel": {
-  "43120512": "S",
-  "42945603": "S"
+  "42963492": "P",
+  "42658808": "C",
+  "42474912": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "timing"
 }

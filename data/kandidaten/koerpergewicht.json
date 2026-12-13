@@ -1,18 +1,30 @@
 {
  "abfrage": {
-  "von": "2026/11/20",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "42868614",
+   "t": "Systematic review with meta-analysis of laboratory-based exercise performance tests in transgender women.",
+   "y": "2026",
+   "j": "Appl Physiol Nutr Metab",
+   "pt": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "doi": "10.1139/apnm-2025-0520"
+  }
+ ],
  "neu_regel": {
-  "43080615": "S",
-  "43071903": "S",
-  "42777530": "S",
-  "42551917": "S",
-  "42367017": "M"
+  "43167868": "P",
+  "43150528": "S",
+  "42929512": "P",
+  "42464278": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "koerpergewicht"
 }

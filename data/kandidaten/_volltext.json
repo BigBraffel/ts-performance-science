@@ -1,14 +1,14 @@
 {
- "datum": "2026-12-08",
- "quelle": "PubMed (Europe PMC nicht erreichbar)",
+ "datum": "2026-12-13",
+ "quelle": "Europe PMC",
  "bearbeitet": false,
- "mit_volltext": 590,
- "geprueft": 1280,
+ "mit_volltext": 748,
+ "geprueft": 1600,
  "nur_abstract_mit_volltext": [
   {
    "pmid": "33472840",
    "pmcid": "PMC7818810",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Abioye et al., 2021",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -26,7 +26,7 @@
   {
    "pmid": "36622555",
    "pmcid": "PMC9935664",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Alizadeh et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -40,7 +40,7 @@
   {
    "pmid": "39408294",
    "pmcid": "PMC11479040",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Anyiam et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -54,7 +54,7 @@
   {
    "pmid": "40402402",
    "pmcid": "PMC12098250",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Aparicio-Pascual et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -68,7 +68,7 @@
   {
    "pmid": "41000008",
    "pmcid": "PMC12529988",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Argeros et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -80,9 +80,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "38931273",
+   "pmcid": "PMC11206597",
+   "offene_lizenz": true,
+   "kurz": "Arisi et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kakao",
+     "arisi2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "35813845",
    "pmcid": "PMC9261744",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ashtary-Larky et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -96,7 +110,7 @@
   {
    "pmid": "41433021",
    "pmcid": "PMC12777911",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ashtary-Larky et al., 2025",
    "typ": "Metaanalyse (Dosis-Wirkung)",
    "zitiert": [
@@ -110,12 +124,16 @@
   {
    "pmid": "41879966",
    "pmcid": "PMC13332899",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Aune et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
     [
      "vegan",
+     "aune2026"
+    ],
+    [
+     "vegetarisch",
      "aune2026"
     ]
    ],
@@ -124,7 +142,7 @@
   {
    "pmid": "35544136",
    "pmcid": "PMC9096601",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Balachandran et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -138,12 +156,16 @@
   {
    "pmid": "41275510",
    "pmcid": "PMC13659002",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ballarin et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
     [
      "vegan",
+     "ballarin2026"
+    ],
+    [
+     "vegetarisch",
      "ballarin2026"
     ]
    ],
@@ -152,7 +174,7 @@
   {
    "pmid": "30788274",
    "pmcid": "PMC6369322",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Barkhidarian et al., 2019",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -166,7 +188,7 @@
   {
    "pmid": "37836507",
    "pmcid": "PMC10574336",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Behers et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -180,7 +202,7 @@
   {
    "pmid": "39519450",
    "pmcid": "PMC11547496",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Behers et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -194,7 +216,7 @@
   {
    "pmid": "34836268",
    "pmcid": "PMC8619231",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bello et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -208,7 +230,7 @@
   {
    "pmid": "17145239",
    "pmcid": "PMC4394901",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Bent et al., 2006",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -222,7 +244,7 @@
   {
    "pmid": "39170391",
    "pmcid": "PMC11336343",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bilondi et al., 2024",
    "typ": "Umbrella Review (Metaanalyse von Metaanalysen)",
    "zitiert": [
@@ -236,7 +258,7 @@
   {
    "pmid": "39060741",
    "pmcid": "PMC11561013",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bischof et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -250,7 +272,7 @@
   {
    "pmid": "20671013",
    "pmcid": "PMC2912459",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bolland et al., 2010",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -264,7 +286,7 @@
   {
    "pmid": "21505219",
    "pmcid": "PMC3079822",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bolland et al., 2011",
    "typ": "Reanalyse und Metaanalyse",
    "zitiert": [
@@ -278,7 +300,7 @@
   {
    "pmid": "26420387",
    "pmcid": "PMC4784799",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bolland et al., 2015",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -292,7 +314,7 @@
   {
    "pmid": "26420238",
    "pmcid": "PMC4656698",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Borde et al., 2015",
    "typ": "Metaanalyse mit Metaregression",
    "zitiert": [
@@ -306,7 +328,7 @@
   {
    "pmid": "37700141",
    "pmcid": "PMC10933197",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Boukhris et al., 2024",
    "typ": "Metaanalyse mit Metaregression",
    "zitiert": [
@@ -320,7 +342,7 @@
   {
    "pmid": "41668951",
    "pmcid": "PMC12884900",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Boukhris et al., 2026",
    "typ": "Metaanalyse mit Metaregression",
    "zitiert": [
@@ -334,7 +356,7 @@
   {
    "pmid": "34959776",
    "pmcid": "PMC8704222",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bourdas et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -348,7 +370,7 @@
   {
    "pmid": "37160563",
    "pmcid": "PMC10356650",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Boyd et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -362,7 +384,7 @@
   {
    "pmid": "37432300",
    "pmcid": "PMC10180745",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Burke et al., 2023",
    "typ": "Metaanalyse (bayesianisch)",
    "zitiert": [
@@ -376,7 +398,7 @@
   {
    "pmid": "16423108",
    "pmcid": "PMC1490287",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Buscemi et al., 2005",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -390,7 +412,7 @@
   {
    "pmid": "16473858",
    "pmcid": "PMC1370968",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Buscemi et al., 2006",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -404,7 +426,7 @@
   {
    "pmid": "37108748",
    "pmcid": "PMC10147028",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bârsan et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -418,7 +440,7 @@
   {
    "pmid": "42954267",
    "pmcid": "PMC13721805",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Callegari et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -430,9 +452,37 @@
    "kernaussage": true
   },
   {
+   "pmid": "40726022",
+   "pmcid": "PMC12304617",
+   "offene_lizenz": true,
+   "kurz": "Casas-Agustench et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "spirulina",
+     "casasagustench2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41010525",
+   "pmcid": "PMC12472926",
+   "offene_lizenz": true,
+   "kurz": "Castagna et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "apfelessig",
+     "castagna2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "40647175",
    "pmcid": "PMC12250900",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Casuso & Goossens, 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -450,7 +500,7 @@
   {
    "pmid": "34559859",
    "pmcid": "PMC8462692",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Cheah et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -462,9 +512,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "39531138",
+   "pmcid": "PMC11557618",
+   "offene_lizenz": true,
+   "kurz": "Chen et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nad",
+     "chen2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "42884622",
    "pmcid": "PMC13666935",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Chen et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -482,7 +546,7 @@
   {
    "pmid": "41773190",
    "pmcid": "PMC12950187",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Chen et al., 2026",
    "typ": "Umbrella Review mit Re-Analyse",
    "zitiert": [
@@ -496,7 +560,7 @@
   {
    "pmid": "32268347",
    "pmcid": "PMC7608221",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Chesney et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -510,7 +574,7 @@
   {
    "pmid": "24965307",
    "pmcid": "PMC4095663",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Clarke et al., 2014",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -524,7 +588,7 @@
   {
    "pmid": "34625064",
    "pmcid": "PMC8501726",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Coggan et al., 2021",
    "typ": "Metaanalyse individueller Teilnehmerdaten",
    "zitiert": [
@@ -538,7 +602,7 @@
   {
    "pmid": "35948276",
    "pmcid": "PMC9776651",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Coleman et al., 2022",
    "typ": "Metaanalyse mit Metaregression",
    "zitiert": [
@@ -552,7 +616,7 @@
   {
    "pmid": "37033884",
    "pmcid": "PMC10076834",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Colenso-Semple et al., 2023",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -566,7 +630,7 @@
   {
    "pmid": "35684018",
    "pmcid": "PMC9182791",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Cornish et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -580,7 +644,7 @@
   {
    "pmid": "41951916",
    "pmcid": "PMC13457283",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Cowley et al., 2026",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -594,7 +658,7 @@
   {
    "pmid": "35708888",
    "pmcid": "PMC9584849",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Craven et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -610,9 +674,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "35147170",
+   "pmcid": "PMC9170469",
+   "offene_lizenz": true,
+   "kurz": "Crichton et al., 2022",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "ingwer",
+     "crichton2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "38952910",
    "pmcid": "PMC11167468",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Curran-Bowen et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -634,7 +712,7 @@
   {
    "pmid": "37414459",
    "pmcid": "PMC10579494",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Currier et al., 2023",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -652,7 +730,7 @@
   {
    "pmid": "41843416",
    "pmcid": "PMC12965823",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Currier et al., 2026 (ACSM)",
    "typ": "Positionspapier (Umbrella Review)",
    "zitiert": [
@@ -674,7 +752,7 @@
   {
    "pmid": "41945263",
    "pmcid": "PMC13057130",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Daab et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -688,7 +766,7 @@
   {
    "pmid": "27533649",
    "pmcid": "PMC5003001",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Daily et al., 2016",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -700,9 +778,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "39314013",
+   "pmcid": "PMC11634824",
+   "offene_lizenz": true,
+   "kurz": "Dalmonte et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "boswellia",
+     "dalmonte2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "38849958",
    "pmcid": "PMC11162043",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Daneshvar et al., 2024",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -716,7 +808,7 @@
   {
    "pmid": "29462923",
    "pmcid": "PMC5852797",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Davies et al., 2018",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -730,7 +822,7 @@
   {
    "pmid": "42144246",
    "pmcid": "PMC13341414",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Deller et al., 2026",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -744,7 +836,7 @@
   {
    "pmid": "41199504",
    "pmcid": "PMC12599167",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Deng et al., 2025",
    "typ": "Dreistufige Metaanalyse",
    "zitiert": [
@@ -756,9 +848,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "41032459",
+   "pmcid": "PMC12490369",
+   "offene_lizenz": true,
+   "kurz": "Deng et al., 2025",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "taurin",
+     "deng2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "30383278",
    "pmcid": "PMC6236074",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Devries et al., 2018",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -772,7 +878,7 @@
   {
    "pmid": "42662491",
    "pmcid": "PMC13520966",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ding et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -786,7 +892,7 @@
   {
    "pmid": "39080098",
    "pmcid": "PMC11560992",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Doherty et al., 2024",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -800,7 +906,7 @@
   {
    "pmid": "30980076",
    "pmcid": "PMC6520041",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Dolan et al., 2019",
    "typ": "Systematische Risikobewertung mit Metaanalyse",
    "zitiert": [
@@ -814,7 +920,7 @@
   {
    "pmid": "36717399",
    "pmcid": "PMC10465640",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Dold et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -828,7 +934,7 @@
   {
    "pmid": "40548904",
    "pmcid": "PMC12184621",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Dorelli et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -842,7 +948,7 @@
   {
    "pmid": "29755363",
    "pmcid": "PMC5932411",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Dupuy et al., 2018",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -856,7 +962,7 @@
   {
    "pmid": "31970196",
    "pmcid": "PMC6973181",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Dutra et al., 2020",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -870,12 +976,16 @@
   {
    "pmid": "36030329",
    "pmcid": "PMC9899747",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Dybvik et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
     [
      "vegan",
+     "dybvik2023"
+    ],
+    [
+     "vegetarisch",
      "dybvik2023"
     ]
    ],
@@ -884,7 +994,7 @@
   {
    "pmid": "28917030",
    "pmcid": "PMC5752732",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Eddens et al., 2018",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -898,7 +1008,7 @@
   {
    "pmid": "15805125",
    "pmcid": "PMC556155",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "El-Kadiki & Sutton, 2005",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -912,7 +1022,7 @@
   {
    "pmid": "32666247",
    "pmcid": "PMC7497464",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Elliott-Sale et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -926,7 +1036,7 @@
   {
    "pmid": "42588136",
    "pmcid": "PMC13467929",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Eroglu et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -938,9 +1048,41 @@
    "kernaussage": true
   },
   {
+   "pmid": "36912094",
+   "pmcid": "PMC10551477",
+   "offene_lizenz": true,
+   "kurz": "Eveleigh et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vegan",
+     "eveleigh2023"
+    ],
+    [
+     "vegetarisch",
+     "eveleigh2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35380602",
+   "pmcid": "PMC9526861",
+   "offene_lizenz": false,
+   "kurz": "Falkenhain et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ketone",
+     "falkenhain2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "39787531",
    "pmcid": "PMC11841725",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Favro et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -954,7 +1096,7 @@
   {
    "pmid": "23691095",
    "pmcid": "PMC3656905",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ferracioli-Oda et al., 2013",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -966,9 +1108,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "38163998",
+   "pmcid": "PMC11099481",
+   "offene_lizenz": true,
+   "kurz": "Fitz et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "inositol",
+     "fitz2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "36776981",
    "pmcid": "PMC9908959",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gao & Yu, 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -982,7 +1138,7 @@
   {
    "pmid": "34243756",
    "pmcid": "PMC8268374",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gao et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -996,7 +1152,7 @@
   {
    "pmid": "41829910",
    "pmcid": "PMC12986964",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gawelczyk et al., 2026a",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -1010,7 +1166,7 @@
   {
    "pmid": "34001184",
    "pmcid": "PMC8127206",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gejl & Nybo, 2021",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -1024,7 +1180,7 @@
   {
    "pmid": "37978338",
    "pmcid": "PMC10656545",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gençoğlu et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1036,9 +1192,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "39350601",
+   "pmcid": "PMC11445908",
+   "offene_lizenz": true,
+   "kurz": "Gholami et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "gruentee",
+     "gholami2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "39006249",
    "pmcid": "PMC11246080",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gong et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1052,7 +1222,7 @@
   {
    "pmid": "34385227",
    "pmcid": "PMC8362734",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Goodman et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1064,9 +1234,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "36703143",
+   "pmcid": "PMC9878965",
+   "offene_lizenz": true,
+   "kurz": "Greff et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "inositol",
+     "greff2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "37493929",
    "pmcid": "PMC10432349",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Greig et al., 2023",
    "typ": "Metaanalyse (Individualdaten)",
    "zitiert": [
@@ -1080,10 +1264,14 @@
   {
    "pmid": "28848690",
    "pmcid": "PMC5571788",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Grgic et al., 2017",
    "typ": "Metaanalyse",
    "zitiert": [
+    [
+     "hypertrophie",
+     "grgic2017"
+    ],
     [
      "periodisierung",
      "grgic2017"
@@ -1094,7 +1282,7 @@
   {
    "pmid": "29527137",
    "pmcid": "PMC5839013",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Grgic et al., 2018",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1108,7 +1296,7 @@
   {
    "pmid": "34794476",
    "pmcid": "PMC8600864",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Grgic et al., 2021",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -1122,7 +1310,7 @@
   {
    "pmid": "33497853",
    "pmcid": "PMC9068575",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Grgic et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1140,7 +1328,7 @@
   {
    "pmid": "42993750",
    "pmcid": "PMC13742961",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gu et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1154,7 +1342,7 @@
   {
    "pmid": "35845777",
    "pmcid": "PMC9284268",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Guo et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1168,7 +1356,7 @@
   {
    "pmid": "41769636",
    "pmcid": "PMC12946080",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Guo et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1182,7 +1370,7 @@
   {
    "pmid": "42765482",
    "pmcid": "PMC13600305",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "H. Wang et al., 2026",
    "typ": "Metaanalyse (dreistufig)",
    "zitiert": [
@@ -1194,9 +1382,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "34187442",
+   "pmcid": "PMC8243436",
+   "offene_lizenz": true,
+   "kurz": "Hadi et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "apfelessig",
+     "hadi2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "41381816",
    "pmcid": "PMC13018011",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hammert et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1210,7 +1412,7 @@
   {
    "pmid": "37155582",
    "pmcid": "PMC10167868",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Harnden et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1224,7 +1426,7 @@
   {
    "pmid": "41920484",
    "pmcid": "PMC13043944",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Havers et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1238,7 +1440,7 @@
   {
    "pmid": "41712097",
    "pmcid": "PMC13018098",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Henselmans et al., 2026",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -1252,7 +1454,7 @@
   {
    "pmid": "35038063",
    "pmcid": "PMC8762534",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hickmott et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1266,7 +1468,7 @@
   {
    "pmid": "22270875",
    "pmcid": "PMC3374095",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hobson et al., 2012",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1280,7 +1482,7 @@
   {
    "pmid": "9569395",
    "pmcid": "PMC28491",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Homocysteine Lowering Trialists’ Collaboration, 1998",
    "typ": "Metaanalyse (individuelle Daten)",
    "zitiert": [
@@ -1294,7 +1496,7 @@
   {
    "pmid": "29626044",
    "pmcid": "PMC5892776",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Houston et al., 2018",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -1308,7 +1510,7 @@
   {
    "pmid": "31567003",
    "pmcid": "PMC6806028",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hu et al., 2019",
    "typ": "Metaanalyse mit Metaregression",
    "zitiert": [
@@ -1320,9 +1522,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "38582248",
+   "pmcid": "PMC11052915",
+   "offene_lizenz": true,
+   "kurz": "Hu et al., 2024",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "lutein",
+     "hu2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "40805998",
    "pmcid": "PMC12348531",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Huang & Hsieh, 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1336,7 +1552,7 @@
   {
    "pmid": "33291698",
    "pmcid": "PMC7761957",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Huang et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1350,7 +1566,7 @@
   {
    "pmid": "40791980",
    "pmcid": "PMC12336695",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Huang et al., 2025",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -1364,7 +1580,7 @@
   {
    "pmid": "31794597",
    "pmcid": "PMC7231581",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Hudson et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1376,9 +1592,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "39796542",
+   "pmcid": "PMC11723211",
+   "offene_lizenz": true,
+   "kurz": "Huerta Ojeda et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "maca",
+     "huertaojeda2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "37847373",
    "pmcid": "PMC10933151",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Huiberts et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1392,7 +1622,7 @@
   {
    "pmid": "34728441",
    "pmcid": "PMC8578211",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hunter et al., 2021",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -1406,7 +1636,7 @@
   {
    "pmid": "37181938",
    "pmcid": "PMC10111600",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Huo et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1418,9 +1648,37 @@
    "kernaussage": true
   },
   {
+   "pmid": "38243784",
+   "pmcid": "PMC10951571",
+   "offene_lizenz": true,
+   "kurz": "Huwiler et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "selen",
+     "huwiler2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35334841",
+   "pmcid": "PMC8950061",
+   "offene_lizenz": true,
+   "kurz": "Ikeuchi et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "ginseng",
+     "ikeuchi2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "32456217",
    "pmcid": "PMC7285233",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Jakubowski et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1434,7 +1692,7 @@
   {
    "pmid": "39724371",
    "pmcid": "PMC11672165",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Jayedi et al., 2024",
    "typ": "Metaanalyse (Dosis-Wirkung)",
    "zitiert": [
@@ -1448,7 +1706,7 @@
   {
    "pmid": "40871607",
    "pmcid": "PMC12389377",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ji et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1462,7 +1720,7 @@
   {
    "pmid": "39993397",
    "pmcid": "PMC12056739",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Jolliffe et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1474,9 +1732,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "27462401",
+   "pmcid": "PMC4960812",
+   "offene_lizenz": true,
+   "kurz": "Jones et al., 2016",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kolostrum",
+     "jones2016"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "36178597",
    "pmcid": "PMC9807551",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Jukic et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1494,7 +1766,7 @@
   {
    "pmid": "37905315",
    "pmcid": "PMC10867516",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Jun et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1508,7 +1780,7 @@
   {
    "pmid": "22492364",
    "pmcid": "PMC3325833",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Juraschek et al., 2012",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1522,7 +1794,7 @@
   {
    "pmid": "40944139",
    "pmcid": "PMC12430374",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Kazeminasab et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1536,7 +1808,7 @@
   {
    "pmid": "36966875",
    "pmcid": "PMC10334160",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ke et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1550,7 +1822,7 @@
   {
    "pmid": "34505026",
    "pmcid": "PMC8413259",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Khan et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1564,7 +1836,7 @@
   {
    "pmid": "34072718",
    "pmcid": "PMC8230327",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Khemtong et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1578,12 +1850,16 @@
   {
    "pmid": "37226630",
    "pmcid": "PMC10361023",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Koch et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
     [
      "vegan",
+     "koch2023"
+    ],
+    [
+     "vegetarisch",
      "koch2023"
     ]
    ],
@@ -1592,7 +1868,7 @@
   {
    "pmid": "40236824",
    "pmcid": "PMC11996801",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Kong et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1606,7 +1882,7 @@
   {
    "pmid": "37301370",
    "pmcid": "PMC10980866",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Konrad et al., 2024a",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1618,9 +1894,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "41158831",
+   "pmcid": "PMC12554813",
+   "offene_lizenz": true,
+   "kurz": "Kovacic et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "coq10",
+     "kovacic2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "42738987",
    "pmcid": "PMC13567585",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lee & Heo, 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1632,9 +1922,51 @@
    "kernaussage": true
   },
   {
+   "pmid": "28613258",
+   "pmcid": "PMC5490582",
+   "offene_lizenz": true,
+   "kurz": "Lee & Park, 2017",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vegetarisch",
+     "lee2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36013514",
+   "pmcid": "PMC9415500",
+   "offene_lizenz": true,
+   "kurz": "Leisegang et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "tongkatali",
+     "leisegang2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34641336",
+   "pmcid": "PMC8510423",
+   "offene_lizenz": true,
+   "kurz": "Li &amp; Abdel-Aal, 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "lutein",
+     "li2021l"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "30081527",
    "pmcid": "PMC6116168",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Li et al., 2018",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1646,9 +1978,37 @@
    "kernaussage": true
   },
   {
+   "pmid": "39076715",
+   "pmcid": "PMC11266782",
+   "offene_lizenz": true,
+   "kurz": "Li et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nattokinase",
+     "li2023nk"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37057067",
+   "pmcid": "PMC10086143",
+   "offene_lizenz": true,
+   "kurz": "Li et al., 2023",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "schwarzkuemmel",
+     "li2023n"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "37252246",
    "pmcid": "PMC10218696",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Li et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1662,7 +2022,7 @@
   {
    "pmid": "40248035",
    "pmcid": "PMC12003145",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Li et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1676,7 +2036,7 @@
   {
    "pmid": "42356302",
    "pmcid": "PMC13304793",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Li et al., 2026a",
    "typ": "Dreiebenen-Metaanalyse",
    "zitiert": [
@@ -1690,7 +2050,7 @@
   {
    "pmid": "41971372",
    "pmcid": "PMC13061858",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Liang et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1704,7 +2064,7 @@
   {
    "pmid": "33234881",
    "pmcid": "PMC8183490",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Liao et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1718,7 +2078,7 @@
   {
    "pmid": "37717022",
    "pmcid": "PMC10505327",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lin et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1732,7 +2092,7 @@
   {
    "pmid": "36164828",
    "pmcid": "PMC9514846",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Liu et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1746,7 +2106,7 @@
   {
    "pmid": "39008500",
    "pmcid": "PMC11249235",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Liu et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1760,7 +2120,7 @@
   {
    "pmid": "39960689",
    "pmcid": "PMC12166197",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Liu et al., 2025",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -1774,7 +2134,7 @@
   {
    "pmid": "42783782",
    "pmcid": "PMC13609103",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Liu et al., 2026",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -1788,7 +2148,7 @@
   {
    "pmid": "37676620",
    "pmcid": "PMC10799129",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lock et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1802,7 +2162,7 @@
   {
    "pmid": "30815258",
    "pmcid": "PMC6383082",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lopes et al., 2019",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1816,7 +2176,7 @@
   {
    "pmid": "33433148",
    "pmcid": "PMC8126497",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lopez et al., 2021",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -1834,7 +2194,7 @@
   {
    "pmid": "41323997",
    "pmcid": "PMC12658987",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Luo et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1848,7 +2208,7 @@
   {
    "pmid": "32382573",
    "pmcid": "PMC7195643",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lv et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1862,7 +2222,7 @@
   {
    "pmid": "41995957",
    "pmcid": "PMC13457492",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lyristakis et al., 2026",
    "typ": "Metaregression",
    "zitiert": [
@@ -1874,9 +2234,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "36615738",
+   "pmcid": "PMC9823656",
+   "offene_lizenz": true,
+   "kurz": "López-Torres et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "taurin",
+     "lopeztorres2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "36033779",
    "pmcid": "PMC9403798",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ma et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1890,7 +2264,7 @@
   {
    "pmid": "33865376",
    "pmcid": "PMC8053283",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mah & Pitre, 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1904,7 +2278,7 @@
   {
    "pmid": "36986102",
    "pmcid": "PMC10058321",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mantzouranis et al., 2023",
    "typ": "Metaanalyse (Kohortenstudien)",
    "zitiert": [
@@ -1918,7 +2292,7 @@
   {
    "pmid": "33809274",
    "pmcid": "PMC8000524",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Markun et al., 2021",
    "typ": "Metaanalyse und Metaregression",
    "zitiert": [
@@ -1930,23 +2304,9 @@
    "kernaussage": true
   },
   {
-   "pmid": "42356375",
-   "pmcid": "PMC13305852",
-   "offene_lizenz": null,
-   "kurz": "Martins et al., 2026",
-   "typ": "Metaanalyse",
-   "zitiert": [
-    [
-     "koffein",
-     "martins2026"
-    ]
-   ],
-   "kernaussage": true
-  },
-  {
    "pmid": "41667153",
    "pmcid": "PMC13018823",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Marín-Jiménez et al., 2026",
    "typ": "Metaanalyse (Kohortenstudien)",
    "zitiert": [
@@ -1960,7 +2320,7 @@
   {
    "pmid": "42161415",
    "pmcid": "PMC13188451",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Massé et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1978,7 +2338,7 @@
   {
    "pmid": "26336340",
    "pmcid": "PMC4541117",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Mayorga-Vega et al., 2015",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -1992,7 +2352,7 @@
   {
    "pmid": "26987118",
    "pmcid": "PMC4795745",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mayorga-Vega et al., 2016",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2006,7 +2366,7 @@
   {
    "pmid": "42271116",
    "pmcid": "PMC13614990",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "McCarthy et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2020,7 +2380,7 @@
   {
    "pmid": "32661839",
    "pmcid": "PMC7497427",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "McNulty et al., 2020",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -2034,7 +2394,7 @@
   {
    "pmid": "41470897",
    "pmcid": "PMC12736316",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mei et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2048,7 +2408,7 @@
   {
    "pmid": "40124604",
    "pmcid": "PMC11927562",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Micheli et al., 2025",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -2062,7 +2422,7 @@
   {
    "pmid": "41416636",
    "pmcid": "PMC12302384",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Miller et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2076,7 +2436,7 @@
   {
    "pmid": "41470822",
    "pmcid": "PMC12736298",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mohammadi et al., 2025",
    "typ": "Metaanalyse mit Dosis-Wirkungs-Analyse",
    "zitiert": [
@@ -2090,7 +2450,7 @@
   {
    "pmid": "42588058",
    "pmcid": "PMC13468553",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mohammadi et al., 2026",
    "typ": "Metaanalyse (Dosis-Wirkung)",
    "zitiert": [
@@ -2104,7 +2464,7 @@
   {
    "pmid": "35072942",
    "pmcid": "PMC9213394",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Molina-Garcia et al., 2022",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -2118,7 +2478,7 @@
   {
    "pmid": "35228201",
    "pmcid": "PMC9209691",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Momma et al., 2022",
    "typ": "Metaanalyse (Kohortenstudien)",
    "zitiert": [
@@ -2132,7 +2492,7 @@
   {
    "pmid": "35157264",
    "pmcid": "PMC9213381",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Moore et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2146,7 +2506,7 @@
   {
    "pmid": "28698222",
    "pmcid": "PMC5867436",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Morton et al., 2018",
    "typ": "Metaanalyse und Metaregression",
    "zitiert": [
@@ -2158,9 +2518,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "42908635",
+   "pmcid": "PMC13682997",
+   "offene_lizenz": true,
+   "kurz": "Mou et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "rhodiola",
+     "mou2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "20351774",
    "pmcid": "PMC2843598",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mozaffarian et al., 2010",
    "typ": "Systematischer Review mit Metaanalyse (RCTs)",
    "zitiert": [
@@ -2174,7 +2548,7 @@
   {
    "pmid": "33530332",
    "pmcid": "PMC7910980",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Myung et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2188,7 +2562,7 @@
   {
    "pmid": "39390310",
    "pmcid": "PMC11787188",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mølmen et al., 2025",
    "typ": "Metaregression",
    "zitiert": [
@@ -2202,7 +2576,7 @@
   {
    "pmid": "36700039",
    "pmcid": "PMC9870680",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Naghsh et al., 2023",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -2216,7 +2590,7 @@
   {
    "pmid": "37755666",
    "pmcid": "PMC10798924",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Nolan et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2230,7 +2604,7 @@
   {
    "pmid": "35187864",
    "pmcid": "PMC8978023",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Nunes et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2244,7 +2618,7 @@
   {
    "pmid": "41543030",
    "pmcid": "PMC12810095",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Nuuttila et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2258,7 +2632,7 @@
   {
    "pmid": "37792272",
    "pmcid": "PMC10933212",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Nuzzo et al., 2024",
    "typ": "Metaregression",
    "zitiert": [
@@ -2280,7 +2654,7 @@
   {
    "pmid": "35727272",
    "pmcid": "PMC13207626",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "O'Connor et al., 2022",
    "typ": "Systematischer Review mit Metaanalyse (USPSTF)",
    "zitiert": [
@@ -2294,7 +2668,7 @@
   {
    "pmid": "37408367",
    "pmcid": "PMC10924700",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Oxley & Peart, 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2308,7 +2682,7 @@
   {
    "pmid": "39042054",
    "pmcid": "PMC11268231",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Pashayee-Khamene et al., 2024",
    "typ": "Metaanalyse mit Dosis-Wirkungs-Analyse (GRADE)",
    "zitiert": [
@@ -2322,7 +2696,7 @@
   {
    "pmid": "34919135",
    "pmcid": "PMC8683964",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Patikorn et al., 2021",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -2336,7 +2710,7 @@
   {
    "pmid": "36513777",
    "pmcid": "PMC10393778",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Pearson et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2354,7 +2728,7 @@
   {
    "pmid": "42928904",
    "pmcid": "PMC13695963",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Peric et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2368,7 +2742,7 @@
   {
    "pmid": "20385254",
    "pmcid": "PMC2892859",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Peterson et al., 2010",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2382,7 +2756,7 @@
   {
    "pmid": "33751469",
    "pmcid": "PMC8053170",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Petré et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2396,7 +2770,7 @@
   {
    "pmid": "35818771",
    "pmcid": "PMC9530546",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Phillips et al., 2022",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -2410,7 +2784,7 @@
   {
    "pmid": "39003682",
    "pmcid": "PMC11560999",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Poon et al., 2024",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -2424,7 +2798,7 @@
   {
    "pmid": "40085422",
    "pmcid": "PMC12106159",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Poon et al., 2025",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -2438,7 +2812,7 @@
   {
    "pmid": "37111214",
    "pmcid": "PMC10228635",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Porto et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2452,7 +2826,7 @@
   {
    "pmid": "35984306",
    "pmcid": "PMC9999677",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Prokopidis et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2464,9 +2838,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "40275690",
+   "pmcid": "PMC12022230",
+   "offene_lizenz": true,
+   "kurz": "Prokopidis et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nad",
+     "prokopidis2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "37432180",
    "pmcid": "PMC10180699",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Pu et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2480,7 +2868,7 @@
   {
    "pmid": "32316411",
    "pmcid": "PMC7230697",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Pérez-Gómez et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2494,7 +2882,7 @@
   {
    "pmid": "42523624",
    "pmcid": "PMC13407101",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Qin & Kim, 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2508,7 +2896,7 @@
   {
    "pmid": "28755103",
    "pmcid": "PMC5684266",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ralston et al., 2017",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2522,7 +2910,7 @@
   {
    "pmid": "36334240",
    "pmcid": "PMC9935748",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Refalo et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2540,7 +2928,7 @@
   {
    "pmid": "39813010",
    "pmcid": "PMC12166177",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Reid-McCann et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2551,6 +2939,10 @@
     [
      "vegan",
      "reidmccann2025"
+    ],
+    [
+     "vegetarisch",
+     "reidmccann2025"
     ]
    ],
    "kernaussage": true
@@ -2558,7 +2950,7 @@
   {
    "pmid": "41830012",
    "pmcid": "PMC12986992",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ren et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2572,7 +2964,7 @@
   {
    "pmid": "32922303",
    "pmcid": "PMC7456894",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Rezende et al., 2020",
    "typ": "Metaanalyse (Dosis-Wirkung, individuelle Daten)",
    "zitiert": [
@@ -2586,7 +2978,7 @@
   {
    "pmid": "33308806",
    "pmcid": "PMC7749242",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Rhim et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2600,7 +2992,7 @@
   {
    "pmid": "21343207",
    "pmcid": "PMC3043109",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ronksley et al., 2011",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2614,7 +3006,7 @@
   {
    "pmid": "34716905",
    "pmcid": "PMC8803723",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Rowlands et al., 2022",
    "typ": "Metaanalyse (bayesianisch)",
    "zitiert": [
@@ -2628,7 +3020,7 @@
   {
    "pmid": "40314751",
    "pmcid": "PMC12296774",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Saeterbakken et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2642,7 +3034,7 @@
   {
    "pmid": "38625669",
    "pmcid": "PMC11021390",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Salem et al., 2024b",
    "typ": "Metaanalyse mit Metaregression",
    "zitiert": [
@@ -2656,7 +3048,7 @@
   {
    "pmid": "35276980",
    "pmcid": "PMC8840281",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Santibañez-Gutierrez et al., 2022",
    "typ": "Metaanalyse mit Metaregression",
    "zitiert": [
@@ -2670,7 +3062,7 @@
   {
    "pmid": "36811583",
    "pmcid": "PMC10103001",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Santo André et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2684,7 +3076,7 @@
   {
    "pmid": "37990239",
    "pmcid": "PMC10664287",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Santos et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2698,7 +3090,7 @@
   {
    "pmid": "24299050",
    "pmcid": "PMC3879660",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Schoenfeld et al., 2013",
    "typ": "Metaanalyse (Metaregression)",
    "zitiert": [
@@ -2712,7 +3104,7 @@
   {
    "pmid": "37827491",
    "pmcid": "PMC10831889",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Schroor et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2726,7 +3118,7 @@
   {
    "pmid": "34757594",
    "pmcid": "PMC8891239",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Schumann et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2740,7 +3132,7 @@
   {
    "pmid": "32936597",
    "pmcid": "PMC7494956",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Senefeld et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2752,9 +3144,51 @@
    "kernaussage": true
   },
   {
+   "pmid": "27405810",
+   "pmcid": "PMC5015358",
+   "offene_lizenz": true,
+   "kurz": "Serban et al., 2016",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "quercetin",
+     "serban2016"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36837450",
+   "pmcid": "PMC9962665",
+   "offene_lizenz": true,
+   "kurz": "Shabil et al., 2023",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "bockshornklee",
+     "shabil2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40269802",
+   "pmcid": "PMC12016319",
+   "offene_lizenz": true,
+   "kurz": "Shi et al., 2025",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "berberin",
+     "shi2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "42254374",
    "pmcid": "PMC13233388",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Shi et al., 2026",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -2768,7 +3202,7 @@
   {
    "pmid": "33086877",
    "pmcid": "PMC7585905",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Shinjyo et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2780,9 +3214,41 @@
    "kernaussage": true
   },
   {
+   "pmid": "34967840",
+   "pmcid": "PMC9340976",
+   "offene_lizenz": false,
+   "kurz": "Shiraseb et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "arginin",
+     "shiraseb2022"
+    ],
+    [
+     "citrullin",
+     "shiraseb2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41280379",
+   "pmcid": "PMC12631420",
+   "offene_lizenz": true,
+   "kurz": "Shu et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "cordyceps",
+     "shu2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "38717713",
    "pmcid": "PMC11329428",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Silva Oliveira et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2796,7 +3262,7 @@
   {
    "pmid": "34863321",
    "pmcid": "PMC9592950",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Smeets et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2810,7 +3276,7 @@
   {
    "pmid": "32565244",
    "pmcid": "PMC8167328",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Soysal et al., 2021",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -2824,7 +3290,7 @@
   {
    "pmid": "26997174",
    "pmcid": "PMC4803651",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Stockwell et al., 2016",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2836,9 +3302,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "39796489",
+   "pmcid": "PMC11722866",
+   "offene_lizenz": true,
+   "kurz": "Sun et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "taurin",
+     "sun2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "41049371",
    "pmcid": "PMC12488437",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Sun et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2852,7 +3332,7 @@
   {
    "pmid": "33300582",
    "pmcid": "PMC7727026",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Tagawa et al., 2020",
    "typ": "Metaanalyse (Dosis-Wirkung)",
    "zitiert": [
@@ -2866,7 +3346,7 @@
   {
    "pmid": "26420598",
    "pmcid": "PMC4784773",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Tai et al., 2015",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2880,7 +3360,7 @@
   {
    "pmid": "42289790",
    "pmcid": "PMC13449083",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Teixeira Silva et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2892,9 +3372,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "35672940",
+   "pmcid": "PMC9540559",
+   "offene_lizenz": true,
+   "kurz": "Termannsen et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vegan",
+     "termannsen2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "38777807",
    "pmcid": "PMC11723138",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Therdyothin et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2908,7 +3402,7 @@
   {
    "pmid": "37630768",
    "pmcid": "PMC10458650",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Timraz et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2922,7 +3416,7 @@
   {
    "pmid": "25700159",
    "pmcid": "PMC4336293",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Tolkien et al., 2015",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2934,9 +3428,65 @@
    "kernaussage": true
   },
   {
+   "pmid": "38794691",
+   "pmcid": "PMC11124448",
+   "offene_lizenz": true,
+   "kurz": "Trogkanis et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "rotereis",
+     "trogkanis2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36091835",
+   "pmcid": "PMC9449413",
+   "offene_lizenz": true,
+   "kurz": "Tsai et al., 2022",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "coq10",
+     "tsai2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "39148075",
+   "pmcid": "PMC11325608",
+   "offene_lizenz": true,
+   "kurz": "Tzang et al., 2024",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "taurin",
+     "tzang2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34842765",
+   "pmcid": "PMC8628984",
+   "offene_lizenz": true,
+   "kurz": "Vecchio et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "carnitin",
+     "vecchio2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "40764021",
    "pmcid": "PMC12911647",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Viiala et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2948,9 +3498,27 @@
    "kernaussage": true
   },
   {
+   "pmid": "32370176",
+   "pmcid": "PMC7282262",
+   "offene_lizenz": true,
+   "kurz": "Viribay et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "arginin",
+     "viribay2020"
+    ],
+    [
+     "citrullin",
+     "viribay2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "36079738",
    "pmcid": "PMC9460004",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Viribay et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2964,7 +3532,7 @@
   {
    "pmid": "38244989",
    "pmcid": "PMC11103094",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Vyas et al., 2024",
    "typ": "RCT mit Metaanalyse der COSMOS-Teilstudien",
    "zitiert": [
@@ -2978,7 +3546,7 @@
   {
    "pmid": "32342851",
    "pmcid": "PMC7356429",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wang et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -2992,7 +3560,7 @@
   {
    "pmid": "37163550",
    "pmcid": "PMC10171681",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wang et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3006,7 +3574,7 @@
   {
    "pmid": "38158179",
    "pmcid": "PMC11184386",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wang et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3020,7 +3588,7 @@
   {
    "pmid": "39519498",
    "pmcid": "PMC11547435",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wang et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3034,7 +3602,7 @@
   {
    "pmid": "41035089",
    "pmcid": "PMC12487320",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wang et al., 2025",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -3046,9 +3614,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "41080184",
+   "pmcid": "PMC12507841",
+   "offene_lizenz": true,
+   "kurz": "Wang et al., 2025",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "rhodiola",
+     "wang2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "42356270",
    "pmcid": "PMC13304508",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wang et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3062,7 +3644,7 @@
   {
    "pmid": "42884651",
    "pmcid": "PMC13666840",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wang et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3076,7 +3658,7 @@
   {
    "pmid": "38735533",
    "pmcid": "PMC11336295",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Warneke & Lohmann, 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3094,7 +3676,7 @@
   {
    "pmid": "36361141",
    "pmcid": "PMC9658399",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Westmacott et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3106,9 +3688,37 @@
    "kernaussage": true
   },
   {
+   "pmid": "25411276",
+   "pmcid": "PMC5394769",
+   "offene_lizenz": true,
+   "kurz": "Whitehead et al., 2014",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "betaglucan",
+     "whitehead2014"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34157098",
+   "pmcid": "PMC8634499",
+   "offene_lizenz": true,
+   "kurz": "Wilson et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "lutein",
+     "wilson2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "39864808",
    "pmcid": "PMC12357318",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wilson et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3122,7 +3732,7 @@
   {
    "pmid": "35892115",
    "pmcid": "PMC9287610",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wong et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3136,7 +3746,7 @@
   {
    "pmid": "42410632",
    "pmcid": "PMC13377779",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wu et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3150,7 +3760,7 @@
   {
    "pmid": "42931603",
    "pmcid": "PMC13709359",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Xie et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3164,7 +3774,7 @@
   {
    "pmid": "42959749",
    "pmcid": "PMC13718329",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Xu et al., 2026",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -3176,9 +3786,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "42666369",
+   "pmcid": "PMC13522125",
+   "offene_lizenz": true,
+   "kurz": "Xu et al., 2026",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "granatapfel",
+     "xu2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "41374083",
    "pmcid": "PMC12694421",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Xue et al., 2025",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -3192,7 +3816,7 @@
   {
    "pmid": "31889969",
    "pmcid": "PMC6933755",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Yang et al., 2019",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3204,9 +3828,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "42514320",
+   "pmcid": "PMC13414721",
+   "offene_lizenz": true,
+   "kurz": "Yang et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "nad",
+     "yang2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "31860103",
    "pmcid": "PMC6991219",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Yao et al., 2019",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3224,7 +3862,7 @@
   {
    "pmid": "42273628",
    "pmcid": "PMC13246426",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Yao et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3238,7 +3876,7 @@
   {
    "pmid": "31792285",
    "pmcid": "PMC6889391",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Yap et al., 2019",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -3250,9 +3888,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "32680575",
+   "pmcid": "PMC7368679",
+   "offene_lizenz": true,
+   "kurz": "Yu et al., 2020",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "boswellia",
+     "yu2020"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "41901084",
    "pmcid": "PMC13029179",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Z. Wang et al., 2026",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -3270,7 +3922,7 @@
   {
    "pmid": "42797082",
    "pmcid": "PMC13610015",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zalagkitis et al., 2026",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -3284,7 +3936,7 @@
   {
    "pmid": "34017975",
    "pmcid": "PMC8202067",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zeng et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3298,7 +3950,7 @@
   {
    "pmid": "31039170",
    "pmcid": "PMC6490896",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zhang et al., 2019",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3312,7 +3964,7 @@
   {
    "pmid": "33776802",
    "pmcid": "PMC7994759",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zhang et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3326,7 +3978,7 @@
   {
    "pmid": "39903375",
    "pmcid": "PMC12011898",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zhang et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3340,7 +3992,7 @@
   {
    "pmid": "41268154",
    "pmcid": "PMC12626859",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zhang et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3354,7 +4006,7 @@
   {
    "pmid": "41869632",
    "pmcid": "PMC12999919",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zhang et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3368,7 +4020,7 @@
   {
    "pmid": "41693944",
    "pmcid": "PMC12903275",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zhang et al., 2026",
    "typ": "Bayes-Metaanalyse",
    "zitiert": [
@@ -3382,7 +4034,7 @@
   {
    "pmid": "29279934",
    "pmcid": "PMC5820727",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Zhao et al., 2017",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3396,7 +4048,7 @@
   {
    "pmid": "37000449",
    "pmcid": "PMC10066463",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zhao et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3410,7 +4062,7 @@
   {
    "pmid": "39203884",
    "pmcid": "PMC11357476",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zhao et al., 2024",
    "typ": "Metaanalyse (bayesianisch)",
    "zitiert": [
@@ -3424,7 +4076,7 @@
   {
    "pmid": "38282652",
    "pmcid": "PMC10808880",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zhao et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3438,7 +4090,7 @@
   {
    "pmid": "36017396",
    "pmcid": "PMC9398774",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zheng et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3452,7 +4104,7 @@
   {
    "pmid": "42558951",
    "pmcid": "PMC13439405",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zheng et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3464,9 +4116,37 @@
    "kernaussage": true
   },
   {
+   "pmid": "34578794",
+   "pmcid": "PMC8472736",
+   "offene_lizenz": true,
+   "kurz": "Zhou et al., 2021",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "astaxanthin",
+     "zhou2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "29980200",
+   "pmcid": "PMC6035477",
+   "offene_lizenz": true,
+   "kurz": "Zhu et al., 2018",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "glucosamin",
+     "zhu2018"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "41798953",
    "pmcid": "PMC12961398",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "de Camargo et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3480,7 +4160,7 @@
   {
    "pmid": "32549301",
    "pmcid": "PMC7353222",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "de Guingand et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3494,7 +4174,7 @@
   {
    "pmid": "30592475",
    "pmcid": "PMC6439708",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "de Souto Barreto et al., 2019",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3508,7 +4188,7 @@
   {
    "pmid": "42507286",
    "pmcid": "PMC13768353",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "de Souza Almeida et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3522,7 +4202,7 @@
   {
    "pmid": "26268692",
    "pmcid": "PMC4532752",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "de Souza et al., 2015",
    "typ": "Systematischer Review mit Metaanalyse (Beobachtungsstudien)",
    "zitiert": [
@@ -3536,7 +4216,7 @@
   {
    "pmid": "33481001",
    "pmcid": "PMC8582629",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Łagowska & Bajerska, 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -3550,7 +4230,7 @@
   {
    "pmid": "38407751",
    "pmcid": "PMC11127818",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Šmid et al., 2024",
    "typ": "Metaanalyse mit Metaregression",
    "zitiert": [
@@ -3562,9 +4242,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "38966098",
+   "pmcid": "PMC11221284",
+   "offene_lizenz": true,
+   "kurz": "Abou-Khalil et al., 2024",
+   "typ": "RCT (zurückgezogen)",
+   "zitiert": [
+    [
+     "apfelessig",
+     "aboukhalil2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "31440169",
    "pmcid": "PMC6692867",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Afonso et al., 2019",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3578,7 +4272,7 @@
   {
    "pmid": "42364655",
    "pmcid": "PMC13312837",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Akhtar et al., 2026",
    "typ": "Sicherheitsbewertung (USP-Expertenkomitee)",
    "zitiert": [
@@ -3592,7 +4286,7 @@
   {
    "pmid": "28301692",
    "pmcid": "PMC6464316",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Al-Khudairy et al., 2017",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -3604,9 +4298,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "36983608",
+   "pmcid": "PMC10054907",
+   "offene_lizenz": true,
+   "kurz": "Albaker, 2023",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "bockshornklee",
+     "albaker2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "37892543",
    "pmcid": "PMC10610359",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Almendros-Ruiz et al., 2023",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3620,7 +4328,7 @@
   {
    "pmid": "23360586",
    "pmcid": "PMC3577439",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Aragon & Schoenfeld, 2013",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -3634,7 +4342,7 @@
   {
    "pmid": "42867412",
    "pmcid": "PMC13665703",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Aragon et al., 2026",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -3648,7 +4356,7 @@
   {
    "pmid": "22529837",
    "pmcid": "PMC3328957",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bannai et al., 2012",
    "typ": "RCT",
    "zitiert": [
@@ -3662,7 +4370,7 @@
   {
    "pmid": "40964149",
    "pmcid": "PMC12438961",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Barforoush et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3676,7 +4384,7 @@
   {
    "pmid": "36014779",
    "pmcid": "PMC9414564",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Barnard et al., 2022",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3688,9 +4396,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "26582972",
+   "pmcid": "PMC4650143",
+   "offene_lizenz": true,
+   "kurz": "Bellar et al., 2015",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "alphagpc",
+     "bellar2015"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "39275158",
    "pmcid": "PMC11397692",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bezuglov et al., 2024",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3704,7 +4426,7 @@
   {
    "pmid": "22419320",
    "pmcid": "PMC8407395",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Bjelakovic et al., 2012",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -3718,7 +4440,7 @@
   {
    "pmid": "38116803",
    "pmcid": "PMC11789749",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Borra et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3732,7 +4454,7 @@
   {
    "pmid": "41900537",
    "pmcid": "PMC13028264",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Buchalski et al., 2026",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3744,9 +4466,55 @@
    "kernaussage": true
   },
   {
+   "pmid": "28300758",
+   "pmcid": "PMC5372953",
+   "offene_lizenz": true,
+   "kurz": "Butawan et al., 2017",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "msm",
+     "butawan2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35417467",
+   "pmcid": "PMC9007357",
+   "offene_lizenz": true,
+   "kurz": "Chantler et al., 2022",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "glutamin",
+     "chantler2022"
+    ],
+    [
+     "kolostrum",
+     "chantler2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "20804368",
+   "pmcid": "PMC3110835",
+   "offene_lizenz": false,
+   "kurz": "Chen et al., 2010",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "cordyceps",
+     "chen2010"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "42198398",
    "pmcid": "PMC13209861",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Coope et al., 2026",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3760,7 +4528,7 @@
   {
    "pmid": "35014026",
    "pmcid": "PMC8748265",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Cormick et al., 2022",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -3774,7 +4542,7 @@
   {
    "pmid": "37462808",
    "pmcid": "PMC10354314",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Cunha et al., 2023",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3786,9 +4554,65 @@
    "kernaussage": true
   },
   {
+   "pmid": "34073917",
+   "pmcid": "PMC8225123",
+   "offene_lizenz": true,
+   "kurz": "Davison, 2021",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "kolostrum",
+     "davison2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40781783",
+   "pmcid": "PMC12337734",
+   "offene_lizenz": true,
+   "kurz": "Dissemond et al., 2025",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "ecdysteron",
+     "dissemond2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38004235",
+   "pmcid": "PMC10675414",
+   "offene_lizenz": true,
+   "kurz": "Docherty et al., 2023",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "loewenmaehne",
+     "docherty2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42680254",
+   "pmcid": "PMC13814705",
+   "offene_lizenz": true,
+   "kurz": "Domić et al., 2026",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "vegan",
+     "domic2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "42160459",
    "pmcid": "PMC13561106",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "D’Souza et al., 2026",
    "typ": "RCT (Bein-gegen-Bein)",
    "zitiert": [
@@ -3802,7 +4626,7 @@
   {
    "pmid": "40931979",
    "pmcid": "PMC12424122",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Esmaeilinezhad et al., 2025",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -3816,7 +4640,7 @@
   {
    "pmid": "36872593",
    "pmcid": "PMC10732111",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Faria et al., 2024",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3828,9 +4652,65 @@
    "kernaussage": true
   },
   {
+   "pmid": "42455764",
+   "pmcid": "PMC13372127",
+   "offene_lizenz": true,
+   "kurz": "Farzan & Koushkie Jahromi, 2026",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "cordyceps",
+     "farzan2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36498228",
+   "pmcid": "PMC9736311",
+   "offene_lizenz": true,
+   "kurz": "Fernández-Lázaro et al., 2022a",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "tribulus",
+     "fernandezlazaro2022a"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35954909",
+   "pmcid": "PMC9368143",
+   "offene_lizenz": true,
+   "kurz": "Fernández-Lázaro et al., 2022b",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "tribulus",
+     "fernandezlazaro2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37299425",
+   "pmcid": "PMC10255663",
+   "offene_lizenz": true,
+   "kurz": "Fernández-Lázaro et al., 2023",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "nac",
+     "fernandezlazaro2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "37800468",
    "pmcid": "PMC10561576",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ferrando et al., 2023",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -3846,9 +4726,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "38009035",
+   "pmcid": "PMC10661223",
+   "offene_lizenz": true,
+   "kurz": "Gao et al., 2023",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "hyaluron",
+     "gao2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "32956536",
    "pmcid": "PMC8094171",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Garrison et al., 2020",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -3862,7 +4756,7 @@
   {
    "pmid": "37368559",
    "pmcid": "PMC10302780",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ghazzawi et al., 2023",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3876,7 +4770,7 @@
   {
    "pmid": "36154748",
    "pmcid": "PMC10170231",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Glenner-Frandsen et al., 2023",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3890,7 +4784,7 @@
   {
    "pmid": "32681399",
    "pmcid": "PMC7367986",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Grgic et al., 2020",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3904,7 +4798,7 @@
   {
    "pmid": "32422345",
    "pmcid": "PMC8343059",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Grgic et al., 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3918,7 +4812,7 @@
   {
    "pmid": "34503527",
    "pmcid": "PMC8427947",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Grgic et al., 2021",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -3932,7 +4826,7 @@
   {
    "pmid": "35309521",
    "pmcid": "PMC8919882",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Grgic et al., 2022",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -3946,7 +4840,7 @@
   {
    "pmid": "33388079",
    "pmcid": "PMC7777221",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Guest et al., 2021",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -3960,7 +4854,7 @@
   {
    "pmid": "36252717",
    "pmcid": "PMC9892270",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Halegoua-DeMarzio et al., 2023",
    "typ": "Fallserie (DILIN-Register)",
    "zitiert": [
@@ -3972,9 +4866,37 @@
    "kernaussage": true
   },
   {
+   "pmid": "37828274",
+   "pmcid": "PMC10774363",
+   "offene_lizenz": false,
+   "kurz": "Hazekamp et al., 2024",
+   "typ": "Fallserie",
+   "zitiert": [
+    [
+     "methylenblau",
+     "hazekamp2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37914977",
+   "pmcid": "PMC10620361",
+   "offene_lizenz": true,
+   "kurz": "Helms et al., 2023",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "helms2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "23440782",
    "pmcid": "PMC8078152",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Hemilä & Chalker, 2013",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -3988,7 +4910,7 @@
   {
    "pmid": "35215506",
    "pmcid": "PMC8878406",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Henselmans et al., 2022",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -4002,7 +4924,7 @@
   {
    "pmid": "33041752",
    "pmcid": "PMC7527439",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hepsomali et al., 2020",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -4016,13 +4938,45 @@
   {
    "pmid": "37960356",
    "pmcid": "PMC10647346",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hernández-Lougedo et al., 2023",
    "typ": "Systematischer Review",
    "zitiert": [
     [
      "vegan",
      "hernandez2023"
+    ],
+    [
+     "vegetarisch",
+     "hernandez2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "27408987",
+   "pmcid": "PMC5236007",
+   "offene_lizenz": false,
+   "kurz": "Hirsch et al., 2017",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "cordyceps",
+     "hirsch2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "26935713",
+   "pmcid": "PMC6486033",
+   "offene_lizenz": false,
+   "kurz": "Ho et al., 2016",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "coq10",
+     "ho2016"
     ]
    ],
    "kernaussage": true
@@ -4030,7 +4984,7 @@
   {
    "pmid": "32428300",
    "pmcid": "PMC7388853",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Hooper et al., 2020a",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -4044,7 +4998,7 @@
   {
    "pmid": "32476140",
    "pmcid": "PMC7262429",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Hooper et al., 2020b",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -4056,9 +5010,65 @@
    "kernaussage": true
   },
   {
+   "pmid": "22643043",
+   "pmcid": "PMC3541197",
+   "offene_lizenz": true,
+   "kurz": "Ishaque et al., 2012",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "rhodiola",
+     "ishaque2012"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41009760",
+   "pmcid": "PMC12470264",
+   "offene_lizenz": true,
+   "kurz": "Jackson et al., 2025",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "histamin",
+     "jackson2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "27045603",
+   "pmcid": "PMC6353236",
+   "offene_lizenz": false,
+   "kurz": "Jin et al., 2016",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "reishi",
+     "jin2016"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36771308",
+   "pmcid": "PMC9919238",
+   "offene_lizenz": true,
+   "kurz": "Jolicoeur Desroches et al., 2023",
+   "typ": "RCT (Crossover)",
+   "zitiert": [
+    [
+     "glycerin",
+     "jolicoeur2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "41346907",
    "pmcid": "PMC12674588",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Julea & Saleh, 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -4070,9 +5080,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "18053194",
+   "pmcid": "PMC2217563",
+   "offene_lizenz": true,
+   "kurz": "Jäger et al., 2007",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "phosphatidylserin",
+     "jaeger2007"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "39810703",
    "pmcid": "PMC11737053",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Jäger et al., 2025",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -4088,9 +5112,37 @@
    "kernaussage": true
   },
   {
+   "pmid": "24554461",
+   "pmcid": "PMC4068831",
+   "offene_lizenz": false,
+   "kurz": "Karsch-Völk et al., 2014",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "echinacea",
+     "karschvoelk2014"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "30728074",
+   "pmcid": "PMC6364418",
+   "offene_lizenz": true,
+   "kurz": "Keller et al., 2019",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "shilajit",
+     "keller2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "18834505",
    "pmcid": "PMC2575187",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Kerksick et al., 2008",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -4104,7 +5156,7 @@
   {
    "pmid": "28919842",
    "pmcid": "PMC5596471",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Kerksick et al., 2017",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -4120,9 +5172,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "39683633",
+   "pmcid": "PMC11644786",
+   "offene_lizenz": true,
+   "kurz": "Kerksick, 2024",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "alphagpc",
+     "kerksick2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "29541130",
    "pmcid": "PMC5812864",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Kikuchi & Nakazato, 2017",
    "typ": "RCT",
    "zitiert": [
@@ -4134,9 +5200,37 @@
    "kernaussage": true
   },
   {
+   "pmid": "25686270",
+   "pmcid": "PMC6486141",
+   "offene_lizenz": false,
+   "kurz": "Klupp et al., 2015",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "reishi",
+     "klupp2015"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "30563119",
+   "pmcid": "PMC6316380",
+   "offene_lizenz": true,
+   "kurz": "Kohler et al., 2018",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "selen",
+     "kohler2018"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "28615996",
    "pmcid": "PMC5469049",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Kreider et al., 2017",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -4150,7 +5244,7 @@
   {
    "pmid": "33467356",
    "pmcid": "PMC7739274",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lakićević, 2019",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -4164,7 +5258,7 @@
   {
    "pmid": "38934469",
    "pmcid": "PMC11212571",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Leaf et al., 2024",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -4180,9 +5274,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "33871063",
+   "pmcid": "PMC8094213",
+   "offene_lizenz": true,
+   "kurz": "Lee et al., 2021",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "ginseng",
+     "lee2021g"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "36671386",
    "pmcid": "PMC9855961",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Levitt et al., 2022",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -4196,7 +5304,7 @@
   {
    "pmid": "19588334",
    "pmcid": "PMC4324332",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Liu & Latham, 2009",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -4208,15 +5316,15 @@
    "kernaussage": true
   },
   {
-   "pmid": "42356379",
-   "pmcid": "PMC13304679",
-   "offene_lizenz": null,
-   "kurz": "Lloret-Gil et al., 2026",
-   "typ": "Systematischer Review",
+   "pmid": "35050355",
+   "pmcid": "PMC8777576",
+   "offene_lizenz": true,
+   "kurz": "Liu et al., 2022",
+   "typ": "RCT",
    "zitiert": [
     [
-     "curcumin",
-     "lloretgil2026"
+     "urolithin",
+     "liu2022u"
     ]
    ],
    "kernaussage": true
@@ -4224,7 +5332,7 @@
   {
    "pmid": "38922615",
    "pmcid": "PMC11208972",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Loftfield et al., 2024",
    "typ": "Gepoolte Kohortenanalyse",
    "zitiert": [
@@ -4238,7 +5346,7 @@
   {
    "pmid": "27087396",
    "pmcid": "PMC10182438",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Low et al., 2016",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -4250,9 +5358,65 @@
    "kernaussage": true
   },
   {
+   "pmid": "35464040",
+   "pmcid": "PMC9021834",
+   "offene_lizenz": true,
+   "kurz": "Lu et al., 2022",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "rhodiola",
+     "lu2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "24153020",
+   "pmcid": "PMC4015808",
+   "offene_lizenz": true,
+   "kurz": "Lugo et al., 2013",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "kollagen2",
+     "lugo2013"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "26822714",
+   "pmcid": "PMC4731911",
+   "offene_lizenz": true,
+   "kurz": "Lugo et al., 2016",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "kollagen2",
+     "lugo2016"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "29042830",
+   "pmcid": "PMC5629791",
+   "offene_lizenz": true,
+   "kurz": "Marcus et al., 2017",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "alphagpc",
+     "marcus2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "36235655",
    "pmcid": "PMC9571679",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Martinho et al., 2022",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -4266,7 +5430,7 @@
   {
    "pmid": "28816346",
    "pmcid": "PMC6483699",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Martí-Carvajal et al., 2017",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -4280,7 +5444,7 @@
   {
    "pmid": "28985128",
    "pmcid": "PMC5634236",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "McDermott et al., 2017",
    "typ": "Positionspapier (NATA)",
    "zitiert": [
@@ -4292,15 +5456,57 @@
    "kernaussage": true
   },
   {
-   "pmid": "42367407",
-   "pmcid": "PMC13309169",
-   "offene_lizenz": null,
-   "kurz": "McIntyre et al., 2026",
-   "typ": "Scoping Review",
+   "pmid": "25844073",
+   "pmcid": "PMC4384294",
+   "offene_lizenz": true,
+   "kurz": "Melville et al., 2015",
+   "typ": "RCT",
    "zitiert": [
     [
-     "ashwagandha",
-     "mcintyre2026"
+     "daspartat",
+     "melville2015"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40959699",
+   "pmcid": "PMC12434001",
+   "offene_lizenz": true,
+   "kurz": "Menon et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "loewenmaehne",
+     "menon2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "34959912",
+   "pmcid": "PMC8704793",
+   "offene_lizenz": true,
+   "kurz": "Mielgo-Ayuso et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "carnitin",
+     "mielgoayuso2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36822394",
+   "pmcid": "PMC10308267",
+   "offene_lizenz": true,
+   "kurz": "Monteyne et al., 2023",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "vegan",
+     "monteyne2023"
     ]
    ],
    "kernaussage": true
@@ -4308,7 +5514,7 @@
   {
    "pmid": "37447150",
    "pmcid": "PMC10343656",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Muhamad et al., 2023",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -4322,7 +5528,7 @@
   {
    "pmid": "38736609",
    "pmcid": "PMC11079923",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Multhuaptff et al., 2024",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -4334,15 +5540,29 @@
    "kernaussage": true
   },
   {
-   "pmid": "35010904",
-   "pmcid": "PMC8746448",
-   "offene_lizenz": null,
-   "kurz": "Neufingerl & Eilander, 2021",
-   "typ": "Systematischer Review",
+   "pmid": "38931190",
+   "pmcid": "PMC11206946",
+   "offene_lizenz": true,
+   "kurz": "Nakamura et al., 2024",
+   "typ": "RCT",
    "zitiert": [
     [
-     "vegan",
-     "neufingerl2021"
+     "cordyceps",
+     "nakamura2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "42186281",
+   "pmcid": "PMC13201874",
+   "offene_lizenz": true,
+   "kurz": "O'Connor, 2026",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "ingwer",
+     "oconnor2026"
     ]
    ],
    "kernaussage": true
@@ -4350,7 +5570,7 @@
   {
    "pmid": "34444905",
    "pmcid": "PMC8399837",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Oketch-Rabah et al., 2021",
    "typ": "Sicherheitsbewertung (USP)",
    "zitiert": [
@@ -4364,7 +5584,7 @@
   {
    "pmid": "24533082",
    "pmcid": "PMC3922864",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Parr et al., 2014",
    "typ": "RCT",
    "zitiert": [
@@ -4378,7 +5598,7 @@
   {
    "pmid": "37756041",
    "pmcid": "PMC10531359",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Philips et al., 2023",
    "typ": "Fallserie mit Literaturübersicht",
    "zitiert": [
@@ -4390,9 +5610,65 @@
    "kernaussage": true
   },
   {
+   "pmid": "38201906",
+   "pmcid": "PMC10780457",
+   "offene_lizenz": true,
+   "kurz": "Płoszczyca et al., 2023",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "daspartat",
+     "ploszczyca2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "38769188",
+   "pmcid": "PMC11300302",
+   "offene_lizenz": true,
+   "kurz": "Rentzos et al., 2024",
+   "typ": "Einzelstudie (Crossover)",
+   "zitiert": [
+    [
+     "histamin",
+     "rentzos2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "27351678",
+   "pmcid": "PMC5084971",
+   "offene_lizenz": false,
+   "kurz": "Rodriguez et al., 2016",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "methylenblau",
+     "rodriguez2016"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "28280794",
+   "pmcid": "PMC5340133",
+   "offene_lizenz": true,
+   "kurz": "Roshanzamir & Safavi, 2017",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "daspartat",
+     "roshanzamir2017"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "30556597",
    "pmcid": "PMC6353240",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Rutjes et al., 2018",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -4404,9 +5680,51 @@
    "kernaussage": true
   },
   {
+   "pmid": "31807350",
+   "pmcid": "PMC6859183",
+   "offene_lizenz": true,
+   "kurz": "Schnedl et al., 2019",
+   "typ": "Einzelstudie (offen, ohne Kontrolle)",
+   "zitiert": [
+    [
+     "histamin",
+     "schnedl2019"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35616942",
+   "pmcid": "PMC9136623",
+   "offene_lizenz": true,
+   "kurz": "Schwarz et al., 2022",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "spermidin",
+     "schwarz2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35294962",
+   "pmcid": "PMC9170467",
+   "offene_lizenz": true,
+   "kurz": "Sesso et al., 2022",
+   "typ": "RCT (COSMOS)",
+   "zitiert": [
+    [
+     "kakao",
+     "sesso2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "30703272",
    "pmcid": "PMC6360922",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Sherrington et al., 2019",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -4418,9 +5736,65 @@
    "kernaussage": true
   },
   {
+   "pmid": "20691074",
+   "pmcid": "PMC2928177",
+   "offene_lizenz": true,
+   "kurz": "Shin et al., 2010",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "maca",
+     "shin2010"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "36593713",
+   "pmcid": "PMC10307657",
+   "offene_lizenz": true,
+   "kurz": "Shin et al., 2023",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "maca",
+     "shin2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40372922",
+   "pmcid": "PMC12175747",
+   "offene_lizenz": false,
+   "kurz": "Sieck et al., 2025",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "histamin",
+     "sieck2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "35584623",
+   "pmcid": "PMC9133463",
+   "offene_lizenz": true,
+   "kurz": "Singh et al., 2022",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "urolithin",
+     "singh2022"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "33150931",
    "pmcid": "PMC8166567",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Smith et al., 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -4434,7 +5808,7 @@
   {
    "pmid": "25485203",
    "pmcid": "PMC4236309",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Sung et al., 2014",
    "typ": "RCT (Bein-gegen-Bein)",
    "zitiert": [
@@ -4446,9 +5820,65 @@
    "kernaussage": true
   },
   {
+   "pmid": "40276537",
+   "pmcid": "PMC12018234",
+   "offene_lizenz": true,
+   "kurz": "Surendran et al., 2025",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "loewenmaehne",
+     "surendran2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33919293",
+   "pmcid": "PMC8143338",
+   "offene_lizenz": true,
+   "kurz": "Sánchez-Pérez et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "histamin",
+     "sanchezperez2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "27023596",
+   "pmcid": "PMC4848651",
+   "offene_lizenz": true,
+   "kurz": "Tiralongo et al., 2016",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "holunder",
+     "tiralongo2016"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "37447322",
+   "pmcid": "PMC10346176",
+   "offene_lizenz": true,
+   "kurz": "Toguchi et al., 2023",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "msm",
+     "toguchi2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "26175657",
    "pmcid": "PMC4501114",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Trexler et al., 2015",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -4462,7 +5892,7 @@
   {
    "pmid": "39373459",
    "pmcid": "PMC11459837",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Trexler, 2024",
    "typ": "Methodische Reanalyse",
    "zitiert": [
@@ -4476,7 +5906,7 @@
   {
    "pmid": "27916799",
    "pmcid": "PMC5188418",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Trommelen & van Loon, 2016",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -4488,9 +5918,79 @@
    "kernaussage": true
   },
   {
+   "pmid": "33853781",
+   "pmcid": "PMC8046361",
+   "offene_lizenz": true,
+   "kurz": "Van der Stede et al., 2021",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "histamin",
+     "vanderstede2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40756949",
+   "pmcid": "PMC12313605",
+   "offene_lizenz": false,
+   "kurz": "Vasireddi et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "bpc157",
+     "vasireddi2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40219032",
+   "pmcid": "PMC11990417",
+   "offene_lizenz": true,
+   "kurz": "Vilar Neto et al., 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "tribulus",
+     "vilarneto2025"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "29376219",
+   "pmcid": "PMC6491296",
+   "offene_lizenz": false,
+   "kurz": "Vinceti et al., 2018",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "selen",
+     "vinceti2018"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "40552569",
+   "pmcid": "PMC12186484",
+   "offene_lizenz": false,
+   "kurz": "Wang et al., 2025",
+   "typ": "Cochrane-Review",
+   "zitiert": [
+    [
+     "mariendistel",
+     "wang2025m"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "36873661",
    "pmcid": "PMC9981657",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Warneke et al., 2023",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -4504,7 +6004,7 @@
   {
    "pmid": "40513717",
    "pmcid": "PMC12305623",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Warneke et al., 2025",
    "typ": "Konsenspapier (Delphi)",
    "zitiert": [
@@ -4516,9 +6016,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "39221308",
+   "pmcid": "PMC11365583",
+   "offene_lizenz": true,
+   "kurz": "Wen et al., 2024",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "nad",
+     "wen2024"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "30376749",
    "pmcid": "PMC6404189",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wewege et al., 2018",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -4530,9 +6044,23 @@
    "kernaussage": true
   },
   {
+   "pmid": "33827515",
+   "pmcid": "PMC8026097",
+   "offene_lizenz": true,
+   "kurz": "Wieland et al., 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "holunder",
+     "wieland2021"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "42499192",
    "pmcid": "PMC13400971",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Winter et al., 2026",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -4546,7 +6074,7 @@
   {
    "pmid": "42611173",
    "pmcid": "PMC13759568",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Winwood et al., 2026",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -4560,7 +6088,7 @@
   {
    "pmid": "30263304",
    "pmcid": "PMC6049207",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Yamatsu et al., 2016",
    "typ": "RCT",
    "zitiert": [
@@ -4574,7 +6102,7 @@
   {
    "pmid": "36001877",
    "pmcid": "PMC9400717",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Zhao et al., 2022",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -4588,7 +6116,7 @@
   {
    "pmid": "41477023",
    "pmcid": "PMC12748164",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Železnik Mežan, 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -4602,7 +6130,7 @@
   {
    "pmid": "40933322",
    "pmcid": "PMC12418191",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Abe et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4616,7 +6144,7 @@
   {
    "pmid": "39940302",
    "pmcid": "PMC11820470",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Aitkenhead et al., 2025",
    "typ": "Metaanalyse mit Metaregression",
    "zitiert": [
@@ -4630,7 +6158,7 @@
   {
    "pmid": "43092893",
    "pmcid": "PMC13806941",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Almeida et al., 2026",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -4644,7 +6172,7 @@
   {
    "pmid": "35244802",
    "pmcid": "PMC8897534",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Alonso-Calvete et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4658,7 +6186,7 @@
   {
    "pmid": "37371924",
    "pmcid": "PMC10294948",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Alsharif et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4672,7 +6200,7 @@
   {
    "pmid": "42946992",
    "pmcid": "PMC13712010",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Amiri et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4686,7 +6214,7 @@
   {
    "pmid": "36719536",
    "pmcid": "PMC9935669",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Arntz et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4700,7 +6228,7 @@
   {
    "pmid": "39340744",
    "pmcid": "PMC11438763",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Arntz et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4714,7 +6242,7 @@
   {
    "pmid": "41097202",
    "pmcid": "PMC12526429",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ashtary-Larky et al., 2025",
    "typ": "Metaanalyse (Dosis-Wirkung)",
    "zitiert": [
@@ -4728,7 +6256,7 @@
   {
    "pmid": "24066036",
    "pmcid": "PMC3774727",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bacon et al., 2013",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4742,7 +6270,7 @@
   {
    "pmid": "38890670",
    "pmcid": "PMC11186166",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bafkar et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4756,7 +6284,7 @@
   {
    "pmid": "41470812",
    "pmcid": "PMC12735737",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bai et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4768,9 +6296,51 @@
    "kernaussage": false
   },
   {
+   "pmid": "42454076",
+   "pmcid": "PMC13364572",
+   "offene_lizenz": true,
+   "kurz": "Bao et al., 2026",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "bao2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "43047141",
+   "pmcid": "PMC13370842",
+   "offene_lizenz": true,
+   "kurz": "Batool et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kollagen",
+     "batool2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42539555",
+   "pmcid": "PMC13423734",
+   "offene_lizenz": true,
+   "kurz": "Belli et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "belli2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "41501907",
    "pmcid": "PMC12874913",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ben Fredj et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4782,9 +6352,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "30571724",
+   "pmcid": "PMC6301673",
+   "offene_lizenz": true,
+   "kurz": "Benatar & Stewart, 2018",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vegan",
+     "benatar2018"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "32079265",
    "pmcid": "PMC7068252",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Benito et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4796,9 +6380,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "42816732",
+   "pmcid": "PMC13627639",
+   "offene_lizenz": true,
+   "kurz": "Berjisian et al., 2026",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "regeneration",
+     "berjisian2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "39797501",
    "pmcid": "PMC11724150",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bideshki et al., 2025a",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -4812,7 +6410,7 @@
   {
    "pmid": "40612317",
    "pmcid": "PMC12224445",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bideshki et al., 2025b",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4826,7 +6424,7 @@
   {
    "pmid": "33722760",
    "pmcid": "PMC9532877",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bonafiglia et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4840,7 +6438,7 @@
   {
    "pmid": "42455790",
    "pmcid": "PMC13427974",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Britton & Duncan, 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4854,7 +6452,7 @@
   {
    "pmid": "41373770",
    "pmcid": "PMC12692069",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Candeloro et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4868,7 +6466,7 @@
   {
    "pmid": "29071305",
    "pmcid": "PMC5651404",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Chamorro et al., 2017",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4882,7 +6480,7 @@
   {
    "pmid": "38187085",
    "pmcid": "PMC10767279",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Chen et al., 2024",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -4896,7 +6494,7 @@
   {
    "pmid": "39009081",
    "pmcid": "PMC11362647",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Chen et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4910,7 +6508,7 @@
   {
    "pmid": "39294614",
    "pmcid": "PMC11409518",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Chen et al., 2024",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -4924,7 +6522,7 @@
   {
    "pmid": "33581247",
    "pmcid": "PMC7979486",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Cho et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4938,7 +6536,7 @@
   {
    "pmid": "42517285",
    "pmcid": "PMC13819820",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Choi &amp; Je, 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4952,7 +6550,7 @@
   {
    "pmid": "28536531",
    "pmcid": "PMC5422435",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Christensen et al., 2017",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -4966,7 +6564,7 @@
   {
    "pmid": "42690493",
    "pmcid": "PMC13542044",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Claassen et al., 2026",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -4978,9 +6576,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "43092919",
+   "pmcid": "PMC13806453",
+   "offene_lizenz": true,
+   "kurz": "Clemente-Suárez et al., 2026",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "fette",
+     "clementesuarez2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "20829298",
    "pmcid": "PMC2938886",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Cooper et al., 2010",
    "typ": "Metaanalyse (Kohortenstudien)",
    "zitiert": [
@@ -4994,7 +6606,7 @@
   {
    "pmid": "33596256",
    "pmcid": "PMC7888616",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Costa et al., 2021",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -5008,7 +6620,7 @@
   {
    "pmid": "42693659",
    "pmcid": "PMC13644889",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Costa et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5022,7 +6634,7 @@
   {
    "pmid": "31484462",
    "pmcid": "PMC6769498",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Courel-Ibáñez et al., 2019",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5036,7 +6648,7 @@
   {
    "pmid": "33886099",
    "pmcid": "PMC8363540",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Cuthbert et al., 2021",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -5050,7 +6662,7 @@
   {
    "pmid": "12052801",
    "pmcid": "PMC115209",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "D'Souza et al., 2002",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5064,7 +6676,7 @@
   {
    "pmid": "40765927",
    "pmcid": "PMC12320449",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Deng et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5078,7 +6690,7 @@
   {
    "pmid": "35601980",
    "pmcid": "PMC9093000",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Deshayes et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5092,7 +6704,7 @@
   {
    "pmid": "40321909",
    "pmcid": "PMC12045866",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Dezfuli et al., 2025",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -5106,7 +6718,7 @@
   {
    "pmid": "40841680",
    "pmcid": "PMC12372323",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Dhanvijay et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5120,7 +6732,7 @@
   {
    "pmid": "34836013",
    "pmcid": "PMC8619193",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Dos Santos et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5132,9 +6744,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "42434039",
+   "pmcid": "PMC13352375",
+   "offene_lizenz": true,
+   "kurz": "Du et al., 2026",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "hiit",
+     "du2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "36321348",
    "pmcid": "PMC9745472",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Dugan et al., 2022",
    "typ": "Metaanalyse (gekürzter Cochrane-Review)",
    "zitiert": [
@@ -5146,9 +6772,45 @@
    "kernaussage": false
   },
   {
+   "pmid": "42415481",
+   "pmcid": "PMC13726445",
+   "offene_lizenz": true,
+   "kurz": "Díaz-Goñi et al., 2026a",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vegan",
+     "diazgoni2026a"
+    ],
+    [
+     "vegetarisch",
+     "diazgoni2026a"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "41230622",
+   "pmcid": "PMC12979968",
+   "offene_lizenz": true,
+   "kurz": "Díaz-Goñi et al., 2026b",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vegan",
+     "diazgoni2026b"
+    ],
+    [
+     "vegetarisch",
+     "diazgoni2026b"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "43092995",
    "pmcid": "PMC13806486",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Eun &amp; Yoo, 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5162,7 +6824,7 @@
   {
    "pmid": "20100340",
    "pmcid": "PMC2831810",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Falkingham et al., 2010",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5176,7 +6838,7 @@
   {
    "pmid": "40312262",
    "pmcid": "PMC12045700",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Fentaw et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5190,7 +6852,7 @@
   {
    "pmid": "34826109",
    "pmcid": "PMC8938350",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Finlay et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5204,7 +6866,7 @@
   {
    "pmid": "34199420",
    "pmcid": "PMC8229907",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Forbes et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5218,7 +6880,7 @@
   {
    "pmid": "34732837",
    "pmcid": "PMC8794783",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Frampton et al., 2022",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -5232,7 +6894,7 @@
   {
    "pmid": "39708071",
    "pmcid": "PMC11663168",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gallo Ruelas et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5246,7 +6908,7 @@
   {
    "pmid": "41305674",
    "pmcid": "PMC12655442",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "García-Alonso et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5260,7 +6922,7 @@
   {
    "pmid": "42197050",
    "pmcid": "PMC13209462",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gawelczyk et al., 2026b",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -5274,7 +6936,7 @@
   {
    "pmid": "42781544",
    "pmcid": "PMC13599727",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ge et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5288,7 +6950,7 @@
   {
    "pmid": "33143175",
    "pmcid": "PMC7663087",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Granero-Gallegos et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5302,7 +6964,7 @@
   {
    "pmid": "36360927",
    "pmcid": "PMC9657634",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Grgic, 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5316,7 +6978,7 @@
   {
    "pmid": "42370349",
    "pmcid": "PMC13294097",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gu et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5330,7 +6992,7 @@
   {
    "pmid": "42812234",
    "pmcid": "PMC13619405",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gu et al., 2026b",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5344,7 +7006,7 @@
   {
    "pmid": "28526025",
    "pmcid": "PMC5437600",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hamley, 2017",
    "typ": "Metaanalyse (RCTs)",
    "zitiert": [
@@ -5358,7 +7020,7 @@
   {
    "pmid": "31771586",
    "pmcid": "PMC6878631",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Han et al., 2019",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5372,7 +7034,7 @@
   {
    "pmid": "40885400",
    "pmcid": "PMC12483678",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hart et al., 2025",
    "typ": "Systematischer Review mit Metaanalyse (RCTs)",
    "zitiert": [
@@ -5386,7 +7048,7 @@
   {
    "pmid": "42157573",
    "pmcid": "PMC13580768",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "He et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5400,7 +7062,7 @@
   {
    "pmid": "12202327",
    "pmcid": "PMC119442",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Herbert & Gabriel, 2002",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -5414,7 +7076,7 @@
   {
    "pmid": "37697072",
    "pmcid": "PMC10495291",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hogwood et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5426,9 +7088,41 @@
    "kernaussage": false
   },
   {
+   "pmid": "42857179",
+   "pmcid": "PMC13649999",
+   "offene_lizenz": true,
+   "kurz": "Hu & Chen, 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "schlaf",
+     "hu2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "26138004",
+   "pmcid": "PMC4699995",
+   "offene_lizenz": false,
+   "kurz": "Huang et al., 2016",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "vegan",
+     "huang2016"
+    ],
+    [
+     "vegetarisch",
+     "huang2016"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "39327619",
    "pmcid": "PMC11425986",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Huang et al., 2024",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -5442,7 +7136,7 @@
   {
    "pmid": "32824885",
    "pmcid": "PMC7551186",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Huerta Ojeda et al., 2020",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5456,7 +7150,7 @@
   {
    "pmid": "42897966",
    "pmcid": "PMC13686187",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hurst et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5470,7 +7164,7 @@
   {
    "pmid": "42477971",
    "pmcid": "PMC13385658",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hutchinson et al., 2026",
    "typ": "Metaanalyse (bayesianisch)",
    "zitiert": [
@@ -5484,7 +7178,7 @@
   {
    "pmid": "40180774",
    "pmcid": "PMC12152101",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ingram et al., 2025b",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5498,7 +7192,7 @@
   {
    "pmid": "39458560",
    "pmcid": "PMC11510182",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Jain et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5512,7 +7206,7 @@
   {
    "pmid": "42828472",
    "pmcid": "PMC13633599",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Jones et al., 2026",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -5526,7 +7220,7 @@
   {
    "pmid": "36429528",
    "pmcid": "PMC9690105",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Kang et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5540,7 +7234,7 @@
   {
    "pmid": "40573103",
    "pmcid": "PMC12195750",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Kazeminasab et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5554,7 +7248,7 @@
   {
    "pmid": "31284304",
    "pmcid": "PMC7261374",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Khan et al., 2019",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -5568,7 +7262,7 @@
   {
    "pmid": "41003623",
    "pmcid": "PMC12473705",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Kocak et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5582,7 +7276,7 @@
   {
    "pmid": "25809808",
    "pmcid": "PMC12877541",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Komar et al., 2015",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5596,7 +7290,7 @@
   {
    "pmid": "38760635",
    "pmcid": "PMC11393112",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Konrad et al., 2024b",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5608,9 +7302,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "42426324",
+   "pmcid": "PMC13350775",
+   "offene_lizenz": true,
+   "kurz": "Konrad et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "dehnen",
+     "konrad2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "37854210",
    "pmcid": "PMC10579002",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Kumar et al., 2023",
    "typ": "Review mit begrenzter Metaanalyse",
    "zitiert": [
@@ -5624,7 +7332,7 @@
   {
    "pmid": "40405489",
    "pmcid": "PMC12107660",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lafontant et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5638,7 +7346,7 @@
   {
    "pmid": "35334829",
    "pmcid": "PMC8955918",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lee et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5652,7 +7360,7 @@
   {
    "pmid": "32020162",
    "pmcid": "PMC7326588",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Li et al., 2020",
    "typ": "Systematischer Review mit Metaanalyse (Kohortenstudien)",
    "zitiert": [
@@ -5664,9 +7372,65 @@
    "kernaussage": false
   },
   {
+   "pmid": "42597392",
+   "pmcid": "PMC13467872",
+   "offene_lizenz": true,
+   "kurz": "Li et al., 2026",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "ausdauer",
+     "li2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42625626",
+   "pmcid": "PMC13490089",
+   "offene_lizenz": true,
+   "kurz": "Li et al., 2026",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "protein",
+     "li2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42591203",
+   "pmcid": "PMC13461412",
+   "offene_lizenz": true,
+   "kurz": "Liang et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koffein",
+     "liang2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42909756",
+   "pmcid": "PMC13694667",
+   "offene_lizenz": true,
+   "kurz": "Liang et al., 2026",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "regeneration",
+     "liang2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "34793506",
    "pmcid": "PMC8601436",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Liao et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5680,7 +7444,7 @@
   {
    "pmid": "35911112",
    "pmcid": "PMC9326439",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lin et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5694,7 +7458,7 @@
   {
    "pmid": "35886409",
    "pmcid": "PMC9317775",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lin et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5706,9 +7470,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "42761190",
+   "pmcid": "PMC13585749",
+   "offene_lizenz": true,
+   "kurz": "Lin et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "kreatin",
+     "lin2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "35250604",
    "pmcid": "PMC8895240",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Liu et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5722,7 +7500,7 @@
   {
    "pmid": "40632222",
    "pmcid": "PMC12881108",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Llanos-Lagos et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5736,7 +7514,7 @@
   {
    "pmid": "38528133",
    "pmcid": "PMC11251190",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lo et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5750,7 +7528,7 @@
   {
    "pmid": "35476184",
    "pmcid": "PMC9474354",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lundberg et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5764,7 +7542,7 @@
   {
    "pmid": "39747536",
    "pmcid": "PMC11696872",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Luo et al., 2025",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -5778,7 +7556,7 @@
   {
    "pmid": "32826640",
    "pmcid": "PMC7803445",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Margolis et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5792,7 +7570,7 @@
   {
    "pmid": "34878640",
    "pmcid": "PMC9124655",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Markov et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5806,7 +7584,7 @@
   {
    "pmid": "36222981",
    "pmcid": "PMC9876872",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Markov et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5824,7 +7602,7 @@
   {
    "pmid": "40469856",
    "pmcid": "PMC12131144",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Matsuo et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5838,7 +7616,7 @@
   {
    "pmid": "28054937",
    "pmcid": "PMC5295064",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mazidi et al., 2017",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5852,7 +7630,7 @@
   {
    "pmid": "28316054",
    "pmcid": "PMC5357466",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "McCartney et al., 2017",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5866,7 +7644,7 @@
   {
    "pmid": "41278596",
    "pmcid": "PMC12630110",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Meng et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5880,7 +7658,7 @@
   {
    "pmid": "41010367",
    "pmcid": "PMC12471447",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Meng et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5894,7 +7672,7 @@
   {
    "pmid": "30935142",
    "pmcid": "PMC6520963",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mielgo-Ayuso et al., 2019",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5906,9 +7684,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "42714767",
+   "pmcid": "PMC13558504",
+   "offene_lizenz": true,
+   "kurz": "Miraftabi et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koffein",
+     "miraftabi2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "40835807",
    "pmcid": "PMC12559103",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mougin et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5922,7 +7714,7 @@
   {
    "pmid": "38809828",
    "pmcid": "PMC11135706",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Murphy et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5936,7 +7728,7 @@
   {
    "pmid": "31802956",
    "pmcid": "PMC6802561",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mølmen et al., 2019",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5950,7 +7742,7 @@
   {
    "pmid": "42141930",
    "pmcid": "PMC13182165",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Naddafha et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5964,7 +7756,7 @@
   {
    "pmid": "38251305",
    "pmcid": "PMC10818650",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Niering et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -5978,7 +7770,7 @@
   {
    "pmid": "40128734",
    "pmcid": "PMC11931885",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Norouzzadeh et al., 2025",
    "typ": "Metaanalyse (Dosis-Wirkung)",
    "zitiert": [
@@ -5992,7 +7784,7 @@
   {
    "pmid": "42451097",
    "pmcid": "PMC13363579",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Paez-Allendes et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6006,7 +7798,7 @@
   {
    "pmid": "37318696",
    "pmcid": "PMC10271914",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Panidi et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6020,7 +7812,7 @@
   {
    "pmid": "40314930",
    "pmcid": "PMC12422004",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Payne et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6038,7 +7830,7 @@
   {
    "pmid": "20543750",
    "pmcid": "PMC2995836",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Peterson et al., 2011",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6052,7 +7844,7 @@
   {
    "pmid": "29167102",
    "pmcid": "PMC5696634",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Poole et al., 2017",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -6066,7 +7858,7 @@
   {
    "pmid": "38659609",
    "pmcid": "PMC11042688",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Prado et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6080,7 +7872,7 @@
   {
    "pmid": "27408608",
    "pmcid": "PMC4940907",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Pöchmüller et al., 2016",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -6094,7 +7886,7 @@
   {
    "pmid": "42479066",
    "pmcid": "PMC13541879",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Quittmann & Piehl, 2026",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -6108,7 +7900,7 @@
   {
    "pmid": "30069463",
    "pmcid": "PMC6057395",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ran et al., 2018",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6122,7 +7914,7 @@
   {
    "pmid": "41809116",
    "pmcid": "PMC12968778",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ravindran et al., 2026",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -6136,7 +7928,7 @@
   {
    "pmid": "40028215",
    "pmcid": "PMC11869894",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Refalo et al., 2025",
    "typ": "Metaanalyse (bayesianisch)",
    "zitiert": [
@@ -6150,7 +7942,7 @@
   {
    "pmid": "40456806",
    "pmcid": "PMC12130258",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Rong et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6164,7 +7956,7 @@
   {
    "pmid": "25805360",
    "pmcid": "PMC4384513",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ruan et al., 2015",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6178,7 +7970,7 @@
   {
    "pmid": "39385778",
    "pmcid": "PMC11462179",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Sadeghi et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6190,9 +7982,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "42237396",
+   "pmcid": "PMC13480085",
+   "offene_lizenz": true,
+   "kurz": "Schoenmakers et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hiit",
+     "schoenmakers2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "30122560",
    "pmcid": "PMC6339822",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Seidelmann et al., 2018",
    "typ": "Kohortenstudie mit Metaanalyse",
    "zitiert": [
@@ -6206,7 +8012,7 @@
   {
    "pmid": "40836005",
    "pmcid": "PMC12368174",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Shahinfar et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6220,7 +8026,7 @@
   {
    "pmid": "40600743",
    "pmcid": "PMC12904233",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Shen et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6232,23 +8038,9 @@
    "kernaussage": false
   },
   {
-   "pmid": "34967840",
-   "pmcid": "PMC9340976",
-   "offene_lizenz": null,
-   "kurz": "Shiraseb et al., 2022",
-   "typ": "Metaanalyse (Dosis-Wirkung)",
-   "zitiert": [
-    [
-     "citrullin",
-     "shiraseb2022"
-    ]
-   ],
-   "kernaussage": false
-  },
-  {
    "pmid": "40268884",
    "pmcid": "PMC12018167",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Shirkoohi et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6262,7 +8054,7 @@
   {
    "pmid": "35580578",
    "pmcid": "PMC9526841",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Silva et al., 2022",
    "typ": "Metaanalyse mit Metaregression",
    "zitiert": [
@@ -6276,7 +8068,7 @@
   {
    "pmid": "39205815",
    "pmcid": "PMC11349676",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Singer et al., 2024",
    "typ": "Metaanalyse (bayesianisch)",
    "zitiert": [
@@ -6290,7 +8082,7 @@
   {
    "pmid": "20071648",
    "pmcid": "PMC2824152",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Siri-Tarino et al., 2010",
    "typ": "Metaanalyse (Kohortenstudien)",
    "zitiert": [
@@ -6304,7 +8096,7 @@
   {
    "pmid": "35737600",
    "pmcid": "PMC9220026",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Smart et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6318,7 +8110,7 @@
   {
    "pmid": "41133592",
    "pmcid": "PMC12551113",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Stanković et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6332,7 +8124,7 @@
   {
    "pmid": "37764843",
    "pmcid": "PMC10537483",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Stoodley et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6346,7 +8138,7 @@
   {
    "pmid": "42821324",
    "pmcid": "PMC13637782",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Sun et al., 2026",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -6360,7 +8152,7 @@
   {
    "pmid": "38652410",
    "pmcid": "PMC11239729",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Swinton et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6374,7 +8166,7 @@
   {
    "pmid": "43059093",
    "pmcid": "PMC13794745",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Szymocha et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6388,7 +8180,7 @@
   {
    "pmid": "37299456",
    "pmcid": "PMC10255616",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Tan et al., 2023",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6402,7 +8194,7 @@
   {
    "pmid": "38698349",
    "pmcid": "PMC11064304",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Tan et al., 2024",
    "typ": "Netzwerk-Metaanalyse",
    "zitiert": [
@@ -6416,7 +8208,7 @@
   {
    "pmid": "40573069",
    "pmcid": "PMC12195723",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Tian et al., 2025",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -6430,7 +8222,7 @@
   {
    "pmid": "41481647",
    "pmcid": "PMC12758752",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Vabishchevich et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6442,15 +8234,15 @@
    "kernaussage": false
   },
   {
-   "pmid": "32370176",
-   "pmcid": "PMC7282262",
-   "offene_lizenz": null,
-   "kurz": "Viribay et al., 2020",
-   "typ": "Metaanalyse",
+   "pmid": "42903128",
+   "pmcid": "PMC13680249",
+   "offene_lizenz": true,
+   "kurz": "Varovic et al., 2026",
+   "typ": "Metaregression",
    "zitiert": [
     [
-     "citrullin",
-     "viribay2020"
+     "hypertrophie",
+     "varovic2026"
     ]
    ],
    "kernaussage": false
@@ -6458,7 +8250,7 @@
   {
    "pmid": "41591657",
    "pmcid": "PMC13124852",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Walsh et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6472,7 +8264,7 @@
   {
    "pmid": "36615805",
    "pmcid": "PMC9824573",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wang et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6486,7 +8278,7 @@
   {
    "pmid": "41228548",
    "pmcid": "PMC12608157",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wang et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6500,7 +8292,7 @@
   {
    "pmid": "40124607",
    "pmcid": "PMC11927561",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wang et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6512,9 +8304,37 @@
    "kernaussage": false
   },
   {
+   "pmid": "42919301",
+   "pmcid": "PMC13693105",
+   "offene_lizenz": true,
+   "kurz": "Wang et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "aufwaermen",
+     "wang2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42445506",
+   "pmcid": "PMC13357162",
+   "offene_lizenz": true,
+   "kurz": "Wang et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koffein",
+     "wang2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "38244921",
    "pmcid": "PMC11184403",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Warneke et al., 2024a",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6528,7 +8348,7 @@
   {
    "pmid": "38637473",
    "pmcid": "PMC11026323",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Warneke et al., 2024b",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6542,7 +8362,7 @@
   {
    "pmid": "26510847",
    "pmcid": "PMC4715837",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Weaver et al., 2016",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6556,7 +8376,7 @@
   {
    "pmid": "24743927",
    "pmcid": "PMC4072920",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Weston et al., 2014",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6570,7 +8390,7 @@
   {
    "pmid": "35254136",
    "pmcid": "PMC9716400",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Whittaker & Harris, 2022",
    "typ": "Systematischer Review mit Metaanalyse",
    "zitiert": [
@@ -6584,7 +8404,7 @@
   {
    "pmid": "29676281",
    "pmcid": "PMC5899998",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wood et al., 2018",
    "typ": "Metaanalyse individueller Teilnehmerdaten (83 Kohorten)",
    "zitiert": [
@@ -6598,7 +8418,7 @@
   {
    "pmid": "38261240",
    "pmcid": "PMC11127851",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wu et al., 2024",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6610,9 +8430,27 @@
    "kernaussage": false
   },
   {
+   "pmid": "42458613",
+   "pmcid": "PMC13656619",
+   "offene_lizenz": true,
+   "kurz": "Xin et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "xin2026"
+    ],
+    [
+     "maximalkraft",
+     "xin2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "40416032",
    "pmcid": "PMC12095860",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Yamada et al., 2025",
    "typ": "Systematischer Review mit Metaanalyse (RCTs)",
    "zitiert": [
@@ -6624,9 +8462,41 @@
    "kernaussage": false
   },
   {
+   "pmid": "42307840",
+   "pmcid": "PMC13276084",
+   "offene_lizenz": true,
+   "kurz": "Yan et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "aufwaermen",
+     "yan2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42712402",
+   "pmcid": "PMC13549873",
+   "offene_lizenz": true,
+   "kurz": "Yao et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "alter",
+     "yao2026"
+    ],
+    [
+     "kreatin",
+     "yao2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "36281110",
    "pmcid": "PMC9592333",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Yin et al., 2022",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6640,7 +8510,7 @@
   {
    "pmid": "40579315",
    "pmcid": "PMC12413726",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Yu et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6654,7 +8524,7 @@
   {
    "pmid": "25154702",
    "pmcid": "PMC4725310",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Zhang et al., 2015",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6668,7 +8538,7 @@
   {
    "pmid": "41328071",
    "pmcid": "PMC12665265",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zhang et al., 2025",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6682,7 +8552,7 @@
   {
    "pmid": "42758700",
    "pmcid": "PMC13588333",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zhang et al., 2026",
    "typ": "Metaanalyse",
    "zitiert": [
@@ -6694,9 +8564,37 @@
    "kernaussage": false
   },
   {
+   "pmid": "43010950",
+   "pmcid": "PMC13747748",
+   "offene_lizenz": true,
+   "kurz": "Zhang et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "fluessigkeit",
+     "zhang2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42823978",
+   "pmcid": "PMC13626989",
+   "offene_lizenz": true,
+   "kurz": "Zhang et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koffein",
+     "zhang2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "41433039",
    "pmcid": "PMC12777903",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zhao et al., 2026",
    "typ": "Metaanalyse (bayesianisch)",
    "zitiert": [
@@ -6708,9 +8606,55 @@
    "kernaussage": false
   },
   {
+   "pmid": "42226251",
+   "pmcid": "PMC13440010",
+   "offene_lizenz": true,
+   "kurz": "Zheng et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "aufwaermen",
+     "zheng2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42500255",
+   "pmcid": "PMC13395651",
+   "offene_lizenz": true,
+   "kurz": "Zhu et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "koffein",
+     "zhu2026"
+    ],
+    [
+     "zyklus",
+     "zhu2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42473449",
+   "pmcid": "PMC13380888",
+   "offene_lizenz": true,
+   "kurz": "Zhu et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "regeneration",
+     "zhu2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "37126148",
    "pmcid": "PMC10382330",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zittermann et al., 2023",
    "typ": "Umbrella Review",
    "zitiert": [
@@ -6724,10 +8668,14 @@
   {
    "pmid": "34965876",
    "pmcid": "PMC8715640",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "d'Unienville et al., 2021",
    "typ": "Metaanalyse",
    "zitiert": [
+    [
+     "arginin",
+     "dunienville2021"
+    ],
     [
      "citrullin",
      "dunienville2021"
@@ -6738,7 +8686,7 @@
   {
    "pmid": "38457105",
    "pmcid": "PMC11239752",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Afonso et al., 2024",
    "typ": "Scoping Review",
    "zitiert": [
@@ -6752,7 +8700,7 @@
   {
    "pmid": "41908212",
    "pmcid": "PMC13021601",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Al-Saad et al., 2026",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -6766,7 +8714,7 @@
   {
    "pmid": "33424678",
    "pmcid": "PMC7785525",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Armes et al., 2020",
    "typ": "Experimentelle Studie",
    "zitiert": [
@@ -6780,7 +8728,7 @@
   {
    "pmid": "40647180",
    "pmcid": "PMC12251028",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ashtary-Larky et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -6794,7 +8742,7 @@
   {
    "pmid": "40220211",
    "pmcid": "PMC12106594",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Asimakidis et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -6808,7 +8756,7 @@
   {
    "pmid": "34281138",
    "pmcid": "PMC8294064",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Atakan et al., 2021",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -6822,7 +8770,7 @@
   {
    "pmid": "41588439",
    "pmcid": "PMC12918617",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bahari et al., 2026",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -6834,9 +8782,37 @@
    "kernaussage": false
   },
   {
+   "pmid": "36102337",
+   "pmcid": "PMC10011015",
+   "offene_lizenz": false,
+   "kurz": "Baker et al., 2023",
+   "typ": "RCT (COSMOS)",
+   "zitiert": [
+    [
+     "kakao",
+     "baker2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "32957571",
+   "pmcid": "PMC7551500",
+   "offene_lizenz": true,
+   "kurz": "Bazzucchi et al., 2020",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "quercetin",
+     "bazzucchi2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "37924459",
    "pmcid": "PMC10933173",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Behm et al., 2024",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -6848,9 +8824,37 @@
    "kernaussage": false
   },
   {
+   "pmid": "38068734",
+   "pmcid": "PMC10708260",
+   "offene_lizenz": true,
+   "kurz": "Bolyard et al., 2023",
+   "typ": "Einzelstudie (Verträglichkeit)",
+   "zitiert": [
+    [
+     "ketone",
+     "bolyard2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "22215165",
+   "pmcid": "PMC3777747",
+   "offene_lizenz": false,
+   "kurz": "Bray et al., 2012",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "bray2012"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "41420287",
    "pmcid": "PMC13436186",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Brendler et al., 2026",
    "typ": "Regulatorischer Review",
    "zitiert": [
@@ -6862,9 +8866,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "40732990",
+   "pmcid": "PMC12297875",
+   "offene_lizenz": true,
+   "kurz": "Broeckel et al., 2025",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "ingwer",
+     "broeckel2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "39980497",
    "pmcid": "PMC11842160",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Brueckheimer et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -6878,7 +8896,7 @@
   {
    "pmid": "33239350",
    "pmcid": "PMC7719906",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bull et al., 2020",
    "typ": "Leitlinie (WHO)",
    "zitiert": [
@@ -6892,7 +8910,7 @@
   {
    "pmid": "42070893",
    "pmcid": "PMC13197922",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Burke & Noakes, 2026",
    "typ": "Debatte mit Konsens",
    "zitiert": [
@@ -6910,7 +8928,7 @@
   {
    "pmid": "38399379",
    "pmcid": "PMC10891944",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Bučević Popović et al., 2024",
    "typ": "Methodenstudie zu systematischen Reviews",
    "zitiert": [
@@ -6924,7 +8942,7 @@
   {
    "pmid": "12351327",
    "pmcid": "PMC1724552",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Carpinelli, 2002",
    "typ": "Kritischer Review",
    "zitiert": [
@@ -6938,7 +8956,7 @@
   {
    "pmid": "38613044",
    "pmcid": "PMC11013451",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Celorrio San Miguel et al., 2024",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -6952,7 +8970,7 @@
   {
    "pmid": "36096496",
    "pmcid": "PMC9579472",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Chapman-Lopez & Koh, 2022",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -6966,7 +8984,7 @@
   {
    "pmid": "43056250",
    "pmcid": "PMC13786342",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Conti et al., 2026",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -6988,7 +9006,7 @@
   {
    "pmid": "40195264",
    "pmcid": "PMC12106582",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Costa et al., 2025",
    "typ": "Positionspapier (Sports Dietitians Australia)",
    "zitiert": [
@@ -7002,7 +9020,7 @@
   {
    "pmid": "30541089",
    "pmcid": "PMC6693398",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Dai et al., 2018",
    "typ": "RCT",
    "zitiert": [
@@ -7016,7 +9034,7 @@
   {
    "pmid": "39623590",
    "pmcid": "PMC11616758",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Daniel Vasile et al., 2024",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7030,7 +9048,7 @@
   {
    "pmid": "38116818",
    "pmcid": "PMC11789751",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "De Brier et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7044,7 +9062,7 @@
   {
    "pmid": "41087038",
    "pmcid": "PMC13100911",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "DeJong Lempke et al., 2026",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7058,7 +9076,7 @@
   {
    "pmid": "34070862",
    "pmcid": "PMC8229753",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Dela Cruz & Kahan, 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7070,9 +9088,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "40841871",
+   "pmcid": "PMC12513969",
+   "offene_lizenz": true,
+   "kurz": "Delany et al., 2025",
+   "typ": "Scoping Review",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "delany2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "38140274",
    "pmcid": "PMC10745833",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Della Porta et al., 2023",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7086,7 +9118,7 @@
   {
    "pmid": "28631257",
    "pmcid": "PMC5476535",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Drake et al., 2017",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7100,7 +9132,7 @@
   {
    "pmid": "24073413",
    "pmcid": "PMC3773392",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Driss & Vandewalle, 2013",
    "typ": "Kritischer Review",
    "zitiert": [
@@ -7112,9 +9144,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "39796463",
+   "pmcid": "PMC11723128",
+   "offene_lizenz": true,
+   "kurz": "Duelo et al., 2024",
+   "typ": "Studienprotokoll (RCT)",
+   "zitiert": [
+    [
+     "histamin",
+     "duelo2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "34211326",
    "pmcid": "PMC8219275",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Duiven et al., 2021",
    "typ": "Laboranalyse",
    "zitiert": [
@@ -7126,9 +9172,79 @@
    "kernaussage": false
   },
   {
+   "pmid": "32625505",
+   "pmcid": "PMC7010087",
+   "offene_lizenz": true,
+   "kurz": "EFSA ANS Panel, 2017",
+   "typ": "Positionspapier",
+   "zitiert": [
+    [
+     "nitrat",
+     "efsa2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37207271",
+   "pmcid": "PMC10189633",
+   "offene_lizenz": true,
+   "kurz": "EFSA NDA Panel, 2023",
+   "typ": "Positionspapier",
+   "zitiert": [
+    [
+     "b-vitamine",
+     "efsa2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "36698500",
+   "pmcid": "PMC9854220",
+   "offene_lizenz": true,
+   "kurz": "EFSA NDA Panel, 2023",
+   "typ": "Positionspapier",
+   "zitiert": [
+    [
+     "selen",
+     "efsa2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37560437",
+   "pmcid": "PMC10407748",
+   "offene_lizenz": true,
+   "kurz": "EFSA NDA Panel, 2023",
+   "typ": "Positionspapier",
+   "zitiert": [
+    [
+     "vitamin-d-k2",
+     "efsa2023d"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38868106",
+   "pmcid": "PMC11167337",
+   "offene_lizenz": true,
+   "kurz": "EFSA NDA Panel, 2024",
+   "typ": "Positionspapier",
+   "zitiert": [
+    [
+     "eisen",
+     "efsa2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "40663194",
    "pmcid": "PMC12263768",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Easow et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7140,9 +9256,37 @@
    "kernaussage": false
   },
   {
+   "pmid": "30694974",
+   "pmcid": "PMC6579648",
+   "offene_lizenz": false,
+   "kurz": "Ely et al., 2019",
+   "typ": "RCT (Crossover)",
+   "zitiert": [
+    [
+     "histamin",
+     "ely2019"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "32486114",
+   "pmcid": "PMC7352501",
+   "offene_lizenz": true,
+   "kurz": "Eveleigh et al., 2020",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "vegan",
+     "eveleigh2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "28934166",
    "pmcid": "PMC5691664",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Fouré & Bendahan, 2017",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7156,7 +9300,7 @@
   {
    "pmid": "30146330",
    "pmcid": "PMC6148333",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "GBD 2016 Alcohol Collaborators, 2018",
    "typ": "Systematische Analyse (Global Burden of Disease)",
    "zitiert": [
@@ -7170,7 +9314,7 @@
   {
    "pmid": "35843246",
    "pmcid": "PMC9289789",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "GBD 2020 Alcohol Collaborators, 2022",
    "typ": "Systematische Analyse (Global Burden of Disease)",
    "zitiert": [
@@ -7184,7 +9328,7 @@
   {
    "pmid": "26758673",
    "pmcid": "PMC4789704",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gabbett, 2016",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -7198,7 +9342,7 @@
   {
    "pmid": "29257353",
    "pmcid": "PMC6486212",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Goldenberg et al., 2017",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -7212,7 +9356,7 @@
   {
    "pmid": "20205813",
    "pmcid": "PMC2824625",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Goldstein et al., 2010",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -7226,7 +9370,7 @@
   {
    "pmid": "35445953",
    "pmcid": "PMC9023617",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "González-Ravé et al., 2022",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7240,7 +9384,7 @@
   {
    "pmid": "34417881",
    "pmcid": "PMC8571142",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gough et al., 2021",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -7254,7 +9398,7 @@
   {
    "pmid": "40806155",
    "pmcid": "PMC12348865",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Govindasamy et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7266,9 +9410,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "40253594",
+   "pmcid": "PMC12010644",
+   "offene_lizenz": true,
+   "kurz": "Gupta & Maffulli, 2025",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kollagen2",
+     "gupta2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "27900583",
    "pmcid": "PMC5488138",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gupta et al., 2017",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7282,7 +9440,7 @@
   {
    "pmid": "37428341",
    "pmcid": "PMC10444651",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Gómez Afonso et al., 2023",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7296,7 +9454,7 @@
   {
    "pmid": "31191097",
    "pmcid": "PMC6544001",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Hadzic et al., 2019",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7310,7 +9468,7 @@
   {
    "pmid": "24967257",
    "pmcid": "PMC4045310",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Handzlik & Gleeson, 2013",
    "typ": "RCT",
    "zitiert": [
@@ -7324,7 +9482,7 @@
   {
    "pmid": "30930796",
    "pmcid": "PMC6423469",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Haun et al., 2019",
    "typ": "Kritischer Review",
    "zitiert": [
@@ -7336,9 +9494,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "40880737",
+   "pmcid": "PMC12380534",
+   "offene_lizenz": true,
+   "kurz": "Herrera-Amante et al., 2025",
+   "typ": "RCT (Crossover)",
+   "zitiert": [
+    [
+     "glycerin",
+     "herrera2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "35883184",
    "pmcid": "PMC9321304",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hertel et al., 2022",
    "typ": "Querschnittsbefragung",
    "zitiert": [
@@ -7352,7 +9524,7 @@
   {
    "pmid": "39794845",
    "pmcid": "PMC11720559",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hsieh et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7366,7 +9538,7 @@
   {
    "pmid": "32429355",
    "pmcid": "PMC7285146",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Hudson et al., 2020",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -7380,7 +9552,7 @@
   {
    "pmid": "14616429",
    "pmcid": "PMC1884289",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Härtter et al., 2003",
    "typ": "Klinische Studie",
    "zitiert": [
@@ -7394,7 +9566,7 @@
   {
    "pmid": "38502540",
    "pmcid": "PMC11140179",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ida & Sasaki, 2024",
    "typ": "RCT",
    "zitiert": [
@@ -7408,7 +9580,7 @@
   {
    "pmid": "34409961",
    "pmcid": "PMC12369211",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Izquierdo et al., 2021",
    "typ": "Positionspapier (ICFSR-Expertenkonsens)",
    "zitiert": [
@@ -7422,7 +9594,7 @@
   {
    "pmid": "39743381",
    "pmcid": "PMC11812118",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Izquierdo et al., 2025",
    "typ": "Positionspapier (ICFSR-Konsens)",
    "zitiert": [
@@ -7436,7 +9608,7 @@
   {
    "pmid": "37841887",
    "pmcid": "PMC10570429",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Jagim et al., 2023",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -7448,9 +9620,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "38936255",
+   "pmcid": "PMC11260862",
+   "offene_lizenz": true,
+   "kurz": "Jeppesen et al., 2024",
+   "typ": "RCT (Crossover)",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "jeppesen2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "28642676",
    "pmcid": "PMC5477153",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Jäger et al., 2017",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -7468,7 +9654,7 @@
   {
    "pmid": "31864419",
    "pmcid": "PMC6925426",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Jäger et al., 2019",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -7482,7 +9668,7 @@
   {
    "pmid": "29677308",
    "pmcid": "PMC13818684",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Kahwati et al., 2018",
    "typ": "Systematischer Review (USPSTF)",
    "zitiert": [
@@ -7496,12 +9682,16 @@
   {
    "pmid": "32349356",
    "pmcid": "PMC7246861",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Kaviani et al., 2020",
    "typ": "Systematischer Review",
    "zitiert": [
     [
      "vegan",
+     "kaviani2020"
+    ],
+    [
+     "vegetarisch",
      "kaviani2020"
     ]
    ],
@@ -7510,7 +9700,7 @@
   {
    "pmid": "34491424",
    "pmcid": "PMC8521576",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Khatri et al., 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7524,7 +9714,7 @@
   {
    "pmid": "31817252",
    "pmcid": "PMC6950543",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Krzysztofik et al., 2019",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7538,7 +9728,7 @@
   {
    "pmid": "41502355",
    "pmcid": "PMC13436050",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Kumar et al., 2026",
    "typ": "Kritischer Review",
    "zitiert": [
@@ -7552,7 +9742,7 @@
   {
    "pmid": "21410984",
    "pmcid": "PMC3070624",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "La Bounty et al., 2011",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -7566,7 +9756,7 @@
   {
    "pmid": "34769755",
    "pmcid": "PMC8582674",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lacio et al., 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7580,7 +9770,7 @@
   {
    "pmid": "33520457",
    "pmcid": "PMC7810043",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Larsen et al., 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7594,7 +9784,7 @@
   {
    "pmid": "33513924",
    "pmcid": "PMC7911648",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Larsuphrom & Latunde-Dada, 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7608,7 +9798,7 @@
   {
    "pmid": "35629986",
    "pmcid": "PMC9146822",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lecina et al., 2022",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7622,7 +9812,7 @@
   {
    "pmid": "41302123",
    "pmcid": "PMC12653723",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Levín Catrilao et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7636,7 +9826,7 @@
   {
    "pmid": "33136134",
    "pmcid": "PMC7607440",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Li et al., 2020",
    "typ": "RCT",
    "zitiert": [
@@ -7650,7 +9840,7 @@
   {
    "pmid": "41454545",
    "pmcid": "PMC13436226",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Li et al., 2026b",
    "typ": "Review",
    "zitiert": [
@@ -7664,7 +9854,7 @@
   {
    "pmid": "25113164",
    "pmcid": "PMC10025070",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Liira et al., 2014",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -7678,7 +9868,7 @@
   {
    "pmid": "40134905",
    "pmcid": "PMC11933073",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lipková et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7692,7 +9882,7 @@
   {
    "pmid": "41701248",
    "pmcid": "PMC13236796",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lohmann et al., 2026",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -7706,7 +9896,7 @@
   {
    "pmid": "37498180",
    "pmcid": "PMC10375938",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lowery et al., 2023",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -7720,7 +9910,7 @@
   {
    "pmid": "32429176",
    "pmcid": "PMC7281606",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Lum et al., 2020",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7732,9 +9922,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "27741023",
+   "pmcid": "PMC5161583",
+   "offene_lizenz": false,
+   "kurz": "Luttrell & Halliwill, 2017",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "histamin",
+     "luttrell2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "26941023",
    "pmcid": "PMC4875063",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Maffiuletti et al., 2016",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -7748,7 +9952,7 @@
   {
    "pmid": "42872971",
    "pmcid": "PMC13662803",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Maffulli et al., 2026",
    "typ": "Narrativer Review (evidenzbasiert)",
    "zitiert": [
@@ -7762,7 +9966,7 @@
   {
    "pmid": "42124027",
    "pmcid": "PMC13165432",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mahdi et al., 2026",
    "typ": "RCT",
    "zitiert": [
@@ -7776,7 +9980,7 @@
   {
    "pmid": "32460801",
    "pmcid": "PMC7254750",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mangine et al., 2020",
    "typ": "RCT",
    "zitiert": [
@@ -7790,7 +9994,7 @@
   {
    "pmid": "39167610",
    "pmcid": "PMC11369318",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Marin-Jimenez et al., 2024",
    "typ": "Validierungsstudie",
    "zitiert": [
@@ -7804,7 +10008,7 @@
   {
    "pmid": "33498957",
    "pmcid": "PMC7908215",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Marquina et al., 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7816,9 +10020,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "33265948",
+   "pmcid": "PMC7760676",
+   "offene_lizenz": true,
+   "kurz": "Martín et al., 2020",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "kakao",
+     "martin2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "36982067",
    "pmcid": "PMC10048848",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Martínez-Aranda et al., 2023",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7832,7 +10050,7 @@
   {
    "pmid": "29540367",
    "pmcid": "PMC5867441",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Maughan et al., 2018",
    "typ": "Konsenspapier (IOC)",
    "zitiert": [
@@ -7846,7 +10064,7 @@
   {
    "pmid": "34093223",
    "pmcid": "PMC8170151",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Meignié et al., 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7860,7 +10078,7 @@
   {
    "pmid": "37948036",
    "pmcid": "PMC10978686",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Mikkonen et al., 2024",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -7874,7 +10092,7 @@
   {
    "pmid": "24154977",
    "pmcid": "PMC6513466",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Milan et al., 2013",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -7888,7 +10106,7 @@
   {
    "pmid": "31860749",
    "pmcid": "PMC6924972",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Miles et al., 2019",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -7902,7 +10120,7 @@
   {
    "pmid": "38646853",
    "pmcid": "PMC12810453",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Moesgaard et al., 2024",
    "typ": "RCT",
    "zitiert": [
@@ -7916,7 +10134,7 @@
   {
    "pmid": "40369047",
    "pmcid": "PMC12078514",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Montalvo-Alonso et al., 2025",
    "typ": "RCT",
    "zitiert": [
@@ -7930,7 +10148,7 @@
   {
    "pmid": "36705288",
    "pmcid": "PMC9881395",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Méndez-Sánchez et al., 2023",
    "typ": "Cochrane-Review",
    "zitiert": [
@@ -7942,9 +10160,37 @@
    "kernaussage": false
   },
   {
+   "pmid": "43007655",
+   "pmcid": "PMC13757920",
+   "offene_lizenz": true,
+   "kurz": "Naddafha et al., 2026",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "naddafha2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "35010904",
+   "pmcid": "PMC8746448",
+   "offene_lizenz": true,
+   "kurz": "Neufingerl & Eilander, 2021",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "vegan",
+     "neufingerl2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "28508338",
    "pmcid": "PMC5603646",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Nuccio et al., 2017",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -7958,7 +10204,7 @@
   {
    "pmid": "38509414",
    "pmcid": "PMC11127831",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Nuzzo et al., 2024",
    "typ": "Übersichtsarbeit",
    "zitiert": [
@@ -7972,7 +10218,7 @@
   {
    "pmid": "36364737",
    "pmcid": "PMC9658086",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Obeid, 2022",
    "typ": "Scoping Review",
    "zitiert": [
@@ -7986,7 +10232,7 @@
   {
    "pmid": "40995761",
    "pmcid": "PMC12466178",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Ong et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8000,7 +10246,7 @@
   {
    "pmid": "27657502",
    "pmcid": "PMC5033582",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Pallarés et al., 2016",
    "typ": "Validierungsstudie",
    "zitiert": [
@@ -8014,7 +10260,7 @@
   {
    "pmid": "39536912",
    "pmcid": "PMC11863318",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Pengelly et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8028,7 +10274,7 @@
   {
    "pmid": "25405876",
    "pmcid": "PMC4270108",
-   "offene_lizenz": null,
+   "offene_lizenz": false,
    "kurz": "Pratte et al., 2014",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8042,7 +10288,7 @@
   {
    "pmid": "34887267",
    "pmcid": "PMC8663108",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Rangan et al., 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8056,7 +10302,7 @@
   {
    "pmid": "39699070",
    "pmcid": "PMC11740297",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Rathmacher et al., 2025",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -8070,7 +10316,7 @@
   {
    "pmid": "26773013",
    "pmcid": "PMC4717874",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Rosanoff et al., 2016",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -8084,7 +10330,7 @@
   {
    "pmid": "35146569",
    "pmcid": "PMC9012799",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Roth et al., 2022",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8096,9 +10342,23 @@
    "kernaussage": false
   },
   {
+   "pmid": "39632267",
+   "pmcid": "PMC11617117",
+   "offene_lizenz": true,
+   "kurz": "Sadowski et al., 2024",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "nac",
+     "sadowski2024"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "29497353",
    "pmcid": "PMC5828430",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Schoenfeld & Aragon, 2018",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -8112,7 +10372,7 @@
   {
    "pmid": "33671664",
    "pmcid": "PMC7927075",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Schoenfeld et al., 2021",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -8126,7 +10386,7 @@
   {
    "pmid": "33918020",
    "pmcid": "PMC8070051",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Silva et al., 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8138,9 +10398,37 @@
    "kernaussage": false
   },
   {
+   "pmid": "31482093",
+   "pmcid": "PMC6710320",
+   "offene_lizenz": true,
+   "kurz": "Slater et al., 2019",
+   "typ": "Narrativer Review",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "slater2019"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "33919267",
+   "pmcid": "PMC8167794",
+   "offene_lizenz": true,
+   "kurz": "Smith et al., 2021",
+   "typ": "Einzelstudie",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "smith2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "33438751",
    "pmcid": "PMC8271199",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Smithies et al., 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8154,7 +10442,7 @@
   {
    "pmid": "38758463",
    "pmcid": "PMC11258191",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Song et al., 2024",
    "typ": "Scoping Review",
    "zitiert": [
@@ -8168,7 +10456,7 @@
   {
    "pmid": "26844095",
    "pmcid": "PMC4721364",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Strohacker et al., 2015",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8182,7 +10470,7 @@
   {
    "pmid": "31828736",
    "pmcid": "PMC7142036",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Thompson et al., 2020",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8196,7 +10484,7 @@
   {
    "pmid": "32917000",
    "pmcid": "PMC7552788",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Travis et al., 2020",
    "typ": "Narrativer Review",
    "zitiert": [
@@ -8210,7 +10498,7 @@
   {
    "pmid": "34777004",
    "pmcid": "PMC8582352",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Travis et al., 2021",
    "typ": "RCT",
    "zitiert": [
@@ -8224,7 +10512,7 @@
   {
    "pmid": "40733000",
    "pmcid": "PMC12298940",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Trexler, 2025",
    "typ": "Kommentar",
    "zitiert": [
@@ -8238,7 +10526,7 @@
   {
    "pmid": "32325024",
    "pmcid": "PMC8343120",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Vlahoyiannis et al., 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8252,7 +10540,7 @@
   {
    "pmid": "40920738",
    "pmcid": "PMC12416690",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wannouch et al., 2025",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8266,7 +10554,7 @@
   {
    "pmid": "37598268",
    "pmcid": "PMC10439966",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wei et al., 2023",
    "typ": "RCT",
    "zitiert": [
@@ -8280,7 +10568,7 @@
   {
    "pmid": "42280321",
    "pmcid": "PMC13258674",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wesołowski et al., 2026",
    "typ": "Scoping-Review",
    "zitiert": [
@@ -8294,7 +10582,7 @@
   {
    "pmid": "37537134",
    "pmcid": "PMC10400406",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wilkinson et al., 2023",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8308,7 +10596,7 @@
   {
    "pmid": "23374455",
    "pmcid": "PMC3568064",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Wilson et al., 2013",
    "typ": "Positionspapier (ISSN)",
    "zitiert": [
@@ -8322,7 +10610,7 @@
   {
    "pmid": "36940054",
    "pmcid": "PMC10115716",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Xu et al., 2023",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8336,7 +10624,7 @@
   {
    "pmid": "30768197",
    "pmcid": "PMC6484614",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Yang et al., 2019",
    "typ": "Kohortenstudie",
    "zitiert": [
@@ -8350,7 +10638,7 @@
   {
    "pmid": "34307436",
    "pmcid": "PMC8295465",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Zaromskyte et al., 2021",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8364,7 +10652,7 @@
   {
    "pmid": "34420153",
    "pmcid": "PMC9329419",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "van de Luitgaarden et al., 2022",
    "typ": "Systematischer Review",
    "zitiert": [
@@ -8378,7 +10666,7 @@
   {
    "pmid": "35807826",
    "pmcid": "PMC9268154",
-   "offene_lizenz": null,
+   "offene_lizenz": true,
    "kurz": "Łagowska et al., 2022",
    "typ": "Systematischer Review",
    "zitiert": [

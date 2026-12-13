@@ -1,66 +1,45 @@
 {
  "abfrage": {
-  "von": "2026/11/21",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
  "neu_manuell": [
   {
-   "pmid": "43117597",
-   "t": "Mind Your Language and Your Cue When Judging the Past: A Psycholinguistic Model of Temporal Concord.",
+   "pmid": "42815810",
+   "t": "Scoping review on the evidence assessment of interventions: a protocol.",
    "y": "2026",
-   "j": "J Psycholinguist Res",
+   "j": "J Clin Epidemiol",
    "pt": [
-    "Journal Article",
-    "Review"
+    "Journal Article"
    ],
-   "doi": "10.1007/s10936-026-10328-8"
+   "doi": "10.1016/j.jclinepi.2026.112544"
   },
   {
-   "pmid": "43097288",
-   "t": "Osteosarcoma: epidemiology, risk factors, molecular basis, clinical features, diagnosis, and therapeutic opportunities.",
+   "pmid": "42313550",
+   "t": "Sensing interfaces for human-robot interaction: a scoping review for robotic walkers.",
    "y": "2026",
-   "j": "Mol Biomed",
+   "j": "Disabil Rehabil Assist Technol",
    "pt": [
     "Journal Article",
+    "Scoping Review",
     "Review"
    ],
-   "doi": "10.1186/s43556-026-00639-6"
-  },
-  {
-   "pmid": "43081336",
-   "t": "Static Stretching and Human Movement: An Integrative Narrative Review of Tissue Mechanics, Neuromechanical Responses, and Functional Performance.",
-   "y": "2026",
-   "j": "J Funct Morphol Kinesiol",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.3390/jfmk11040436"
-  },
-  {
-   "pmid": "42444655",
-   "t": "Current status and challenges in lumbar proprioception measurement: a narrative review.",
-   "y": "2026",
-   "j": "Front Neurol",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.3389/fneur.2026.1747474"
+   "doi": "10.1080/17483107.2026.2687876"
   }
  ],
  "neu_regel": {
-  "43123485": "P",
-  "43123456": "P",
-  "43101038": "P",
-  "43080988": "P",
-  "43076637": "P",
-  "43019710": "P",
-  "42180221": "P",
-  "42111062": "P"
+  "43163747": "P",
+  "43158589": "S",
+  "43150350": "E",
+  "43149879": "P",
+  "43133215": "P",
+  "43130180": "P",
+  "42986745": "P",
+  "42977101": "P",
+  "42772577": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "kraftdiagnostik"
 }

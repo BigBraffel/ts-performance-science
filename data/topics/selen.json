@@ -165,7 +165,8 @@
    "basis": "Abstract",
    "pmid": "29376219",
    "apa": "Vinceti, M., Filippini, T., Del Giovane, C., Dennert, G., Zwahlen, M., Brinkman, M., Zeegers, M. P., Horneber, M., D'Amico, R. &amp; Crespi, C. M. (2018). Selenium for preventing cancer. <em>Cochrane Database of Systematic Reviews, 1</em>(1), CD005195.",
-   "doi": "10.1002/14651858.CD005195.pub4"
+   "doi": "10.1002/14651858.CD005195.pub4",
+   "pmcid": "PMC6491296"
   },
   "kohler2018": {
    "short": "Kohler et al., 2018",
@@ -174,7 +175,8 @@
    "basis": "Abstract",
    "pmid": "30563119",
    "apa": "Kohler, L. N., Foote, J., Kelley, C. P., Florea, A., Shelly, C., Chow, H. S., Hsu, P., Batai, K., Ellis, N., Saboda, K., Lance, P. &amp; Jacobs, E. T. (2018). Selenium and type 2 diabetes: Systematic review. <em>Nutrients, 10</em>(12), 1924.",
-   "doi": "10.3390/nu10121924"
+   "doi": "10.3390/nu10121924",
+   "pmcid": "PMC6316380"
   },
   "huwiler2024": {
    "short": "Huwiler et al., 2024",
@@ -183,7 +185,8 @@
    "basis": "Abstract",
    "pmid": "38243784",
    "apa": "Huwiler, V. V., Maissen-Abgottspon, S., Stanga, Z., Mühlebach, S., Trepp, R., Bally, L. &amp; Bano, A. (2024). Selenium supplementation in patients with Hashimoto thyroiditis: A systematic review and meta-analysis of randomized clinical trials. <em>Thyroid, 34</em>(3), 295–313.",
-   "doi": "10.1089/thy.2023.0556"
+   "doi": "10.1089/thy.2023.0556",
+   "pmcid": "PMC10951571"
   },
   "efsa2023": {
    "short": "EFSA NDA Panel, 2023",
@@ -192,7 +195,8 @@
    "basis": "Abstract",
    "pmid": "36698500",
    "apa": "EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA). (2023). Scientific opinion on the tolerable upper intake level for selenium. <em>EFSA Journal, 21</em>(1), Artikel e07704.",
-   "doi": "10.2903/j.efsa.2023.7704"
+   "doi": "10.2903/j.efsa.2023.7704",
+   "pmcid": "PMC9854220"
   }
  },
  "dosis": [

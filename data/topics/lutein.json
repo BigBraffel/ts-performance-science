@@ -138,7 +138,8 @@
    "basis": "Abstract",
    "pmid": "34157098",
    "apa": "Wilson, L. M., Tharmarajah, S., Jia, Y., Semba, R. D., Schaumberg, D. A. &amp; Robinson, K. A. (2021). The effect of lutein/zeaxanthin intake on human macular pigment optical density: A systematic review and meta-analysis. <em>Advances in Nutrition, 12</em>(6), 2244–2254.",
-   "doi": "10.1093/advances/nmab071"
+   "doi": "10.1093/advances/nmab071",
+   "pmcid": "PMC8634499"
   },
   "hu2024": {
    "short": "Hu et al., 2024",
@@ -147,7 +148,8 @@
    "basis": "Abstract",
    "pmid": "38582248",
    "apa": "Hu, W., Seah, V., Huang, V. &amp; Kim, J. E. (2024). Effect of antioxidant supplementation on macular pigment optical density and visual functions: A systematic review and network meta-analysis of randomized controlled trials. <em>Advances in Nutrition, 15</em>(5), 100216.",
-   "doi": "10.1016/j.advnut.2024.100216"
+   "doi": "10.1016/j.advnut.2024.100216",
+   "pmcid": "PMC11052915"
   },
   "li2021l": {
    "short": "Li &amp; Abdel-Aal, 2021",
@@ -156,7 +158,8 @@
    "basis": "Abstract",
    "pmid": "34641336",
    "apa": "Li, J. &amp; Abdel-Aal, E. M. (2021). Dietary lutein and cognitive function in adults: A meta-analysis of randomized controlled trials. <em>Molecules, 26</em>(19), 5794.",
-   "doi": "10.3390/molecules26195794"
+   "doi": "10.3390/molecules26195794",
+   "pmcid": "PMC8510423"
   }
  }
 }

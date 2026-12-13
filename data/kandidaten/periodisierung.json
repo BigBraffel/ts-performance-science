@@ -1,40 +1,24 @@
 {
  "abfrage": {
-  "von": "2026/11/21",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
- "neu_manuell": [
-  {
-   "pmid": "43081384",
-   "t": "Performance-Centred Weight Management: A Harm-Reduction Framework for Emerging Body Mass Interventions in Sport.",
-   "y": "2026",
-   "j": "J Funct Morphol Kinesiol",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.3390/jfmk11040484"
-  },
-  {
-   "pmid": "43081354",
-   "t": "Resistance Training for Hypertrophy in Trained Populations: A Narrative Review and Fatigue-Management Framework (2020-2026).",
-   "y": "2026",
-   "j": "J Funct Morphol Kinesiol",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.3390/jfmk11040454"
-  }
- ],
+ "neu_manuell": [],
  "neu_regel": {
-  "43129773": "S",
-  "43129750": "M",
-  "42950685": "S",
-  "42642023": "P"
+  "43140130": "P",
+  "42246228": "P",
+  "42044470": "P"
  },
  "geaendert": [],
- "vormerkungen": [],
- "bearbeitet": true,
+ "vormerkungen": [
+  {
+   "pmid": "43090668",
+   "t": "Acute Fatigue and Chronic Adaptations with Set-Termination and Intra-Set Rest Strategies in Resistance Training: An Umbrella Review.",
+   "y": "2026",
+   "j": "Life (Basel)",
+   "n": "Radar 10.12.2026"
+  }
+ ],
+ "bearbeitet": false,
  "thema": "periodisierung"
 }

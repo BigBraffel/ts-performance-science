@@ -1,40 +1,28 @@
 {
  "abfrage": {
-  "von": "2026/11/17",
-  "bis": "2026/12/04"
+  "von": "2026/12/04",
+  "bis": "2026/12/13"
  },
  "neu_manuell": [
   {
-   "pmid": "43056250",
-   "t": "Train hard, recover smart: the supplement framework to enhance exercise recovery in recreational and elite-level athletes.",
+   "pmid": "42642713",
+   "t": "Can Herbal Supplement Be a Suitable Alternative of Ferrous Iron Oral Therapy to Bypass Gastrointestinal Side Effects.",
    "y": "2026",
-   "j": "J Int Soc Sports Nutr",
+   "j": "Phytochem Anal",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.1080/15502783.2026.2763838"
-  },
-  {
-   "pmid": "40336483",
-   "t": "A comprehensive review on the bioactivity and pharmacological attributes of Withania somnifera.",
-   "y": "2026",
-   "j": "Nat Prod Res",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1080/14786419.2025.2499070"
+   "doi": "10.1002/pca.70088"
   }
  ],
  "neu_regel": {
-  "43097006": "S",
-  "43095730": "P",
-  "42951084": "P",
-  "40337958": "P"
+  "43067439": "P",
+  "42806777": "S",
+  "41943400": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "ashwagandha"
 }

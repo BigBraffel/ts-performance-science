@@ -1,0 +1,24 @@
+{
+ "abfrage": {
+  "von": "2026/12/09",
+  "bis": "2026/12/13"
+ },
+ "neu_manuell": [
+  {
+   "pmid": "43098088",
+   "t": "Selenium and selenocompounds. Selenite (Na(2)SeO(3)): Nutrient, drug and poison. How can selenite be both a selenium supplement and an oxidant drug? Why is it not yet classified as a drug (API)? and what evidence is there?",
+   "y": "2026",
+   "j": "J Trace Elem Med Biol",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.jtemb.2026.127986"
+  }
+ ],
+ "neu_regel": {},
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
+ "thema": "selen"
+}
