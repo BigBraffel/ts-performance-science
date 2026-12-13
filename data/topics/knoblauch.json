@@ -1,7 +1,7 @@
 {
  "id": "knoblauch",
  "title": "Knoblauch",
- "stand": "2026-12-08",
+ "stand": "2026-12-14",
  "lead": "Knoblauch-Kapseln und gealterter Knoblauchextrakt werden für Herz und Blutdruck beworben. Was zeigen Metaanalysen?",
  "kurz": "Knoblauch senkt den Blutdruck, besonders bei Bluthochdruck um etwa 8–9 mmHg, und verbessert Blutfette leicht; bei Gesunden sind die Effekte klein.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -29,7 +29,6 @@
    "p": "−5,1/−2,5 mmHg, bei Hochdruck −8,7/−6,1 mmHg.",
    "s": [
     "ried2016",
-    "saadh2024",
     "behrouz2026"
    ]
   },
@@ -50,10 +49,9 @@
    "ev": "hoch",
    "key": [
     "108 RCTs mit 7 137 Personen: Knoblauch verbesserte Blutfette, Blutzucker, Blutdruck sowie Marker für oxidativen Stress und Entzündung, vor allem bei ungünstigen Ausgangswerten; Gewicht und BMI unverändert (Behrouz et al., 2026).",
-    "20 Studien mit 970 Personen: Blutdruck −5,1/−2,5 mmHg, bei Bluthochdruck −8,7/−6,1 mmHg (Ried, 2016).",
-    "Gealterter Knoblauchextrakt bei Bluthochdruck, 9 RCTs: systolisch −4,03 mmHg (Saadh et al., 2024)."
+    "20 Studien mit 970 Personen: Blutdruck −5,1/−2,5 mmHg, bei Bluthochdruck −8,7/−6,1 mmHg (Ried, 2016)."
    ],
-   "critic": "Viele Studien mit einheitlicher Richtung; die Effekte sind bei erhöhten Ausgangswerten am größten und bei Gesunden klein.",
+   "critic": "Viele Studien mit einheitlicher Richtung; die Effekte sind bei erhöhten Ausgangswerten am größten und bei Gesunden klein. Eine Metaanalyse zu gealtertem Knoblauchextrakt bei Bluthochdruck (Saadh et al., 2024) wurde 2026 zurückgezogen und zählt nicht mehr als Beleg; die Kernaussage beruht weiter auf den übrigen Metaanalysen.",
    "figs": [
     {
      "id": "knob-bp",
@@ -74,13 +72,6 @@
        "es": -8.7,
        "lo": -13.0,
        "hi": -4.4
-      },
-      {
-       "l": "Gealterter Extrakt, Bluthochdruck",
-       "sub": "Saadh et al., 2024",
-       "es": -4.03,
-       "lo": -6.87,
-       "hi": -1.2
       }
      ],
      "opts": {
@@ -115,9 +106,9 @@
   },
   {
    "y": 2024,
-   "t": "Gealterter Extrakt bei Hochdruck",
-   "p": "9 RCTs.",
-   "tag": "conf",
+   "t": "Gealterter Extrakt bei Hochdruck – zurückgezogen",
+   "p": "9 RCTs; die Metaanalyse wurde 2026 zurückgezogen.",
+   "tag": "contra",
    "s": "saadh2024"
   },
   {
@@ -129,6 +120,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "14.12.2026",
+   "t": "Quellen-Check: Die Metaanalyse von Saadh et al. (2024) zu gealtertem Knoblauchextrakt wurde zurückgezogen. Aus Kurzfazit, Wirkungsübersicht, Befunden und Abbildung entfernt; Forschungsverlauf als zurückgezogen markiert. Die Blutdrucksenkung bleibt durch die übrigen Metaanalysen belegt."
+  },
   {
    "d": "08.12.2026",
    "t": "Erstfassung: PubMed-Sichtung von 206 Einträgen, 32 Übersichtsarbeiten nach Titel geprüft, ergänzt um gezielte Suche nach Metaanalysen und RCTs; 3 Quellen aufgenommen."
@@ -150,7 +145,6 @@
      "p": 970,
      "s": [
       "ried2016",
-      "saadh2024",
       "behrouz2026"
      ],
      "t": "−5,1/−2,5 mmHg; bei Hochdruck −8,7/−6,1 mmHg.",
@@ -197,11 +191,12 @@
   "saadh2024": {
    "short": "Saadh et al., 2024",
    "year": 2024,
-   "type": "Metaanalyse",
+   "type": "Metaanalyse (zurückgezogen)",
    "basis": "Abstract",
    "pmid": "39437887",
-   "apa": "Saadh, M. J., Kariem, M., Shukla, M., Ballal, S., Kumar, A., Chahar, M., Saini, S., Kapila, I. &amp; Hasaanzadeh, S. (2024). Effects of aged garlic extract on blood pressure in hypertensive patients: A systematic review and meta-analysis of randomized controlled trials. <em>Prostaglandins &amp; Other Lipid Mediators, 175</em>, 106914.",
-   "doi": "10.1016/j.prostaglandins.2024.106914"
+   "apa": "Saadh, M. J., Kariem, M., Shukla, M., Ballal, S., Kumar, A., Chahar, M., Saini, S., Kapila, I. &amp; Hasaanzadeh, S. (2024). Effects of aged garlic extract on blood pressure in hypertensive patients: A systematic review and meta-analysis of randomized controlled trials. <em>Prostaglandins &amp; Other Lipid Mediators, 175</em>, 106914. (Rückzug veröffentlicht 2026, <em>Prostaglandins &amp; Other Lipid Mediators, 186</em>, Artikel 107100)",
+   "doi": "10.1016/j.prostaglandins.2024.106914",
+   "flag": "zurückgezogen"
   }
  }
 }

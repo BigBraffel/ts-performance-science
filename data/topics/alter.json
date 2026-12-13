@@ -1,7 +1,7 @@
 {
  "id": "alter",
  "title": "Training im Alter",
- "stand": "2026-12-10",
+ "stand": "2026-12-14",
  "def": {
   "t": "Altern geht auch ohne chronische Erkrankung mit einem Verlust an Muskelmasse, Kraft und körperlicher Funktion einher; das senkt die Belastbarkeit und macht anfälliger für schwerwiegende Ereignisse. Training im Alter soll diesem Verlust entgegenwirken, vor allem durch Krafttraining. Multikomponententraining kombiniert mehrere Trainingsformen, typischerweise Ausdauer, Kraft und Gleichgewicht.",
   "s": [
@@ -97,6 +97,14 @@
     "yuan2026",
     "bouaziz2018"
    ]
+  },
+  {
+   "t": "Knochen: Gehen, Joggen und kombiniertes Training",
+   "ev": "niedrig",
+   "p": "Die Knochendichte stieg leicht, klinisch bedeutsam ab etwa 2–3 Stunden zügigem Gehen oder Joggen pro Woche; das Bruchrisiko sank möglicherweise.",
+   "s": [
+    "lu2026"
+   ]
   }
  ],
  "vars": [
@@ -111,9 +119,10 @@
     "49 Studien mit 1 328 Personen: Die fettfreie Masse nahm im Mittel um 1,1 kg [0,9; 1,2] zu; mehr Volumen brachte mehr, mit steigendem Alter fiel der Zuwachs geringer aus; hohe Heterogenität (I² 84 %) (Peterson et al., 2011).",
     "22 Studien mit sehr alten Menschen: Krafttraining steigerte die Kraft (ES 0,97 [0,50; 1,44]), auch bei über 80-Jährigen (ES 1,28 [0,28; 2,29]), und die Muskelgröße (ES 0,30 [0,10; 0,50]); die Griffkraft änderte sich nicht gesichert (Grgic et al., 2020).",
     "28 Studien: Krafttraining vergrößerte Beinmuskulatur (SMD 0,34 [0,16; 0,52]) und Faserquerschnitt (SMD 0,54 [0,24; 0,84]); die mit DXA gemessene Beinmagermasse änderte sich nicht gesichert (de Santana et al., 2024).",
-    "Ältere Erwachsene, 11 RCTs: Kreatin plus Krafttraining steigerte die Kraft stärker als Krafttraining allein (g = 0,31 [0,18; 0,45]; moderate Vertrauenswürdigkeit); Muskelmasse (g = 0,35 [−0,09; 0,78]) und körperliche Funktion (g = 0,47 [−0,08; 1,03]) nicht signifikant. Dosis, Ladephase und Dauer veränderten den Effekt nicht (Yao et al., 2026)."
+    "Ältere Erwachsene, 11 RCTs: Kreatin plus Krafttraining steigerte die Kraft stärker als Krafttraining allein (g = 0,31 [0,18; 0,45]; moderate Vertrauenswürdigkeit); Muskelmasse (g = 0,35 [−0,09; 0,78]) und körperliche Funktion (g = 0,47 [−0,08; 1,03]) nicht signifikant. Dosis, Ladephase und Dauer veränderten den Effekt nicht (Yao et al., 2026).",
+    "Mittleres und höheres Alter, 18 RCTs: Leichtes Training mit Blutflussrestriktion steigerte bei gleicher Last und gleichem Volumen Kraft (g = 0,82), Muskelmasse (g = 0,74) und körperliche Funktion (g = 0,97) stärker als leichtes Training ohne Restriktion; Nebenwirkungen wurden nur in 8 Studien erfasst, eine Thrombose trat auf (Lin et al., 2026)."
    ],
-   "critic": "Die Kraftwirkung ist über viele Analysen konsistent und groß. Der Muskelzuwachs ist kleiner und hängt von der Messmethode ab: Bildgebung des Muskels zeigt ihn, die Magermasse per DXA oft nicht (de Santana et al., 2024). Ein großer Teil des Kraftgewinns beruht vermutlich auf neuronaler Anpassung (siehe <a href=\"#maximalkraft\">Maximalkrafttraining</a>). Die Studien sind meist kurz und klein, die Heterogenität ist hoch; die Richtung des Effekts ist aber nicht strittig.",
+   "critic": "Die Kraftwirkung ist über viele Analysen konsistent und groß. Der Muskelzuwachs ist kleiner und hängt von der Messmethode ab: Bildgebung des Muskels zeigt ihn, die Magermasse per DXA oft nicht (de Santana et al., 2024). Ein großer Teil des Kraftgewinns beruht vermutlich auf neuronaler Anpassung (siehe <a href=\"#maximalkraft\">Maximalkrafttraining</a>). Die Studien sind meist kurz und klein, die Heterogenität ist hoch; die Richtung des Effekts ist aber nicht strittig. Training mit Blutflussrestriktion ist eine Option für Ältere, die keine schweren Lasten bewältigen; im Vergleich zu schwerem Training bringt es etwas weniger Kraft (siehe <a href=\"#maximalkraft\">Maximalkrafttraining</a>). Wegen der lückenhaften Sicherheitsdaten sind Manschettendruck und ein Thromboserisiko-Screening wichtig (Lin et al., 2026).",
    "figs": [
     {
      "id": "alt-kraft",
@@ -185,7 +194,8 @@
     "peterson2011",
     "grgic2020",
     "desantana2024",
-    "yao2026"
+    "yao2026",
+    "lin2026"
    ]
   },
   {
@@ -329,14 +339,15 @@
     "Cochrane-Review mit 108 RCTs und 23 407 Personen: Training senkte die Sturzrate um 23 % (RaR 0,77 [0,71; 0,83]; hohe Gewissheit) und die Zahl der Stürzenden um 15 %. Gleichgewichts- und funktionelle Übungen senkten die Sturzrate um 24 %, mehrere Trainingsformen kombiniert um 34 % (RaR 0,66 [0,50; 0,88]); für reines Krafttraining war der Effekt unsicher (Sherrington et al., 2019).",
     "88 Studien mit 19 478 Personen: Training senkte Stürze um 21 % (RaR 0,79 [0,73; 0,85]); Programme mit Gleichgewichtsanforderung und mehr als 3 Stunden pro Woche um 39 % (Sherrington et al., 2017).",
     "40 Langzeitstudien (≥ 1 Jahr) mit 21 868 Personen: Training senkte das Sturzrisiko (RR 0,88 [0,79; 0,98]) und verletzungsträchtige Stürze (RR 0,74 [0,62; 0,88]), Brüche tendenziell (RR 0,84 [0,71; 1,00]); Krankenhausaufenthalte und Sterblichkeit nicht gesichert. 2–3 Einheiten pro Woche erschienen optimal (de Souto Barreto et al., 2019).",
-    "Krafttraining verbesserte die körperliche Leistungsfähigkeit leicht (33 Studien, SMD 0,14 [0,05; 0,22]), die Gehgeschwindigkeit um 0,08 m/s und das Aufstehen vom Stuhl deutlich (SMD −0,94) (Liu &amp; Latham, 2009)."
+    "Krafttraining verbesserte die körperliche Leistungsfähigkeit leicht (33 Studien, SMD 0,14 [0,05; 0,22]), die Gehgeschwindigkeit um 0,08 m/s und das Aufstehen vom Stuhl deutlich (SMD −0,94) (Liu &amp; Latham, 2009).",
+    "Netzwerk-Metaanalyse mit 124 RCTs (18 429 Personen ab 40 Jahren): Zügiges Gehen oder Joggen und kombiniertes Ausdauer-Kraft-Training verbesserten die Knochendichte der Lendenwirbelsäule (je +0,013 g/cm²), an der Hüfte nur Gehen oder Joggen (+0,021 g/cm²). Klinisch bedeutsame Effekte zeigten sich ab etwa 400–600 MET-Minuten pro Woche (etwa 2–3 Stunden zügiges Gehen oder Joggen), mit umgekehrt U-förmigem Verlauf. Gemischtes Ausdauertraining (OR 0,29 [0,11; 0,78]) und Mind-Body-Training (OR 0,58 [0,36; 0,93]) senkten möglicherweise das Bruchrisiko (26 Studien); niedrige bis moderate Gewissheit (Lu et al., 2026)."
    ],
-   "critic": "Für Stürze ist die Evidenz die stärkste des ganzen Themas: hohe Gewissheit, viele Studien, übereinstimmende Analysen. Entscheidend ist das Gleichgewicht; reines Krafttraining ist für Sturzprävention allein nicht gesichert (Sherrington et al., 2019). Für die Sterblichkeit fanden RCTs keinen gesicherten Effekt (de Souto Barreto et al., 2019), während Beobachtungsstudien ein geringeres Sterberisiko bei Muskelkräftigung zeigen (siehe <a href=\"#koerpergewicht\">Körpergewichtstraining</a>). Wahrscheinlich ist die Studiendauer zu kurz und die Kontrollgruppen oft selbst aktiv, um Sterblichkeitseffekte in RCTs zu erfassen; Beobachtungsdaten sind dagegen anfällig für umgekehrte Kausalität.",
+   "critic": "Für Stürze ist die Evidenz die stärkste des ganzen Themas: hohe Gewissheit, viele Studien, übereinstimmende Analysen. Entscheidend ist das Gleichgewicht; reines Krafttraining ist für Sturzprävention allein nicht gesichert (Sherrington et al., 2019). Für die Sterblichkeit fanden RCTs keinen gesicherten Effekt (de Souto Barreto et al., 2019), während Beobachtungsstudien ein geringeres Sterberisiko bei Muskelkräftigung zeigen (siehe <a href=\"#koerpergewicht\">Körpergewichtstraining</a>). Wahrscheinlich ist die Studiendauer zu kurz und die Kontrollgruppen oft selbst aktiv, um Sterblichkeitseffekte in RCTs zu erfassen; Beobachtungsdaten sind dagegen anfällig für umgekehrte Kausalität. Für die Knochen liefert die große Netzwerk-Metaanalyse von Lu et al. (2026) erstmals eine Dosisangabe; die Effekte auf die Knochendichte sind klein, die Gewissheit überwiegend niedrig, und die Bruchdaten beruhen auf wenigen Studien.",
    "figs": [
     {
      "id": "alt-sturz",
      "title": "Training und Stürze",
-     "cap": "Rate- bzw. Risikoverhältnis mit 95-%-KI; Werte unter 1 = weniger Ereignisse mit Training.",
+     "cap": "Rate- bzw. Risikoverhältnis mit 95-%-KI; Werte unter 1 = weniger Ereignisse mit Training. Bei Lu et al. (2026) Odds Ratio mit 95-%-Kredibilitätsintervall aus einer Netzwerk-Metaanalyse.",
      "type": "forest",
      "data": [
       {
@@ -380,12 +391,28 @@
        "es": 0.84,
        "lo": 0.71,
        "hi": 1.0
+      },
+      {
+       "l": "Brüche, gemischtes Ausdauertraining",
+       "sub": "Lu et al., 2026",
+       "es": 0.29,
+       "lo": 0.11,
+       "hi": 0.78
+      },
+      {
+       "l": "Brüche, Mind-Body-Training",
+       "sub": "Lu et al., 2026",
+       "es": 0.58,
+       "lo": 0.36,
+       "hi": 0.93
       }
      ],
      "opts": {
-      "min": 0.4,
+      "min": 0,
       "max": 1.2,
       "ticks": [
+       0,
+       0.25,
        0.5,
        0.75,
        1
@@ -400,7 +427,8 @@
     "sherrington2019",
     "sherrington2017",
     "desouto2019",
-    "liu2009"
+    "liu2009",
+    "lu2026"
    ]
   },
   {
@@ -672,9 +700,27 @@
    "p": "Netzwerk-Metaanalyse: Auswahl nach Ziel.",
    "tag": "conf",
    "s": "yuan2026"
+  },
+  {
+   "y": 2026,
+   "t": "Bewegung und Knochen: erste Dosisangabe",
+   "p": "124 RCTs: Gehen oder Joggen und kombiniertes Training verbessern die Knochendichte, klinisch bedeutsam ab etwa 400–600 MET-Minuten pro Woche.",
+   "tag": "neu",
+   "s": "lu2026"
+  },
+  {
+   "y": 2026,
+   "t": "Blutflussrestriktion bei Älteren",
+   "p": "18 RCTs: mehr Kraft und Muskelmasse als gleich leichtes Training ohne Restriktion.",
+   "tag": "neu",
+   "s": "lin2026"
   }
  ],
  "changelog": [
+  {
+   "d": "14.12.2026",
+   "t": "PubMed: 2 neue Einträge gesichtet (nicht im Fokus), 1 Vormerkung ausgewertet und aufgenommen; dazu 2 Radar-Funde gesichtet, 1 aufgenommen. Neu: Netzwerk-Metaanalyse zu Training und Knochengesundheit (Lu et al., 2026) mit neuem Kurzfazit-Punkt und Ergänzung der Sturz-Abbildung um Bruchrisiken; Metaanalyse zur Blutflussrestriktion bei Älteren (Lin et al., 2026)."
+  },
   {
    "d": "10.12.2026",
    "t": "Metaanalyse zu Kreatin plus Krafttraining bei Älteren ergänzt (Yao et al., 2026)."
@@ -968,6 +1014,23 @@
    "apa": "Yao, L., Yang, D. &amp; Gao, J. (2026). Effects of resistance training combined with creatine supplementation on muscle strength, physical function, and muscle mass in older adults: A systematic review and three-level meta-analysis. <em>Frontiers in Nutrition, 13</em>, 1919884.",
    "doi": "10.3389/fnut.2026.1919884",
    "pmcid": "PMC13549873"
+  },
+  "lu2026": {
+   "short": "Lu et al., 2026",
+   "year": 2026,
+   "type": "Netzwerk-Metaanalyse",
+   "pmid": "42716561",
+   "doi": "10.1136/bmj-2026-100561",
+   "apa": "Lu, C., Li, L., Zhang, L., Gao, Q., Meng, J., Xue, Y., Jiang, H., Yuan, T., Qian, H., Bao, N., Luo, Z. &amp; Yang, X. (2026). Effect of exercise on bone health in middle aged and older adults: Hierarchical network meta-analysis of randomised trials. <em>BMJ, 394</em>, Artikel e100561.",
+   "basis": "Abstract"
+  },
+  "lin2026": {
+   "short": "Lin et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "doi": "10.3390/life16122106",
+   "apa": "Lin, X., Lin, Y. &amp; Ye, W. (2026). Effects of low-load blood flow restriction training on muscle strength, muscle mass, and physical function in middle-aged and older adults: A systematic review and meta-analysis. <em>Life, 16</em>(12), Artikel 2106.",
+   "basis": "Abstract"
   }
  },
  "kern": [

@@ -1,7 +1,7 @@
 {
  "id": "fette",
  "title": "Fette",
- "stand": "2026-12-10",
+ "stand": "2026-12-14",
  "lead": "Verbessert eine fettreiche oder ketogene Ernährung Ausdauer oder Kraft, senkt wenig Fett das Testosteron, und wie wirken gesättigte, ungesättigte und Transfette auf das Herz-Kreislauf-Risiko? Dazu: MCT-Öle. Zusammengefasst aus Metaanalysen, Cochrane-Reviews und Positionspapieren.",
  "kurz": "Ketogene Kost steigert die Fettverbrennung, aber nicht die Leistung; weniger gesättigte Fette senken Herz-Kreislauf-Ereignisse, Transfette sind klar ungünstig.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -546,13 +546,15 @@
    "key": [
     "ISSN: Sportler haben möglicherweise ein höheres Risiko für einen niedrigen Omega-3-Status. EPA und DHA können die Ausdauerkapazität und die Herz-Kreislauf-Funktion bei aerober Belastung verbessern, mit Krafttraining abhängig von Dosis und Dauer die Kraft steigern und Muskelkater mindern; ein Hypertrophievorteil bei jungen Erwachsenen ist nicht belegt (Jäger et al., 2025).",
     "Ausführlich mit Metaanalysen im Thema Omega-3.",
-    "Umbrella Review, 33 Übersichtsarbeiten zu Saatenölen und Omega-6: Mehr Omega-6 in RCTs änderte weder Sterblichkeit (RR 1,00 [0,88; 1,12]) noch Herz-Kreislauf-Ereignisse (RR 0,97 [0,81; 1,15]); niedrige Vertrauenswürdigkeit (Clemente-Suárez et al., 2026)."
+    "Umbrella Review, 33 Übersichtsarbeiten zu Saatenölen und Omega-6: Mehr Omega-6 in RCTs änderte weder Sterblichkeit (RR 1,00 [0,88; 1,12]) noch Herz-Kreislauf-Ereignisse (RR 0,97 [0,81; 1,15]); niedrige Vertrauenswürdigkeit (Clemente-Suárez et al., 2026).",
+    "EPA bei mittlerem bis hohem Herz-Kreislauf-Risiko, 9 Studien (584 Personen): keine signifikante Verbesserung der flussvermittelten Erweiterung (MD 0,47 % [−0,24; 1,18]; I² = 67,5 %); in explorativen Untergruppen Vorteil bei mehr als 12 Wochen Einnahme; keine Studie mit niedrigem Verzerrungsrisiko, Vertrauenswürdigkeit sehr niedrig (Tirandi et al., 2026)."
    ],
    "critic": "Hier nur das Positionspapier als Überblick; die kritische Einordnung der Einzelbefunde steht im Thema Omega-3.",
    "figs": [],
    "s": [
     "jager2025",
-    "clementesuarez2026"
+    "clementesuarez2026",
+    "tirandi2026"
    ]
   }
  ],
@@ -762,6 +764,10 @@
   }
  ],
  "changelog": [
+  {
+   "d": "14.12.2026",
+   "t": "PubMed: 3 neue Einträge gesichtet, 1 aufgenommen: Metaanalyse zu EPA und Gefäßfunktion bei Risikopersonen (Tirandi et al., 2026; kein signifikanter Effekt). Quellen-Check: Korrektur zu Yamada et al. (2025) betrifft nur die Interessenkonflikt-Erklärung."
+  },
   {
    "d": "10.12.2026",
    "t": "Umbrella Review zu Saatenölen und Omega-6 ergänzt: kein Hinweis auf Schaden."
@@ -1400,6 +1406,15 @@
    "apa": "Clemente-Suárez, V. J., Yáñez-Sepúlveda, R., López-Gil, J. F., Martín-Rodríguez, A., Villanueva-Tobaldo, C. V. &amp; Tornero-Aguilera, J. F. (2026). Seed oils, dietary linoleic acid, and Omega-6 biomarkers in adult health: An umbrella review of systematic reviews and meta-analyses. <em>Nutrients, 18</em>(22), 3802.",
    "doi": "10.3390/nu18223802",
    "pmcid": "PMC13806453"
+  },
+  "tirandi2026": {
+   "short": "Tirandi et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "pmid": "43044997",
+   "doi": "10.1016/j.vph.2026.107724",
+   "apa": "Tirandi, A., Ministrini, S., Künzli, A., Bengs, S., Liberale, L., Montecucco, F., Lüscher, T. F. &amp; Camici, G. G. (2026). Effect of eicosapentaenoic acid supplementation on endothelial dysfunction in subjects with moderate-to-high cardiovascular risk: A systematic review and meta-analysis. <em>Vascular Pharmacology, 165</em>, Artikel 107724.",
+   "basis": "Abstract"
   }
  }
 }

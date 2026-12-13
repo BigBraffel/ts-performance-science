@@ -1,7 +1,7 @@
 {
  "id": "citrullin",
  "title": "Citrullin",
- "stand": "2026-12-04",
+ "stand": "2026-12-14",
  "lead": "Verbessert Citrullin die Kraftausdauer, die Ausdauerleistung oder die Erholung, wirkt es auf Blutdruck und Gefäße, und wie schneidet es im Vergleich zu Arginin ab? Zusammengefasst aus Metaanalysen und systematischen Reviews.",
  "kurz": "Citrullin verbessert die Kraftausdauer etwas und senkt den Blutdruck um einige mmHg, wirkt aber nicht auf Maximalkraft und Ausdauer.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -239,9 +239,10 @@
     "8 Studien, 176 Personen: flussvermittelte Gefäßerweiterung +1,81 [0,76; 2,85], Pulswellengeschwindigkeit nicht signifikant (−0,14 [−0,45; 0,17]) (Luo et al., 2025).",
     "Wassermelone (16 Studien): systolisch −5,53 mmHg [−8,99; −2,06], diastolisch −2,55 mmHg; hohe Heterogenität (I² = 89,7 %), niedrige Evidenzsicherheit (Lei et al., 2026).",
     "Frauen nach der Menopause (12 Studien, 360 Frauen): meist niedrigerer systolischer Blutdruck, uneinheitliche Effekte auf Gefäßsteifigkeit und Stoffwechsel, keine Nebenwirkungen berichtet (Bahari et al., 2026).",
-    "Blutdruck nach dem Training (6 RCTs, überwiegend Bluthochdruck-Patienten mit Ausdauertraining): Citrullinmalat vor dem Training senkte den systolischen Blutdruck in der ersten Stunde danach um zusätzlich 9,02 mmHg [−16,22; −1,82] und im 24-Stunden-Mittel um 8,80 mmHg (systolisch) bzw. 7,08 mmHg (diastolisch); Messungen nach 5 und 10 Minuten uneinheitlich; zu reinem L-Citrullin nur 1 Studie (Xiao et al., 2026)."
+    "Blutdruck nach dem Training (6 RCTs, überwiegend Bluthochdruck-Patienten mit Ausdauertraining): Citrullinmalat vor dem Training senkte den systolischen Blutdruck in der ersten Stunde danach um zusätzlich 9,02 mmHg [−16,22; −1,82] und im 24-Stunden-Mittel um 8,80 mmHg (systolisch) bzw. 7,08 mmHg (diastolisch); Messungen nach 5 und 10 Minuten uneinheitlich; zu reinem L-Citrullin nur 1 Studie (Xiao et al., 2026).",
+    "Frauen nach der Menopause, 13 RCTs (246 Frauen; L-Citrullin oder Nitrat): kein signifikanter Effekt auf die flussvermittelte Erweiterung (MD 0,99 Prozentpunkte [−0,95; 2,93]) und den Blutdruck (systolisch −1,96 mmHg [−4,00; 0,08]); Pulswellengeschwindigkeit grenzwertig niedriger (−0,35 m/s [−0,69; 0,00]), nicht robust; in der L-Citrullin-Untergruppe flussvermittelte Erweiterung +1,62 [0,32; 2,92] (Lemos et al., 2026)."
    ],
-   "critic": "Die erste Analyse mit nur 5 Interventionen fand keinen Effekt; alle späteren, größeren Analysen fanden eine Senkung des systolischen Blutdrucks um etwa 4 mmHg. Die neueren Befunde sind wahrscheinlicher, sie stützen sich aber zum Teil auf ähnliche, kleine Studien, oft bei Älteren oder Übergewichtigen. Eine weitere Metaanalyse zum Blutdruck wurde zurückgezogen und ist nicht berücksichtigt. Für junge, normotensive Sportler ist der Nutzen kaum untersucht. Die verstärkte Blutdrucksenkung nach dem Training (Xiao et al., 2026) ist deutlich größer als die Dauereffekte, beruht aber auf 6 kleinen Akutstudien fast nur bei medikamentös behandelten Bluthochdruck-Patienten; für gesunde Sportler ist sie nicht belegt.",
+   "critic": "Die erste Analyse mit nur 5 Interventionen fand keinen Effekt; alle späteren, größeren Analysen fanden eine Senkung des systolischen Blutdrucks um etwa 4 mmHg. Die neueren Befunde sind wahrscheinlicher, sie stützen sich aber zum Teil auf ähnliche, kleine Studien, oft bei Älteren oder Übergewichtigen. Eine weitere Metaanalyse zum Blutdruck wurde zurückgezogen und ist nicht berücksichtigt. Für junge, normotensive Sportler ist der Nutzen kaum untersucht. Die verstärkte Blutdrucksenkung nach dem Training (Xiao et al., 2026) ist deutlich größer als die Dauereffekte, beruht aber auf 6 kleinen Akutstudien fast nur bei medikamentös behandelten Bluthochdruck-Patienten; für gesunde Sportler ist sie nicht belegt. Bei Frauen nach der Menopause fand die neue Metaanalyse (Lemos et al., 2026) für Citrullin und Nitrat zusammen keinen gesicherten Blutdruck- oder Gefäßeffekt, für L-Citrullin allein aber eine bessere Gefäßerweiterung; die Evidenz ist von niedriger Vertrauenswürdigkeit.",
    "figs": [
     {
      "id": "cit-blutdruck",
@@ -400,7 +401,8 @@
     "luo2025g",
     "lei2026",
     "bahari2026",
-    "xiao2026"
+    "xiao2026",
+    "lemos2026"
    ]
   },
   {
@@ -638,9 +640,20 @@
    "p": "Erste Metaanalyse (6 RCTs): systolisch rund −9 mmHg zusätzlich, vor allem bei Bluthochdruck.",
    "tag": "neu",
    "s": "xiao2026"
+  },
+  {
+   "y": 2026,
+   "t": "Gefäße nach der Menopause",
+   "p": "13 RCTs: kaum gesicherte Effekte von Citrullin und Nitrat; Gefäßerweiterung mit L-Citrullin verbessert.",
+   "tag": "conf",
+   "s": "lemos2026"
   }
  ],
  "changelog": [
+  {
+   "d": "14.12.2026",
+   "t": "Widerspruchs-Radar: 1 neue Metaanalyse aufgenommen (Lemos et al., 2026): Bei Frauen nach der Menopause verbesserte L-Citrullin die Gefäßerweiterung; Blutdruck und Gefäßsteifigkeit nicht gesichert. Wirkungsübersicht (Gefäßfunktion, Gefäßsteifigkeit) ergänzt."
+  },
   {
    "d": "04.12.2026",
    "t": "PubMed: 2 neue Einträge gesichtet, 1 aufgenommen. Neu: Metaanalyse zur Blutdrucksenkung nach dem Training mit Citrullinmalat (Xiao et al., 2026) mit Abbildung und neuer Wirkung „Blutdrucksenkung nach dem Training“ (Bewertung C)."
@@ -884,9 +897,10 @@
      "p": 176,
      "s": [
       "smeets2022",
-      "luo2025g"
+      "luo2025g",
+      "lemos2026"
      ],
-     "t": "+0,9 Prozentpunkte bei längerer Einnahme bzw. +1,81; akut kein Effekt.",
+     "t": "+0,9 Prozentpunkte bei längerer Einnahme bzw. +1,81; bei Frauen nach der Menopause mit L-Citrullin +1,62; akut kein Effekt.",
      "v": "gefaesse",
      "pop": "alle"
     },
@@ -900,9 +914,10 @@
      "p": 176,
      "s": [
       "luo2025g",
-      "bahari2026"
+      "bahari2026",
+      "lemos2026"
      ],
-     "t": "−0,14, nicht signifikant; bei Frauen nach der Menopause uneinheitlich.",
+     "t": "−0,14, nicht signifikant; bei Frauen nach der Menopause −0,35 m/s [−0,69; 0,00], grenzwertig und nicht robust (Citrullin oder Nitrat).",
      "v": "gefaesse",
      "pop": "aelter"
     },
@@ -1228,7 +1243,7 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "43045014",
-   "apa": "Lei, Y., Diao, J., Xu, M., Huang, N. &amp; Jiang, Q. (2026). Watermelon supplementation lowers blood pressure: A systematic review and meta-analysis of randomized controlled trials. <em>The Journal of Nutrition, None</em>, Artikel 101944.",
+   "apa": "Lei, Y., Diao, J., Xu, M., Huang, N. &amp; Jiang, Q. (2026). Watermelon supplementation lowers blood pressure: A systematic review and meta-analysis of randomized controlled trials. <em>The Journal of Nutrition</em>, Artikel 101944.",
    "doi": "10.1016/j.tjnut.2026.101944"
   },
   "bahari2026": {
@@ -1258,6 +1273,15 @@
    "pmid": "17953788",
    "apa": "Moinard, C., Nicolis, I., Neveux, N., Darquy, S., Bénazeth, S. &amp; Cynober, L. (2008). Dose-ranging effects of citrulline administration on plasma amino acids and hormonal patterns in healthy subjects: The Citrudose pharmacokinetic study. <em>British Journal of Nutrition, 99</em>(4), 855–862.",
    "doi": "10.1017/S0007114507841110"
+  },
+  "lemos2026": {
+   "short": "Lemos et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "pmid": "43162158",
+   "doi": "10.1017/S0007114526109659",
+   "apa": "Lemos, M. J., Ayesha, A., Lopes de Mattos, I. L., Díaz-Hermosilla, C., Bhaskar, Y., Fonseca Queiroz, L., Benigna Sales Armstrong, B., Hernandez Ruano, A., Fairbanks, F. &amp; Ruano, R. (2026). Effects of nitric oxide precursor supplementation on vascular function in postmenopausal women: A systematic review and meta-analysis of randomized controlled trials. <em>British Journal of Nutrition</em>. Vorab-Onlinepublikation.",
+   "basis": "Abstract"
   }
  },
  "dosis": [

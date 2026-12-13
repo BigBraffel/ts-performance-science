@@ -147,6 +147,33 @@
    ],
    "33433148": [
     "35029596"
+   ],
+   "21606866": [
+    "Med Sci Sports Exerc. 2012 Mar;44(3):558-9"
+   ],
+   "22215165": [
+    "JAMA. 2012 Mar 14;307(10):1028"
+   ],
+   "30770070": [
+    "32129171"
+   ],
+   "35233712": [
+    "35467302"
+   ],
+   "35464040": [
+    "35799587"
+   ],
+   "38163998": [
+    "39208274"
+   ],
+   "38966098": [
+    "41789013"
+   ],
+   "39437887": [
+    "42527229"
+   ],
+   "40416032": [
+    "43162919"
    ]
   },
   "preprints": {
@@ -369,9 +396,18 @@
    "W7163438776": "aufgenommen 10.12.2026",
    "W7213104362": "ausgeschlossen (Titelsichtung: Population/Frage außerhalb des Fokus) 10.12.2026",
    "W7167945507": "ausgeschlossen (Titelsichtung: Population/Frage außerhalb des Fokus) 10.12.2026",
-   "W7212449758": "ausgeschlossen (Titelsichtung: Population/Frage außerhalb des Fokus) 10.12.2026"
+   "W7212449758": "ausgeschlossen (Titelsichtung: Population/Frage außerhalb des Fokus) 10.12.2026",
+   "W7250381660": "ausgeschlossen (Titelsichtung: Sarkopenie-Population) 14.12.2026",
+   "W7250212343": "aufgenommen 14.12.2026 (alter: lin2026)",
+   "W7250198256": "aufgenommen 14.12.2026 (citrullin: lemos2026)",
+   "W4409108354": "aufgenommen 14.12.2026 (hypertrophie, maximalkraft: remmert2026)",
+   "W7250366415": "aufgenommen 14.12.2026 (koffein: alsowayan2026)",
+   "W7250387736": "aufgenommen 14.12.2026 (koffein: huang2026)",
+   "W7250240814": "aufgenommen 14.12.2026 (regeneration: cui2026)"
   },
-  "volltext": {}
+  "volltext": {
+   "36622555": "Werte bestätigt; KI, Studienzahlen, Trainierte vs. Untrainierte und Publikationsbias ergänzt (14.12.2026)"
+  }
  },
  "openalex_ids": {
   "10.1136/bjsports-2020-102955": "W3108106255",

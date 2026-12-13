@@ -2,6 +2,43 @@
  "hinweis": "Bei jeder Aktualisierung wird eine wichtige neue Arbeit ausführlicher besprochen: Was wurde untersucht, wie belastbar ist es, was folgt daraus? Grundlage ist der Abstract, sofern nicht anders angegeben.",
  "items": [
   {
+   "datum": "2026-12-14",
+   "thema": "hypertrophie",
+   "titel": "Wie viele Sätze pro Einheit lohnen sich? Für Kraft wenige, für Muskelwachstum deutlich mehr",
+   "quelle": {
+    "short": "Remmert et al., 2026",
+    "year": 2026,
+    "type": "Metaregression",
+    "pmid": "43155272",
+    "doi": "10.1007/s40279-026-02590-6",
+    "apa": "Remmert, J. F., Pelland, J. C., Robinson, Z. P., Hinson, S. R. &amp; Zourdos, M. C. (2026). Is there too much of a good thing? Meta-regressions of the effect of per-session volume on hypertrophy and strength: A systematic review. <em>Sports Medicine</em>. Vorab-Onlinepublikation.",
+    "basis": "Abstract"
+   },
+   "frage": "Wie hängen die Zuwächse an Muskelmasse und Kraft von der Zahl der Sätze pro Trainingseinheit ab, und ab wann bringen weitere Sätze keinen erkennbaren Vorteil mehr?",
+   "methode": [
+    "Systematischer Review mit mehrstufigen Bayes-Metaregressionen, getrennt für Hypertrophie und Kraft; alle Modelle bereinigt um Interventionsdauer und Trainingsstatus.",
+    "Jeder Satz wurde als direkt oder indirekt eingestuft; indirekte Sätze wurden in drei Varianten gezählt („total“ = 1, „fractional“ = 0,5, „direct“ = 0).",
+    "Als Schwelle diente der Punkt, ab dem ein weiterer Satz nicht mehr mit über 50 % Wahrscheinlichkeit einen Unterschied größer als die kleinste nachweisbare Effektgröße bringt."
+   ],
+   "ergebnis": [
+    "Die Wahrscheinlichkeit eines positiven Zusammenhangs zwischen Sätzen pro Einheit und Zuwachs lag für Kraft und Hypertrophie jeweils bei 100 %.",
+    "Beide Kurven zeigen abnehmenden Ertrag: Für Kraft war ab etwa 2 direkten Sätzen pro Einheit kein weiterer Vorteil erkennbar, für Hypertrophie ab etwa 11 Sätzen (indirekte Sätze halb gezählt).",
+    "Bei der Kraft nahm der Ertrag deutlich stärker ab als bei der Hypertrophie."
+   ],
+   "staerken": [
+    "Erste Metaregression speziell zum Volumen pro Einheit, ergänzend zur Wochenvolumen-Analyse derselben Arbeitsgruppe (Pelland et al., 2026).",
+    "Unterscheidet direkte und indirekte Sätze und prüft verschiedene Zählweisen.",
+    "Bereinigt um Studiendauer und Trainingsstatus."
+   ],
+   "schwaechen": [
+    "Die Zahl der eingeschlossenen Studien und Teilnehmenden steht nicht im Abstract.",
+    "Die Gewichtung indirekter Sätze mit 0,5 ist nicht empirisch abgeleitet; ein anderer Wert würde die Schwellen verschieben.",
+    "Für sehr hohe Satzzahlen pro Einheit gibt es kaum Daten; ob noch mehr Sätze schaden oder nützen, bleibt offen.",
+    "Metaregressionen über Studien hinweg sind beobachtend; die Schwellen sind Schätzungen, keine Grenzwerte."
+   ],
+   "praxis": "Für Kraft reichen wenige harte Sätze pro Muskel und Einheit, mehr Volumen lohnt sich eher über zusätzliche Einheiten. Für Muskelwachstum können es mehr sein – bis etwa 11 Sätze pro Muskel und Einheit war noch ein Nutzen erkennbar. Wer mehr Volumen braucht, verteilt es besser auf mehrere Tage (siehe Hypertrophie und Maximalkrafttraining)."
+  },
+  {
    "datum": "2026-12-10",
    "thema": "dehnen",
    "titel": "Schützt Dehnen vor Verletzungen? Die bisher größte Metaanalyse sagt nein",
@@ -11,7 +48,7 @@
     "type": "Metaanalyse",
     "basis": "Abstract",
     "pmid": "43066902",
-    "apa": "Afonso, J., Martins, R., Thapa, R. K., Lohmann, L. H., Andrade, R., Behm, D. G., Tilp, M., Blazevich, A. J., Warneke, K., Pizzari, T., Pizarro, A. &amp; Ramirez-Campillo, R. (2026). How effective is stretching for injury prevention? A large-scale systematic review with meta-analysis. <em>Sports Medicine, None</em>, 10.1007/s40279–026–02559–5.",
+    "apa": "Afonso, J., Martins, R., Thapa, R. K., Lohmann, L. H., Andrade, R., Behm, D. G., Tilp, M., Blazevich, A. J., Warneke, K., Pizzari, T., Pizarro, A. &amp; Ramirez-Campillo, R. (2026). How effective is stretching for injury prevention? A large-scale systematic review with meta-analysis. <em>Sports Medicine</em>. Vorab-Onlinepublikation.",
     "doi": "10.1007/s40279-026-02559-5"
    },
    "frage": "Senkt regelmäßiges Dehnen das Risiko für Sportverletzungen – im Vergleich zu keinem Programm oder zu anderen Maßnahmen?",

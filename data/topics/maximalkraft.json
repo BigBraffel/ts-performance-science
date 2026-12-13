@@ -3,7 +3,7 @@
  "title": "Maximalkrafttraining",
  "lead": "Welche Trainingsgestaltung steigert das Einwiederholungsmaximum (1RM) am stärksten? Zusammengefasst aus Metaanalysen, systematischen Reviews und einem aktuellen Positionspapier. Die Bewertung folgt der Evidenzhierarchie: Übersichtsarbeiten über viele Studien wiegen mehr als Einzelbefunde, neuere Analysen mit mehr Daten mehr als ältere.",
  "kurz": "Für Maximalkraft wirken schwere Lasten am stärksten, mehr Volumen hilft mit abnehmendem Ertrag, und Training bis zum Muskelversagen ist nicht nötig.",
- "stand": "2026-12-10",
+ "stand": "2026-12-14",
  "rxlead": "Für gesunde Erwachsene mit Trainingserfahrung, abgeleitet aus den unten bewerteten Arbeiten. Die Werte sind Orientierungsbereiche, keine festen Regeln; das aktuelle ACSM-Positionspapier betont, dass Regelmäßigkeit wichtiger ist als die exakte Feinabstimmung.",
  "rx": [
   {
@@ -338,9 +338,10 @@
     "Bei Trainierten genügt 1 Satz pro Woche für signifikante 1RM-Zuwächse, ca. +12 kg über 5 Studien (Androulakis-Korakakis et al., 2020).",
     "Kurzfristig wirkten Einsatz- und Mehrsatztraining gleich; bei längeren Interventionen und bei Fortgeschrittenen war Mehrsatztraining überlegen (Fröhlich et al., 2010).",
     "Übersicht zu Minimaldosen: Wochenend-Training und Einsatztraining sind am besten belegt; kleine Volumina sind deutlich besser als kein Krafttraining (Nuzzo et al., 2024).",
-    "Für Anfänger genügt in den ersten 12 Wochen eine Einheit pro Woche mit weniger als 3 Sätzen je Mehrgelenksübung, auch unter 50 % 1RM (Behm et al., 2024)."
+    "Für Anfänger genügt in den ersten 12 Wochen eine Einheit pro Woche mit weniger als 3 Sätzen je Mehrgelenksübung, auch unter 50 % 1RM (Behm et al., 2024).",
+    "Pro Einheit: Mehr direkte Sätze pro Muskel und Einheit steigerten den Kraftzuwachs, mit stark abnehmendem Ertrag; ab etwa 2 direkten Sätzen pro Einheit war ein weiterer Vorteil nicht mehr erkennbar. Der Ertrag nahm bei der Kraft deutlich stärker ab als bei der Hypertrophie (Remmert et al., 2026)."
    ],
-   "critic": "Über 17 Jahre und unterschiedliche Methoden hinweg dasselbe Muster, daher Evidenz hoch für die Form der Kurve. Unsicher bleibt, wo genau das Plateau liegt: Lyristakis et al. werteten überwiegend Untrainierte aus und konnten für Trainierte keinen klaren Zusammenhang mit absoluter Kraft zeigen. Pelland et al. zählen indirekte Sätze halb; diese Zählweise erklärte die Daten am besten.",
+   "critic": "Über 17 Jahre und unterschiedliche Methoden hinweg dasselbe Muster, daher Evidenz hoch für die Form der Kurve. Unsicher bleibt, wo genau das Plateau liegt: Lyristakis et al. werteten überwiegend Untrainierte aus und konnten für Trainierte keinen klaren Zusammenhang mit absoluter Kraft zeigen. Pelland et al. zählen indirekte Sätze halb; diese Zählweise erklärte die Daten am besten. Die Metaregression zum Volumen pro Einheit (Remmert et al., 2026) passt dazu: Für die Kraft flacht der Nutzen schon nach wenigen direkten Sätzen pro Einheit ab. Sie zeigt einen Punkt, ab dem kein Vorteil mehr erkennbar ist, keinen Schaden; zu sehr hohen Satzzahlen fehlen Daten.",
    "figs": [
     {
      "id": "fig-krieger",
@@ -567,7 +568,8 @@
     "androulakis2020",
     "frohlich2010",
     "nuzzo2024m",
-    "behm2024"
+    "behm2024",
+    "remmert2026"
    ]
   },
   {
@@ -720,9 +722,11 @@
     "Wie viel Geschwindigkeit im Satz verloren geht (ein Maß für die Nähe zum Versagen), beeinflusste den Kraftzuwachs nicht; höhere Geschwindigkeitsverluste förderten nur die Hypertrophie (Jukic et al., 2023).",
     "Als kontinuierliche Größe (Wiederholungen in Reserve) hatte die Nähe zum Versagen keinen relevanten Einfluss auf Kraft (Robinson et al., 2024).",
     "Positionspapier 2026: Training bis zur momentanen Ermüdung beeinflusste die Ergebnisse nicht durchgängig (Currier et al., 2026).",
-    "Kein Unterschied insgesamt (SMD −0,20; p = 0,239); bei ungleichem Volumen Vorteil ohne Versagen (SMD −0,61; p = 0,025) (Vieira et al., 2021)."
+    "Kein Unterschied insgesamt (SMD −0,20; p = 0,239); bei ungleichem Volumen Vorteil ohne Versagen (SMD −0,61; p = 0,025) (Vieira et al., 2021).",
+    "Umbrella Review mit 33 Übersichtsarbeiten (30 mit kritisch niedriger methodischer Qualität): Training ohne Versagen verursachte akut weniger neuromuskuläre Ermüdung und geringeres Anstrengungsempfinden; die langfristigen Befunde hingen von Zielgröße und Programm ab (Pang &amp; Li, 2026).",
+    "Trainierte, 12 RCTs: Ein geringerer Geschwindigkeitsverlust im Satz (also weiter weg vom Versagen) verbesserte Sprung und Sprint etwas stärker als ein höherer (g = 0,29 [0,17; 0,42]); signifikant für 10 vs. 30 % und 10 vs. 20 %, nicht für 20 vs. 40 % Geschwindigkeitsverlust (Zhang et al., 2026)."
    ],
-   "critic": "Fünf Übersichtsarbeiten mit unterschiedlichen Methoden kommen zum selben Ergebnis, daher Evidenz hoch. Die ältere Analyse meldete zunächst einen kleinen Vorteil ohne Versagen, korrigierte das aber per Erratum auf keinen Unterschied; neuere, größere Analysen zeigen ebenfalls keinen Unterschied, solange das Volumen angeglichen ist. Versagenstraining bringt für die Maximalkraft also keinen Vorteil. Einschränkung: In vielen Studien musste die Nähe zum Versagen nachträglich geschätzt werden.",
+   "critic": "Fünf Übersichtsarbeiten mit unterschiedlichen Methoden kommen zum selben Ergebnis, daher Evidenz hoch. Die ältere Analyse meldete zunächst einen kleinen Vorteil ohne Versagen, korrigierte das aber per Erratum auf keinen Unterschied; neuere, größere Analysen zeigen ebenfalls keinen Unterschied, solange das Volumen angeglichen ist. Versagenstraining bringt für die Maximalkraft also keinen Vorteil. Einschränkung: In vielen Studien musste die Nähe zum Versagen nachträglich geschätzt werden. Für Sprung und Sprint bei Trainierten spricht eine neue Metaanalyse sogar leicht für Sätze mit geringem Geschwindigkeitsverlust (Zhang et al., 2026), also deutlich vor dem Versagen; die Vertrauenswürdigkeit war niedrig bis moderat.",
    "figs": [
     {
      "id": "fig-fail",
@@ -778,7 +782,9 @@
     "jukic2023",
     "robinson2024",
     "acsm2026",
-    "vieira2021"
+    "vieira2021",
+    "pang2026",
+    "zhang2026"
    ]
   },
   {
@@ -991,9 +997,10 @@
     "Cluster-Sätze und klassische Sätze wirkten gleich auf Kraft (ES −0,05 [−0,21; 0,11]) und Hypertrophie, Cluster-Sätze bei weniger Ermüdung (Davies et al., 2021).",
     "Alternative Satzstrukturen (Cluster, Pausenumverteilung) hatten keinen relevanten Einfluss auf Kraft (SMD −0,06) und Hypertrophie, verbesserten aber Geschwindigkeit und Schnellkraft (Jukic et al., 2021).",
     "Supramaximales exzentrisches Training war für das 1RM im Unterkörper nicht wirksamer als klassisches Training (0,33 [−0,20; 0,79]) (Buskard et al., 2018).",
-    "Schwungradtraining war schwerkraftbasiertem Training bei der Kraft nicht überlegen (SMD −0,05 [−0,51; 0,40]) (Vicens-Bordas et al., 2018)."
+    "Schwungradtraining war schwerkraftbasiertem Training bei der Kraft nicht überlegen (SMD −0,05 [−0,51; 0,40]) (Vicens-Bordas et al., 2018).",
+    "Mannschaftssportler, 13 Studien (324 Personen): Schwungrad- und klassisches Krafttraining unterschieden sich nicht bei Maximalkraft (1RM) und Sprint; Schwungradtraining verbesserte Sprungkraft (SMD 2,58 [0,91; 4,26]) und Richtungswechsel (SMD −0,21 [−0,37; −0,04]) stärker; hohe Heterogenität (Eidiyan-Kakhki et al., 2026)."
    ],
-   "critic": "Neuer Widerspruch: Die Metaanalysen zum 1RM finden einen kleinen Vorteil, das Positionspapier von 2026 auf Basis von 137 Reviews keinen durchgängigen Effekt. Das Positionspapier steht in der Evidenzhierarchie höher und ist neuer, fasst aber viele Zielgrößen zusammen; die spezifischen 1RM-Analysen zeigen kleine Effekte mit Intervallen nahe 0. Wahrscheinlichste Lesart: Periodisierung kann das 1RM leicht verbessern, ist aber kein entscheidender Faktor. Für Spezialmethoden gibt es bei Untrainierten bis mäßig Trainierten keinen Vorteil; Hochtrainierte sind kaum untersucht. Ergänzung: Auch direkte Vergleiche von linearer und undulierender Periodisierung (Harries et al., 2015) und Spezialmethoden wie Cluster-Sätze, Schwungrad oder supramaximale Exzentrik zeigen keinen Kraftvorteil. Zudem ist Periodisierung uneinheitlich definiert. Das stützt die Lesart des Positionspapiers: geplante Variation ist sinnvoll, aber kein entscheidender Faktor.",
+   "critic": "Neuer Widerspruch: Die Metaanalysen zum 1RM finden einen kleinen Vorteil, das Positionspapier von 2026 auf Basis von 137 Reviews keinen durchgängigen Effekt. Das Positionspapier steht in der Evidenzhierarchie höher und ist neuer, fasst aber viele Zielgrößen zusammen; die spezifischen 1RM-Analysen zeigen kleine Effekte mit Intervallen nahe 0. Wahrscheinlichste Lesart: Periodisierung kann das 1RM leicht verbessern, ist aber kein entscheidender Faktor. Für Spezialmethoden gibt es bei Untrainierten bis mäßig Trainierten keinen Vorteil; Hochtrainierte sind kaum untersucht. Ergänzung: Auch direkte Vergleiche von linearer und undulierender Periodisierung (Harries et al., 2015) und Spezialmethoden wie Cluster-Sätze, Schwungrad oder supramaximale Exzentrik zeigen keinen Kraftvorteil. Zudem ist Periodisierung uneinheitlich definiert. Das stützt die Lesart des Positionspapiers: geplante Variation ist sinnvoll, aber kein entscheidender Faktor. Die neue Schwungrad-Analyse bei Mannschaftssportlern bestätigt für die Maximalkraft keinen Vorteil; der berichtete Sprungkraft-Effekt (SMD 2,58) ist ungewöhnlich groß und das Intervall für die Kraft extrem breit, was auf heterogene, kleine Studien hinweist.",
    "figs": [
     {
      "id": "fig-per",
@@ -1105,7 +1112,8 @@
     "davies2021",
     "jukic2021",
     "buskard2018",
-    "vicens2018"
+    "vicens2018",
+    "eidiyan2026"
    ]
   },
   {
@@ -2013,6 +2021,44 @@
    "apa": "Bao, J., Liu, X., Huang, Y., Liu, X. &amp; Wang, Z. (2026). Relative effectiveness of different resistance training modalities on lower-body strength and explosive power: A systematic review and network meta-analysis. <em>Frontiers in Physiology, 17</em>, 1823323.",
    "doi": "10.3389/fphys.2026.1823323",
    "pmcid": "PMC13364572"
+  },
+  "remmert2026": {
+   "short": "Remmert et al., 2026",
+   "year": 2026,
+   "type": "Metaregression",
+   "pmid": "43155272",
+   "doi": "10.1007/s40279-026-02590-6",
+   "apa": "Remmert, J. F., Pelland, J. C., Robinson, Z. P., Hinson, S. R. &amp; Zourdos, M. C. (2026). Is there too much of a good thing? Meta-regressions of the effect of per-session volume on hypertrophy and strength: A systematic review. <em>Sports Medicine</em>. Vorab-Onlinepublikation.",
+   "basis": "Abstract"
+  },
+  "pang2026": {
+   "short": "Pang &amp; Li, 2026",
+   "year": 2026,
+   "type": "Umbrella Review",
+   "pmid": "43090668",
+   "doi": "10.3390/life16111847",
+   "pmcid": "PMC13803328",
+   "apa": "Pang, K. &amp; Li, Z. (2026). Acute fatigue and chronic adaptations with set-termination and intra-set rest strategies in resistance training: An umbrella review. <em>Life, 16</em>(11), Artikel 1847.",
+   "basis": "Abstract"
+  },
+  "zhang2026": {
+   "short": "Zhang et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "pmid": "42903080",
+   "doi": "10.3389/fphys.2026.1893020",
+   "pmcid": "PMC13680193",
+   "apa": "Zhang, J., Zhang, S., Cui, Y., Huang, Y., Dan, Y., Wu, X., Ye, X., Zeng, H., Wu, B. &amp; Yin, M. (2026). Effects of different velocity loss thresholds during resistance training on jump and sprint performance in trained populations: A systematic review and three-level meta-analysis. <em>Frontiers in Physiology, 17</em>, Artikel 1893020.",
+   "basis": "Abstract"
+  },
+  "eidiyan2026": {
+   "short": "Eidiyan-Kakhki et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "pmid": "42274465",
+   "doi": "10.1080/02701367.2026.2662550",
+   "apa": "Eidiyan-Kakhki, M. M., Rajabi, H., Amani-Shalamzari, S., Motamedi, P., Jafari, M. &amp; Nikolaidis, P. T. (2026). A comprehensive systematic review and meta-analysis of isoinertial flywheel vs. traditional resistance training on strength, power, speed, and agility in team sports. <em>Research Quarterly for Exercise and Sport, 97</em>(4), 725–741.",
+   "basis": "Abstract"
   }
  },
  "timeline": [
@@ -2526,9 +2572,27 @@
    "p": "Eine Bestandsaufnahme zeigt DeLorme, Hellebrandt, Rasch und Berger als prägende Forscher; die meisten Arbeiten erschienen im Research Quarterly (Nuzzo et al., 2021).",
    "tag": "neu",
    "s": "nuzzo2021"
+  },
+  {
+   "y": 2026,
+   "t": "Volumen pro Einheit: früh abnehmender Ertrag für Kraft",
+   "p": "Metaregression: ab etwa 2 direkten Sätzen pro Muskel und Einheit kein weiterer Vorteil erkennbar.",
+   "tag": "neu",
+   "s": "remmert2026"
+  },
+  {
+   "y": 2026,
+   "t": "Weniger Geschwindigkeitsverlust für Sprung und Sprint",
+   "p": "12 RCTs bei Trainierten: kleiner Vorteil für geringen Geschwindigkeitsverlust.",
+   "tag": "conf",
+   "s": "zhang2026"
   }
  ],
  "changelog": [
+  {
+   "d": "14.12.2026",
+   "t": "PubMed: 1 neuer Eintrag gesichtet und aufgenommen, 2 Vormerkungen ausgewertet (beide aufgenommen); dazu 1 Radar-Fund. Neu: Metaregression zum Volumen pro Einheit (Remmert et al., 2026), Umbrella Review zu Versagen und Satzstruktur (Pang &amp; Li, 2026), Metaanalyse zum Geschwindigkeitsverlust bei Trainierten (Zhang et al., 2026) und zum Schwungradtraining im Mannschaftssport (Eidiyan-Kakhki et al., 2026). Kernaussagen unverändert."
+  },
   {
    "d": "10.12.2026",
    "t": "Ableitung zum Volumen präzisiert („um 5 Sätze pro Muskelgruppe und Woche“ statt „ca. 5–10“), damit sie zur Kosten-Nutzen-Grafik und zum Hinweis im Trainingstagebuch passt."

@@ -1,7 +1,7 @@
 {
  "id": "koffein",
  "title": "Koffein",
- "stand": "2026-12-10",
+ "stand": "2026-12-14",
  "lead": "Wie stark verbessert Koffein Ausdauer, Kraft und Sprintleistung, welche Dosis ist sinnvoll, und welchen Preis zahlt man bei Schlaf, Nebenwirkungen und Blutdruck? Zusammengefasst aus Umbrella Reviews, Metaanalysen und ISSN-Positionspapieren.",
  "kurz": "Koffein verbessert vor allem die Ausdauer und etwas Kraft und Schnellkraft, schon mit 3 mg/kg; der Preis sind kürzerer Schlaf und dosisabhängige Nebenwirkungen.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -358,9 +358,10 @@
     "ISSN 2023 zu Kaffee: Zwei bis vier Tassen (Koffeinäquivalent 3–6 mg/kg) 60 Minuten vor dem Training gelten als sinnvoll; Gewöhnung spielt nur eine geringe Rolle (Lowery et al., 2023).",
     "60 Studien: Gesamteffekt SMD 0,25 [0,20; 0,30], unabhängig vom Gewohnheitskonsum; wirksam unter 3 mg/kg (SMD 0,26) und bei 3–6 mg/kg (SMD 0,26), nicht signifikant über 6 mg/kg (SMD 0,11 [−0,07; 0,30]); auch der Koffeinverzicht vor dem Test änderte nichts (Carvalho et al., 2022).",
     "Ein als Koffein ausgegebenes Placebo verbesserte die Leistung (d = 0,49 [0,28; 0,69]; 17 Studien), bei niedriger Evidenzqualität (Hurst et al., 2026).",
-    "Koffein-Kaugummi, 25 Studien (390 Teilnehmende): kleiner Nutzen (SMD 0,20 [0,12; 0,28]) vor allem für Ausdauer, bei 10 min Kauen, Trainierten und geringem Gewohnheitskonsum; nicht für Kraft (Miraftabi et al., 2026)."
+    "Koffein-Kaugummi, 25 Studien (390 Teilnehmende): kleiner Nutzen (SMD 0,20 [0,12; 0,28]) vor allem für Ausdauer, bei 10 min Kauen, Trainierten und geringem Gewohnheitskonsum; nicht für Kraft (Miraftabi et al., 2026).",
+    "13 Studien (209 Personen), dreistufiges Modell: Ein als Koffein ausgegebenes Placebo verbesserte die Leistung nur trivial (g = 0,18 [0,01; 0,35]); deutlicher bei Ausdauer (g = 0,40 [0,14; 0,67]) und ermüdungsabhängigen Aufgaben (g = 0,29), nicht bei Kraft und Schnellkraft (g = 0,02 [−0,10; 0,15]); niedrige Vertrauenswürdigkeit (Huang et al., 2026)."
    ],
-   "critic": "Die Dosisempfehlung hat sich über die Positionspapiere nach unten verschoben: von 3–6 mg/kg zu möglicherweise 2 mg/kg und darunter. Die frühere Aussage, Kaffee wirke schwächer als reines Koffein, wird 2023 relativiert, beruht aber auf wenigen kaffeespezifischen Studien. Dass Gewohnheitskonsum die Wirkung nicht abschwächt, stützt sich auf 60 Studien und ist damit gut belegt; die Angaben zur Gewohnheitszufuhr beruhen jedoch auf Selbstauskunft. Der deutliche Placeboeffekt zeigt, dass Erwartung einen Teil der Wirkung ausmacht; in placebokontrollierten Studien ist er aber bereits herausgerechnet. Mehrere Positionspapier-Autoren haben selbst die zugrunde liegenden Metaanalysen verfasst.",
+   "critic": "Die Dosisempfehlung hat sich über die Positionspapiere nach unten verschoben: von 3–6 mg/kg zu möglicherweise 2 mg/kg und darunter. Die frühere Aussage, Kaffee wirke schwächer als reines Koffein, wird 2023 relativiert, beruht aber auf wenigen kaffeespezifischen Studien. Dass Gewohnheitskonsum die Wirkung nicht abschwächt, stützt sich auf 60 Studien und ist damit gut belegt; die Angaben zur Gewohnheitszufuhr beruhen jedoch auf Selbstauskunft. Wie groß der Placeboeffekt ist, ist offen: Hurst et al. (2026; 17 Studien) fanden d = 0,49, Huang et al. (2026; 13 Studien) mit einem Modell, das mehrere Effektgrößen je Studie berücksichtigt, nur g = 0,18 – vor allem bei Ausdauer, nicht bei Kraft. Die dreistufige Analyse bildet die Abhängigkeit der Daten besser ab; der Erwartungseffekt ist daher wahrscheinlich eher klein und betrifft vor allem ermüdungsabhängige Leistungen. In placebokontrollierten Studien ist er ohnehin herausgerechnet. Mehrere Positionspapier-Autoren haben selbst die zugrunde liegenden Metaanalysen verfasst.",
    "figs": [
     {
      "id": "kof-dosis",
@@ -412,7 +413,8 @@
     "lowery2023",
     "carvalho2022",
     "hurst2026",
-    "miraftabi2026"
+    "miraftabi2026",
+    "huang2026"
    ]
   },
   {
@@ -485,9 +487,10 @@
     "Sportler mit Koffein vor Training am späten Nachmittag oder Abend (10 Studien, 128 Personen): Schlafeffizienz −4,87 % [−7,45; −2,29], Gesamtschlafzeit −32,47 Minuten (nicht signifikant); subjektiv deutlich schlechterer Schlaf (Kocak et al., 2025).",
     "25 Studien: Nebenwirkungen bei niedrigen Dosen in 6–34 %, bei hohen Dosen in 8–83 % der Fälle; Herzklopfen und Einschlafprobleme am häufigsten (de Souza et al., 2022).",
     "38 Studien, Sportler: mehr Kopfschmerz, Magenbeschwerden, Herzrasen (mehr als vierfache Chance), Schlaflosigkeit, Harndrang, Angst und Nervosität; Herzrasen, Kopfschmerz, Magenbeschwerden und Angst nahmen mit der Dosis zu (Negaresh et al., 2026).",
-    "Erholung nach Belastung, 17 Studien: kein Effekt auf empfundene oder körperliche Erholung, kleiner Nutzen für die Leistung in der Erholungsphase (g = −0,21), aber schlechtere Schlaferholung (g = 0,75; 4 Studien) (Zhang et al., 2026)."
+    "Erholung nach Belastung, 17 Studien: kein Effekt auf empfundene oder körperliche Erholung, kleiner Nutzen für die Leistung in der Erholungsphase (g = −0,21), aber schlechtere Schlaferholung (g = 0,75; 4 Studien) (Zhang et al., 2026).",
+    "10 randomisierte Crossover-Studien (115 Personen, überwiegend junge Männer): Koffein beschleunigte die Erholung nicht (keine bessere Leistung nach 24–48 h, die CK war teils höher). Vor Abendtraining war der Schlaf subjektiv schlechter bei 6 mg/kg (Ruderer) und 3 mg/kg (Judoka), in der einzigen Studie mit Aktigraphie (3 mg/kg) objektiv nicht (Al-Sowayan, 2026)."
    ],
-   "critic": "Schlafstörung und Unruhe sind die verlässlichsten Nachteile und dosisabhängig. Bei Sportlern war der objektive Schlafverlust in der kleinen Analyse nicht robust, die subjektive Beeinträchtigung aber deutlich. Die allgemeine Schlafanalyse ist größer und spricht für einen echten Effekt. Nebenwirkungen werden in Leistungsstudien meist nur nebenbei erfasst und sind daher eher unterschätzt.",
+   "critic": "Schlafstörung und Unruhe sind die verlässlichsten Nachteile und dosisabhängig. Bei Sportlern war der objektive Schlafverlust in der kleinen Analyse nicht robust, die subjektive Beeinträchtigung aber deutlich. Die allgemeine Schlafanalyse ist größer und spricht für einen echten Effekt. Nebenwirkungen werden in Leistungsstudien meist nur nebenbei erfasst und sind daher eher unterschätzt. Der neue Review zu Abendtraining (Al-Sowayan, 2026) passt dazu: subjektiv schlechterer Schlaf, objektiv kaum Daten, und kein Nutzen für die Erholung.",
    "figs": [
     {
      "id": "kof-schlaf",
@@ -533,7 +536,8 @@
     "kocak2025",
     "desouza2022",
     "negaresh2026",
-    "zhang2026"
+    "zhang2026",
+    "alsowayan2026"
    ]
   },
   {
@@ -872,9 +876,20 @@
    "p": "Erwartung allein verbesserte die Leistung.",
    "tag": "neu",
    "s": "hurst2026"
+  },
+  {
+   "y": 2026,
+   "t": "Placeboeffekt kleiner als gedacht",
+   "p": "Dreistufige Metaanalyse: nur trivialer Effekt, vor allem bei Ausdauer; relativiert den größeren Schätzer von Hurst et al. (2026).",
+   "tag": "rel",
+   "s": "huang2026"
   }
  ],
  "changelog": [
+  {
+   "d": "14.12.2026",
+   "t": "Widerspruchs-Radar: 2 neue Übersichtsarbeiten aufgenommen. Placeboeffekt relativiert: Eine dreistufige Metaanalyse fand nur einen trivialen Erwartungseffekt (g = 0,18), vor allem bei Ausdauer (Huang et al., 2026). Review zu Koffein, Schlaf und Erholung nach Abendtraining ergänzt (Al-Sowayan, 2026). Coach-Hinweis zum Placebo angepasst."
+  },
   {
    "d": "10.12.2026",
    "t": "Sechs neue Metaanalysen ergänzt (Zeitfahren, Frauen im Krafttraining, Zyklus und Pille, Kaugummi, Erholung und Schlaf, Reaktionszeit)."
@@ -1653,6 +1668,22 @@
    "pmid": "43140073",
    "apa": "Yang, L., Qin, Z., Wang, C., Liu, K. &amp; Yi, Z. (2026). Acute caffeine ingestion and reaction time-related cognitive performance in athletes: A systematic review and multilevel meta-analysis. <em>Journal of the International Society of Sports Nutrition, 23</em>(1), 2770929.",
    "doi": "10.1080/15502783.2026.2770929"
+  },
+  "huang2026": {
+   "short": "Huang et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "doi": "10.3389/fnut.2026.2011317",
+   "apa": "Huang, J., Xue, R., Xiao, J., Ding, L., Liu, J., Zhang, Y., Zhang, X., Liu, J. &amp; Cao, Y. (2026). Placebo effects of informed caffeine intake on exercise performance: A systematic review and three-level meta-analysis. <em>Frontiers in Nutrition, 13</em>, Artikel 2011317.",
+   "basis": "Abstract"
+  },
+  "alsowayan2026": {
+   "short": "Al-Sowayan, 2026",
+   "year": 2026,
+   "type": "Systematischer Review",
+   "doi": "10.3389/fphys.2026.1960273",
+   "apa": "Al-Sowayan, N. S. (2026). Acute caffeine and subsequent sleep or post-exercise recovery in adults: A systematic review of randomized trials. <em>Frontiers in Physiology, 17</em>, Artikel 1960273.",
+   "basis": "Abstract"
   }
  },
  "dosis": [

@@ -1,7 +1,7 @@
 {
  "id": "tapering",
  "title": "Tapering vor Wettkämpfen",
- "stand": "2026-11-20",
+ "stand": "2026-12-14",
  "lead": "Wie stark und wie lange sollte das Training vor einem wichtigen Wettkampf reduziert werden, damit die Ermüdung abklingt, ohne dass die Form verloren geht? Zusammengefasst aus Metaanalysen zu Ausdauer-, Mannschafts- und Kraftsport sowie Studien zur Abgrenzung vom Detraining.",
  "kurz": "Vor Wettkämpfen den Umfang um 41–60 % senken und die Intensität halten, am besten etwa zwei Wochen lang; vollständige Pausen kosten Form.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -296,9 +296,10 @@
     "Über 4 Wochen sinkt die Ausdauerleistung deutlich; die Kraft nimmt langsam ab. Reduziertes Training mit erhaltener Intensität und nur mäßig verringerter Häufigkeit kann das verhindern, der Umfang darf deutlich sinken (Mujika &amp; Padilla, 2000b).",
     "21 Studien mit Athleten: VO<sub>2max</sub> sank nach kurzer (ES −0,62 [−0,94; −0,31]) und stärker nach längerer Pause (ES −1,42 [−1,99; −0,84]); etwas Training während der Pause schwächte den Verlust ab (Zheng et al., 2022).",
     "Pausen im Krafttraining senkten alle Kraftkomponenten, abhängig von der Dauer: submaximale Kraft SMD −0,62 [−0,80; −0,45], Maximalkraft −0,46 [−0,54; −0,37], Schnellkraft −0,20 [−0,28; −0,13], 103 Studien (Bosquet et al., 2013). Details im Thema <a href=\"#maximalkraft\">Maximalkrafttraining</a>.",
-    "Fußballer in der Sommerpause, 12 Studien: vollständige Pausen senkten VO<sub>2max</sub> (ES −1,48) und die Wiederholungssprintleistung stärker als Pausen mit Trainingsprogramm (VO<sub>2max</sub> ES −0,48) (Clemente et al., 2021)."
+    "Fußballer in der Sommerpause, 12 Studien: vollständige Pausen senkten VO<sub>2max</sub> (ES −1,48) und die Wiederholungssprintleistung stärker als Pausen mit Trainingsprogramm (VO<sub>2max</sub> ES −0,48) (Clemente et al., 2021).",
+    "86 RCTs (n = 5 670, überwiegend Gesundheitstraining): Nach Trainingsende blieben Verbesserungen teilweise erhalten. Körpermasse, Taillenumfang und VO<sub>2max</sub> lagen kurz-, mittel- und langfristig noch über dem Ausgangsniveau, Blutdruck, Blutfette und Blutzucker meist nur kurzfristig (≤ 2 Monate); Muskelmasse, Magermasse und Ruhepuls waren in keiner Zeitspanne mehr signifikant verbessert, die fettfreie Masse war mittelfristig (2–6 Monate) verringert (Zhang et al., 2026)."
    ],
-   "critic": "Der Unterschied zwischen Taper und Detraining liegt in der Intensität und der Dauer: Ein Taper senkt den Umfang bei erhaltener Intensität für wenige Tage bis Wochen, Detraining entsteht bei unzureichendem Reiz über längere Zeit. Die Befunde sind konsistent über viele Studien. Die Analyse von Zheng et al. zeigt für lange Pausen deutliche Heterogenität und Hinweise auf Publikationsbias (Egger-Test signifikant).",
+   "critic": "Der Unterschied zwischen Taper und Detraining liegt in der Intensität und der Dauer: Ein Taper senkt den Umfang bei erhaltener Intensität für wenige Tage bis Wochen, Detraining entsteht bei unzureichendem Reiz über längere Zeit. Die Befunde sind konsistent über viele Studien. Die Analyse von Zheng et al. zeigt für lange Pausen deutliche Heterogenität und Hinweise auf Publikationsbias (Egger-Test signifikant). Die Analyse von Zhang et al. (2026) betrifft vor allem Gesundheitstraining bei Untrainierten und vergleicht mit dem Ausgangswert vor dem Training; sie zeigt, dass Muskelanpassungen schneller verloren gehen als Ausdauer- und Gewichtseffekte.",
    "figs": [
     {
      "id": "tp-detrain",
@@ -362,7 +363,8 @@
     "mujika2000b",
     "zheng2022",
     "bosquet2013",
-    "clemente2021"
+    "clemente2021",
+    "zhang2026"
    ]
   }
  ],
@@ -506,9 +508,20 @@
    "p": "Meist 5–9 Tage, stufenförmig, etwa 40–45 % weniger Umfang.",
    "tag": "neu",
    "s": "winwood2026"
+  },
+  {
+   "y": 2026,
+   "t": "Restwirkung nach Trainingsende",
+   "p": "86 RCTs: VO2max und Taillenumfang bleiben länger verbessert, Muskelmasse nicht.",
+   "tag": "neu",
+   "s": "zhang2026"
   }
  ],
  "changelog": [
+  {
+   "d": "14.12.2026",
+   "t": "PubMed: 1 Vormerkung ausgewertet und aufgenommen: Metaanalyse zu Körperzusammensetzung und Herz-Kreislauf-Werten nach Trainingsende (Zhang et al., 2026) im Abschnitt Detraining."
+  },
   {
    "d": "20.11.2026",
    "t": "Erstfassung: PubMed-Sichtung von 1171 Einträgen, 84 Übersichtsarbeiten nach Titel geprüft, ergänzt um eine Zusatzsuche nach Übersichtsarbeiten und Studien zum Tapering im Kraftsport; 20 Quellen aufgenommen."
@@ -709,6 +722,16 @@
    "apa": "Winwood, P. W., Travis, S. K., Barnes, M. J., Keogh, J. W. L. &amp; Pritchard, H. J. (2026). Tapering and peaking in the weight lifting sports: A systematic review of athletes' self-reported strategies. <em>Sports Medicine, 56</em>(12), 3099–3123.",
    "doi": "10.1007/s40279-026-02500-w",
    "pmcid": "PMC13759568"
+  },
+  "zhang2026": {
+   "short": "Zhang et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "pmid": "42558561",
+   "doi": "10.3389/fphys.2026.1891899",
+   "pmcid": "PMC13437958",
+   "apa": "Zhang, H., Zhu, Y., Zhao, Z. &amp; Tan, D. (2026). The effects of detraining on body composition and cardiometabolic health: A systematic review and meta-analysis of randomized controlled trials. <em>Frontiers in Physiology, 17</em>, Artikel 1891899.",
+   "basis": "Abstract"
   }
  },
  "kern": [

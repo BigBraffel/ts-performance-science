@@ -1,7 +1,7 @@
 {
  "id": "regeneration",
  "title": "Regeneration nach Krafttraining",
- "stand": "2026-12-10",
+ "stand": "2026-12-14",
  "lead": "Was beschleunigt die Erholung nach einer schweren Krafteinheit, und was kann den Trainingseffekt sogar schmälern? Zusammengefasst aus Metaanalysen zu Belastungsgestaltung, Schlaf, Kälte, Massage, Kompression, Faszienrolle, Vibration, Protein und Nahrungsergänzung. Gemessen werden Kraftwiederherstellung, Muskelkater (DOMS) und Schädigungsmarker wie Kreatinkinase (CK).",
  "kurz": "Die wirksamste Regeneration ist, weniger Ermüdung zu erzeugen, und Schlafverlust kostet Leistung; Kälte, Kompression und Massage helfen vor allem dem Empfinden.",
  "rxlead": "Für Krafttrainierende. Die meisten Methoden verbessern vor allem das Empfinden (Muskelkater, Erschöpfung); auf die Kraftwiederherstellung wirken nur wenige deutlich. Erholung beginnt bei der Belastungsgestaltung selbst.",
@@ -244,7 +244,8 @@
     "Regelmäßiges Kaltwasser (≤ 15 °C) begleitend zum Krafttraining verringerte die Zuwächse bei Maximalkraft und Kraftausdauer (SMD −0,60 [−0,87; −0,33]) und bei ballistischer Leistung (SMD −0,61 [−1,11; −0,11]); auf Ausdaueranpassungen hatte es keinen Einfluss (Malta et al., 2021).",
     "Umbrella Review, 15 Metaanalysen (161 Studien): Am wirksamsten waren 10–15 min bei 10–15 bzw. 5–10 °C. Kältebäder verbesserten Schnellkraft und Sprung nach 24–48 h, senkten Muskelkater bis 96 h und CK nach 24–72 h, verbesserten aber nicht die Kraft und schwächten Kraft- und Muskelzuwachs bei regelmäßiger Anwendung (Berjisian et al., 2026).",
     "Überlappungsbereinigtes Umbrella Review, 14 Übersichtsarbeiten: Nur beim Muskelkater ein beständiger Nutzen (SMD −1,04 bis −0,37), der aber großteils auf denselben Primärstudien beruht; Leistung und Blutwerte uneinheitlich (Liang et al., 2026).",
-    "22 RCTs: Kältebäder halfen der Maximalkraft-Erholung nicht (g = 0,08); die Sprungleistung war direkt danach schlechter (g = −0,68) und nach 24–48 h wieder gleich; Muskelkater geringer (g = −0,58) (Zhu et al., 2026)."
+    "22 RCTs: Kältebäder halfen der Maximalkraft-Erholung nicht (g = 0,08); die Sprungleistung war direkt danach schlechter (g = −0,68) und nach 24–48 h wieder gleich; Muskelkater geringer (g = −0,58) (Zhu et al., 2026).",
+    "Netzwerk-Metaanalyse mit 35 Studien: Ganzkörper-Kältekammer senkte den Muskelkater gegenüber Kontrolle bzw. Placebo nach 24 h (MD −38,92 [−69,08; −9,15]) und 48 h (MD −40,03 [−67,74; −12,44]), Licht- und Lasertherapie ebenfalls (MD −18,20 bzw. −19,46); Lasertherapie senkte die CK am stärksten; die IL-6-Befunde zu Kaltwasser sind explorativ (Li et al., 2026)."
    ],
    "critic": "Akute Erholung und langfristige Anpassung zeigen in verschiedene Richtungen, und das ist inzwischen von mehreren Analysen gestützt: Akut verbessert Kaltwasser vor allem Empfinden und Schnellkraft, kaum die Kraft (Moore et al., 2022); regelmäßig nach Krafttraining angewendet, schwächt es den Kraftzuwachs (Malta et al., 2021; Grgic, 2023). Die Analyse von Malta et al. beruht nur auf 8 Arbeiten, passt aber in der Richtung zu Grgic. Wahrscheinlich: Kälte ist sinnvoll, wenn kurzfristig wieder Leistung gebraucht wird (Wettkampf, zwei Einheiten pro Tag), aber nicht als Routine nach jeder Krafteinheit, wenn Kraft- oder Muskelzuwachs das Ziel ist. Ausdauertraining wird nicht beeinträchtigt.",
    "figs": [
@@ -357,7 +358,8 @@
     "malta2021",
     "berjisian2026",
     "liang2026",
-    "zhu2026"
+    "zhu2026",
+    "li2026"
    ]
   },
   {
@@ -371,9 +373,10 @@
     "Kompressionskleidung: kleine Gesamteffekte (ES 0,38 [0,25; 0,51]), größere für die Kraftwiederherstellung (ES 0,62 [0,39; 0,84]) und nach Krafttraining (ES 0,49 [0,37; 0,61]) (Brown et al., 2017).",
     "Faszienrolle: großer Effekt auf die Beweglichkeit (d 0,76), keine nachteiligen Effekte auf Leistung, direkter Leistungsnutzen nicht belegt (Skinner et al., 2020); Vibrationsrolle ohne gesicherten Effekt auf isokinetische Kraft (SMD 0,16 [−0,04; 0,37]) (Alonso-Calvete et al., 2022).",
     "Vibrationstraining nach schädigender Belastung linderte den Muskelkater, erhöhte die Schmerzschwelle und senkte CK und LDH schneller als Kontrollmaßnahmen; der Effekt auf die Beweglichkeit war unklar (Yin et al., 2022).",
-    "6 kleine Studien (180 Personen): Vibration vor ungewohnter exzentrischer Belastung verringerte Muskelkater nach 24 und 48 h sowie CK und LDH; die methodische Qualität war niedrig bis mäßig (Tan et al., 2022)."
+    "6 kleine Studien (180 Personen): Vibration vor ungewohnter exzentrischer Belastung verringerte Muskelkater nach 24 und 48 h sowie CK und LDH; die methodische Qualität war niedrig bis mäßig (Tan et al., 2022).",
+    "Freizeitsportler, Netzwerk-Metaanalyse mit 30 randomisierten Studien: Kompressionskleidung verringerte gegenüber passiver Erholung das Erschöpfungsgefühl (g = −1,43 [−2,69; −0,17]) und den Muskelkater (g = −1,65 [−2,48; −0,82]); Massage, Kaltwasser und Kaltwasser mit aktiver Erholung verbesserten die empfundene Erholung; niedrige bis sehr niedrige Vertrauenswürdigkeit, Erwartungseffekte möglich (Cui et al., 2026)."
    ],
-   "critic": "Die Effekte auf Empfinden sind konsistent, auf messbare Kraft klein. Kompression ist die Ausnahme mit deutlicher Kraftwirkung; die Studien dazu sind aber älter und oft klein. Für Vibration liegen nur Effekte auf Muskelkater und Blutmarker aus kleinen Studien niedriger Qualität vor, Kraftdaten fehlen in den Abstracts. Verblindung ist bei diesen Methoden kaum möglich, Erwartungseffekte sind wahrscheinlich.",
+   "critic": "Die Effekte auf Empfinden sind konsistent, auf messbare Kraft klein. Kompression ist die Ausnahme mit deutlicher Kraftwirkung; die Studien dazu sind aber älter und oft klein. Für Vibration liegen nur Effekte auf Muskelkater und Blutmarker aus kleinen Studien niedriger Qualität vor, Kraftdaten fehlen in den Abstracts. Verblindung ist bei diesen Methoden kaum möglich, Erwartungseffekte sind wahrscheinlich. Zwei neue Netzwerk-Metaanalysen (Li et al., 2026; Cui et al., 2026) bestätigen den Nutzen für Muskelkater und Empfinden, die Autoren nennen aber selbst Erwartungseffekte und dünne Netze als Grenzen.",
    "figs": [
     {
      "id": "r-passiv",
@@ -430,7 +433,8 @@
     "skinner2020",
     "alonso2022",
     "yin2022",
-    "tan2022"
+    "tan2022",
+    "cui2026"
    ]
   },
   {
@@ -712,9 +716,20 @@
    "p": "Relativer Kraftverlust und Muskelkater gleich.",
    "tag": "neu",
    "s": "morawetz2020"
+  },
+  {
+   "y": 2026,
+   "t": "Zwei Netzwerk-Metaanalysen zur Erholung",
+   "p": "Kältekammer, Licht- und Lasertherapie sowie Kompression lindern Muskelkater; niedrige Vertrauenswürdigkeit.",
+   "tag": "conf",
+   "s": "li2026"
   }
  ],
  "changelog": [
+  {
+   "d": "14.12.2026",
+   "t": "PubMed: 1 neuer Eintrag gesichtet (nicht im Fokus), 1 Vormerkung ausgewertet und aufgenommen; dazu 1 Radar-Fund. Neu: Netzwerk-Metaanalysen zu Erholungsmaßnahmen (Li et al., 2026; Cui et al., 2026): Nutzen für Muskelkater und Empfinden bestätigt, Kernaussagen unverändert."
+  },
   {
    "d": "10.12.2026",
    "t": "Zwei Umbrella Reviews und eine Metaanalyse zu Kältebädern ergänzt: Muskelkater und Schnellkraft profitieren, Kraftaufbau eher nicht."
@@ -980,6 +995,24 @@
    "apa": "Zhu, Y., Yang, L., Liu, T., Yao, F., Wang, Q. &amp; Yi, Z. (2026). Temporal dynamics of muscle strength recovery following acute cold-water immersion: A systematic review and meta-analysis. <em>PeerJ, 14</em>, e21537.",
    "doi": "10.7717/peerj.21537",
    "pmcid": "PMC13380888"
+  },
+  "li2026": {
+   "short": "Li et al., 2026",
+   "year": 2026,
+   "type": "Netzwerk-Metaanalyse",
+   "pmid": "43005223",
+   "doi": "10.3389/fbioe.2026.1956053",
+   "pmcid": "PMC13745678",
+   "apa": "Li, J., Wang, S., Wei, M. &amp; Liu, W. (2026). Effects of different recovery and regeneration modalities on delayed-onset muscle soreness and post-exercise muscle damage markers: A systematic review and network meta-analysis. <em>Frontiers in Bioengineering and Biotechnology, 14</em>, Artikel 1956053.",
+   "basis": "Abstract"
+  },
+  "cui2026": {
+   "short": "Cui et al., 2026",
+   "year": 2026,
+   "type": "Netzwerk-Metaanalyse",
+   "doi": "10.3390/life16122101",
+   "apa": "Cui, J., Tan, Z. &amp; Niu, Z. (2026). Effects of post-exercise physical recovery strategies on perceived fatigue, subjective recovery, and muscle soreness in recreationally active adults: A systematic review and network meta-analysis. <em>Life, 16</em>(12), Artikel 2101.",
+   "basis": "Abstract"
   }
  },
  "def": {

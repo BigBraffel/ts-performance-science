@@ -1,7 +1,7 @@
 {
  "id": "omega-3",
  "title": "Omega-3-Fettsäuren",
- "stand": "2026-12-04",
+ "stand": "2026-12-14",
  "lead": "Was bewirken die langkettigen Omega-3-Fettsäuren EPA und DHA bei Muskelkraft, Muskelmasse, Erholung und Herz-Kreislauf-Gesundheit? Zusammengefasst aus Metaanalysen und dem ISSN-Positionspapier 2025.",
  "kurz": "Omega-3 senkt Entzündung und Muskelkater und etwas das Herz-Kreislauf-Risiko, wirkt aber kaum auf Muskelmasse und Kraft.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -405,15 +405,17 @@
     "Gesunde Erwachsene: kein klarer Effekt auf fettfreie Masse (SMD 0,26 [−1,14; 1,66]; 4 Studien) und Kraft (SMD −0,02 [−0,38; 0,34]; 8 Studien), sehr geringe Vertrauenswürdigkeit (Silva et al., 2027).",
     "Kognition bei Erwachsenen: kleine bis mittlere Verbesserungen u. a. bei Wahrnehmungsgeschwindigkeit (SMD 0,50) und Arbeitsgedächtnis (SMD 0,87), mit nichtlinearem Dosisverlauf (Shahinfar et al., 2025).",
     "Angst (23 RCTs, n = 2189): je 1 g pro Tag SMD −0,70 [−1,17; −0,22], am stärksten bei 2 g pro Tag; unter 2 g kein Effekt; keine Zunahme von Nebenwirkungen (Bafkar et al., 2024).",
-    "Gefäßfunktion (32 Studien, n = 2385): flussvermittelte Erweiterung +0,8 % [0,3; 1,3] (Arabi et al., 2024)."
+    "Gefäßfunktion (32 Studien, n = 2385): flussvermittelte Erweiterung +0,8 % [0,3; 1,3] (Arabi et al., 2024).",
+    "EPA bei mittlerem bis hohem Herz-Kreislauf-Risiko, 9 Studien (584 Personen): keine signifikante Verbesserung der flussvermittelten Erweiterung (MD 0,47 % [−0,24; 1,18]; I² = 67,5 %); in explorativen Untergruppen Vorteil bei mehr als 12 Wochen Einnahme; keine Studie mit niedrigem Verzerrungsrisiko, Vertrauenswürdigkeit sehr niedrig (Tirandi et al., 2026)."
    ],
-   "critic": "Die neueste Metaanalyse zu Muskeln bei Gesunden findet keinen Effekt und relativiert ältere positive Befunde zu Kraft und Masse; sie beruht aber auf wenigen Studien. Die Angst- und Kognitionsbefunde haben geringe Vertrauenswürdigkeit.",
+   "critic": "Die neueste Metaanalyse zu Muskeln bei Gesunden findet keinen Effekt und relativiert ältere positive Befunde zu Kraft und Masse; sie beruht aber auf wenigen Studien. Die Angst- und Kognitionsbefunde haben geringe Vertrauenswürdigkeit. Zur Gefäßfunktion fand die neuere EPA-spezifische Analyse bei Risikopersonen keinen signifikanten Effekt (Tirandi et al., 2026; 9 Studien); die größere Analyse über alle Omega-3-Präparate (Arabi et al., 2024; 32 Studien) wiegt schwerer, der Effekt ist aber klein.",
    "figs": [],
    "s": [
     "silva2027",
     "shahinfar2025",
     "bafkar2024",
-    "arabi2024"
+    "arabi2024",
+    "tirandi2026"
    ]
   }
  ],
@@ -571,9 +573,20 @@
    "p": "Relativiert ältere Befunde.",
    "tag": "neu",
    "s": "silva2027"
+  },
+  {
+   "y": 2026,
+   "t": "EPA allein: Gefäßfunktion nicht gesichert verbessert",
+   "p": "9 Studien bei Risikopersonen: kein signifikanter Effekt auf die flussvermittelte Erweiterung.",
+   "tag": "rel",
+   "s": "tirandi2026"
   }
  ],
  "changelog": [
+  {
+   "d": "14.12.2026",
+   "t": "Neue Metaanalyse zu EPA und Gefäßfunktion bei erhöhtem Herz-Kreislauf-Risiko ergänzt (Tirandi et al., 2026): kein signifikanter Effekt; der kleine Nutzen aus der größeren Analyse über alle Omega-3-Präparate wird dadurch relativiert, nicht widerlegt."
+  },
   {
    "d": "04.12.2026",
    "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 4 weitere Wirkung(en) aus 4 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
@@ -818,6 +831,15 @@
    "pmid": "42016086",
    "apa": "EFSA Panel on Dietetic Products, Nutrition and Allergies (NDA). (2012). Scientific opinion on the tolerable upper intake level of eicosapentaenoic acid (EPA), docosahexaenoic acid (DHA) and docosapentaenoic acid (DPA). <em>EFSA Journal, 10</em>(7), Artikel 2815.",
    "doi": "10.2903/j.efsa.2012.2815"
+  },
+  "tirandi2026": {
+   "short": "Tirandi et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "pmid": "43044997",
+   "doi": "10.1016/j.vph.2026.107724",
+   "apa": "Tirandi, A., Ministrini, S., Künzli, A., Bengs, S., Liberale, L., Montecucco, F., Lüscher, T. F. &amp; Camici, G. G. (2026). Effect of eicosapentaenoic acid supplementation on endothelial dysfunction in subjects with moderate-to-high cardiovascular risk: A systematic review and meta-analysis. <em>Vascular Pharmacology, 165</em>, Artikel 107724.",
+   "basis": "Abstract"
   }
  },
  "matrix": [

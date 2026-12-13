@@ -1,7 +1,7 @@
 {
  "id": "dehnen",
  "title": "Dehnen und Beweglichkeit",
- "stand": "2026-12-10",
+ "stand": "2026-12-14",
  "lead": "Wie wird man am wirksamsten beweglicher, schadet Dehnen vor dem Training der Leistung, und schützt es vor Verletzungen oder Muskelkater? Zusammengefasst aus Metaanalysen und einem Expertenkonsens zu statischem, dynamischem und PNF-Dehnen.",
  "kurz": "Dehnen macht langfristig deutlich beweglicher, schon rund 10 Minuten pro Woche reichen, schützt aber weder vor Muskelkater noch allgemein vor Verletzungen.",
  "def": {
@@ -542,7 +542,7 @@
    "q": "Braucht man zusätzlich Dehnen, wenn man Krafttraining macht?",
    "ev": "moderat",
    "key": [
-    "55 Studien: Krafttraining steigerte den Bewegungsumfang (ES 0,73), außer bei reinem Körpergewichtstraining. Es war Dehnen ebenbürtig (ES 0,08), und Dehnen zusätzlich zum Krafttraining brachte keinen Vorteil gegenüber Dehnen allein (Alizadeh et al., 2023).",
+    "55 Studien: Krafttraining steigerte den Bewegungsumfang gegenüber Kontrolle (ES 0,73 [0,55; 0,91]; 52 Studien), außer bei reinem Körpergewichtstraining (4 Effektgrößen, nicht signifikant); bei Untrainierten stärker (ES 1,04) als bei Trainierten (ES 0,43). Es war Dehnen ebenbürtig (ES 0,08 [−0,56; 0,73]; 7 Studien), und Dehnen zusätzlich zum Krafttraining brachte keinen Vorteil gegenüber Dehnen allein (4 Studien). Für den Vergleich mit Kontrolle zeigte sich ein Hinweis auf Publikationsbias (Alizadeh et al., 2023).",
     "36 Studien (1 469 Teilnehmende): Krafttraining verbesserte die Beweglichkeit (g 0,63 [0,48; 0,79]), stärker bei hoher Intensität; keine Studie mit niedrigem Verzerrungsrisiko (Favro et al., 2025)."
    ],
    "critic": "Zwei unabhängige Analysen kommen zum gleichen Ergebnis. Einschränkend: hohe Heterogenität und hohes Verzerrungsrisiko (Favro et al., 2025). Wer vor allem allgemeine Beweglichkeit erhalten will, erreicht das wahrscheinlich auch durch Krafttraining über den vollen Bewegungsumfang; für extreme Beweglichkeit (z. B. Turnen, Kampfsport) ist gezieltes Dehnen vermutlich weiterhin sinnvoll.",
@@ -908,6 +908,10 @@
  ],
  "changelog": [
   {
+   "d": "14.12.2026",
+   "t": "Volltext von Alizadeh et al. (2023) geprüft: Werte bestätigt und präzisiert (Konfidenzintervalle, Studienzahlen, Trainierte vs. Untrainierte, Hinweis auf Publikationsbias)."
+  },
+  {
    "d": "10.12.2026",
    "t": "Metaanalysen zur Dehndauer (Belli et al., 2026) und zum Dehnen des Gegenspielers ergänzt."
   },
@@ -1116,7 +1120,7 @@
    "short": "Alizadeh et al., 2023",
    "year": 2023,
    "type": "Metaanalyse",
-   "basis": "Abstract",
+   "basis": "Volltext",
    "pmid": "36622555",
    "apa": "Alizadeh, S., Daneshjoo, A., Zahiri, A., Anvar, S. H., Goudini, R., Hicks, J. P., Konrad, A. &amp; Behm, D. G. (2023). Resistance training induces improvements in range of motion: A systematic review and meta-analysis. <em>Sports Medicine, 53</em>(3), 707–722.",
    "doi": "10.1007/s40279-022-01804-x",
@@ -1138,7 +1142,7 @@
    "type": "Cochrane-Review",
    "basis": "Abstract",
    "pmid": "21735398",
-   "apa": "Herbert, R. D., de Noronha, M. &amp; Kamper, S. J. (2011). Stretching to prevent or reduce muscle soreness after exercise. <em>Cochrane Database of Systematic Reviews, None</em>(7), CD004577.",
+   "apa": "Herbert, R. D., de Noronha, M. &amp; Kamper, S. J. (2011). Stretching to prevent or reduce muscle soreness after exercise. <em>Cochrane Database of Systematic Reviews</em>(7), CD004577.",
    "doi": "10.1002/14651858.CD004577.pub3"
   },
   "herbert2002": {
@@ -1214,7 +1218,7 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "43066902",
-   "apa": "Afonso, J., Martins, R., Thapa, R. K., Lohmann, L. H., Andrade, R., Behm, D. G., Tilp, M., Blazevich, A. J., Warneke, K., Pizzari, T., Pizarro, A. &amp; Ramirez-Campillo, R. (2026). How effective is stretching for injury prevention? A large-scale systematic review with meta-analysis. <em>Sports Medicine, None</em>, 10.1007/s40279–026–02559–5.",
+   "apa": "Afonso, J., Martins, R., Thapa, R. K., Lohmann, L. H., Andrade, R., Behm, D. G., Tilp, M., Blazevich, A. J., Warneke, K., Pizzari, T., Pizarro, A. &amp; Ramirez-Campillo, R. (2026). How effective is stretching for injury prevention? A large-scale systematic review with meta-analysis. <em>Sports Medicine</em>. Vorab-Onlinepublikation.",
    "doi": "10.1007/s40279-026-02559-5"
   }
  },

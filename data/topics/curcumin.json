@@ -1,7 +1,7 @@
 {
  "id": "curcumin",
  "title": "Curcumin (Kurkuma)",
- "stand": "2026-12-04",
+ "stand": "2026-12-14",
  "lead": "Lindert Curcumin Muskelkater und Muskelschaden, senkt es Entzündungsmarker und Gelenkschmerz, und welche Rolle spielen Formulierung und Lebersicherheit? Zusammengefasst aus Metaanalysen, Umbrella Reviews und Fallserien.",
  "kurz": "Curcumin senkt Entzündungsmarker vor allem bei erhöhten Ausgangswerten, hat aber keinen belegten Leistungseffekt; seltene Leberschäden sind beschrieben.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -169,9 +169,10 @@
    "key": [
     "Umbrella-Metaanalyse aus 10 Metaanalysen mit 5870 Personen: CRP ES −0,74 [−1,11; −0,37], IL-6 −1,07 [−1,71; −0,44], TNF-α −1,92 [−2,64; −1,19]; stärkere Effekte bei Personen über 45 Jahren (Naghsh et al., 2023).",
     "66 Studien: CRP −0,58 mg/l [−0,74; −0,41], TNF-α −3,48 pg/ml, IL-6 −1,31 pg/ml; IL-1β unverändert; antioxidative Kapazität +0,21 mmol/l, Malondialdehyd −0,33 µmol/l (Dehzad et al., 2023a).",
-    "CRP −3,67 mg/l [−6,96; −0,38] in 9 Studien bei entzündlichen Erkrankungen; stärker bei höchstens 1000 mg/Tag (Gorabi et al., 2022). Erste Metaanalyse mit 6 Studien und 342 Personen: CRP −6,44 mg/l [−10,77; −2,11], auch mit bioverfügbarkeitsverbesserten Präparaten (Sahebkar, 2014)."
+    "CRP −3,67 mg/l [−6,96; −0,38] in 9 Studien bei entzündlichen Erkrankungen; stärker bei höchstens 1000 mg/Tag (Gorabi et al., 2022). Erste Metaanalyse mit 6 Studien und 342 Personen: CRP −6,44 mg/l [−10,77; −2,11], auch mit bioverfügbarkeitsverbesserten Präparaten (Sahebkar, 2014).",
+    "Systematischer Review mit 32 RCTs zu Nanocurcumin (40–1000 mg/Tag, meist 80 mg/Tag): CRP, IL-6 und TNF-α sanken vor allem bei Erkrankten (u. a. Krebs, Fettleber, Autoimmun- und Nierenerkrankungen); bei Gesunden zeigten sich meist keine signifikanten Änderungen (de Castro et al., 2026)."
    ],
-   "critic": "Die Senkung der Entzündungsmarker ist über viele Analysen einheitlich, stammt aber überwiegend aus Studien mit Stoffwechsel- oder Entzündungserkrankungen. Bei Gesunden mit niedrigen Ausgangswerten ist ein kleinerer Effekt zu erwarten. Die großen Effektstärken im Umbrella Review beruhen auf heterogenen Metaanalysen (I² bis 75,6 %). Nach Belastung zeigte sich bei Sportlern kein einheitlicher Entzündungseffekt (siehe Abschnitt Muskelkater).",
+   "critic": "Die Senkung der Entzündungsmarker ist über viele Analysen einheitlich, stammt aber überwiegend aus Studien mit Stoffwechsel- oder Entzündungserkrankungen. Bei Gesunden mit niedrigen Ausgangswerten ist ein kleinerer Effekt zu erwarten. Die großen Effektstärken im Umbrella Review beruhen auf heterogenen Metaanalysen (I² bis 75,6 %). Nach Belastung zeigte sich bei Sportlern kein einheitlicher Entzündungseffekt (siehe Abschnitt Muskelkater). Der neue Review zu Nanocurcumin (de Castro et al., 2026) stützt die Einschränkung auf erhöhte Ausgangswerte: Bei Gesunden änderten sich die Marker meist nicht.",
    "figs": [
     {
      "id": "cur-entz",
@@ -220,7 +221,8 @@
     "sahebkar2014",
     "gorabi2022",
     "naghsh2023",
-    "dehzad2023a"
+    "dehzad2023a",
+    "decastro2026"
    ]
   },
   {
@@ -530,9 +532,20 @@
    "p": "Sehr seltene Leberschäden, Warnhinweis empfohlen.",
    "tag": "rel",
    "s": "akhtar2026"
+  },
+  {
+   "y": 2026,
+   "t": "Nanocurcumin: Wirkung hängt vom Gesundheitszustand ab",
+   "p": "32 RCTs: Entzündungsmarker sinken bei Erkrankten, bei Gesunden kaum.",
+   "tag": "conf",
+   "s": "decastro2026"
   }
  ],
  "changelog": [
+  {
+   "d": "14.12.2026",
+   "t": "PubMed: 1 neuer Eintrag gesichtet und aufgenommen: systematischer Review zu Nanocurcumin und Entzündungsmarkern (de Castro et al., 2026); neue Wirkung „Entzündungsmarker bei Gesunden“ (kein Effekt)."
+  },
   {
    "d": "04.12.2026",
    "t": "Ergänzt nach Abgleich aller Metaanalysen in PubMed: 4 weitere Wirkung(en) aus 4 Übersichtsarbeit(en) im neuen Abschnitt „Weitere untersuchte Wirkungen“."
@@ -697,6 +710,21 @@
       "dehzad2023a"
      ],
      "t": "+0,21 mmol/l, Malondialdehyd −0,33 µmol/l; standardisierte Größe nicht berichtet.",
+     "v": "entzuendung",
+     "pop": "alle"
+    },
+    {
+     "n": "Entzündungsmarker bei Gesunden (Nanocurcumin)",
+     "g": "C",
+     "d": null,
+     "m": 0,
+     "b": "neutral",
+     "k": 32,
+     "p": null,
+     "s": [
+      "decastro2026"
+     ],
+     "t": "Bei Gesunden meist keine signifikante Änderung von CRP, IL-6 und TNF-α; Senkungen vor allem bei Erkrankten (systematischer Review, 32 RCTs, ohne Metaanalyse).",
      "v": "entzuendung",
      "pop": "alle"
     }
@@ -1118,6 +1146,16 @@
    "pmid": "36898635",
    "apa": "Unhapipatpong, C., Polruang, N., Shantavasinkul, P. C., Julanon, N., Numthavaj, P. &amp; Thakkinstian, A. (2023). The effect of curcumin supplementation on weight loss and anthropometric indices: An umbrella review and updated meta-analyses of randomized controlled trials. <em>The American Journal of Clinical Nutrition, 117</em>(5), 1005–1016.",
    "doi": "10.1016/j.ajcnut.2023.03.006"
+  },
+  "decastro2026": {
+   "short": "de Castro et al., 2026",
+   "year": 2026,
+   "type": "Systematischer Review",
+   "pmid": "42965769",
+   "doi": "10.1007/s10787-026-02430-z",
+   "pmcid": "PMC13833824",
+   "apa": "de Castro, T. B., Estevão, W. R., de Carvalho, I. M. M., Peluzio, M. d. C. G., Kravchychyn, A. C. P. &amp; Hermsdorff, H. H. M. (2026). Nanocurcumin supplementation modulates inflammatory markers: A systematic review of randomized clinical trials. <em>Inflammopharmacology, 34</em>(12), 7525–7546.",
+   "basis": "Abstract"
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "id": "energiebilanz",
  "title": "Energiebilanz und Abnehmen",
- "stand": "2026-12-13",
+ "stand": "2026-12-14",
  "lead": "Wie verliert man Fett, ohne Muskeln und Leistung zu opfern? Zusammengefasst aus Metaanalysen und Positionspapieren zu Defizitgröße, Fastenformen, Abnehmtempo, Training und geringer Energieverfügbarkeit (RED-S).",
  "kurz": "Training schützt die Muskulatur in der Diät, und die Kraft steigt auch im Defizit weiter; ein großer Kalorienüberschuss bringt vor allem Fett. Fasten ist nicht besser als normale Kalorienreduktion, und Training allein senkt das Gewicht nur wenig.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -456,9 +456,10 @@
     "Netzwerk-Metaanalyse mit 47 Studien, n = 3 363: Alternate-Day-Fasting senkte das Gewicht am stärksten (−3,42 kg [−4,28; −2,55]), gefolgt von zeitlich begrenztem Essen (−2,25 kg), Kurzzeitfasten (−1,87 kg) und kontinuierlicher Reduktion (−1,59 kg); nach 4–6 Monaten nahmen alle teilweise wieder zu (Huang et al., 2024).",
     "Umbrella Review mit 11 Metaanalysen und 130 Studien: Fasten verbesserte Gewicht und Stoffwechselwerte, war aber auch mit weniger fettfreier Masse verbunden; nur 1 von 104 Zusammenhängen hatte hohe Evidenzqualität (Patikorn et al., 2021).",
     "Mit Krafttraining: Intervallfasten senkte Körpermasse (−2,08 kg) und Fettmasse (−1,36 kg) stärker als normale Ernährung ohne Unterschied bei der fettfreien Masse (−0,27 kg [−0,82; 0,28]; 8 Studien) (Ashtary-Larky et al., 2021); zeitlich begrenztes Essen bei Kraftsportlern: Fettmasse −1,25 kg [−1,95; −0,54], fettfreie Masse unverändert (8 Studien) (Ali et al., 2026).",
-    "Positionspapier: kein Unterschied zwischen Fastenvarianten und kontinuierlicher Reduktion bei den Körpermaßen; die Mahlzeitenzahl ist zweitrangig, Protein sollte auf mindestens 3 Mahlzeiten verteilt werden (Aragon et al., 2026)."
+    "Positionspapier: kein Unterschied zwischen Fastenvarianten und kontinuierlicher Reduktion bei den Körpermaßen; die Mahlzeitenzahl ist zweitrangig, Protein sollte auf mindestens 3 Mahlzeiten verteilt werden (Aragon et al., 2026).",
+    "Sportler, 16 Studien (245 Athleten): Zeitlich begrenztes Essen senkte Körpermasse (SMD −0,27 [−0,50; −0,04]) und Körperfettanteil (SMD −0,39 [−0,68; −0,11]) etwas, ohne signifikanten Einfluss auf Magermasse, Energiezufuhr, aerobe Kapazität, Kraftausdauer, Kraft und Schnellkraft; Vertrauenswürdigkeit sehr niedrig bis moderat (Lin et al., 2026)."
    ],
-   "critic": "Wenn die Kalorienzufuhr gleich ist, sind beide Formen gleichwertig; die Vorteile des Fastens in einzelnen Analysen entstehen vermutlich, weil Fastende insgesamt weniger aßen (Schroor et al. weisen auf ungleiche Energiezufuhr hin). Beim Magermasseverlust widersprechen sich die Analysen leicht: ohne Training etwas mehr Verlust mit Fasten, mit Krafttraining kein Unterschied. Wahrscheinlich gleicht Krafttraining den Nachteil aus. Die Studien sind meist kurz (Median 3 Monate).",
+   "critic": "Wenn die Kalorienzufuhr gleich ist, sind beide Formen gleichwertig; die Vorteile des Fastens in einzelnen Analysen entstehen vermutlich, weil Fastende insgesamt weniger aßen (Schroor et al. weisen auf ungleiche Energiezufuhr hin). Beim Magermasseverlust widersprechen sich die Analysen leicht: ohne Training etwas mehr Verlust mit Fasten, mit Krafttraining kein Unterschied. Wahrscheinlich gleicht Krafttraining den Nachteil aus. Die Studien sind meist kurz (Median 3 Monate). Für Sportler bestätigt die neue Metaanalyse (Lin et al., 2026) das Bild: kleine Effekte auf Gewicht und Körperfett, kein Leistungsverlust, aber kurze Studien mit wenigen Teilnehmenden.",
    "figs": [
     {
      "id": "eb-if",
@@ -569,7 +570,8 @@
     "patikorn2021",
     "ashtarylarky2021",
     "ali2026",
-    "aragon2026"
+    "aragon2026",
+    "lin2026"
    ]
   },
   {
@@ -957,9 +959,20 @@
    "p": "Training in der Diät erhielt 1,1 kg Magermasse; Funktionsverbesserungen uneinheitlich.",
    "tag": "conf",
    "s": "eun2026"
+  },
+  {
+   "y": 2026,
+   "t": "Zeitlich begrenztes Essen bei Sportlern",
+   "p": "16 Studien: etwas weniger Körperfett, keine Leistungseinbußen.",
+   "tag": "conf",
+   "s": "lin2026"
   }
  ],
  "changelog": [
+  {
+   "d": "14.12.2026",
+   "t": "PubMed: 6 neue Einträge gesichtet (nicht im Fokus). Zusätzlich aus dem Register Protein übernommen: Metaanalyse zum zeitlich begrenzten Essen bei Sportlern (Lin et al., 2026) im Abschnitt Intervallfasten. Die dazu erschienene Korrektur betrifft nur die Autorenangaben."
+  },
   {
    "d": "13.12.2026",
    "t": "Neuer Abschnitt „Defizit, Erhaltung, Überschuss: Muskeln, Kraft, Ausdauer“ mit Übersichtsgrafik: Energieüberschuss (Helms et al., 2023; Garthe et al., 2011, 2013; Smith et al., 2021; Larson-Meyer et al., 2022; Slater et al., 2019), Ausdauerleistung bei geringer Energieverfügbarkeit (Jeppesen et al., 2024) und im Defizit mit Training (Memelink et al., 2023), Rekomposition (Naddafha et al., 2026), Überschuss ohne Training (Hatamoto et al., 2024; Bray et al., 2012) und Empfehlungen von Expertengruppen (Delany et al., 2025). Kurzfazit und Ableitungen ergänzt."
@@ -1647,6 +1660,16 @@
    "apa": "Delany, L. V., Costello, N., Jones, B. &amp; Backhouse, S. H. (2025). Dietary recommendations for body mass and composition manipulation in male and female athletes: A scoping review of consensus statements, position stands and practice guidelines from international expert groups. <em>Sports Medicine, 55</em>(10), 2445–2487.",
    "doi": "10.1007/s40279-025-02285-4",
    "pmcid": "PMC12513969"
+  },
+  "lin2026": {
+   "short": "Lin et al., 2026",
+   "year": 2026,
+   "type": "Metaanalyse",
+   "pmid": "42847018",
+   "doi": "10.3389/fnut.2026.1956159",
+   "pmcid": "PMC13644690",
+   "apa": "Lin, R., Wang, Y., Shuai, Z., Zhou, K. &amp; Wu, W. (2026). Effects of time-restricted eating on body composition and performance in athletes: A systematic review and meta-analysis. <em>Frontiers in Nutrition, 13</em>, Artikel 1956159.",
+   "basis": "Abstract"
   }
  },
  "kern": [

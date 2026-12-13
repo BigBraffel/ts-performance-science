@@ -1,7 +1,7 @@
 {
  "id": "hypertrophie",
  "title": "Hypertrophie",
- "stand": "2026-12-10",
+ "stand": "2026-12-14",
  "lead": "Welche Trainingsgestaltung lässt die Muskulatur am stärksten wachsen? Zusammengefasst aus Metaanalysen, Netzwerk-Metaanalysen und dem ACSM-Positionspapier 2026. Gemessen wird Muskelwachstum über Muskeldicke, Querschnitt oder fettfreie Masse.",
  "kurz": "Für Muskelwachstum zählen vor allem das Volumen und Sätze nahe am Versagen; Last, Frequenz bei gleichem Volumen und Übungsform sind weitgehend egal.",
  "rxlead": "Für gesunde Erwachsene mit Trainingserfahrung. Die Werte sind Orientierungsbereiche; entscheidend sind ausreichendes Volumen, Anstrengung nahe am Versagen und Regelmäßigkeit.",
@@ -146,9 +146,10 @@
     "Positionspapier 2026: Hypertrophie profitiert von höherem Volumen (≥ 10 Sätze pro Woche) und exzentrischer Überlast (Currier et al., 2026).",
     "Systematischer Review mit 14 Studien: Die Zahl der Sätze bis oder nahe ans Versagen ist ein geeignetes Maß für das Trainingsvolumen, wenn die Wiederholungszahl zwischen 6 und über 20 liegt und alle anderen Variablen gleich bleiben (Baz-Valle et al., 2021).",
     "111 Studien mit gesunden Männern: Muskelmasse nahm im Mittel um 1,53 kg [1,30; 1,76] zu. Einziger Trainingsfaktor mit Einfluss war die Satzzahl pro Einheit, und zwar negativ (Moderator −0,03 [−0,05; −0,001]): sehr viele Sätze in einer Einheit gingen mit etwas weniger Zuwachs einher (Benito et al., 2020).",
-    "Bei untrainierten jungen Erwachsenen wuchs die Muskelmasse mit allen untersuchten Programmen, außer bei weniger als 3 Sätzen pro Übung; einen eigenen Einfluss von Frequenz, Versagen oder Periodisierung auf die Muskelmasse fand die Analyse bei Jüngeren nicht (Polito et al., 2021)."
+    "Bei untrainierten jungen Erwachsenen wuchs die Muskelmasse mit allen untersuchten Programmen, außer bei weniger als 3 Sätzen pro Übung; einen eigenen Einfluss von Frequenz, Versagen oder Periodisierung auf die Muskelmasse fand die Analyse bei Jüngeren nicht (Polito et al., 2021).",
+    "Pro Einheit: Mehr Sätze pro Muskel und Einheit gingen mit mehr Wachstum einher (Wahrscheinlichkeit eines positiven Zusammenhangs 100 %), aber mit abnehmendem Ertrag; ab etwa 11 Sätzen pro Muskel und Einheit (indirekte Sätze halb gezählt) war ein weiterer Vorteil nicht mehr erkennbar. Zu sehr hohen Satzzahlen pro Einheit fehlen Daten (Remmert et al., 2026)."
    ],
-   "critic": "Konsistent über Analysen von 2017 bis 2026: Mehr Wochensätze bringen mehr Wachstum. Benito et al. (2020) fanden einen leicht negativen Zusammenhang mit der Satzzahl pro Einheit. Das widerspricht dem Wochenvolumen-Befund nicht: Es spricht eher dafür, ein hohes Wochenvolumen auf mehrere Einheiten zu verteilen, statt sehr viele Sätze in eine Einheit zu packen. Die Metaregression ist allerdings beobachtend und der Effekt klein. Unsicher bleibt der obere Bereich: Wie weit über 10 bis 20 Wochensätze der Nutzen reicht, ist bei Trainierten wenig untersucht, und sehr hohe Volumina werden oft in kurzen Studien getestet, in denen Schwellungen die Messung verfälschen können. Gezählt werden sollten nur harte Sätze nahe am Versagen (Baz-Valle et al., 2021). Kosten-Nutzen: Bei der Kraft flacht die Kurve früh ab, beim Muskelwachstum steigt sie länger an. Wer vor allem Muskeln aufbauen will, gewinnt mit zusätzlichen Sätzen noch etwas, zahlt aber mit Zeit und Erholung; der Gewinn je Satz wird kleiner (Krieger, 2010; Pelland et al., 2026).",
+   "critic": "Konsistent über Analysen von 2017 bis 2026: Mehr Wochensätze bringen mehr Wachstum. Benito et al. (2020) fanden einen leicht negativen Zusammenhang mit der Satzzahl pro Einheit. Das widerspricht dem Wochenvolumen-Befund nicht: Es spricht eher dafür, ein hohes Wochenvolumen auf mehrere Einheiten zu verteilen, statt sehr viele Sätze in eine Einheit zu packen. Die Metaregression ist allerdings beobachtend und der Effekt klein. Unsicher bleibt der obere Bereich: Wie weit über 10 bis 20 Wochensätze der Nutzen reicht, ist bei Trainierten wenig untersucht, und sehr hohe Volumina werden oft in kurzen Studien getestet, in denen Schwellungen die Messung verfälschen können. Gezählt werden sollten nur harte Sätze nahe am Versagen (Baz-Valle et al., 2021). Kosten-Nutzen: Bei der Kraft flacht die Kurve früh ab, beim Muskelwachstum steigt sie länger an. Wer vor allem Muskeln aufbauen will, gewinnt mit zusätzlichen Sätzen noch etwas, zahlt aber mit Zeit und Erholung; der Gewinn je Satz wird kleiner (Krieger, 2010; Pelland et al., 2026). Zur Satzzahl pro Einheit zeigt die neuere Metaregression (Remmert et al., 2026) einen positiven Zusammenhang mit abnehmendem Ertrag bis etwa 11 Sätze pro Muskel; der leicht negative Moderator bei Benito et al. (2020) betrifft vermutlich sehr hohe Satzzahlen, für die Remmert et al. kaum Daten hatten. Beide sprechen dafür, ein hohes Wochenvolumen auf mehrere Einheiten zu verteilen. Die Schwelle hängt davon ab, dass indirekte Sätze mit 0,5 gezählt werden; dieser Wert ist nicht empirisch abgeleitet.",
    "figs": [
     {
      "id": "h-vol",
@@ -214,7 +215,8 @@
     "acsm2026",
     "bazvalle2021",
     "benito2020",
-    "polito2021"
+    "polito2021",
+    "remmert2026"
    ]
   },
   {
@@ -248,9 +250,10 @@
     "Training bis zum Versagen gegenüber ohne: trivialer Vorteil (ES 0,19 [0,00; 0,37]) bei weiter Definition; bei echtem Muskelversagen kein gesicherter Vorteil (ES 0,12 [−0,13; 0,37]) (Refalo et al., 2023).",
     "Kein gesicherter Gesamtunterschied (ES 0,22 [−0,11; 0,55]); bei Trainierten kleiner Vorteil für Versagen (ES 0,15 [0,03; 0,26]) (Grgic et al., 2022).",
     "Als kontinuierliche Größe: Hypertrophie nimmt zu, je näher am Versagen ein Satz endet (Robinson et al., 2024).",
-    "13 Studien: Versagenstraining führte insgesamt zu mehr Hypertrophie (SMD 0,75), bei gleichem Trainingsvolumen aber nicht mehr; Kraft und Schnellkraft profitierten eher vom Training ohne Versagen (Vieira et al., 2021)."
+    "13 Studien: Versagenstraining führte insgesamt zu mehr Hypertrophie (SMD 0,75), bei gleichem Trainingsvolumen aber nicht mehr; Kraft und Schnellkraft profitierten eher vom Training ohne Versagen (Vieira et al., 2021).",
+    "Umbrella Review mit 33 Übersichtsarbeiten (30 mit kritisch niedriger methodischer Qualität): Einzelne Hypertrophie-Schätzer begünstigten Training bis zum Versagen bzw. – bei trainierten Männern mit ungleichem Volumen – höhere Geschwindigkeitsverluste; dass die Anpassung ohne Versagen gleich gut erhalten bleibt, war nicht belegt. Akut ermüdete Training ohne Versagen weniger (Pang &amp; Li, 2026)."
    ],
-   "critic": "Die Befunde passen zusammen, wenn man zwischen „nahe am Versagen“ und „bis zum Versagen“ unterscheidet: Die Nähe zählt (Robinson et al., 2024), der letzte Schritt bis zum echten Versagen bringt wenig (Refalo et al., 2023). Der scheinbar große Vorteil bei Vieira et al. (2021; SMD 0,75) beruht auf Studien mit ungleichem Volumen und verschwindet bei angeglichenem Volumen. Die neueren, größeren Analysen mit feinerer Definition sind daher wahrscheinlicher zutreffend. Die Wiederholungen in Reserve mussten oft geschätzt werden; daher moderat.",
+   "critic": "Die Befunde passen zusammen, wenn man zwischen „nahe am Versagen“ und „bis zum Versagen“ unterscheidet: Die Nähe zählt (Robinson et al., 2024), der letzte Schritt bis zum echten Versagen bringt wenig (Refalo et al., 2023). Der scheinbar große Vorteil bei Vieira et al. (2021; SMD 0,75) beruht auf Studien mit ungleichem Volumen und verschwindet bei angeglichenem Volumen. Die neueren, größeren Analysen mit feinerer Definition sind daher wahrscheinlicher zutreffend. Die Wiederholungen in Reserve mussten oft geschätzt werden; daher moderat. Das Umbrella Review von Pang und Li (2026) bestätigt diese Linie, beruht aber fast nur auf Übersichtsarbeiten mit kritisch niedriger Qualität und fand keine Kombination von Akut- und Langzeitbefunden, die eine gemeinsame Deutung erlaubte.",
    "figs": [
     {
      "id": "h-fail",
@@ -312,7 +315,8 @@
     "refalo2023",
     "grgic2022",
     "robinson2024",
-    "vieira2021"
+    "vieira2021",
+    "pang2026"
    ]
   },
   {
@@ -1034,9 +1038,27 @@
    "p": "570 Studien: knapp drei Viertel nur mit Männern.",
    "tag": "neu",
    "s": "dias2026"
+  },
+  {
+   "y": 2026,
+   "t": "Volumen pro Einheit: abnehmender Ertrag",
+   "p": "Metaregression: Nutzen bis etwa 11 Sätze pro Muskel und Einheit erkennbar; relativiert den negativen Moderator von 2020.",
+   "tag": "rel",
+   "s": "remmert2026"
+  },
+  {
+   "y": 2026,
+   "t": "Umbrella Review zu Versagen und Satzstruktur",
+   "p": "33 Reviews, meist kritisch niedrige Qualität: Versagen eher günstig für Hypertrophie, akut mehr Ermüdung.",
+   "tag": "conf",
+   "s": "pang2026"
   }
  ],
  "changelog": [
+  {
+   "d": "14.12.2026",
+   "t": "PubMed: 2 neue Einträge gesichtet, 0 aufgenommen, 1 Vormerkung ausgewertet; dazu 1 Radar-Fund. Neu: Metaregression zum Volumen pro Einheit (Remmert et al., 2026; Nutzen mit abnehmendem Ertrag bis etwa 11 Sätze pro Muskel und Einheit) und Umbrella Review zu Versagen und Satzstruktur (Pang &amp; Li, 2026). Einordnung des negativen Moderators von Benito et al. (2020) relativiert."
+  },
   {
    "d": "13.12.2026",
    "t": "Verweis auf den neuen Abschnitt zu Defizit, Erhaltung und Überschuss im Thema Energiebilanz ergänzt."
@@ -1450,6 +1472,25 @@
    "apa": "Grgic, J., Mikulic, P., Podnar, H. &amp; Pedisic, Z. (2017). Effects of linear and daily undulating periodized resistance training programs on measures of muscle hypertrophy: A systematic review and meta-analysis. <em>PeerJ, 5</em>, Artikel e3695.",
    "doi": "10.7717/peerj.3695",
    "pmcid": "PMC5571788"
+  },
+  "remmert2026": {
+   "short": "Remmert et al., 2026",
+   "year": 2026,
+   "type": "Metaregression",
+   "pmid": "43155272",
+   "doi": "10.1007/s40279-026-02590-6",
+   "apa": "Remmert, J. F., Pelland, J. C., Robinson, Z. P., Hinson, S. R. &amp; Zourdos, M. C. (2026). Is there too much of a good thing? Meta-regressions of the effect of per-session volume on hypertrophy and strength: A systematic review. <em>Sports Medicine</em>. Vorab-Onlinepublikation.",
+   "basis": "Abstract"
+  },
+  "pang2026": {
+   "short": "Pang &amp; Li, 2026",
+   "year": 2026,
+   "type": "Umbrella Review",
+   "pmid": "43090668",
+   "doi": "10.3390/life16111847",
+   "pmcid": "PMC13803328",
+   "apa": "Pang, K. &amp; Li, Z. (2026). Acute fatigue and chronic adaptations with set-termination and intra-set rest strategies in resistance training: An umbrella review. <em>Life, 16</em>(11), Artikel 1847.",
+   "basis": "Abstract"
   }
  },
  "def": {

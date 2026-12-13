@@ -1,7 +1,7 @@
 {
  "id": "schlaf",
  "title": "Schlaf",
- "stand": "2026-12-10",
+ "stand": "2026-12-14",
  "lead": "Wie stark kostet zu wenig Schlaf Kraft, Ausdauer und Konzentration, und was bringen mehr Schlaf, Nickerchen, Schlafhygiene oder die Wahl der Trainingszeit? Zusammengefasst aus Metaanalysen und systematischen Reviews.",
  "kurz": "Schlafmangel kostet Leistung in fast allen Bereichen, frühes Aufwachen schadet mehr als spätes Einschlafen, und Nickerchen verbessern Leistung und Befinden.",
  "rxtitle": "Ableitungen für Ernährung und Training",
@@ -359,7 +359,8 @@
     "Nur 2 Studien zur Schlafverlängerung (26–106 Minuten mehr): 6 von 15 Leistungswerten mit großem Effekt; Evidenzqualität sehr niedrig bis moderat (Silva et al., 2021).",
     "Systematischer Review mit 10 Studien in körperlich fordernden Berufen (Militär, Rettungsdienst, Polizei): strukturierte Schulungsprogramme verbesserten die Schlafqualität moderat, Telefonbetreuung kaum, ein einzelner Vortrag nicht (George et al., 2026).",
     "21 Schlaf- und Zirkadian-Interventionen bei Sportlern: stärkere Effekte auf positive als auf negative Stimmung (β = 0,68), außerdem auf Angst, Anspannung und Tatkraft (Walsh et al., 2026).",
-    "Ernährung vor dem Schlafen bei Sportlern, RCTs: keine signifikante Verlängerung der Schlafdauer (+5,6 min [−2,7; 13,9]) oder kürzere Einschlafzeit (−1,5 min [−3,3; 0,4]) (Liu et al., 2026)."
+    "Ernährung vor dem Schlafen bei Sportlern, RCTs: keine signifikante Verlängerung der Schlafdauer (+5,6 min [−2,7; 13,9]) oder kürzere Einschlafzeit (−1,5 min [−3,3; 0,4]) (Liu et al., 2026).",
+    "Systematischer Review von 133 Metaanalysen (2015–2025): 74 % stimmten mit den Schlafdauer-Empfehlungen der National Sleep Foundation überein, 26 % waren nicht eindeutig, keine widersprach ihnen; meist keine Geschlechtsunterschiede. Die Empfehlungen wurden bestätigt (Dzierzewski et al., 2026)."
    ],
    "critic": "Die Richtung ist einheitlich, die Belege aber schwach: wenige, kleine und überwiegend nicht verblindete Studien. Dass Schlafhygiene in Sportlerstudien keine Wirkung zeigte, beruht auf wenigen Studien; die Berufsstudien deuten darauf hin, dass es auf die Form ankommt (strukturiertes Programm statt einmaliger Information). Wahrscheinlich ist: Mehr Schlafzeit ist die wirksamste Maßnahme.",
    "figs": [],
@@ -369,7 +370,8 @@
     "silva2021",
     "george2026",
     "walsh2026",
-    "liu2026"
+    "liu2026",
+    "dzierzewski2026"
    ]
   },
   {
@@ -713,9 +715,20 @@
    "p": "Aktigraphie-Studien uneinheitlich.",
    "tag": "conf",
    "s": "lytle2026"
+  },
+  {
+   "y": 2026,
+   "t": "Schlafdauer-Empfehlungen bestätigt",
+   "p": "133 Metaanalysen: keine widerspricht den NSF-Empfehlungen; kaum Geschlechtsunterschiede.",
+   "tag": "conf",
+   "s": "dzierzewski2026"
   }
  ],
  "changelog": [
+  {
+   "d": "14.12.2026",
+   "t": "PubMed: 1 Vormerkung ausgewertet und aufgenommen: Review von 133 Metaanalysen bestätigt die Schlafdauer-Empfehlungen der National Sleep Foundation (Dzierzewski et al., 2026)."
+  },
   {
    "d": "10.12.2026",
    "t": "Metaanalysen zur Trainingstageszeit und zur Ernährung vor dem Schlaf ergänzt."
@@ -1023,8 +1036,17 @@
    "type": "Metaanalyse",
    "basis": "Abstract",
    "pmid": "43103397",
-   "apa": "Liu, Y., Li, C. &amp; Yang, F. (2026). Presleep nutrition and objective sleep outcomes in athletic, trained, and physically active adults: A systematic review and meta-analysis of randomized controlled trials. <em>International Journal of Sport Nutrition and Exercise Metabolism, None</em>, 1–13.",
+   "apa": "Liu, Y., Li, C. &amp; Yang, F. (2026). Presleep nutrition and objective sleep outcomes in athletic, trained, and physically active adults: A systematic review and meta-analysis of randomized controlled trials. <em>International Journal of Sport Nutrition and Exercise Metabolism</em>, 1–13.",
    "doi": "10.1123/ijsnem.2026-0111"
+  },
+  "dzierzewski2026": {
+   "short": "Dzierzewski et al., 2026",
+   "year": 2026,
+   "type": "Systematischer Review",
+   "pmid": "42248743",
+   "doi": "10.1016/j.sleh.2026.05.011",
+   "apa": "Dzierzewski, J. M., Hirshkowitz, M., Dautovich, N. D., Nielson, S. A., Miller, A. N., Erickson, A. J. &amp; Vitiello, M. V. (2026). How much sleep do you need: A 10-year systematic review of National Sleep Foundation’s sleep duration recommendations and examination of sex differences. <em>Sleep Health, 12</em>(4), 599–611.",
+   "basis": "Abstract"
   }
  },
  "kern": [

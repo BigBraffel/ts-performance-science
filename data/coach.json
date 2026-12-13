@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-11",
+ "stand": "2026-12-14",
  "hinweis": "Regelwerk des Coachs im Trainingstagebuch. Jede Regel verweist auf einen Abschnitt (thema, var) und dessen Quellen (s). Werte mit „aus“ werden beim Laden aus der Abbildung (fig) oder dem Dosis-Lineal (dosis) des Themas gelesen (Markierung nach art oder l, Ziel-Feld feld, sonst wert) und folgen so automatisch jeder Aktualisierung. Schwellen mit „app“: true sind Auslöser der App (wann ein Hinweis erscheint), keine Studienwerte; das wird in der App so angezeigt. Platzhalter in Texten: {wert}, {von}, {bis}, {n}, {g}, {x}.",
  "regeln": {
   "kraft_volumen": { "thema": "maximalkraft", "var": "volumen", "s": ["pelland2024", "pelland2026"], "wert": 5, "aus": { "fig": "mk-kn", "art": "max" },
    "text": "Ab etwa {wert} Wochensätzen pro Muskelgruppe brachte mehr Volumen keinen verlässlichen Zusatznutzen für die Kraft; weitere Sätze kosten Zeit und Erholung." },
   "hyp_volumen": { "thema": "hypertrophie", "var": "volumen", "s": ["schoenfeld2017v", "pelland2026"], "wert": 10,
    "text": "Mindestens etwa {wert} Wochensätze pro Muskelgruppe waren für Muskelwachstum förderlich; darüber steigt der Nutzen weiter, aber mit kleiner werdendem Zuwachs je Satz." },
-  "hyp_einheit": { "thema": "hypertrophie", "var": "volumen", "s": ["krieger2010", "benito2020"], "wert": 6,
-   "text": "Mehr als 4–6 Sätze pro Übung und Einheit sind kaum untersucht; sehr viele Sätze pro Einheit gingen mit etwas weniger Zuwachs einher. Zusätzliches Volumen besser auf eine weitere Einheit verteilen." },
+  "hyp_einheit": { "thema": "hypertrophie", "var": "volumen", "s": ["krieger2010", "benito2020", "remmert2026"], "wert": 6,
+   "text": "Mehr als 4–6 Sätze pro Übung und Einheit sind kaum untersucht; pro Muskel und Einheit war ab etwa 11 Sätzen kein weiterer Vorteil mehr erkennbar. Zusätzliches Volumen besser auf eine weitere Einheit verteilen." },
   "harte_saetze": { "thema": "hypertrophie", "var": "volumen", "s": ["bazvalle2021"], "wert": 7,
    "text": "Gezählt werden sollten nur harte Sätze nahe am Versagen. Die App zählt Sätze ab RPE {wert} (höchstens 3 Wiederholungen in Reserve) und Sätze ohne RPE-Angabe." },
   "hyp_pause": { "thema": "hypertrophie", "var": "pausen", "s": ["singer2024"], "von": 60, "wert": 90, "aus": { "fig": "h-pause", "art": "max" },
@@ -80,8 +80,8 @@
    "text": "Schwellen, Critical Power und Critical Speed grenzen Intensitätsbereiche besser ab als feste Prozentwerte; ob das zu besseren Trainingsanpassungen führt, ist nicht durch Trainingsstudien belegt." },
   "kg_progression": { "thema": "koerpergewicht", "var": "progression", "s": ["kotarsky2018", "wei2023"],
    "text": "Progression über Varianten mit zunehmendem Hebel bzw. von beid- zu einbeinig steigerte die Kraft ähnlich wie Hanteltraining. Werden mit einer Variante sehr viele Wiederholungen möglich, ist der Wechsel zu einer schwereren Variante zeitsparender." },
-  "placebo": { "thema": "koffein", "var": "dosis", "s": ["hurst2026"],
-   "text": "Schon ein als Koffein ausgegebenes Placebo verbesserte die Leistung deutlich. Ohne Verblindung misst ein Selbstversuch also auch die eigene Erwartung." },
+  "placebo": { "thema": "koffein", "var": "dosis", "s": ["hurst2026", "huang2026"],
+   "text": "Schon ein als Koffein ausgegebenes Placebo verbesserte die Leistung, vor allem bei Ausdauer; wie groß dieser Erwartungseffekt ist, ist umstritten. Ohne Verblindung misst ein Selbstversuch also auch die eigene Erwartung." },
   "probelauf": { "thema": "koffein", "var": "genetik", "s": ["barreto2024", "wang2024"],
    "text": "Ein Gentest lässt sich aus den Studien nicht ableiten; ein persönlicher Probelauf im Training ist aussagekräftiger." }
  }
