@@ -19,6 +19,12 @@ const TR_UEBUNGEN = [
     ["kickback", "Gesäß-Kickback (Maschine/Kabel)", ["hueft"]], ["abduktoren", "Abduktorenmaschine", ["hueft"]], ["adduktorenm", "Adduktorenmaschine", ["adduktoren"]],
     ["copenhagen", "Copenhagen Plank (Sekunden)", ["adduktoren"], 1, 1], ["wadenst", "Wadenheben stehend", ["waden"]], ["wadensi", "Wadenheben sitzend", ["waden"]],
     ["wadenpresse", "Wadenheben an der Beinpresse", ["waden"]], ["tibialis", "Tibialis-Heben", ["waden"]]]],
+  ["Oberkörper: Geräte und Isolation", [
+    ["khbank", "Kurzhantel-Bankdrücken", ["brust"]], ["brustpresse", "Brustpresse (Maschine)", ["brust"]], ["fliegende", "Fliegende / Butterfly", ["brust"]],
+    ["latzug", "Latziehen", ["ruecken", "arme"]], ["kabelrudern", "Rudern am Kabel (sitzend)", ["ruecken"]], ["khrudern", "Einarmiges Kurzhantelrudern", ["ruecken"]],
+    ["seitheben", "Seitheben Kurzhantel", ["schulter"]], ["seithebenkabel", "Seitheben am Kabel", ["schulter"]], ["reversefly", "Reverse Butterfly / Facepull", ["schulter"]],
+    ["curl", "Bizepscurl (Lang- oder Kurzhantel)", ["arme"]], ["schraegbankcurl", "Schrägbank-Curl", ["arme"]], ["scottcurl", "Scott-Curl (Preacher)", ["arme"]], ["hammercurl", "Hammercurl", ["arme"]],
+    ["pushdown", "Trizepsdrücken am Kabel (Pushdown)", ["arme"]], ["trizepsueberkopf", "Trizepsstrecken über Kopf", ["arme"]], ["frenchpress", "French Press / Skull Crusher", ["arme"]]]],
   ["Körpergewicht", [["klimmzug", "Klimmzüge", ["ruecken", "arme"], 1], ["negklimmzug", "Negativ-Klimmzüge", ["ruecken", "arme"], 1], ["chinup", "Chin-ups (Untergriff)", ["ruecken", "arme"], 1], ["dips", "Dips", ["brust", "arme"], 1], ["liegestuetz", "Liegestütze", ["brust"], 1], ["knieliegestuetz", "Knieliegestütze", ["brust"], 1], ["pikeliegestuetz", "Pike-Liegestütze", ["schulter"], 1], ["muscleup", "Muscle-up", ["ruecken", "brust"], 1], ["hspu", "Handstand-Liegestütze", ["schulter"], 1], ["pistol", "Pistol Squat", ["beine"], 1], ["assistpistol", "Pistol Squat mit Hilfe (Box oder Halt)", ["beine"], 1], ["ringrudern", "Rudern am Ring / Australian Pull-up", ["ruecken"], 1], ["nordic", "Nordic Hamstring Curl", ["hueft"], 1], ["beinheben", "Hängendes Beinheben", ["rumpf"], 1], ["lsit", "L-Sit (Sekunden)", ["rumpf"], 1, 1], ["tuckfrontlever", "Tuck Front Lever (Sekunden)", ["ruecken", "rumpf"], 1, 1], ["frontlever", "Front Lever (Sekunden)", ["ruecken", "rumpf"], 1, 1], ["tuckplanche", "Tuck Planche (Sekunden)", ["schulter"], 1, 1], ["planche", "Planche (Sekunden)", ["schulter"], 1, 1], ["wandhandstand", "Handstand an der Wand (Sekunden)", ["schulter"], 1, 1], ["handstand", "Handstand (Sekunden)", ["schulter"], 1, 1]]],
 ];
 const TR_U = {}; TR_UEBUNGEN.forEach(([, l]) => l.forEach(([id, n, g, kg, s]) => { TR_U[id] = { n, g, kg: !!kg, s: !!s }; }));
@@ -40,7 +46,12 @@ const TR_ALIAS = {
   rdleinbein: "single leg rdl einbeinig", goodmorning: "good morning", hyperext: "back extension hyperextension rückenstrecker 45 grad", reversehyper: "reverse hyper",
   pullthrough: "cable pull through kabel", hipthrustm: "hip thrust machine glute drive", kickback: "glute kickback cable kickback gesäß",
   abduktoren: "hip abduction abductor abduktoren außenseite", adduktorenm: "hip adduction adductor adduktoren innenseite", copenhagen: "copenhagen plank adduktoren",
-  wadenst: "standing calf raise waden wadenheben", wadensi: "seated calf raise waden sitzend", wadenpresse: "calf press leg press calf waden", tibialis: "tibialis raise schienbein"
+  wadenst: "standing calf raise waden wadenheben", wadensi: "seated calf raise waden sitzend", wadenpresse: "calf press leg press calf waden", tibialis: "tibialis raise schienbein",
+  khbank: "dumbbell bench press kurzhantel bankdrücken", brustpresse: "chest press brustpresse maschine", fliegende: "fly flys butterfly pec deck cable crossover kabelzug brust",
+  latzug: "lat pulldown latzug latziehen", kabelrudern: "seated cable row rudern kabel", khrudern: "dumbbell row one arm row rudern kurzhantel",
+  seitheben: "lateral raise seitheben schulter", seithebenkabel: "cable lateral raise seitheben kabel", reversefly: "reverse fly rear delt face pull hintere schulter",
+  curl: "biceps curl bizeps curls", schraegbankcurl: "incline curl schrägbank bizeps bayesian curl", scottcurl: "preacher curl scott curl larry scott", hammercurl: "hammer curl",
+  pushdown: "triceps pushdown trizeps kabel pressdown", trizepsueberkopf: "overhead triceps extension trizeps überkopf french press stehend", frenchpress: "skull crusher lying triceps extension french press"
 };
 const trNorm = (x) => String(x).toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, " ").trim();
 function trLev(a, b) { /* Editierdistanz, für kurze Wörter */

@@ -44,7 +44,7 @@ for sub in ('topics', 'screening', 'kandidaten'):
             if e.get('tag') not in ('neu', 'conf', 'rel', 'contra'): fehler.append(f'{sub}/{f}: Forschungsverlauf {e.get("y")} mit unbekanntem Tag "{e.get("tag")}"')
         for v in j.get('vars', []):
             for fg in v.get('figs', []):
-                if fg.get('type') not in ('trend', 'forest', 'dots', 'bars', 'lineci', 'tiers', 'dosis', 'richtung'): fehler.append(f'{sub}/{f}: Abbildung "{fg.get("id")}" mit unbekanntem Typ "{fg.get("type")}"')
+                if fg.get('type') not in ('trend', 'forest', 'dots', 'bars', 'lineci', 'tiers', 'dosis', 'richtung', 'paare'): fehler.append(f'{sub}/{f}: Abbildung "{fg.get("id")}" mit unbekanntem Typ "{fg.get("type")}"')
         for fg in j.get('trend', []):
             for pt in fg.get('data', []):
                 if pt.get('s') not in src: fehler.append(f'{sub}/{f}: Verlaufsdiagramm "{fg.get("id")}" zitiert fehlende Quelle "{pt.get("s")}"')

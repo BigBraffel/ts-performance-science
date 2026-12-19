@@ -32,6 +32,7 @@ const bar = (x0, y0, w, yb) => `M${x0},${yb} V${y0 + 4} Q${x0},${y0} ${x0 + 4},$
    tiers:  Kategorien {l, v (null = kein Nutzen, 0 = bereits wirksam), txt}; opts {max, ticks, xlab, src}
    trend:  Punkte {y (Jahr), es, lo?, hi?, l, sub}; opts {min, max, ticks, ref?, ylab} – Schätzer im Zeitverlauf
    richtung: Zeilen {l, c: [{a: Pfeil, z: Farbklasse e0–e4/em, t: [Kurztext-Zeilen], tip}]}; opts {cols: [{t: [Titelzeilen], u?: Untertitel}], aria}
+   paare:  Zeilen {l, sub, a: [Übung, %], b: [Übung, %], ns?}; opts {max, unit, aria} – direkter Vergleich zweier Übungen je Muskel
 */
 const CHARTS = {
   trend(id, pts, o) {
@@ -168,6 +169,25 @@ const CHARTS = {
     });
     s += `</svg>`;
     mount(id, s, table(["Zielgröße"].concat(o.cols.map(kopf)), rows.map(r => [r.l].concat(r.c.map(c => `${c.a} ${c.t.join(" ")}`)))));
+  },
+  /* Paarvergleich: je Muskel zwei Übungen als waagerechte Balken; die stärkere Zunahme farbig, bei ns beide grau */
+  paare(id, rows, o) {
+    const W = 360, lw = 132, rh = 52, hh = 6, x0 = lw + 2, xm = W - 34, H = hh + rh * rows.length, x = v => x0 + Math.max(0, v) / o.max * (xm - x0), u = o.unit || "%";
+    const zahl = v => `${v > 0 ? "+" : ""}${fmt1(v)} ${u}`;
+    let s = `<svg class="paare" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.aria || "Vergleich zweier Übungen je Muskel")}">`;
+    rows.forEach((r, i) => {
+      const y0 = hh + rh * i, hoch = r.ns ? -1 : r.a[1] >= r.b[1] ? 0 : 1;
+      const tt = `<b>${r.l}</b><br>${r.a[0]}: ${zahl(r.a[1])}<br>${r.b[0]}: ${zahl(r.b[1])}${r.ns ? "<br>kein gesicherter Unterschied" : ""}<br>${r.sub}`;
+      s += `<g class="row" tabindex="0" data-tip="${esc(tt)}"><rect class="hit" x="0" y="${y0}" width="${W}" height="${rh}"/>
+        <text x="0" y="${y0 + 11}" style="font-size:10.5px;font-weight:700;fill:var(--ink)">${r.l}${r.ns ? ' <tspan style="font-weight:400;fill:var(--ink-3)">· kein gesicherter Unterschied</tspan>' : ""}</text>`;
+      [r.a, r.b].forEach((e, k) => { const yb = y0 + 17 + k * 15;
+        s += `<text x="${lw - 4}" y="${yb + 9}" text-anchor="end" style="font-size:9.5px;fill:var(--ink-2)">${e[0]}</text>
+          <rect x="${x0}" y="${yb}" width="${Math.max(2, x(e[1]) - x0)}" height="11" rx="3" style="fill:${k === hoch ? "var(--series-1)" : "var(--ink-3)"};fill-opacity:${k === hoch ? 1 : .35}"/>
+          <text class="num" x="${Math.max(2, x(e[1]) - x0) + x0 + 4}" y="${yb + 9}" style="font-size:9.5px;fill:var(--ink)">${zahl(e[1])}</text>`; });
+      s += `</g>`;
+    });
+    s += `</svg>`;
+    mount(id, s, table(["Muskel", "Übung A", "Übung B", "Beleg"], rows.map(r => [r.l, `${r.a[0]}: ${zahl(r.a[1])}`, `${r.b[0]}: ${zahl(r.b[1])}`, r.sub + (r.ns ? " (kein gesicherter Unterschied)" : "")])));
   },
   tiers(id, rows, o) {
     const W = 440, H = 270, l = 44, r = 14, t = 14, b = 46;

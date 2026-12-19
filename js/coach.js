@@ -215,6 +215,12 @@ function coVorschlagHTML(id, ziel) {
 }
 
 /* ----- Plan-Check (im Wochenplan) ----- */
+/* Übungswahl je Muskel: Regeln mit „wenn“ (eine dieser Übungen kommt in Hypertrophie-Einheiten vor) und „fehlt“ (keine dieser Übungen kommt vor) */
+function coUebungswahl(einheiten) {
+  const ids = new Set(einheiten.flatMap(x => x.uebungen.map(u => u.ue)));
+  return Object.entries(CO.regeln).filter(([, r]) => r.wenn && r.wenn.some(i => ids.has(i)) && !r.fehlt.some(i => ids.has(i)))
+    .map(([k, r]) => [k, r.wenn.filter(i => ids.has(i)).map(i => esc(trUe(i).n)).join(", ")]);
+}
 function coPlanCheckHTML() {
   if (!CO) return "";
   const p = trPlan(), liste = trPlanListe(); if (!liste.length) return "";
@@ -244,8 +250,9 @@ function coPlanCheckHTML() {
   });
   if (!gemeinsam && liste.some(x => x.art === "lauf") && liste.some(x => x.art === "kraft")) ok.push("Laufen und Krafttraining liegen an getrennten Tagen.");
   const neuS = liste.some(x => x.art === "kraft" && !x.uebungen.some(u => u.saetze.length));
+  const ueb = coUebungswahl(liste.filter(x => x.art === "kraft" && x.ziel === "hypertrophie"));
   return `<div class="card co-check"><h3>Plan-Check</h3>${warn.length ? `<ul class="co-liste warn">${warn.map(x => `<li>${x}</li>`).join("")}</ul>` : ""}${ok.length ? `<ul class="co-liste ok">${ok.map(x => `<li>${x}</li>`).join("")}</ul>` : ""}
-    ${[...tipps].map(k => coTipp(k)).join("")}${neuS ? `<p class="cap">Einheiten ohne Ziel-Sätze werden nicht mitgezählt – öffne sie und lege Sätze an.</p>` : ""}${coGrenze("Geprüft werden nur Satzzahlen, Verteilung und der Abstand zwischen Laufen und Kraft – nicht Übungsauswahl, Technik, Lasthöhe oder Belastung außerhalb des Plans.")}</div>`;
+    ${[...tipps].map(k => coTipp(k)).join("")}${ueb.length ? `<h4>Übungswahl je Muskel</h4>${ueb.map(([k, hat]) => coTipp(k, { hat })).join("")}` : ""}${neuS ? `<p class="cap">Einheiten ohne Ziel-Sätze werden nicht mitgezählt – öffne sie und lege Sätze an.</p>` : ""}${coGrenze("Geprüft werden Satzzahlen, Verteilung, der Abstand zwischen Laufen und Kraft und bei Hypertrophie-Einheiten, ob für einzelne Muskeln eine in Studien wirksamere Übung fehlt (kleine Studien, meist Untrainierte) – nicht Technik, Lasthöhe oder Belastung außerhalb des Plans.")}</div>`;
 }
 
 /* ----- Tagesplan: Einheit und Stack verbinden ----- */

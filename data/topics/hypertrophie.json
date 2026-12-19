@@ -1,7 +1,7 @@
 {
  "id": "hypertrophie",
  "title": "Hypertrophie",
- "stand": "2026-12-14",
+ "stand": "2026-12-19",
  "lead": "Welche Trainingsgestaltung lässt die Muskulatur am stärksten wachsen? Zusammengefasst aus Metaanalysen, Netzwerk-Metaanalysen und dem ACSM-Positionspapier 2026. Gemessen wird Muskelwachstum über Muskeldicke, Querschnitt oder fettfreie Masse.",
  "kurz": "Für Muskelwachstum zählen vor allem das Volumen und Sätze nahe am Versagen; Last, Frequenz bei gleichem Volumen und Übungsform sind weitgehend egal.",
  "rxlead": "Für gesunde Erwachsene mit Trainingserfahrung. Die Werte sind Orientierungsbereiche; entscheidend sind ausreichendes Volumen, Anstrengung nahe am Versagen und Regelmäßigkeit.",
@@ -59,6 +59,12 @@
    "value": "≥ 8 Wochen",
    "text": "Messbares Wachstum zeigt sich meist erst nach rund acht Wochen; sehr viele Sätze in einer Einheit lieber auf mehrere Einheiten verteilen.",
    "cite": "Soares et al. 2024; Benito et al. 2020"
+  },
+  {
+   "label": "Übungswahl",
+   "value": "je Muskel gezielt ergänzen",
+   "text": "Beinstrecker für den geraden Oberschenkelmuskel, Beinbeuger sitzend statt liegend, Wadenheben stehend, Trizepsstrecken über Kopf; Grundübungen decken Gesäß und Adduktoren mit ab.",
+   "cite": "Kinoshita et al. 2026; Maeo et al. 2021; Kinoshita et al. 2023; Maeo et al. 2023"
   }
  ],
  "note": "<b>Ernährung:</b> Zur Proteinzufuhr siehe das Thema Protein; Energiebilanz ist hier aufgeführt, weil sie direkt mit dem Trainingseffekt untersucht wurde.",
@@ -130,6 +136,17 @@
     "davies2021",
     "jukic2021",
     "grgic2019"
+   ]
+  },
+  {
+   "t": "Für einzelne Muskeln zählt die Übung",
+   "ev": "niedrig",
+   "p": "Muskeln, die über zwei Gelenke ziehen, wuchsen stärker, wenn die Übung sie gedehnt hielt: Beinstrecker für den Rectus femoris, Beinbeuger sitzend, Wadenheben stehend, Trizeps über Kopf. Für das Gesamtwachstum bleibt das Volumen entscheidend.",
+   "s": [
+    "kinoshita2026",
+    "maeo2021",
+    "kinoshita2023",
+    "maeo2023"
    ]
   }
  ],
@@ -449,7 +466,7 @@
    "ev": "moderat",
    "key": [
     "Voller Bewegungsumfang erzeugte mehr Beinmuskelwachstum als Teilbewegungen (ES 0,88) (Pallarés et al., 2021).",
-    "Training in der gedehnten Position (voller Umfang oder Teilbewegung im Anfangsbereich) förderte bei mehreren Muskeln das Wachstum stärker als Teilbewegungen in der verkürzten Position (Kassiano et al., 2023).",
+    "Training in der gedehnten Position (voller Umfang oder Teilbewegung im Anfangsbereich) förderte bei mehreren Muskeln das Wachstum stärker als Teilbewegungen in der verkürzten Position (Kassiano, Costa, Nunes et al., 2023).",
     "Längere gegenüber kürzerer mittlerer Muskellänge: kleine, unsichere Vorteile, zur distalen Muskelregion hin zunehmend (Varovic et al., 2025).",
     "Wiederholungstempo: schnellere und langsamere Ausführung führten zu ähnlichem Wachstum (Differenz 0,09 [−0,04; 0,22]) (Enes et al., 2025).",
     "Exzentrisches gegenüber konzentrischem Training: kein gesicherter Unterschied (0,29 [−0,13; 0,70]) (da Silva et al., 2025)."
@@ -647,7 +664,7 @@
     "9 Studien: kein Unterschied im Wachstum zwischen einseitigem und beidseitigem Training (ES −0,21 [−3,56; 3,13]); die Kraft stieg jeweils in der trainierten Form stärker (Kassiano et al., 2025).",
     "24 RCTs: Einbeiniges und beidbeiniges bzw. einarmiges und beidarmiges Training führten zu gleichem Muskelwachstum (Xin et al., 2026)."
    ],
-   "critic": "Zwei unabhängige Analysen zeigen: Für das Wachstum ist die Form der Übung zweitrangig, für die Kraft gilt das Spezifitätsprinzip. Die Datenbasis ist klein (9 Studien bei Kassiano et al., 2025), und das sehr breite Intervall dort zeigt große Unsicherheit. Praktisch lassen sich Übungen nach Vorliebe, Verfügbarkeit und Gelenkverträglichkeit wählen.",
+   "critic": "Zwei unabhängige Analysen zeigen: Für das Wachstum ist die Form der Übung zweitrangig, für die Kraft gilt das Spezifitätsprinzip. Die Datenbasis ist klein (9 Studien bei Kassiano et al., 2025), und das sehr breite Intervall dort zeigt große Unsicherheit. Praktisch lassen sich Übungen nach Vorliebe, Verfügbarkeit und Gelenkverträglichkeit wählen. Welche Übung welchen Muskel bzw. Muskelanteil stärker wachsen lässt, steht im Abschnitt „Übungswahl je Muskel“.",
    "figs": [
     {
      "id": "h-uebung",
@@ -682,6 +699,215 @@
     "heidel2022",
     "kassiano2025",
     "xin2026"
+   ]
+  },
+  {
+   "id": "muskelwahl",
+   "name": "Übungswahl je Muskel",
+   "q": "Welche Übung ließ einen bestimmten Muskel in Studien am stärksten wachsen?",
+   "ev": "niedrig",
+   "key": [
+    "Gerader Oberschenkelmuskel (Rectus femoris): Mit dem Beinstrecker wuchs er deutlich stärker als mit Beinpresse (+13,2 % vs. +1,1 % Volumen im MRT; Kinoshita et al., 2026) oder Kniebeuge (Zabaleta-Korta et al., 2021; Kassiano et al., 2026). Die übrigen Quadrizepsköpfe und der Quadrizeps insgesamt wuchsen mit beiden Übungen ähnlich. Mit zurückgelehnter Rückenlehne (40° statt 90° Hüftbeugung) wuchs der Rectus femoris am Beinstrecker noch stärker (Larsen, Sandvik Kristiansen et al., 2025).",
+    "Beinpresse und Kniebeuge ließen dafür Gesäß und Adduktoren mitwachsen, der Beinstrecker nicht (Kinoshita et al., 2026). Tiefe Kniebeugen brachten an Gesäß (+6,7 % vs. +2,2 %) und Adduktoren (+6,2 % vs. +2,7 %) mehr als halbe; Rectus femoris und hintere Oberschenkel wuchsen mit beiden nicht (Kubo et al., 2019). An der Beinpresse machte ein größerer Kniewinkel bei Trainierten keinen Unterschied (Larsen, Wolf et al., 2025b).",
+    "Hintere Oberschenkel: Beinbeuger sitzend (Hüfte gebeugt, Muskel länger) +14 % vs. liegend +9 % (Maeo et al., 2021). Den langen Kopf des Bizeps femoris trafen hüftgebeugte Beinbeuger-Exzentrik und Hüftstreckübungen besser als der Nordic Curl (+19 % vs. +5 %; Maeo et al., 2024; Bourne et al., 2017); der Nordic Curl ließ vor allem den Semitendinosus wachsen (Maeo et al., 2024; Morin et al., 2025). Rumänisches Kreuzheben und Nordic Curl unterschieden sich im Ultraschall über 6 Wochen nicht (Crawford et al., 2025).",
+    "Gesäß: Hip Thrust und Kniebeuge führten bei Untrainierten zu ähnlichem Gesäßwachstum, die Kniebeuge zusätzlich zu mehr Quadrizeps und Adduktoren (Plotkin et al., 2023); bei trainierten Frauen war die Kniebeuge im Ultraschall überlegen (Barbalho et al., 2020). Hüftstreckung am Kabel ließ den großen Gesäßmuskel stärker wachsen als Abduktion (+9 % vs. +5 %), Abduktion traf eher den oberen Anteil (Attarieh et al., 2026).",
+    "Waden: Wadenheben stehend (Knie gestreckt) ließ den Gastrocnemius deutlich wachsen (+9 bis +12 %), sitzend kaum (+1 bis +2 %); der Soleus wuchs in beiden Varianten ähnlich (Kinoshita et al., 2023). Teilwiederholungen in der gedehnten Position wirkten für den Gastrocnemius besser als im verkürzten Bereich (Kassiano, Costa, Kunevaliki et al., 2023).",
+    "Trizeps: Strecken über Kopf ließ den ganzen Trizeps 1,4-mal so stark wachsen wie in neutraler Armhaltung (Pushdown-Position) (+19,9 % vs. +13,9 %), den langen Kopf 1,5-mal (+28,5 % vs. +19,6 %), trotz geringerer Lasten (Maeo et al., 2023).",
+    "Ellbogenbeuger: Schrägbank-Curl ließ den Bizeps etwas stärker wachsen (+22,1 % vs. +18,9 %), Scott-Curl Brachialis und Brachioradialis (+21,1 % vs. +17,1 %); insgesamt gleich (Kobayashi et al., 2026). Bei gleichem Widerstandsprofil machte der Schulterwinkel keinen Unterschied (Attarieh et al., 2025; Larsen et al., 2026).",
+    "Brust und Schulter: Kurzhantel-Bankdrücken und Fliegende (Dell'Avanzi et al., 2026) sowie Seitheben mit Kurzhantel und am Kabel (Larsen, Wolf et al., 2025a) führten zu gleichem Wachstum. Schrägbankdrücken ließ den oberen Brustanteil an einer von drei Messstellen stärker wachsen (Chaves et al., 2020)."
+   ],
+   "critic": "Fast alle Vergleiche beruhen auf je ein bis zwei kleinen Studien (meist 14–40 Personen, 8–12 Wochen, überwiegend Untrainierte); Metaanalysen gibt es nur zum Gesäß (Krause Neto et al., 2025) und als systematischen Review zu den hinteren Oberschenkeln (Arin-Bal et al., 2026). Am belastbarsten sind die Studien mit MRT-Volumen und Bein-gegen-Bein- bzw. Arm-gegen-Arm-Design (Maeo, Kinoshita, Kobayashi). Ultraschall-Muskeldicke unterschätzte Wachstum gegenüber dem MRT um mehr als die Hälfte und lag im Einzelfall oft daneben (Balshaw et al., 2026) – Nullbefunde aus Ultraschallstudien sind daher vorsichtig zu lesen. Das Muster ist trotzdem stimmig: Zweigelenkige Muskeln (Rectus femoris, Bizeps femoris lang, Gastrocnemius, Trizeps lang) wuchsen stärker, wenn die Übung sie am anderen Gelenk gedehnt hielt; eingelenkige Muskeln reagierten auf den Gelenkwinkel kaum. Zum Rücken (Latissimus) fehlen Übungsvergleiche mit Bildgebung. Mehrgelenkige Grundübungen allein ergaben in den meisten Studien ein ähnliches Armwachstum wie mit zusätzlichen Isolationsübungen (Gentil et al., 2013), reine Isolationsprogramme aber weniger Wachstum an Gesäß, Quadrizeps und Brust (Barbalho et al., 2021). Übungswahl verschiebt also vor allem, wo das Wachstum stattfindet; das Gesamtvolumen bleibt der Haupthebel.",
+   "figs": [
+    {
+     "id": "h-muskel",
+     "title": "Welche Übung ließ welchen Muskel stärker wachsen?",
+     "cap": "Zunahme des Muskelvolumens im MRT (in %) bei direktem Vergleich zweier Übungen, jeweils am selben Menschen (Bein gegen Bein bzw. Arm gegen Arm) oder in Parallelgruppen. Farbig: die Übung mit der größeren Zunahme. Quellen: Kinoshita et al., 2026; Maeo et al., 2021; Maeo et al., 2024; Kubo et al., 2019; Kinoshita et al., 2023; Maeo et al., 2023; Kobayashi et al., 2026.",
+     "type": "paare",
+     "data": [
+      {
+       "l": "Rectus femoris",
+       "sub": "Kinoshita et al., 2026 · MRT",
+       "a": [
+        "Beinstrecker",
+        13.2
+       ],
+       "b": [
+        "Beinpresse",
+        1.1
+       ]
+      },
+      {
+       "l": "Quadrizeps gesamt",
+       "sub": "Kinoshita et al., 2026 · MRT",
+       "a": [
+        "Beinstrecker",
+        7.1
+       ],
+       "b": [
+        "Beinpresse",
+        4.9
+       ],
+       "ns": true
+      },
+      {
+       "l": "Beinbeuger gesamt",
+       "sub": "Maeo et al., 2021 · MRT",
+       "a": [
+        "Beinbeuger sitzend",
+        14
+       ],
+       "b": [
+        "Beinbeuger liegend",
+        9
+       ]
+      },
+      {
+       "l": "Bizeps femoris, langer Kopf",
+       "sub": "Maeo et al., 2024 · MRT",
+       "a": [
+        "Beinbeuger, Hüfte gebeugt",
+        19
+       ],
+       "b": [
+        "Nordic Curl",
+        5
+       ]
+      },
+      {
+       "l": "Großer Gesäßmuskel",
+       "sub": "Kubo et al., 2019 · MRT",
+       "a": [
+        "Tiefe Kniebeuge",
+        6.7
+       ],
+       "b": [
+        "Halbe Kniebeuge",
+        2.2
+       ]
+      },
+      {
+       "l": "Adduktoren",
+       "sub": "Kubo et al., 2019 · MRT",
+       "a": [
+        "Tiefe Kniebeuge",
+        6.2
+       ],
+       "b": [
+        "Halbe Kniebeuge",
+        2.7
+       ]
+      },
+      {
+       "l": "Gastrocnemius medialis",
+       "sub": "Kinoshita et al., 2023 · MRT",
+       "a": [
+        "Wadenheben stehend",
+        9.2
+       ],
+       "b": [
+        "Wadenheben sitzend",
+        0.6
+       ]
+      },
+      {
+       "l": "Soleus",
+       "sub": "Kinoshita et al., 2023 · MRT",
+       "a": [
+        "Wadenheben stehend",
+        2.1
+       ],
+       "b": [
+        "Wadenheben sitzend",
+        2.9
+       ],
+       "ns": true
+      },
+      {
+       "l": "Trizeps gesamt",
+       "sub": "Maeo et al., 2023 · MRT",
+       "a": [
+        "Über Kopf",
+        19.9
+       ],
+       "b": [
+        "Neutral (Pushdown)",
+        13.9
+       ]
+      },
+      {
+       "l": "Bizeps",
+       "sub": "Kobayashi et al., 2026 · MRT",
+       "a": [
+        "Schrägbank-Curl",
+        22.1
+       ],
+       "b": [
+        "Scott-Curl",
+        18.9
+       ]
+      },
+      {
+       "l": "Brachialis",
+       "sub": "Kobayashi et al., 2026 · MRT",
+       "a": [
+        "Schrägbank-Curl",
+        17.1
+       ],
+       "b": [
+        "Scott-Curl",
+        21.1
+       ]
+      },
+      {
+       "l": "Ellbogenbeuger gesamt",
+       "sub": "Kobayashi et al., 2026 · MRT",
+       "a": [
+        "Schrägbank-Curl",
+        17.6
+       ],
+       "b": [
+        "Scott-Curl",
+        19.2
+       ],
+       "ns": true
+      }
+     ],
+     "opts": {
+      "max": 25,
+      "unit": "%",
+      "aria": "Paarvergleich: Muskelwachstum je Muskel mit zwei verschiedenen Übungen"
+     }
+    }
+   ],
+   "s": [
+    "kinoshita2026",
+    "zabaleta2021",
+    "kassiano2026sq",
+    "larsen2025hf",
+    "larsen2025lp",
+    "kubo2019",
+    "maeo2021",
+    "maeo2024",
+    "bourne2017",
+    "morin2025",
+    "crawford2025",
+    "arinbal2026",
+    "plotkin2023",
+    "barbalho2020",
+    "krauseneto2025",
+    "attarieh2026",
+    "kinoshita2023",
+    "kassiano2023w",
+    "maeo2023",
+    "kobayashi2026",
+    "attarieh2025",
+    "larsen2026c",
+    "dellavanzi2026",
+    "chaves2020",
+    "larsen2025sh",
+    "balshaw2026",
+    "gentil2013",
+    "barbalho2021"
    ]
   },
   {
@@ -816,6 +1042,48 @@
    "s": "schoenfeld2019"
   },
   {
+   "y": 2019,
+   "t": "Intensitätstechniken",
+   "p": "Vor allem zeitsparend, Evidenz für Zusatznutzen unzureichend.",
+   "tag": "neu",
+   "s": "krzysztofik2019"
+  },
+  {
+   "y": 2019,
+   "t": "Tageszeit egal",
+   "p": "Morgen- und Abendtraining bringen gleiches Wachstum.",
+   "tag": "neu",
+   "s": "grgic2019"
+  },
+  {
+   "y": 2019,
+   "t": "Tiefe vs. halbe Kniebeuge",
+   "p": "MRT: Tiefe Kniebeugen ließen Gesäß und Adduktoren stärker wachsen; Rectus femoris wuchs mit keiner Variante.",
+   "tag": "neu",
+   "s": "kubo2019"
+  },
+  {
+   "y": 2020,
+   "t": "Grenze pro Einheit?",
+   "p": "Sehr viele Sätze pro Einheit gingen mit etwas weniger Muskelzuwachs einher.",
+   "tag": "rel",
+   "s": "benito2020"
+  },
+  {
+   "y": 2020,
+   "t": "Frauen: mittlerer Wachstumseffekt",
+   "p": "Krafttraining führt auch bei Frauen zu deutlichem Muskelwachstum.",
+   "tag": "neu",
+   "s": "hagstrom2020"
+  },
+  {
+   "y": 2020,
+   "t": "Gleiches relatives Wachstum bei Frauen und Männern",
+   "p": "Frühere Analyse bestätigt den späteren bayesianischen Befund.",
+   "tag": "conf",
+   "s": "roberts2020"
+  },
+  {
    "y": 2021,
    "t": "Lasten im Netzwerkvergleich",
    "p": "28 Studien bestätigen: Hypertrophie lastunabhängig.",
@@ -828,6 +1096,48 @@
    "p": "Mehr Beinmuskelwachstum mit vollem Bewegungsumfang.",
    "tag": "neu",
    "s": "pallares2021"
+  },
+  {
+   "y": 2021,
+   "t": "Sätze als Volumenmaß",
+   "p": "Harte Sätze zwischen 6 und 20+ Wiederholungen eignen sich, um Volumen zu zählen.",
+   "tag": "neu",
+   "s": "bazvalle2021"
+  },
+  {
+   "y": 2021,
+   "t": "Mindestvolumen bei Untrainierten",
+   "p": "Unter 3 Sätzen pro Übung kein gesicherter Muskelzuwachs bei jungen Untrainierten.",
+   "tag": "conf",
+   "s": "polito2021"
+  },
+  {
+   "y": 2021,
+   "t": "Versagensvorteil nur über mehr Volumen",
+   "p": "Der Vorteil des Versagenstrainings verschwand, wenn das Volumen angeglichen war.",
+   "tag": "rel",
+   "s": "vieira2021"
+  },
+  {
+   "y": 2021,
+   "t": "Cluster-Sätze",
+   "p": "Gleiches Wachstum wie traditionelle Sätze, bei weniger Ermüdung.",
+   "tag": "neu",
+   "s": "davies2021"
+  },
+  {
+   "y": 2021,
+   "t": "Satzstruktur bestätigt zweitrangig",
+   "p": "Alternative Satzstrukturen ändern Wachstum und Kraft kaum.",
+   "tag": "conf",
+   "s": "jukic2021"
+  },
+  {
+   "y": 2021,
+   "t": "Beinbeuger sitzend schlägt liegend",
+   "p": "Erste MRT-Studie zur Muskellänge am Beinbeuger: +14 % vs. +9 % für die hinteren Oberschenkel.",
+   "tag": "neu",
+   "s": "maeo2021"
   },
   {
    "y": 2022,
@@ -851,6 +1161,20 @@
    "s": "moesgaard2022"
   },
   {
+   "y": 2022,
+   "t": "Last auch bei gleicher Volumenlast egal",
+   "p": "Gleiches Wachstum über alle Lastbereiche, auch wenn die Volumenlast angeglichen ist.",
+   "tag": "conf",
+   "s": "carvalho2022"
+  },
+  {
+   "y": 2022,
+   "t": "Maschine oder Hantel",
+   "p": "Gleiches Wachstum; Kraftgewinne sind übungsspezifisch.",
+   "tag": "neu",
+   "s": "heidel2022"
+  },
+  {
    "y": 2023,
    "t": "Gedehnte Position im Fokus",
    "p": "Training bei längerer Muskellänge fördert bei mehreren Muskeln das Wachstum.",
@@ -872,6 +1196,13 @@
    "s": "currier2023"
   },
   {
+   "y": 2023,
+   "t": "Trizeps über Kopf, Waden stehend",
+   "p": "Zwei MRT-Studien bestätigen das Muster zweigelenkiger Muskeln: gedehnte Position = mehr Wachstum.",
+   "tag": "conf",
+   "s": "maeo2023"
+  },
+  {
    "y": 2024,
    "t": "Nähe zum Versagen als Dosis",
    "p": "Je näher am Versagen, desto mehr Wachstum.",
@@ -884,6 +1215,20 @@
    "p": "Kleiner Vorteil längerer Pausen, ab 90 s kein Zusatznutzen.",
    "tag": "neu",
    "s": "singer2024"
+  },
+  {
+   "y": 2024,
+   "t": "Wachstum braucht Wochen",
+   "p": "Messbarer Zuwachs der Muskeldicke erst ab etwa acht Wochen.",
+   "tag": "neu",
+   "s": "soares2024"
+  },
+  {
+   "y": 2024,
+   "t": "Junge Frauen: Wachstum bestätigt",
+   "p": "Mehr Einheiten insgesamt, mehr Zuwachs.",
+   "tag": "conf",
+   "s": "molinari2024"
   },
   {
    "y": 2025,
@@ -914,6 +1259,13 @@
    "s": "refalo2025"
   },
   {
+   "y": 2025,
+   "t": "Einseitig oder beidseitig",
+   "p": "Kein Unterschied im Wachstum, Kraft folgt der Spezifität.",
+   "tag": "neu",
+   "s": "kassiano2025"
+  },
+  {
    "y": 2026,
    "t": "Volumen-Dosis-Wirkung bestätigt",
    "p": "67 Studien: mehr Volumen, mehr Wachstum, mit geringerer Abflachung als bei Kraft.",
@@ -926,111 +1278,6 @@
    "p": "Hypertrophie profitiert von ≥ 10 Wochensätzen und exzentrischer Überlast.",
    "tag": "conf",
    "s": "acsm2026"
-  },
-  {
-   "y": 2021,
-   "t": "Sätze als Volumenmaß",
-   "p": "Harte Sätze zwischen 6 und 20+ Wiederholungen eignen sich, um Volumen zu zählen.",
-   "tag": "neu",
-   "s": "bazvalle2021"
-  },
-  {
-   "y": 2020,
-   "t": "Grenze pro Einheit?",
-   "p": "Sehr viele Sätze pro Einheit gingen mit etwas weniger Muskelzuwachs einher.",
-   "tag": "rel",
-   "s": "benito2020"
-  },
-  {
-   "y": 2021,
-   "t": "Mindestvolumen bei Untrainierten",
-   "p": "Unter 3 Sätzen pro Übung kein gesicherter Muskelzuwachs bei jungen Untrainierten.",
-   "tag": "conf",
-   "s": "polito2021"
-  },
-  {
-   "y": 2022,
-   "t": "Last auch bei gleicher Volumenlast egal",
-   "p": "Gleiches Wachstum über alle Lastbereiche, auch wenn die Volumenlast angeglichen ist.",
-   "tag": "conf",
-   "s": "carvalho2022"
-  },
-  {
-   "y": 2021,
-   "t": "Versagensvorteil nur über mehr Volumen",
-   "p": "Der Vorteil des Versagenstrainings verschwand, wenn das Volumen angeglichen war.",
-   "tag": "rel",
-   "s": "vieira2021"
-  },
-  {
-   "y": 2022,
-   "t": "Maschine oder Hantel",
-   "p": "Gleiches Wachstum; Kraftgewinne sind übungsspezifisch.",
-   "tag": "neu",
-   "s": "heidel2022"
-  },
-  {
-   "y": 2025,
-   "t": "Einseitig oder beidseitig",
-   "p": "Kein Unterschied im Wachstum, Kraft folgt der Spezifität.",
-   "tag": "neu",
-   "s": "kassiano2025"
-  },
-  {
-   "y": 2021,
-   "t": "Cluster-Sätze",
-   "p": "Gleiches Wachstum wie traditionelle Sätze, bei weniger Ermüdung.",
-   "tag": "neu",
-   "s": "davies2021"
-  },
-  {
-   "y": 2021,
-   "t": "Satzstruktur bestätigt zweitrangig",
-   "p": "Alternative Satzstrukturen ändern Wachstum und Kraft kaum.",
-   "tag": "conf",
-   "s": "jukic2021"
-  },
-  {
-   "y": 2019,
-   "t": "Intensitätstechniken",
-   "p": "Vor allem zeitsparend, Evidenz für Zusatznutzen unzureichend.",
-   "tag": "neu",
-   "s": "krzysztofik2019"
-  },
-  {
-   "y": 2024,
-   "t": "Wachstum braucht Wochen",
-   "p": "Messbarer Zuwachs der Muskeldicke erst ab etwa acht Wochen.",
-   "tag": "neu",
-   "s": "soares2024"
-  },
-  {
-   "y": 2020,
-   "t": "Frauen: mittlerer Wachstumseffekt",
-   "p": "Krafttraining führt auch bei Frauen zu deutlichem Muskelwachstum.",
-   "tag": "neu",
-   "s": "hagstrom2020"
-  },
-  {
-   "y": 2024,
-   "t": "Junge Frauen: Wachstum bestätigt",
-   "p": "Mehr Einheiten insgesamt, mehr Zuwachs.",
-   "tag": "conf",
-   "s": "molinari2024"
-  },
-  {
-   "y": 2020,
-   "t": "Gleiches relatives Wachstum bei Frauen und Männern",
-   "p": "Frühere Analyse bestätigt den späteren bayesianischen Befund.",
-   "tag": "conf",
-   "s": "roberts2020"
-  },
-  {
-   "y": 2019,
-   "t": "Tageszeit egal",
-   "p": "Morgen- und Abendtraining bringen gleiches Wachstum.",
-   "tag": "neu",
-   "s": "grgic2019"
   },
   {
    "y": 2026,
@@ -1052,9 +1299,27 @@
    "p": "33 Reviews, meist kritisch niedrige Qualität: Versagen eher günstig für Hypertrophie, akut mehr Ermüdung.",
    "tag": "conf",
    "s": "pang2026"
+  },
+  {
+   "y": 2026,
+   "t": "Beinstrecker vs. Beinpresse im MRT",
+   "p": "Rectus femoris +13 % vs. +1 %; Quadrizeps gesamt gleich, Gesäß und Adduktoren nur mit Beinpresse. Bestätigt die Ultraschallbefunde von 2021.",
+   "tag": "conf",
+   "s": "kinoshita2026"
+  },
+  {
+   "y": 2026,
+   "t": "Ultraschall unterschätzt Wachstum",
+   "p": "Muskeldicke im Ultraschall bildete MRT-Wachstum schlecht ab; Nullbefunde aus Ultraschallstudien relativiert.",
+   "tag": "rel",
+   "s": "balshaw2026"
   }
  ],
  "changelog": [
+  {
+   "d": "19.12.2026",
+   "t": "Neuer Abschnitt „Übungswahl je Muskel“: 28 Arbeiten zu Übungsvergleichen mit Muskelquerschnitt bzw. -volumen (u. a. Kinoshita et al., 2026; Maeo et al., 2021; Maeo et al., 2023; Kinoshita et al., 2023), Paarvergleich als Abbildung, Ableitung in Empfehlungen und Kernaussagen. Der Plan-Check im Trainingstagebuch weist jetzt auf besser passende Übungen je Muskel hin."
+  },
   {
    "d": "14.12.2026",
    "t": "PubMed: 2 neue Einträge gesichtet, 0 aufgenommen, 1 Vormerkung ausgewertet; dazu 1 Radar-Fund. Neu: Metaregression zum Volumen pro Einheit (Remmert et al., 2026; Nutzen mit abnehmendem Ertrag bis etwa 11 Sätze pro Muskel und Einheit) und Umbrella Review zu Versagen und Satzstruktur (Pang &amp; Li, 2026). Einordnung des negativen Moderators von Benito et al. (2020) relativiert."
@@ -1204,7 +1469,7 @@
    "doi": "10.1111/sms.14006"
   },
   "kassiano2023": {
-   "short": "Kassiano et al., 2023",
+   "short": "Kassiano, Costa, Nunes et al., 2023",
    "year": 2023,
    "type": "Systematischer Review",
    "basis": "Abstract",
@@ -1491,6 +1756,259 @@
    "pmcid": "PMC13803328",
    "apa": "Pang, K. &amp; Li, Z. (2026). Acute fatigue and chronic adaptations with set-termination and intra-set rest strategies in resistance training: An umbrella review. <em>Life, 16</em>(11), Artikel 1847.",
    "basis": "Abstract"
+  },
+  "kubo2019": {
+   "short": "Kubo et al., 2019",
+   "year": 2019,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "31230110",
+   "apa": "Kubo, K., Ikebukuro, T. &amp; Yata, H. (2019). Effects of squat training with different depths on lower limb muscle volumes. <em>European Journal of Applied Physiology, 119</em>(9), 1933–1942.",
+   "doi": "10.1007/s00421-019-04181-y"
+  },
+  "zabaleta2021": {
+   "short": "Zabaleta-Korta et al., 2021",
+   "year": 2021,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "34743671",
+   "apa": "Zabaleta-Korta, A., Fernández-Peña, E., Torres-Unda, J., Garbisu-Hualde, A. &amp; Santos-Concejero, J. (2021). The role of exercise selection in regional Muscle Hypertrophy: A randomized controlled trial. <em>Journal of Sports Sciences, 39</em>(20), 2298–2304.",
+   "doi": "10.1080/02640414.2021.1929736"
+  },
+  "kassiano2026sq": {
+   "short": "Kassiano et al., 2026",
+   "year": 2026,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "41379528",
+   "apa": "Kassiano, W., Costa, B., Kunevaliki, G., Lisboa, F., Prado, A., Alves, L., Tricoli, I., Stavinski, N., Francsuel, J. &amp; Cyrino, E. S. (2026). Comparison of Muscle Hypertrophy and Strength Adaptations Induced by Back Squat and Leg Extension Resistance Exercises. <em>Journal of Strength and Conditioning Research, 40</em>(4), 367–376.",
+   "doi": "10.1519/JSC.0000000000005338"
+  },
+  "kinoshita2026": {
+   "short": "Kinoshita et al., 2026",
+   "year": 2026,
+   "type": "RCT (Bein-gegen-Bein)",
+   "basis": "Abstract",
+   "pmid": "41630124",
+   "apa": "Kinoshita, M., Maeo, S., Kobayashi, Y., Eihara, Y., Nishizawa, N., Kusagawa, Y., Sugiyama, T., Wakahara, T., Kanehisa, H. &amp; Isaka, T. (2026). Hypertrophic Effects of Single- versus Multi-Joint Exercise: A Direct Comparison between Knee Extension and Leg Press. <em>Medicine and Science in Sports and Exercise, 58</em>(7), 1566–1580.",
+   "doi": "10.1249/MSS.0000000000003957"
+  },
+  "larsen2025hf": {
+   "short": "Larsen, Sandvik Kristiansen et al., 2025",
+   "year": 2025,
+   "type": "RCT (Bein-gegen-Bein)",
+   "basis": "Abstract",
+   "pmid": "39699974",
+   "apa": "Larsen, S., Sandvik Kristiansen, B., Swinton, P. A., Wolf, M., Bao Fredriksen, A., Nygaard Falch, H., van den Tillaar, R. &amp; Østerås Sandberg, N. (2025). The effects of hip flexion angle on quadriceps femoris muscle hypertrophy in the leg extension exercise. <em>Journal of Sports Sciences, 43</em>(2), 210–221.",
+   "doi": "10.1080/02640414.2024.2444713"
+  },
+  "larsen2025lp": {
+   "short": "Larsen, Wolf et al., 2025b",
+   "year": 2025,
+   "type": "RCT (Bein-gegen-Bein)",
+   "basis": "Abstract",
+   "pmid": "40113586",
+   "apa": "Larsen, S., Wolf, M., Schoenfeld, B. J., Sandberg, N. Ø., Fredriksen, A. B., Kristiansen, B. S., van den Tillaar, R., Swinton, P. A. &amp; Falch, H. N. (2025b). Knee flexion range of motion does not influence muscle hypertrophy of the quadriceps femoris during leg press training in resistance-trained individuals. <em>Journal of Sports Sciences, 43</em>(10), 986–994.",
+   "doi": "10.1080/02640414.2025.2481534"
+  },
+  "maeo2021": {
+   "short": "Maeo et al., 2021",
+   "year": 2021,
+   "type": "RCT (Bein-gegen-Bein)",
+   "basis": "Abstract",
+   "pmid": "33009197",
+   "apa": "Maeo, S., Huang, M., Wu, Y., Sakurai, H., Kusagawa, Y., Sugiyama, T., Kanehisa, H. &amp; Isaka, T. (2021). Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths. <em>Medicine and Science in Sports and Exercise, 53</em>(4), 825–837.",
+   "doi": "10.1249/MSS.0000000000002523"
+  },
+  "maeo2024": {
+   "short": "Maeo et al., 2024",
+   "year": 2024,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "38857522",
+   "apa": "Maeo, S., Balshaw, T. G., Nin, D. Z., Mc Dermott, E. J., Osborne, T., Cooper, N. B., Massey, G. J., Kong, P. W., Pain, M. T. G. &amp; Folland, J. P. (2024). Hamstrings Hypertrophy Is Specific to the Training Exercise: Nordic Hamstring versus Lengthened State Eccentric Training. <em>Medicine and Science in Sports and Exercise, 56</em>(10), 1893–1905.",
+   "doi": "10.1249/MSS.0000000000003490"
+  },
+  "bourne2017": {
+   "short": "Bourne et al., 2017",
+   "year": 2017,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "27660368",
+   "apa": "Bourne, M. N., Duhig, S. J., Timmins, R. G., Williams, M. D., Opar, D. A., Al Najjar, A., Kerr, G. K. &amp; Shield, A. J. (2017). Impact of the Nordic hamstring and hip extension exercises on hamstring architecture and morphology: Implications for injury prevention. <em>British Journal of Sports Medicine, 51</em>(5), 469–477.",
+   "doi": "10.1136/bjsports-2016-096130"
+  },
+  "morin2025": {
+   "short": "Morin et al., 2025",
+   "year": 2025,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "40644669",
+   "apa": "Morin, T., Doguet, V., Nordez, A., Caillet, A. &amp; Lacourpaille, L. (2025). Minimal Role of Hamstring Hypertrophy in Strength Transfer Between Nordic Hamstring and Stiff-Leg Deadlift: A Blinded Randomized Controlled Trial. <em>Journal of Strength and Conditioning Research, 39</em>(9), 924–932.",
+   "doi": "10.1519/JSC.0000000000005159"
+  },
+  "crawford2025": {
+   "short": "Crawford et al., 2025",
+   "year": 2025,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "40085810",
+   "apa": "Crawford, S. K., Sandberg, C., Vlisides, J., Thompson, Q., Mosiman, S. J., Heiderscheit, B. C. &amp; Hickey, J. T. (2025). Hamstrings Muscle Architecture and Morphology Following 6 wk of an Eccentrically Biased Romanian Deadlift or Nordic Hamstring Exercise Intervention. <em>Medicine and Science in Sports and Exercise, 57</em>(8), 1799–1809.",
+   "doi": "10.1249/MSS.0000000000003701"
+  },
+  "arinbal2026": {
+   "short": "Arin-Bal et al., 2026",
+   "year": 2026,
+   "type": "Systematischer Review",
+   "basis": "Abstract",
+   "pmid": "42460513",
+   "apa": "Arin-Bal, G., Comlekci, M., Pakoz, B., Uysal, O. &amp; Bayrakci-Tunay, V. (2026). Effect of Hamstring Exercises on Morphological Parameters of the Hamstring Muscle: A Systematic Review With MRI and USI Findings. <em>Sports Health</em>. Vorab-Onlinepublikation.",
+   "doi": "10.1177/19417381261463404"
+  },
+  "plotkin2023": {
+   "short": "Plotkin et al., 2023",
+   "year": 2023,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "37877099",
+   "apa": "Plotkin, D. L., Rodas, M. A., Vigotsky, A. D., McIntosh, M. C., Breeze, E., Ubrik, R., Robitzsch, C., Agyin-Birikorang, A., Mattingly, M. L., Michel, J. M., Kontos, N. J., Lennon, S., Frugé, A. D., Wilburn, C. M., Weimar, W. H., Bashir, A., Beyers, R. J., Henselmans, M., Contreras, B. M. &amp; Roberts, M. D. (2023). Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift. <em>Frontiers in Physiology, 14</em>, Artikel 1279170.",
+   "doi": "10.3389/fphys.2023.1279170",
+   "flag": "Korrektur 2026"
+  },
+  "barbalho2020": {
+   "short": "Barbalho et al., 2020",
+   "year": 2020,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "31975359",
+   "apa": "Barbalho, M., Coswig, V., Souza, D., Serrão, J. C., Hebling Campos, M. &amp; Gentil, P. (2020). Back Squat vs. Hip Thrust Resistance-training Programs in Well-trained Women. <em>International Journal of Sports Medicine, 41</em>(5), 306–310.",
+   "doi": "10.1055/a-1082-1126"
+  },
+  "krauseneto2025": {
+   "short": "Krause Neto et al., 2025",
+   "year": 2025,
+   "type": "Systematischer Review mit Metaanalyse",
+   "basis": "Abstract",
+   "pmid": "40276368",
+   "apa": "Krause Neto, W., Krause, T. L. V. &amp; Gama, E. F. (2025). The impact of resistance training on gluteus maximus hypertrophy: A systematic review and meta-analysis. <em>Frontiers in Physiology, 16</em>, Artikel 1542334.",
+   "doi": "10.3389/fphys.2025.1542334"
+  },
+  "attarieh2026": {
+   "short": "Attarieh et al., 2026",
+   "year": 2026,
+   "type": "RCT (Bein-gegen-Bein)",
+   "basis": "Abstract",
+   "pmid": "42842490",
+   "apa": "Attarieh, P., Nunes, J. P., Khani, S., Moniri, A., Goli, A., Negahdar, S., Mohammadinia, F., Fallah, M. H. &amp; Shahrbanian, S. (2026). Regional Hypertrophy of the Gluteal Muscles Is Task-Specific: Differential Responses to 10 Weeks of Hip Extension Versus Hip Abduction Training. <em>Journal of Strength and Conditioning Research</em>. Vorab-Onlinepublikation.",
+   "doi": "10.1519/JSC.0000000000005701"
+  },
+  "maeo2023": {
+   "short": "Maeo et al., 2023",
+   "year": 2023,
+   "type": "RCT (Arm-gegen-Arm)",
+   "basis": "Abstract",
+   "pmid": "35819335",
+   "apa": "Maeo, S., Wu, Y., Huang, M., Sakurai, H., Kusagawa, Y., Sugiyama, T., Kanehisa, H. &amp; Isaka, T. (2023). Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position. <em>European Journal of Sport Science, 23</em>(7), 1240–1250.",
+   "doi": "10.1080/17461391.2022.2100279"
+  },
+  "kobayashi2026": {
+   "short": "Kobayashi et al., 2026",
+   "year": 2026,
+   "type": "RCT (Arm-gegen-Arm)",
+   "basis": "Abstract",
+   "pmid": "42829982",
+   "apa": "Kobayashi, Y., Maeo, S., Eihara, Y., Ono, M., Sato, M., Sugiyama, T., Kanehisa, H. &amp; Isaka, T. (2026). Exercise-specific preferential hypertrophy of individual elbow flexor muscles after incline versus preacher dumbbell curl training. <em>Journal of Sports Sciences, 44</em>(23), 3288–3301.",
+   "doi": "10.1080/02640414.2026.2741751"
+  },
+  "attarieh2025": {
+   "short": "Attarieh et al., 2025",
+   "year": 2025,
+   "type": "RCT (Arm-gegen-Arm)",
+   "basis": "Abstract",
+   "pmid": "40082069",
+   "apa": "Attarieh, P., Nunes, J. P., Khani, S., Negahdar, S., Goli, A., Nazarirad, H., Nazarirad, S., Mojtahedi, S., Nosaka, K. &amp; Soori, R. (2025). Comparison Between Shoulder Flexed and Extended Positions in Elbow Flexion Resistance Training on Regional Hypertrophy and Maximum Strength: Preacher versus Bayesian Cable Curls. <em>European Journal of Sport Science, 25</em>, Artikel e12279.",
+   "doi": "10.1002/ejsc.12279"
+  },
+  "larsen2026c": {
+   "short": "Larsen et al., 2026",
+   "year": 2026,
+   "type": "RCT (Arm-gegen-Arm)",
+   "basis": "Abstract",
+   "pmid": "41988507",
+   "apa": "Larsen, S., Sandvik Kristiansen, B., Østerås Sandberg, N., Bao Fredriksen, A., van den Tillaar, R., Wolf, M., Swinton, P. A. &amp; Nygaard Falch, H. (2026). The effects of shoulder extension angle on elbow flexor hypertrophy in the cable curl exercise. <em>Frontiers in Physiology, 17</em>, Artikel 1750722.",
+   "doi": "10.3389/fphys.2026.1750722"
+  },
+  "dellavanzi2026": {
+   "short": "Dell'Avanzi et al., 2026",
+   "year": 2026,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "43044059",
+   "apa": "Dell'Avanzi, F. G., Enes, A., Alves-Marques, F., Costa-Rodrigues, J., Bello, G., Seima, G., Nass, G., Moreira, N. F., Santana, C., Mohan, A. E., Piñero, A., Schoenfeld, B. J. &amp; Souza-Junior, T. P. (2026). Dumbbell Bench Press and Dumbbell Fly Elicit Similar Pectoralis Major Muscle Hypertrophy in Recreationally Trained Men. <em>Journal of Strength and Conditioning Research</em>. Vorab-Onlinepublikation.",
+   "doi": "10.1519/JSC.0000000000005739"
+  },
+  "chaves2020": {
+   "short": "Chaves et al., 2020",
+   "year": 2020,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "32922646",
+   "apa": "Chaves, S. F. N., Rocha-Júnior, V. A., Encarnação, I. G. A., Martins-Costa, H. C., Freitas, E. D. S., Coelho, D. B., Franco, F. S. C., Loenneke, J. P., Bottaro, M. &amp; Ferreira-Júnior, J. B. (2020). Effects of Horizontal and Incline Bench Press on Neuromuscular Adaptations in Untrained Young Men. <em>International Journal of Exercise Science, 13</em>(6), 859–872.",
+   "doi": "10.70252/FDNB1158"
+  },
+  "larsen2025sh": {
+   "short": "Larsen, Wolf et al., 2025a",
+   "year": 2025,
+   "type": "RCT (Arm-gegen-Arm)",
+   "basis": "Abstract",
+   "pmid": "40692697",
+   "apa": "Larsen, S., Wolf, M., Schoenfeld, B. J., Sandberg, N. Ø., Fredriksen, A. B., Kristiansen, B. S., van den Tillaar, R., Swinton, P. A. &amp; Falch, H. N. (2025a). Dumbbell versus cable lateral raises for lateral deltoid hypertrophy: An experimental study. <em>Frontiers in Physiology, 16</em>, Artikel 1611468.",
+   "doi": "10.3389/fphys.2025.1611468"
+  },
+  "kinoshita2023": {
+   "short": "Kinoshita et al., 2023",
+   "year": 2023,
+   "type": "RCT (Bein-gegen-Bein)",
+   "basis": "Abstract",
+   "pmid": "38156065",
+   "apa": "Kinoshita, M., Maeo, S., Kobayashi, Y., Eihara, Y., Ono, M., Sato, M., Sugiyama, T., Kanehisa, H. &amp; Isaka, T. (2023). Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training. <em>Frontiers in Physiology, 14</em>, Artikel 1272106.",
+   "doi": "10.3389/fphys.2023.1272106"
+  },
+  "kassiano2023w": {
+   "short": "Kassiano, Costa, Kunevaliki et al., 2023",
+   "year": 2023,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "37015016",
+   "apa": "Kassiano, W., Costa, B., Kunevaliki, G., Soares, D., Zacarias, G., Manske, I., Takaki, Y., Ruggiero, M. F., Stavinski, N., Francsuel, J., Tricoli, I., Carneiro, M. A. S. &amp; Cyrino, E. S. (2023). Greater Gastrocnemius Muscle Hypertrophy After Partial Range of Motion Training Performed at Long Muscle Lengths. <em>Journal of Strength and Conditioning Research, 37</em>(9), 1746–1753.",
+   "doi": "10.1519/JSC.0000000000004460"
+  },
+  "balshaw2026": {
+   "short": "Balshaw et al., 2026",
+   "year": 2026,
+   "type": "Validierungsstudie",
+   "basis": "Abstract",
+   "pmid": "42406582",
+   "apa": "Balshaw, T. G., Funnell, M. P., McDermott, E. J., Maden-Wilkinson, T. M., James, L. J. &amp; Folland, J. P. (2026). Ultrasound Muscle Thickness Is a Poor Index of Criterion Magnetic Resonance Imaging Measures of Resistance Training-Induced Muscle Growth. <em>Medicine and Science in Sports and Exercise, 58</em>(11), 2466–2476.",
+   "doi": "10.1249/MSS.0000000000004078"
+  },
+  "gentil2013": {
+   "short": "Gentil et al., 2013",
+   "year": 2013,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "23537028",
+   "apa": "Gentil, P., Soares, S. R., Pereira, M. C., da Cunha, R. R., Martorelli, S. S., Martorelli, A. S. &amp; Bottaro, M. (2013). Effect of adding single-joint exercises to a multi-joint exercise resistance-training program on strength and hypertrophy in untrained subjects. <em>Applied Physiology, Nutrition, and Metabolism, 38</em>(3), 341–344.",
+   "doi": "10.1139/apnm-2012-0176"
+  },
+  "barbalho2021": {
+   "short": "Barbalho et al., 2021",
+   "year": 2021,
+   "type": "RCT",
+   "basis": "Abstract",
+   "pmid": "32252103",
+   "apa": "Barbalho, M., Souza, D., Coswig, V., Abrahin, O., Paoli, A. &amp; Gentil, P. (2021). The Effects of Resistance Exercise Selection on Muscle Size and Strength in Trained Women. <em>International Journal of Sports Medicine, 42</em>(4), 371–376.",
+   "doi": "10.1055/a-1121-7736"
   }
  },
  "def": {
@@ -1503,6 +2021,7 @@
   "h-krieger",
   "h-pause",
   "h-fail",
-  "h-erw"
+  "h-erw",
+  "h-muskel"
  ]
 }

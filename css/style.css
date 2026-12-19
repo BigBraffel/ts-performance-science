@@ -724,6 +724,7 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .co-liste .warn { color: var(--warn); }
 .co-check { margin-top: 14px; border-left: 4px solid var(--accent); }
 .co-check h3 { margin: 0 0 4px; }
+.co-check h4 { margin: 12px 0 2px; font-size: .95rem; }
 .co-einheit { border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; }
 .co-schlaf { display: inline-flex; flex-direction: column; gap: 4px; font-size: .85rem; margin: 6px 0; }
 .co-feed { list-style: none; padding: 0; margin: 0; }
@@ -758,4 +759,4 @@ ol.findings .lvl { font-size: .72rem; font-weight: 600; letter-spacing: .03em; t
 .co-grenze { font-size: .8rem; line-height: 1.45; color: var(--ink-3); background: var(--surface-2); border-radius: 8px; padding: 6px 10px; margin: 10px 0; }
 .co-grenze > span { font-weight: 700; color: var(--ink-2); margin-right: 4px; white-space: nowrap; }
 @media (min-width: 861px) { .tool-grid { grid-template-columns: 1fr; gap: 2px; } .tool-grid a { background: none; padding: 6px 10px; font-weight: 500; } .tool-grid a:hover { background: var(--surface-2); } }
-.chart svg.richtung { max-width: 560px; }
+.chart svg.richtung, .chart svg.paare { max-width: 560px; }

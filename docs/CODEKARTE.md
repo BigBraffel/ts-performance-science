@@ -152,47 +152,47 @@ Einführung (Tour), Haftungsausschluss, „Für dich berechnet“, Glossar, Fors
 - `loadKonsens(id)` – Z. 382
 - `loadScreening(id)` – Z. 391
 
-## js/training.js (439 Zeilen)
+## js/training.js (450 Zeilen)
 Trainingstagebuch: Wochenplan mit Kacheln (Ziehen oder Antippen), vorab eingerichtete Einheiten, Einheiten mit Ziel (Kraft, Hypertrophie, Kraftausdauer) oder Lauf,
 
 - `TR_KEY` – Z. 3
 - `TR_GRUPPEN` – Z. 4
 - `TR_UEBUNGEN` – Z. 6 – Übungsbibliothek: g = Hauptmuskelgruppen (zählen je Arbeitssatz voll), kg = Körpergewicht (Gewicht = Zusatzlas
-- `TR_U` – Z. 24
-- `TR_ALIAS` – Z. 26 – Suchbegriffe je Übung (englische Namen, Abkürzungen, Umgangssprache); die Suche toleriert zusätzlich Tippfehle
-- `trLev(a, b)` – Z. 46
-- `trTokenScore(q, t)` – Z. 54
-- `trSuche(q)` – Z. 61
-- `TR_ZIELE` – Z. 72
-- `TR_PAUSE` – Z. 74 – Pausenvorgaben: Kraft > 2 min für Trainierte (Grgic et al., 2018b), Hypertrophie > 60–90 s (Singer et al., 202
-- `trLaden()` – Z. 76
-- `TR` – Z. 77
-- `trSpeichern()` – Z. 80
-- `trWoche(iso)` – Z. 85
-- `TR_TAGE` – Z. 92 – ----- Wochenplan: Kacheln per Ziehen (oder Antippen) auf Wochentage legen; der Plan wiederholt sich jede Woche
-- `TR_KACHELN` – Z. 94 – Farbklassen der Kacheln: k-kraft, k-hypertrophie, k-kraftausdauer, k-lauf
-- `trMontag(offset)` – Z. 97
-- `trEinplanen(kachel, tag)` – Z. 99
-- `trVerschieben(id, von, nach)` – Z. 103
-- `trGruppenSaetze(liste, nurOk)` – Z. 106
-- `trHinweise(e, plan)` – Z. 116 – Hinweise beim Eintragen und Planen; Texte und Schwellen aus dem Regelwerk des Coachs (data/coach.json, js/coac
-- `trLetztes(ue, ohne)` – Z. 132
-- `trSatzHTML(u, s, i, plan)` – Z. 138
-- `trEinheitHTML(e, plan)` – Z. 149 – Editor für eine Einheit (plan = Planvorlage ohne Haken und Timer)
-- `trPlanHTML()` – Z. 179
-- `trVerlaufHTML()` – Z. 196
-- `TR_PAUSE_TXT` – Z. 207
-- `trSitzungHTML(e)` – Z. 211
-- `trVorlageHTML(pe)` – Z. 225
-- `renderTraining()` – Z. 235
-- `trBeenden(e)` – Z. 251 – Beenden: nur abgehakte Sätze bleiben; ohne einen einzigen abgehakten Satz wird die Krafteinheit nicht gespeich
-- `trStarten(vorlage, datum)` – Z. 267 – Einheit aus Planvorlage oder Kachel anlegen
-- `trTimerStart(sek)` – Z. 305
-- `trTimerStopp()` – Z. 312
-- `trTimerZeigen()` – Z. 313
-- `trTimerEnde()` – Z. 325
+- `TR_U` – Z. 30
+- `TR_ALIAS` – Z. 32 – Suchbegriffe je Übung (englische Namen, Abkürzungen, Umgangssprache); die Suche toleriert zusätzlich Tippfehle
+- `trLev(a, b)` – Z. 57
+- `trTokenScore(q, t)` – Z. 65
+- `trSuche(q)` – Z. 72
+- `TR_ZIELE` – Z. 83
+- `TR_PAUSE` – Z. 85 – Pausenvorgaben: Kraft > 2 min für Trainierte (Grgic et al., 2018b), Hypertrophie > 60–90 s (Singer et al., 202
+- `trLaden()` – Z. 87
+- `TR` – Z. 88
+- `trSpeichern()` – Z. 91
+- `trWoche(iso)` – Z. 96
+- `TR_TAGE` – Z. 103 – ----- Wochenplan: Kacheln per Ziehen (oder Antippen) auf Wochentage legen; der Plan wiederholt sich jede Woche
+- `TR_KACHELN` – Z. 105 – Farbklassen der Kacheln: k-kraft, k-hypertrophie, k-kraftausdauer, k-lauf
+- `trMontag(offset)` – Z. 108
+- `trEinplanen(kachel, tag)` – Z. 110
+- `trVerschieben(id, von, nach)` – Z. 114
+- `trGruppenSaetze(liste, nurOk)` – Z. 117
+- `trHinweise(e, plan)` – Z. 127 – Hinweise beim Eintragen und Planen; Texte und Schwellen aus dem Regelwerk des Coachs (data/coach.json, js/coac
+- `trLetztes(ue, ohne)` – Z. 143
+- `trSatzHTML(u, s, i, plan)` – Z. 149
+- `trEinheitHTML(e, plan)` – Z. 160 – Editor für eine Einheit (plan = Planvorlage ohne Haken und Timer)
+- `trPlanHTML()` – Z. 190
+- `trVerlaufHTML()` – Z. 207
+- `TR_PAUSE_TXT` – Z. 218
+- `trSitzungHTML(e)` – Z. 222
+- `trVorlageHTML(pe)` – Z. 236
+- `renderTraining()` – Z. 246
+- `trBeenden(e)` – Z. 262 – Beenden: nur abgehakte Sätze bleiben; ohne einen einzigen abgehakten Satz wird die Krafteinheit nicht gespeich
+- `trStarten(vorlage, datum)` – Z. 278 – Einheit aus Planvorlage oder Kachel anlegen
+- `trTimerStart(sek)` – Z. 316
+- `trTimerStopp()` – Z. 323
+- `trTimerZeigen()` – Z. 324
+- `trTimerEnde()` – Z. 336
 
-## js/coach.js (599 Zeilen)
+## js/coach.js (606 Zeilen)
 Coach: verbindet Trainingstagebuch und Enzyklopädie.
 
 - `CO` – Z. 7
@@ -217,34 +217,35 @@ Coach: verbindet Trainingstagebuch und Enzyklopädie.
 - `coErmuedungHTML()` – Z. 189
 - `coVorschlag(id, ziel)` – Z. 202 – ----- Vorschlag für die nächste Einheit -----
 - `coVorschlagHTML(id, ziel)` – Z. 211
-- `coPlanCheckHTML()` – Z. 218 – ----- Plan-Check (im Wochenplan) -----
-- `CO_VOR` – Z. 252 – ----- Tagesplan: Einheit und Stack verbinden -----
-- `CO_TAEGLICH` – Z. 253
-- `coVorherFuer(x, kg, stack, schon = new Set()` – Z. 256
-- `coVorherListe()` – Z. 270 – Für Push-Erinnerungen (sync.js): Einnahme vor geplanten Einheiten mit Uhrzeit
-- `coHeuteHTML()` – Z. 279
-- `CO_PHASEN` – Z. 310 – ----- Ernährungsphase: Diät, Erhaltung oder Aufbau verändert die Erwartung an Muskeln, Kraft und Ausdauer ----
-- `coPhaseTipps()` – Z. 311
-- `coPhaseHTML()` – Z. 315
-- `coMeineThemen()` – Z. 323 – ----- Persönlicher Forschungs-Feed -----
-- `coFeedHTML()` – Z. 344
-- `coFortschrittHTML()` – Z. 357
-- `CO_STUFEN` – Z. 376 – Stufen: [Übung, Ziel, Art („wdh“, „sek“ oder Zusatzlast in kg)]; Kriterien sind Faustregeln der App
-- `coStufenHTML()` – Z. 383
-- `CO_ZIELARTEN` – Z. 397 – ----- Ziele mit Rückwärtsplanung -----
-- `coZielDaten(z)` – Z. 398
-- `coZielHTML(z, i)` – Z. 405
-- `coZielFormHTML()` – Z. 423
-- `coCS()` – Z. 438 – ----- Laufen -----
-- `coLaufHTML()` – Z. 445
-- `CO_EXP` – Z. 463 – ----- Selbstexperimente (A/B im Wechsel, optional verblindet) -----
-- `coExpWerte(x)` – Z. 470
-- `coExpAnalyse(x, w)` – Z. 480 – Randomisierungstest: alle Zuordnungen, die das Blockschema (je zwei Einheiten AB oder BA) erlaubt
-- `coExpHTML(x, i)` – Z. 492
-- `coExpFormHTML()` – Z. 511
-- `CO_TABS` – Z. 528
-- `renderCoach()` – Z. 529
-- `coZeichnen()` – Z. 548
+- `coUebungswahl(einheiten)` – Z. 219 – Übungswahl je Muskel: Regeln mit „wenn“ (eine dieser Übungen kommt in Hypertrophie-Einheiten vor) und „fehlt“ 
+- `coPlanCheckHTML()` – Z. 224
+- `CO_VOR` – Z. 259 – ----- Tagesplan: Einheit und Stack verbinden -----
+- `CO_TAEGLICH` – Z. 260
+- `coVorherFuer(x, kg, stack, schon = new Set()` – Z. 263
+- `coVorherListe()` – Z. 277 – Für Push-Erinnerungen (sync.js): Einnahme vor geplanten Einheiten mit Uhrzeit
+- `coHeuteHTML()` – Z. 286
+- `CO_PHASEN` – Z. 317 – ----- Ernährungsphase: Diät, Erhaltung oder Aufbau verändert die Erwartung an Muskeln, Kraft und Ausdauer ----
+- `coPhaseTipps()` – Z. 318
+- `coPhaseHTML()` – Z. 322
+- `coMeineThemen()` – Z. 330 – ----- Persönlicher Forschungs-Feed -----
+- `coFeedHTML()` – Z. 351
+- `coFortschrittHTML()` – Z. 364
+- `CO_STUFEN` – Z. 383 – Stufen: [Übung, Ziel, Art („wdh“, „sek“ oder Zusatzlast in kg)]; Kriterien sind Faustregeln der App
+- `coStufenHTML()` – Z. 390
+- `CO_ZIELARTEN` – Z. 404 – ----- Ziele mit Rückwärtsplanung -----
+- `coZielDaten(z)` – Z. 405
+- `coZielHTML(z, i)` – Z. 412
+- `coZielFormHTML()` – Z. 430
+- `coCS()` – Z. 445 – ----- Laufen -----
+- `coLaufHTML()` – Z. 452
+- `CO_EXP` – Z. 470 – ----- Selbstexperimente (A/B im Wechsel, optional verblindet) -----
+- `coExpWerte(x)` – Z. 477
+- `coExpAnalyse(x, w)` – Z. 487 – Randomisierungstest: alle Zuordnungen, die das Blockschema (je zwei Einheiten AB oder BA) erlaubt
+- `coExpHTML(x, i)` – Z. 499
+- `coExpFormHTML()` – Z. 518
+- `CO_TABS` – Z. 535
+- `renderCoach()` – Z. 536
+- `coZeichnen()` – Z. 555
 
 ## js/sync.js (200 Zeilen)
 Online-Sicherung und Push-Erinnerungen über den eigenen Sync-Server (worker/, Cloudflare).
@@ -267,13 +268,13 @@ Online-Sicherung und Push-Erinnerungen über den eigenen Sync-Server (worker/, C
 - `syPushAbgleich(force)` – Z. 89
 - `renderSync()` – Z. 108
 
-## js/diagramme.js (191 Zeilen)
+## js/diagramme.js (211 Zeilen)
 Tooltip, Tabellen und Diagrammtypen (CHARTS)
 
 - `showTip(evt, html)` – Z. 5
 - `hideTip()` – Z. 12
 - `mount(id, svg, tbl)` – Z. 13
-- `CHARTS` – Z. 36
+- `CHARTS` – Z. 37
 
 ## js/app.js (46 Zeilen)
 App (PWA, Offline) und Start der Seite – muss als letzte Datei geladen werden
