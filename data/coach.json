@@ -84,17 +84,17 @@
    "text": "Schon ein als Koffein ausgegebenes Placebo verbesserte die Leistung, vor allem bei Ausdauer; wie groß dieser Erwartungseffekt ist, ist umstritten. Ohne Verblindung misst ein Selbstversuch also auch die eigene Erwartung." },
   "probelauf": { "thema": "koffein", "var": "genetik", "s": ["barreto2024", "wang2024"],
    "text": "Ein Gentest lässt sich aus den Studien nicht ableiten; ein persönlicher Probelauf im Training ist aussagekräftiger." },
-  "ue_rectus": { "thema": "hypertrophie", "var": "muskelwahl", "wenn": ["kniebeuge", "frontkniebeuge", "beinpresse45", "beinpresseh", "hacksquat", "smithsquat", "safetybar", "boxsquat", "zercher", "goblet", "beltsquat", "pendulum", "ausfallschritte", "ausfallrueck", "bulgarisch", "stepup"], "fehlt": ["beinstrecker", "sissy"], "s": ["kinoshita2026", "zabaleta2021", "kassiano2026sq", "larsen2025hf"],
+  "ue_rectus": { "thema": "hypertrophie", "var": "muskelwahl", "muskel": "den geraden Oberschenkelmuskel", "wenn": ["kniebeuge", "frontkniebeuge", "beinpresse45", "beinpresseh", "hacksquat", "smithsquat", "safetybar", "boxsquat", "zercher", "goblet", "beltsquat", "pendulum", "ausfallschritte", "ausfallrueck", "bulgarisch", "stepup"], "fehlt": ["beinstrecker", "sissy"], "s": ["kinoshita2026", "zabaleta2021", "kassiano2026sq", "larsen2025hf"],
    "text": "Vorderer Oberschenkel nur mit {hat}: Der gerade Oberschenkelmuskel (Rectus femoris) wuchs mit dem Beinstrecker deutlich stärker als mit Beinpresse oder Kniebeuge (+13 % vs. +1 %), die übrigen Quadrizepsanteile ähnlich. Ergänze den Beinstrecker, am besten mit zurückgelehnter Lehne." },
-  "ue_beinbeuger": { "thema": "hypertrophie", "var": "muskelwahl", "wenn": ["beinbeugerl"], "fehlt": ["beinbeugers"], "s": ["maeo2021"],
+  "ue_beinbeuger": { "thema": "hypertrophie", "var": "muskelwahl", "muskel": "die hinteren Oberschenkel", "wenn": ["beinbeugerl"], "fehlt": ["beinbeugers"], "s": ["maeo2021"],
    "text": "Beinbeuger liegend statt sitzend: Sitzend (Hüfte gebeugt, Muskel länger) wuchsen die hinteren Oberschenkel stärker (+14 % vs. +9 %). Tausche oder ergänze den Beinbeuger sitzend." },
-  "ue_nordic": { "thema": "hypertrophie", "var": "muskelwahl", "wenn": ["nordic", "ghr"], "fehlt": ["beinbeugers", "rdl", "rdleinbein", "goodmorning", "kreuzheben", "hyperext"], "s": ["maeo2024", "bourne2017", "morin2025"],
+  "ue_nordic": { "thema": "hypertrophie", "var": "muskelwahl", "muskel": "den langen Kopf des Bizeps femoris", "wenn": ["nordic", "ghr"], "fehlt": ["beinbeugers", "rdl", "rdleinbein", "goodmorning", "kreuzheben", "hyperext"], "s": ["maeo2024", "bourne2017", "morin2025"],
    "text": "Hintere Oberschenkel nur mit {hat}: Der Nordic Curl ließ vor allem den Semitendinosus wachsen; den langen Kopf des Bizeps femoris trafen hüftgebeugte Beinbeuger und Hüftstreckübungen deutlich besser. Ergänze Beinbeuger sitzend oder Rumänisches Kreuzheben." },
-  "ue_waden": { "thema": "hypertrophie", "var": "muskelwahl", "wenn": ["wadensi"], "fehlt": ["wadenst", "wadenpresse"], "s": ["kinoshita2023", "kassiano2023w"],
+  "ue_waden": { "thema": "hypertrophie", "var": "muskelwahl", "muskel": "den Gastrocnemius (Wade)", "wenn": ["wadensi"], "fehlt": ["wadenst", "wadenpresse"], "s": ["kinoshita2023", "kassiano2023w"],
    "text": "Waden nur sitzend: Mit gebeugtem Knie wuchs der Gastrocnemius kaum (+1 % vs. +9 bis +12 % stehend), nur der Soleus. Ergänze Wadenheben stehend oder an der Beinpresse, mit Betonung der gedehnten Position." },
-  "ue_trizeps": { "thema": "hypertrophie", "var": "muskelwahl", "wenn": ["pushdown", "frenchpress", "dips", "bankdruecken", "khbank", "liegestuetz"], "fehlt": ["trizepsueberkopf"], "s": ["maeo2023"],
+  "ue_trizeps": { "thema": "hypertrophie", "var": "muskelwahl", "muskel": "den Trizeps", "wenn": ["pushdown", "frenchpress", "dips", "bankdruecken", "khbank", "liegestuetz"], "fehlt": ["trizepsueberkopf"], "s": ["maeo2023"],
    "text": "Kein Trizepsstrecken über Kopf: Über Kopf wuchs der Trizeps 1,4-mal so stark wie in neutraler Armhaltung (Pushdown), der lange Kopf 1,5-mal. Ergänze Trizepsstrecken über Kopf, wenn die Arme wachsen sollen." },
-  "ue_curl": { "thema": "hypertrophie", "var": "muskelwahl", "wenn": ["scottcurl"], "fehlt": ["schraegbankcurl", "curl", "hammercurl"], "s": ["kobayashi2026"],
+  "ue_curl": { "thema": "hypertrophie", "var": "muskelwahl", "muskel": "den Bizeps", "wenn": ["scottcurl"], "fehlt": ["schraegbankcurl", "curl", "hammercurl"], "s": ["kobayashi2026"],
    "text": "Nur Scott-Curls: Sie ließen Brachialis und Brachioradialis etwas stärker wachsen, Schrägbank-Curls den Bizeps. Insgesamt gleich – eine zweite Curl-Variante verteilt das Wachstum gleichmäßiger." }
  }
 }

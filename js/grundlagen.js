@@ -175,3 +175,24 @@ const fmtDate = (s) => s.split("-").reverse().join(".");
 const cache = {};
 let T = null, active = "alle", pendingScroll = null, mxArea = "alle";
 
+
+/* ----- Mehr anzeigen: Erklärungen, Studienhinweise und Grenzen zuerst zuklappen -----
+   Aufeinanderfolgende Elemente mit .co-tipp, .co-grenze oder .erkl werden zu einem zugeklappten Block gebündelt.
+   data-mehr am ersten Element setzt die Beschriftung; geöffnete Blöcke bleiben beim Neuzeichnen offen. */
+const MEHR_OFFEN = new Set();
+function mehrBuendeln(root) {
+  if (!root) return;
+  const SEL = ".co-tipp, .co-grenze, .erkl";
+  let i = 0;
+  root.querySelectorAll(SEL).forEach(el => {
+    if (el.closest("details.mehr")) return;
+    const run = [el];
+    for (let n = el.nextElementSibling; n && n.matches(SEL + ", .mehr-h"); n = n.nextElementSibling) run.push(n);
+    const t = run.filter(x => x.matches(".co-tipp")).length, g = run.some(x => x.matches(".co-grenze"));
+    const lab = el.dataset.mehr || [t ? `${t} ${t > 1 ? "Hinweise" : "Hinweis"} aus der Studienlage` : "Erklärung", g ? "Grenzen" : ""].filter(Boolean).join(" · ");
+    const key = `${location.hash.split("?")[0]}|${i++}|${lab}`, d = document.createElement("details");
+    d.className = "mehr"; d.open = MEHR_OFFEN.has(key); d.innerHTML = `<summary>${lab}</summary>`;
+    d.addEventListener("toggle", () => d.open ? MEHR_OFFEN.add(key) : MEHR_OFFEN.delete(key));
+    el.before(d); d.append(...run);
+  });
+}

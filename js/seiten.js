@@ -307,6 +307,7 @@ async function renderZiel() {
   window.scrollTo(0, 0);
 }
 
+const kernKarte = ({ t, k }) => `<a class="card goal-card" href="#${t.id}"><span class="area">${t.title}</span><h3>${strip(k.t)}</h3>${k.p ? `<p>${strip(k.p)}</p>` : ""}</a>`;
 async function renderStart() {
   page("Training und Ernährung evidenzbasiert", true);
   $("main").innerHTML = `<section><h1>TS Performance Science</h1><p class="cap">Wird geladen …</p></section>`;
@@ -320,10 +321,10 @@ async function renderStart() {
   tops.forEach(t => (t.changelog || []).forEach(c => news.push({ t, d: parseDE(c.d), ds: c.d, text: c.t })));
   news.sort((a, b) => b.d - a.d);
   const f = fokus && fokus.items[0];
-  const zuletzt = news.filter((n, i) => news.findIndex(x => x.t.id === n.t.id) === i).slice(0, 5); /* je Thema nur die neueste Änderung */
+  const zuletzt = news.filter((n, i) => news.findIndex(x => x.t.id === n.t.id) === i).slice(0, 3); /* je Thema nur die neueste Änderung */
   const myths = mythen ? mythen.items.filter(m => cache[m.topic]) : [];
   const tag = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 864e5);
-  const m = myths.length ? myths[tag % myths.length] : null;
+  const m = myths.length ? myths[tag % myths.length] : null, breit = matchMedia("(min-width: 861px)").matches;
   $("main").innerHTML = `<section>
     <div class="status-bar"><span><b>Stand:</b> ${fmtDate(stand)}</span><span><b>Themen:</b> <span class="num">${tops.length}</span></span><span><b>Quellen:</b> <span class="num">${fmtK(nS)}</span></span><span><b>Aktualisierung:</b> wöchentlich automatisch aus PubMed</span><a href="#arbeitsweise">So arbeiten wir →</a></div>
     <div class="start-grid"><div class="start-main">
@@ -336,9 +337,10 @@ async function renderStart() {
       const tools = g.items.filter(it => !it.children), groups = g.items.filter(it => it.children);
       return `<div class="card area-card"><div class="area-head"><h3>${g.group}</h3><span>${n} Themen</span></div>
         ${tools.length ? `<div class="area-tools">${tools.map(it => `<a href="#${it.id}">${it.title} →</a>`).join("")}</div>` : ""}
-        ${groups.map(it => `<div class="area-grp"><h4>${it.title}</h4><div class="area-chips">${it.children.filter(c => !c.var).map(c => `<a href="#${c.id}">${c.title}</a>`).join("")}</div></div>`).join("")}</div>`; }).join("")}</div>
+        ${groups.map(it => { const ch = it.children.filter(c => !c.var); return `<details class="area-grp"${breit ? " open" : ""}><summary><h4>${it.title}</h4><span>${ch.length}</span></summary><div class="area-chips">${ch.map(c => `<a href="#${c.id}">${c.title}</a>`).join("")}</div></details>`; }).join("")}</div>`; }).join("")}</div>
     <h2>Gut belegte Kernaussagen</h2>
-    <div class="goal-grid">${best.map(({ t, k }) => `<a class="card goal-card" href="#${t.id}"><span class="area">${t.title}</span><h3>${strip(k.t)}</h3>${k.p ? `<p>${strip(k.p)}</p>` : ""}</a>`).join("")}</div>
+    <div class="goal-grid">${best.slice(0, 3).map(kernKarte).join("")}</div>
+    ${best.length > 3 ? `<details class="mehr liste"><summary>Weitere ${best.length - 3} Kernaussagen</summary><div class="goal-grid">${best.slice(3).map(kernKarte).join("")}</div></details>` : ""}
     </div>
     <aside class="start-side" aria-label="Aktuelles">
       ${f ? `<a class="card side-card link-card" href="#neu"><span class="label">Studie im Fokus · ${fmtDate(f.datum)}</span><h3>${f.titel}</h3><p>${findTitle(f.thema)} · ${f.quelle.short}</p><span class="more">Zur Besprechung →</span></a>` : ""}

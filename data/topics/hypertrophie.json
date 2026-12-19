@@ -3,7 +3,7 @@
  "title": "Hypertrophie",
  "stand": "2026-12-19",
  "lead": "Welche Trainingsgestaltung lässt die Muskulatur am stärksten wachsen? Zusammengefasst aus Metaanalysen, Netzwerk-Metaanalysen und dem ACSM-Positionspapier 2026. Gemessen wird Muskelwachstum über Muskeldicke, Querschnitt oder fettfreie Masse.",
- "kurz": "Für Muskelwachstum zählen vor allem das Volumen und Sätze nahe am Versagen; Last, Frequenz bei gleichem Volumen und Übungsform sind weitgehend egal.",
+ "kurz": "Für Muskelwachstum zählen vor allem das Volumen und Sätze nahe am Versagen; Last und Frequenz bei gleichem Volumen sind weitgehend egal. Die Übungswahl entscheidet vor allem, welcher Muskel bzw. Muskelanteil wächst.",
  "rxlead": "Für gesunde Erwachsene mit Trainingserfahrung. Die Werte sind Orientierungsbereiche; entscheidend sind ausreichendes Volumen, Anstrengung nahe am Versagen und Regelmäßigkeit.",
  "rx": [
   {
@@ -1318,7 +1318,7 @@
  "changelog": [
   {
    "d": "19.12.2026",
-   "t": "Neuer Abschnitt „Übungswahl je Muskel“: 28 Arbeiten zu Übungsvergleichen mit Muskelquerschnitt bzw. -volumen (u. a. Kinoshita et al., 2026; Maeo et al., 2021; Maeo et al., 2023; Kinoshita et al., 2023), Paarvergleich als Abbildung, Ableitung in Empfehlungen und Kernaussagen. Der Plan-Check im Trainingstagebuch weist jetzt auf besser passende Übungen je Muskel hin."
+   "t": "Neuer Abschnitt „Übungswahl je Muskel“: 28 Arbeiten zu Übungsvergleichen mit Muskelquerschnitt bzw. -volumen (u. a. Kinoshita et al., 2026; Maeo et al., 2021; Maeo et al., 2023; Kinoshita et al., 2023), Paarvergleich als Abbildung, Ableitung in Empfehlungen und Kernaussagen. Der Plan-Check im Trainingstagebuch weist jetzt auf besser passende Übungen je Muskel hin. Kurzfassung entsprechend präzisiert (Übungswahl wirkt muskelspezifisch, nicht auf das Gesamtwachstum)."
   },
   {
    "d": "14.12.2026",

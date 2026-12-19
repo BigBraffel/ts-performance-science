@@ -151,7 +151,7 @@ function coBilanzHTML(woche) {
     }).join("")}</div>`);
   }
   if (!zeilen.length) return `<p class="cap">In dieser Woche noch keine abgehakten Arbeitssätze.</p>`;
-  return zeilen.join("") + `<p class="cap">Harte Arbeitssätze je Hauptmuskelgruppe der Übung${w.ohneRpe ? ` (davon ${w.ohneRpe} ohne RPE-Angabe, als hart gezählt)` : ""}. Grün: Großteil des Nutzens; gelb: abnehmender Ertrag; grau: unter dem in Studien förderlichen Bereich. ${coWarum("harte_saetze")}</p>${coGrenze("Gezählt wird nur die Hauptmuskelgruppe jeder Übung, Hilfsmuskeln nicht. Sätze ohne RPE gelten als hart; die Grenzen beruhen auf Mittelwerten, dein persönlicher Bedarf kann abweichen.")}`
+  return zeilen.join("") + `<p class="cap erkl">Harte Arbeitssätze je Hauptmuskelgruppe der Übung${w.ohneRpe ? ` (davon ${w.ohneRpe} ohne RPE-Angabe, als hart gezählt)` : ""}. Grün: Großteil des Nutzens; gelb: abnehmender Ertrag; grau: unter dem in Studien förderlichen Bereich. ${coWarum("harte_saetze")}</p>${coGrenze("Gezählt wird nur die Hauptmuskelgruppe jeder Übung, Hilfsmuskeln nicht. Sätze ohne RPE gelten als hart; die Grenzen beruhen auf Mittelwerten, dein persönlicher Bedarf kann abweichen.")}`
     + [...tipps].map(k => coTipp(k)).join("");
 }
 /* Summe harter Sätze bzw. Laufkilometer in einem Zeitfenster (Tage vor heute, Ende ausschließlich) */
@@ -194,7 +194,7 @@ function coErmuedungHTML() {
   if (coD().coach.phase === "diaet" && (e.funde.length || e.laufSpitze)) tipps.add("lea_leistung");
   if (e.laufSpitze) { teile.push(`<p><b>Plötzlich mehr Laufumfang:</b> ${fmtK(e.laufSpitze.jetzt, 1)} km in den letzten 7 Tagen, ${fmtK(e.laufSpitze.q, 1)}-mal so viel wie im Mittel davor.${CO_APP}</p>`); tipps.add("belastungsspitze"); }
   return `<h2>Ermüdung und Belastung</h2><div class="card">${teile.length ? teile.join("") + [...tipps].map(k => coTipp(k)).join("") : `<p>Keine Auffälligkeiten: Die letzten Einheiten zeigen keinen Leistungsabfall und keinen plötzlichen Belastungssprung.</p>`}
-    <p class="cap">Geprüft werden: gleiche oder geringere Last bei höherer RPE oder ein Rückgang des geschätzten 1RM über den Messfehler (${coZ(coR("messfehler").wert || 4.2)} %) in den letzten 10 Tagen, der Anteil der Sätze bis zum Versagen und plötzliche Sprünge im Wochenumfang.</p>
+    <p class="cap erkl">Geprüft werden: gleiche oder geringere Last bei höherer RPE oder ein Rückgang des geschätzten 1RM über den Messfehler (${coZ(coR("messfehler").wert || 4.2)} %) in den letzten 10 Tagen, der Anteil der Sätze bis zum Versagen und plötzliche Sprünge im Wochenumfang.</p>
     ${coGrenze(`Ermüdung wird nur aus Leistung und Umfang erkannt. Schlaf, Stress, Krankheit und Herzfrequenzvariabilität erfasst das Tagebuch nicht (als alleiniges Steuerungsinstrument ist die HRV ohnehin nicht ausreichend belegt: <a href="#ausdauer" data-goto="var-steuerung">Ausdauer</a>). Die Auslöser für Versagensanteil und Umfangssprünge sind Schwellen der App.`)}</div>`;
 }
 
@@ -211,7 +211,8 @@ function coVorschlag(id, ziel) {
 function coVorschlagHTML(id, ziel) {
   const v = coVorschlag(id, ziel); if (!v) return "";
   const ue = trUe(id), last = ue.kg ? (v.kg > 0 ? `+${coZ(v.kg)} kg` : v.kg < 0 ? `${coZ(v.kg)} kg (Unterstützung)` : "Körpergewicht") : `${coZ(v.kg)} kg`;
-  return `<p class="cap co-vorschlag">💡 Vorschlag (Schätzung): ${v.wdh} Wdh. × ${last} bei RPE ${coZ(v.rpe)} · geschätztes 1RM ${fmtK(v.e1rm, 1)} kg${ue.kg ? " inkl. Körpergewicht" : ""}${v.ohneRpe ? ". Ohne RPE-Angabe nimmt die App an, dass der letzte Satz bis zum Versagen ging – mit RPE werden die Vorschläge genauer" : ""}. Nur übernehmen, wenn es sich heute passend anfühlt. ${coWarum(v.k)}</p>`;
+  return `<p class="cap co-vorschlag">💡 Vorschlag: ${v.wdh} Wdh. × ${last} bei RPE ${coZ(v.rpe)}</p>
+    <p class="cap erkl" data-mehr="Wie kommt der Vorschlag zustande?">Schätzung aus deinen letzten Einheiten: geschätztes 1RM ${fmtK(v.e1rm, 1)} kg${ue.kg ? " inkl. Körpergewicht" : ""}${v.ohneRpe ? ". Ohne RPE-Angabe nimmt die App an, dass der letzte Satz bis zum Versagen ging – mit RPE werden die Vorschläge genauer" : ""}. Nur übernehmen, wenn es sich heute passend anfühlt. ${coWarum(v.k)}</p>`;
 }
 
 /* ----- Plan-Check (im Wochenplan) ----- */
@@ -251,8 +252,9 @@ function coPlanCheckHTML() {
   if (!gemeinsam && liste.some(x => x.art === "lauf") && liste.some(x => x.art === "kraft")) ok.push("Laufen und Krafttraining liegen an getrennten Tagen.");
   const neuS = liste.some(x => x.art === "kraft" && !x.uebungen.some(u => u.saetze.length));
   const ueb = coUebungswahl(liste.filter(x => x.art === "kraft" && x.ziel === "hypertrophie"));
+  if (ueb.length) warn.push(`Übungswahl: Für ${ueb.map(([k]) => coR(k).muskel).join(", ")} gibt es eine in Studien wirksamere Übung.`);
   return `<div class="card co-check"><h3>Plan-Check</h3>${warn.length ? `<ul class="co-liste warn">${warn.map(x => `<li>${x}</li>`).join("")}</ul>` : ""}${ok.length ? `<ul class="co-liste ok">${ok.map(x => `<li>${x}</li>`).join("")}</ul>` : ""}
-    ${[...tipps].map(k => coTipp(k)).join("")}${ueb.length ? `<h4>Übungswahl je Muskel</h4>${ueb.map(([k, hat]) => coTipp(k, { hat })).join("")}` : ""}${neuS ? `<p class="cap">Einheiten ohne Ziel-Sätze werden nicht mitgezählt – öffne sie und lege Sätze an.</p>` : ""}${coGrenze("Geprüft werden Satzzahlen, Verteilung, der Abstand zwischen Laufen und Kraft und bei Hypertrophie-Einheiten, ob für einzelne Muskeln eine in Studien wirksamere Übung fehlt (kleine Studien, meist Untrainierte) – nicht Technik, Lasthöhe oder Belastung außerhalb des Plans.")}</div>`;
+    ${[...tipps].map(k => coTipp(k)).join("")}${ueb.length ? `<h4 class="mehr-h">Übungswahl je Muskel</h4>${ueb.map(([k, hat]) => coTipp(k, { hat })).join("")}` : ""}${neuS ? `<p class="cap erkl">Einheiten ohne Ziel-Sätze werden nicht mitgezählt – öffne sie und lege Sätze an.</p>` : ""}${coGrenze("Geprüft werden Satzzahlen, Verteilung, der Abstand zwischen Laufen und Kraft und bei Hypertrophie-Einheiten, ob für einzelne Muskeln eine in Studien wirksamere Übung fehlt (kleine Studien, meist Untrainierte) – nicht Technik, Lasthöhe oder Belastung außerhalb des Plans.")}</div>`;
 }
 
 /* ----- Tagesplan: Einheit und Stack verbinden ----- */
@@ -307,9 +309,9 @@ function coHeuteHTML() {
   return `<h2>${n === 0 ? "Heute" : n < 7 ? `Nächste Einheit: ${TR_TAGE[tag]}` : "Heute"}</h2><div class="card co-heute">
     ${n < 7 ? einheiten : `<p>Im Wochenplan ist noch keine Einheit eingetragen. <a href="#training">Zum Wochenplan</a></p>`}
     ${taeglich.length ? `<p><b>Täglich:</b> ${taeglich.join(" · ")} – im <a href="#stack">Stack</a> abhaken.</p>` : ""}${exp.length ? `<p>🧪 ${exp.join("<br>🧪 ")}</p>` : ""}
-    ${!vorhanden && n < 7 ? `<p class="cap">Steht Koffein, Citrullin, Nitrat oder Natriumbicarbonat in deinem <a href="#stack">Stack</a>, erscheinen hier Dosis und Zeitpunkt passend zur Einheit. Mit einer Uhrzeit in der Planvorlage wird daraus eine feste Uhrzeit und optional eine Push-Erinnerung (<a href="#sync">Sicherung</a>).</p>` : ""}
     <label class="co-schlaf">Übliche Schlafenszeit<input type="time" id="co-schlaf" value="${esc(TR.coach.schlaf)}"></label>
-    ${[...tipps].map(k => coTipp(k)).join("")}<p class="cap">Dosis aus deinem Körpergewicht (${fmtK(kg, 0)} kg, änderbar im <a href="#stack">Stack</a>).</p>
+    ${!vorhanden && n < 7 ? `<p class="cap erkl">Steht Koffein, Citrullin, Nitrat oder Natriumbicarbonat in deinem <a href="#stack">Stack</a>, erscheinen hier Dosis und Zeitpunkt passend zur Einheit. Mit einer Uhrzeit in der Planvorlage wird daraus eine feste Uhrzeit und optional eine Push-Erinnerung (<a href="#sync">Sicherung</a>).</p>` : ""}
+    ${[...tipps].map(k => coTipp(k)).join("")}<p class="cap erkl">Dosis aus deinem Körpergewicht (${fmtK(kg, 0)} kg, änderbar im <a href="#stack">Stack</a>).</p>
     ${coGrenze("Die Dosen sind Studienbereiche, keine persönliche Empfehlung. Bei Vorerkrankungen, Medikamenten, Schwangerschaft oder Empfindlichkeit (z. B. für Koffein) vorher ärztlich abklären; Risiken stehen unter <a href=\"#sicherheit\">Risiken und Gegenanzeigen</a>.")}</div>`;
 }
 
@@ -348,15 +350,16 @@ function coMeineThemen() {
   add("schlaf", "Schlaf jede Trainingsform betrifft");
   return m;
 }
+const coFeedLi = (x) => `<li><span class="cap">${coKurz(x.iso)} · <a href="#${x.id}">${esc(cache[x.id].title)}</a> · betrifft dich, weil ${x.g}</span><br>${esc(kuerzen(strip(x.t), 120))}</li>`;
 async function coFeedHTML() {
   const m = coMeineThemen();
   await Promise.all(Object.keys(m).map(async id => { if (!cache[id]) { try { cache[id] = await (await fetch(`data/topics/${id}.json`)).json(); } catch (e) {} } }));
   const seit = TR.coach.feed || coPlus(heute(), -42), iso = (d) => d.split(".").reverse().join("-");
   const items = Object.entries(m).flatMap(([id, g]) => ((cache[id] || {}).changelog || []).filter(c => iso(c.d) > seit).map(c => ({ id, g, iso: iso(c.d), t: c.t })))
     .sort((a, b) => b.iso.localeCompare(a.iso)).slice(0, 8);
-  return `<h2>Neu in der Forschung – für dich</h2><div class="card">${items.length ? `<ul class="co-feed">${items.map(x => `<li><span class="cap">${coKurz(x.iso)} · <a href="#${x.id}">${esc(cache[x.id].title)}</a> · betrifft dich, weil ${x.g}</span><br>${x.t}</li>`).join("")}</ul>
+  return `<h2>Neu in der Forschung – für dich</h2><div class="card">${items.length ? `<ul class="co-feed">${items.slice(0, 3).map(coFeedLi).join("")}</ul>${items.length > 3 ? `<details class="mehr liste"><summary>Weitere ${items.length - 3} Änderungen</summary><ul class="co-feed">${items.slice(3).map(coFeedLi).join("")}</ul></details>` : ""}
     <div class="tr-knoepfe"><button type="button" class="btn-line" data-co="feed-gelesen">Alles als gelesen markieren</button></div>` : `<p>Seit ${TR.coach.feed ? `deinem letzten Besuch (${coKurz(TR.coach.feed)})` : "sechs Wochen"} gibt es in deinen Themen keine Änderungen.</p>`}
-    <p class="cap">Deine Themen ergeben sich aus Training, Plan, Stack, Zielen und Experimenten: ${Object.keys(m).map(id => `<a href="#${id}">${esc(findTitle(id))}</a>`).join(", ")}. Neue Studien kommen mit der wöchentlichen Aktualisierung (montags 0 Uhr).</p></div>`;
+    <p class="cap erkl" data-mehr="Welche Themen gehören zu mir?">Deine Themen ergeben sich aus Training, Plan, Stack, Zielen und Experimenten: ${Object.keys(m).map(id => `<a href="#${id}">${esc(findTitle(id))}</a>`).join(", ")}. Neue Studien kommen mit der wöchentlichen Aktualisierung (montags 0 Uhr).</p></div>`;
 }
 
 /* ----- Fortschritt und Calisthenics-Stufen ----- */
@@ -391,13 +394,16 @@ function coStufenHTML() {
   const linien = CO_STUFEN.map(([name, st]) => {
     const info = st.map(([id, ziel, kg]) => { const v = coMaxVerlauf(id, kg), best = v.length ? Math.max(...v.map(x => x.v)) : 0; return { id, ziel, kg, best, erst: v.find(x => x.v >= ziel) }; });
     const hoechste = info.map(x => !!x.erst).lastIndexOf(true); /* eine erreichte höhere Stufe schließt die leichteren ein */
-    return `<div class="co-linie-st"><h3>${name}</h3><ol>${info.map((x, i) => {
+    const li = info.map((x, i) => {
       const ue = trUe(x.id), ok = i <= hoechste, krit = `${x.ziel} ${ue.s ? "s" : "Wdh."}${x.kg ? ` mit +${x.kg} kg` : ""}`, cls = ok ? "ok" : i === hoechste + 1 ? "next" : "zu";
       return `<li class="${cls}"><b>${esc(ue.n.replace(" (Sekunden)", ""))}</b><span class="cap">${krit}${x.erst ? ` · ✓ ${coKurz(x.erst.datum)}` : ok ? " · übersprungen" : x.best ? ` · Bestwert ${x.best}` : ""}</span>${cls === "next" ? `<div class="co-prog"><i style="width:${Math.min(100, 100 * x.best / x.ziel)}%"></i></div>` : ""}</li>`;
-    }).join("")}</ol></div>`;
+    });
+    /* sichtbar nur die nächste Stufe (bzw. die höchste, wenn alle erreicht sind), die ganze Leiter aufklappbar */
+    const jetzt = Math.min(hoechste + 1, info.length - 1);
+    return `<div class="co-linie-st"><h3>${name}</h3><ol>${li[jetzt]}</ol><details class="mehr liste"><summary>Alle ${info.length} Stufen</summary><ol>${li.join("")}</ol></details></div>`;
   }).join("");
   return `<h2>Calisthenics-Stufen</h2><div class="card"><div class="co-stufen">${linien}</div>
-    <p class="cap">Erkannt wird der beste abgehakte Arbeitssatz ohne Zusatzlast (bei Stufen mit Zusatzlast: mit mindestens dieser Last).</p>${coGrenze("Reihenfolge und Kriterien der Stufen sind Faustregeln der App, keine Studienwerte. Saubere Ausführung kann die App nicht prüfen.")}${coTipp("kg_progression")}</div>`;
+    <p class="cap erkl">Erkannt wird der beste abgehakte Arbeitssatz ohne Zusatzlast (bei Stufen mit Zusatzlast: mit mindestens dieser Last).</p>${coGrenze("Reihenfolge und Kriterien der Stufen sind Faustregeln der App, keine Studienwerte. Saubere Ausführung kann die App nicht prüfen.")}${coTipp("kg_progression")}</div>`;
 }
 
 /* ----- Ziele mit Rückwärtsplanung ----- */
@@ -545,9 +551,11 @@ async function renderCoach() {
   if (coTab === "laufen") inhalt = coLaufHTML();
   if (coTab === "experimente") inhalt = `<h2>Selbstexperimente</h2>${TR.experimente.map((x, i) => coExpHTML(x, i)).join("") || `<p class="cap">Noch kein Experiment angelegt.</p>`}${coExpFormHTML()}`;
   $("main").innerHTML = `<section class="tr co">${trReiter("coach")}<h1>Coach</h1>
-    <p class="lead">Wertet dein Tagebuch mit den Studien dieser Seite aus. Jeder Hinweis hat einen „Warum?“-Link zum passenden Abschnitt mit Evidenzstufe; ändert sich dort die Studienlage, ändern sich die Hinweise mit.</p>
+    <p class="lead">Wertet dein Tagebuch mit der Studienlage dieser Seite aus.</p>
+    <p class="cap erkl" data-mehr="Wie arbeitet der Coach?">Jeder Hinweis hat einen „Warum?“-Link zum passenden Abschnitt mit Evidenzstufe; ändert sich dort die Studienlage, ändern sich die Hinweise mit.</p>
     ${coGrenze("Der Coach ersetzt keine Trainer- oder ärztliche Beratung. Er wertet nur aus, was du einträgst, und überträgt Mittelwerte aus Studien auf dich – einzelne Menschen reagieren unterschiedlich.")}
     <nav class="filters co-tabs" aria-label="Bereiche">${CO_TABS.map(([k, n]) => `<button type="button" data-co="tab" data-t="${k}" aria-pressed="${coTab === k}">${n}</button>`).join("")}</nav>${coMeld ? `<div class="card tr-offen" role="status"><span>${coMeld}</span></div>` : ""}${inhalt}</section>`;
+  mehrBuendeln($("main"));
   coMeld = "";
   coZeichnen();
 }

@@ -122,13 +122,20 @@ const varsGeschlossen = () => matchMedia("(display-mode: standalone)").matches |
 function kernFigs(t) { return (t.kern || []).map(id => { for (const v of t.vars) { const f = (v.figs || []).find(f => f.id === id); if (f) return { f, v }; } return null; }).filter(Boolean); }
 function kernHTML(t) {
   const k = kernFigs(t); if (!k.length) return "";
-  return `<h2>Das Wichtigste in Grafiken</h2><div class="figrow kern">${k.map(({ f, v }) => `
+  const fig = ({ f, v }) => `
     <figure class="fig card${f.type === "dosis" || f.type === "forest" || f.type === "dots" ? " wide" : ""}" style="margin:0">
       <h5>${f.title}</h5><div class="chart chart-${f.type}" id="k-${f.id}"></div>
       <figcaption class="cap">${f.cap} <a href="#var-${v.id}">Mehr zu ${v.name} →</a></figcaption>
       <details class="table-view"><summary>Als Tabelle anzeigen</summary><div class="tbl-wrap" id="k-${f.id}-tbl"></div></details>
-    </figure>`).join("")}</div>`;
+    </figure>`;
+  /* zwei Grafiken sichtbar, weitere aufklappbar */
+  return `<h2>Das Wichtigste in Grafiken</h2><div class="figrow kern">${k.slice(0, 2).map(fig).join("")}</div>${k.length > 2 ? `<details class="mehr liste"><summary>Weitere ${k.length - 2} Grafiken</summary><div class="figrow kern">${k.slice(2).map(fig).join("")}</div></details>` : ""}`;
 }
+const takeawayHTML = (x) => `
+      <article class="card takeaway">
+        <div class="head"><h3>${x.t}</h3><span class="pill ev-${x.ev}">${evLabel[x.ev]}</span></div>
+        <p>${x.p}</p><span class="cite">${citeList(x.s)}</span>
+      </article>`;
 function renderTopic(t) {
   const varsZu = varsGeschlossen();
   const srcN = Object.keys(t.sources).length;
@@ -143,20 +150,17 @@ function renderTopic(t) {
     </div>
     <h1>${t.title}</h1>
     ${t.kurz ? `<p class="kurz"><span class="label">Kurz gesagt</span>${t.kurz}</p>` : ""}
-    ${t.def ? `<div class="card def-box"><span class="label">Definition</span><p>${t.def.t}</p><span class="cite">${citeList(t.def.s)}</span></div>` : ""}
+    ${t.def ? `<details class="card def-box"><summary class="label">Definition</summary><p>${t.def.t}</p><span class="cite">${citeList(t.def.s)}</span></details>` : ""}
     <p class="lead">${t.lead}</p>
     ${intro}
     <h2>Kurzfazit</h2>
-    <div class="takeaways">${t.takeaways.map(x => `
-      <article class="card takeaway">
-        <div class="head"><h3>${x.t}</h3><span class="pill ev-${x.ev}">${evLabel[x.ev]}</span></div>
-        <p>${x.p}</p><span class="cite">${citeList(x.s)}</span>
-      </article>`).join("")}</div>
+    <div class="takeaways">${t.takeaways.slice(0, 4).map(takeawayHTML).join("")}</div>
+    ${t.takeaways.length > 4 ? `<details class="mehr liste"><summary>Weitere ${t.takeaways.length - 4} Kernaussagen</summary><div class="takeaways">${t.takeaways.slice(4).map(takeawayHTML).join("")}</div></details>` : ""}
     ${kernHTML(t)}
   </section>
   ${t.matrix ? `<section id="wirkung">
     <h2>Wirkungsübersicht</h2>
-    <p class="lead">Alle untersuchten Wirkungen auf einen Blick: welche Evidenz es gibt (Buchstabe A–D), was es bewirkt (Farbe: grün = Nutzen, grau = kein Effekt, rot = Nachteil), wie stark (Effekt) und wie breit die Datenbasis ist. Für Befund und Quellen eine Zeile anklicken.</p>
+    <p class="lead">Alle untersuchten Wirkungen auf einen Blick. Für Befund und Quellen eine Zeile anklicken.</p>
     <div class="filters" role="group" aria-label="Bereich filtern" id="mx-filters"></div>
     ${hatZG([t]) ? zgButtons("mx-zg") : ""}
     <div class="card mx" id="mx" style="margin-top:12px"></div>

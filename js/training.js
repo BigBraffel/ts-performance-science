@@ -190,7 +190,7 @@ const trKurz = (x) => x.art === "lauf" ? [x.lauf.km ? `${trNum(+x.lauf.km)} km` 
 function trPlanHTML() {
   const p = trPlan(), mo = trMontag(TR.wocheOffset || 0), heuteIso = heute();
   return `<div class="tr-planbereich"><h2>Wochenplan</h2>
-    <p class="cap">Ziehe eine Kachel auf einen Tag – oder tippe sie an und dann auf „Hier einplanen“. Mit „Öffnen“ legst du Übungen und Ziel-Sätze fest; gestartet wird das Training erst über das Menü ⋯ in der geöffneten Einheit. Der Plan gilt für jede Woche.</p>
+    <p class="cap erkl" data-mehr="So funktioniert der Wochenplan">Ziehe eine Kachel auf einen Tag – oder tippe sie an und dann auf „Hier einplanen“. Mit „Öffnen“ legst du Übungen und Ziel-Sätze fest; gestartet wird das Training erst über das Menü ⋯ in der geöffneten Einheit. Der Plan gilt für jede Woche.</p>
     <div class="tr-kacheln" role="group" aria-label="Kacheln">${Object.entries(TR_KACHELN).map(([k, [, , n]]) => `<button type="button" class="tr-kachel k-${k}" data-kachel="${k}" aria-pressed="${trSel === k}">${n}</button>`).join("")}</div>
     <div class="tr-wnav"><button type="button" class="btn-line" data-tr="w-zurueck" aria-label="Vorherige Woche">←</button><b>KW ${trWoche(trIso(mo)).slice(-2)} · ${mo.toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit" })} – ${new Date(mo.getTime() + 6 * 864e5).toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit" })}</b><button type="button" class="btn-line" data-tr="w-vor" aria-label="Nächste Woche">→</button>${TR.wocheOffset ? `<button type="button" class="tr-x" data-tr="w-heute">Diese Woche</button>` : ""}</div>
     <div class="tr-woche">${TR_TAGE.map((tag, i) => {
@@ -207,13 +207,14 @@ function trPlanHTML() {
 function trVerlaufHTML() {
   const ein = [...TR.einheiten].sort((a, b) => b.datum.localeCompare(a.datum) || b.id.localeCompare(a.id)).slice(0, 60);
   if (!ein.length) return "";
-  return `<h2>Verlauf</h2><div class="tr-verlauf">${ein.map(e => {
+  const zeile = (e) => {
     const all = e.art === "kraft" ? e.uebungen.flatMap(u => u.saetze.filter(s => s.typ === "arbeit")) : [], ok = all.filter(s => s.ok).length;
     const info = e.art === "lauf" ? `${trNum(+e.lauf.km || 0)} km${e.lauf.min ? ` in ${trNum(+e.lauf.min)} min` : ""}${e.lauf.zone ? ` · Zone ${e.lauf.zone}` : ""}`
       : `${e.uebungen.map(u => esc(trUe(u.ue).n)).join(", ") || "keine Übungen"} · ${all.length} Arbeitssätze${ok < all.length ? `, ${ok} abgehakt` : ""}`;
-    return `<div class="card tr-zeile" data-e="${e.id}"><div><b>${trDatum(e.datum)} · ${esc(trName(e))}</b><span class="cap">${info}</span></div>
-      <div class="tr-knoepfe"><button type="button" class="btn-line" data-tr="ansehen" data-id="${e.id}">${e.status === "laufend" ? "Läuft – fortsetzen" : "Ansehen"}</button><button type="button" class="tr-x" data-tr="loeschen">${e._weg ? "Wirklich löschen?" : "Löschen"}</button></div></div>`;
-  }).join("")}</div>`;
+    return `<button type="button" class="card tr-zeile" data-tr="ansehen" data-id="${e.id}"><b>${trDatum(e.datum)} · ${esc(trName(e))}</b><span class="cap">${info}${e.status === "laufend" ? " · läuft" : ""}</span></button>`;
+  };
+  return `<h2>Verlauf</h2><div class="tr-verlauf">${ein.slice(0, 5).map(zeile).join("")}</div>${ein.length > 5 ? `<details class="mehr liste"><summary>Ältere Einheiten (${ein.length - 5})</summary><div class="tr-verlauf">${ein.slice(5).map(zeile).join("")}</div></details>` : ""}
+    <p class="cap">Löschen: Einheit antippen, dann ⋯.</p>`;
 }
 const TR_PAUSE_TXT = { kraft: "Vorgabe 180 s: für Trainierte werden über 2 min empfohlen, Untrainierten reichen 60–120 s (Grgic et al., 2018b).", hypertrophie: "Vorgabe 90 s: über 60 s kleiner Vorteil, über 90 s hinaus kein weiterer (Singer et al., 2024).", kraftausdauer: "Vorgabe 60 s: für gezieltes Kraftausdauertraining empfiehlt das ACSM kurze Pausen unter 90 s (ACSM, 2009)." };
 let trSel = null, trPlanAnsicht = false, trAnsehen = null, trEditDatum = null, trMeldung = "", trVerwerfen = false;
@@ -226,9 +227,9 @@ function trSitzungHTML(e) {
     : trMenue([["schliessen", "Schließen"], !offenAndere && ["wiederaufnehmen", "Wieder aufnehmen"], ["verwerfen", trVerwerfen ? "Wirklich löschen? Nochmal tippen" : "Einheit löschen", "gefahr"]]);
   return `<div class="tr-knoepfe tr-zurueck"><button type="button" class="btn-line" data-tr="${lauf ? "zurueck" : "schliessen"}">← Wochenplan</button>${lauf ? `<span class="cap">Läuft – beenden über ⋯</span>` : ""}</div>
     <div class="card tr-kopf"><div class="tr-titel"><h2>${esc(trName(e))}</h2><span class="pill ${lauf ? "oa" : "neutral"}">${lauf ? "läuft" : "abgeschlossen"}</span>${menue}</div>
-      <div class="tr-felder"><label>Datum<input type="date" id="tr-datum" value="${e.datum}"></label>${trZielHTML(e)}
-      ${e.art === "kraft" && lauf ? `<label>Pause (s)<input type="number" inputmode="numeric" min="0" step="15" id="tr-pause" value="${TR.pause[e.ziel]}"></label>` : ""}</div>
-      ${e.art === "kraft" && lauf ? `<p class="cap">${TR_PAUSE_TXT[e.ziel]} Aufwärmsätze: 60 s. Satz mit ✓ abhaken startet die Pause. RPE = empfundene Anstrengung von 1–10 (10 = keine Wiederholung mehr möglich, 8 = noch etwa 2 im Tank). Beim Beenden zählen nur abgehakte Sätze${offeneSaetze ? ` – ${offeneSaetze} noch nicht abgehakte werden dann verworfen` : ""}.</p>` : ""}
+      ${lauf ? `<details class="mehr liste tr-einst"><summary>${trDatum(e.datum)}${e.art === "kraft" ? ` · Pause ${TR.pause[e.ziel]} s` : ""} · ändern</summary>` : ""}<div class="tr-felder"><label>Datum<input type="date" id="tr-datum" value="${e.datum}"></label>${trZielHTML(e)}
+      ${e.art === "kraft" && lauf ? `<label>Pause (s)<input type="number" inputmode="numeric" min="0" step="15" id="tr-pause" value="${TR.pause[e.ziel]}"></label>` : ""}</div>${lauf ? "</details>" : ""}
+      ${e.art === "kraft" && lauf ? `<p class="cap erkl" data-mehr="Pause, RPE und Abhaken">${TR_PAUSE_TXT[e.ziel]} Aufwärmsätze: 60 s. Satz mit ✓ abhaken startet die Pause. RPE = empfundene Anstrengung von 1–10 (10 = keine Wiederholung mehr möglich, 8 = noch etwa 2 im Tank). Beim Beenden zählen nur abgehakte Sätze${offeneSaetze ? ` – ${offeneSaetze} noch nicht abgehakte werden dann verworfen` : ""}.</p>` : ""}
       ${!lauf ? `<p class="cap">Abgeschlossene Einheit: Du kannst Werte korrigieren; es zählen nur abgehakte Sätze.</p>` : ""}</div>
     ${lauf ? `<div id="tr-hinweise">${trHinweiseHTML(e)}</div>` : ""}${trEinheitHTML(e)}
     <div class="tr-knoepfe">${lauf ? `<button type="button" class="btn-primary" data-tr="fertig">Einheit beenden</button>` : `<button type="button" class="btn-line" data-tr="schliessen">Schließen</button>`}</div>`;
@@ -239,7 +240,7 @@ function trVorlageHTML(pe) {
     <div class="card tr-kopf"><div class="tr-titel"><span class="label">Planvorlage · ${tage.join(", ") || "keinem Tag zugeordnet"}</span>
       ${trMenue([laeuft ? ["weiter", `Läuft bereits: ${esc(trName(laeuft))} – fortsetzen`] : ["p-start", `▶ Training starten (${trDatum(datum)})`, "primaer"], ["p-loeschen", trVerwerfen ? "Wirklich aus dem Plan löschen? Nochmal tippen" : "Aus dem Plan löschen", "gefahr"]])}</div>
       <div class="tr-felder"><label>Name<input type="text" id="tr-p-name" maxlength="60" value="${esc(pe.name)}" placeholder="${esc(trName({ ...pe, name: "" }))}"></label><label>Uhrzeit (optional)<input type="time" id="tr-p-zeit" value="${esc(pe.zeit || "")}"></label>${trZielHTML(pe)}</div>
-      <p class="cap">Hier richtest du die Einheit ein – Übungen, Ziel-Wiederholungen und -Gewichte. Es wird nichts gezählt, bis du über ⋯ „Training starten“ wählst. Mit Uhrzeit prüft der Coach den Abstand zwischen Laufen und Krafttraining und nennt feste Einnahmezeiten für Supplemente aus deinem Stack.</p></div>
+      <p class="cap erkl" data-mehr="Was passiert in der Planvorlage?">Hier richtest du die Einheit ein – Übungen, Ziel-Wiederholungen und -Gewichte. Es wird nichts gezählt, bis du über ⋯ „Training starten“ wählst. Mit Uhrzeit prüft der Coach den Abstand zwischen Laufen und Krafttraining und nennt feste Einnahmezeiten für Supplemente aus deinem Stack.</p></div>
     <div id="tr-hinweise">${trHinweiseHTML(pe, true)}</div>${trEinheitHTML(pe, true)}
     <div class="tr-knoepfe"><button type="button" class="btn-primary" data-tr="p-fertig">Plan speichern</button></div>`;
 }
@@ -249,14 +250,16 @@ function renderTraining() {
   const sitzung = pe ? null : TR.einheiten.find(x => x.id === trAnsehen) || (trPlanAnsicht ? null : offen);
   const inhalt = pe ? trVorlageHTML(pe) : sitzung ? trSitzungHTML(sitzung) : `${trMeldung ? `<div class="card tr-offen" role="status"><span>${trMeldung}</span></div>` : ""}
       ${offen ? `<div class="card tr-offen" role="status"><span><b>Läuft:</b> ${esc(trName(offen))} · ${trDatum(offen.datum)}</span><button type="button" class="btn-primary" data-tr="weiter">Fortsetzen →</button></div>` : ""}${trPlanHTML()}
-      <div class="card tr-start"><h3>Ohne Plan trainieren</h3>${offen ? `<p class="cap">Erst die laufende Einheit beenden.</p>` : `<div class="tr-knoepfe">${Object.entries(TR_KACHELN).map(([k, [, , n]]) => `<button type="button" class="btn-line" data-tr="frei" data-k="${k}">${n}</button>`).join("")}</div>`}</div>
-      <a class="card co-teaser" href="#coach"><b>🧭 Coach</b><span>Wochenbilanz, Fortschritt mit geschätztem 1RM, Ziele mit Rückwärtsplan, Laufauswertung, Calisthenics-Stufen und Selbstexperimente – jeweils mit der Studienlage dazu.</span></a>
+      <details class="card mehr auf tr-start"><summary>Ohne Plan trainieren</summary>${offen ? `<p class="cap">Erst die laufende Einheit beenden.</p>` : `<div class="tr-knoepfe">${Object.entries(TR_KACHELN).map(([k, [, , n]]) => `<button type="button" class="btn-line" data-tr="frei" data-k="${k}">${n}</button>`).join("")}</div>`}</details>
+      <a class="card co-teaser" href="#coach"><b>🧭 Coach</b><span>Auswertung, Fortschritt und Ziele →</span></a>
       ${trVerlaufHTML()}
-      <h2>Sichern</h2><div class="card tr-knoepfe"><button type="button" class="btn-line" data-tr="export">Daten exportieren (JSON)</button>
+      <details class="card mehr auf"><summary>Daten sichern</summary><div class="tr-knoepfe"><button type="button" class="btn-line" data-tr="export">Daten exportieren (JSON)</button>
         <label class="btn-line tr-import">Daten importieren<input type="file" accept="application/json,.json" id="tr-import" hidden></label></div>
-      <p class="cap">${syGet().key ? `Online-Sicherung aktiv – Plan und Tagebuch werden verschlüsselt abgeglichen (<a href="#sync">Einstellungen</a>).` : `Plan und Tagebuch liegen nur auf diesem Gerät. <a href="#sync">Online-Sicherung einrichten</a>, damit sie bei gelöschten Websitedaten erhalten bleiben und auf mehreren Geräten verfügbar sind.`}</p>`;
+        <p class="cap">${syGet().key ? `Online-Sicherung aktiv – Plan und Tagebuch werden verschlüsselt abgeglichen (<a href="#sync">Einstellungen</a>).` : `Plan und Tagebuch liegen nur auf diesem Gerät. <a href="#sync">Online-Sicherung einrichten</a>, damit sie bei gelöschten Websitedaten erhalten bleiben und auf mehreren Geräten verfügbar sind.`}</p></details>
+      ${syGet().key ? "" : `<p class="cap">Daten liegen nur auf diesem Gerät – <a href="#sync">Online-Sicherung einrichten</a>.</p>`}`;
   trMeldung = "";
-  $("main").innerHTML = `<section class="tr">${sitzung || pe ? "" : trReiter("training")}<h1>Trainingstagebuch</h1>${sitzung || pe ? "" : `<p class="lead">Plane deine Woche mit Kacheln, richte jede Einheit vorab ein und trage beim Training nur noch ein und hake ab. Der Plan-Check und die Vorschläge für Gewichte beruhen auf der Studienlage dieser Seite; die Auswertung steht im Coach.</p>`}${inhalt}</section>`;
+  $("main").innerHTML = `<section class="tr">${sitzung || pe ? "" : trReiter("training")}<h1>Trainingstagebuch</h1>${sitzung || pe ? "" : `<p class="lead">Woche planen, Einheiten vorbereiten, beim Training nur eintragen und abhaken.</p>`}${inhalt}</section>`;
+  mehrBuendeln($("main"));
 }
 /* Beenden: nur abgehakte Sätze bleiben; ohne einen einzigen abgehakten Satz wird die Krafteinheit nicht gespeichert */
 function trBeenden(e) {
@@ -397,15 +400,10 @@ document.addEventListener("click", (ev) => {
     const n = $("tr-eig-n").value.trim(); if (!n) return;
     const id = "eigen-" + trId(); TR.eigene[id] = { n, g: [$("tr-eig-g").value], kg: $("tr-eig-kg").checked, s: false };
     e.uebungen.push({ ue: id, saetze: [] });
-  } else if (a === "loeschen") {
-    const id = b.closest("[data-e]").dataset.e, x = TR.einheiten.find(y => y.id === id);
-    if (!x._weg) { TR.einheiten.forEach(y => delete y._weg); x._weg = true; return trNeuZeichnen(); }
-    TR.einheiten = TR.einheiten.filter(y => y.id !== id); if (TR.offen === id) { TR.offen = null; trTimerStopp(); } if (trAnsehen === id) trAnsehen = null;
   } else if (a === "export") {
     const el = document.createElement("a"); el.href = URL.createObjectURL(new Blob([JSON.stringify(TR, null, 1)], { type: "application/json" }));
     el.download = `trainingstagebuch-${heute()}.json`; document.body.appendChild(el); el.click(); setTimeout(() => { URL.revokeObjectURL(el.href); el.remove(); }, 1000); return;
   } else return;
-  if (a !== "loeschen") TR.einheiten.forEach(y => delete y._weg);
   trVerwerfen = false;
   trSpeichern(); trNeuZeichnen();
 });
