@@ -1,12 +1,26 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
- "neu_regel": {},
+ "neu_manuell": [
+  {
+   "pmid": "42647115",
+   "t": "Why Serum Magnesium Fails: A Narrative Review of Magnesium Biochemistry, Compartmental Exchange, and Endpoint Selection for Supplementation Trials.",
+   "y": "2027",
+   "j": "J Am Nutr Assoc",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1080/27697061.2026.2719468"
+  }
+ ],
+ "neu_regel": {
+  "43174865": "C"
+ },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "magnesium"
 }

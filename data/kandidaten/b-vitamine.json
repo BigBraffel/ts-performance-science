@@ -1,17 +1,32 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43199632",
+   "t": "Comparison of safety and long-term nutritional outcomes between proximal gastrectomy and total gastrectomy: a systematic review and meta-analysis of randomized controlled trials.",
+   "y": "2026",
+   "j": "Langenbecks Arch Surg",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Comparative Study"
+   ],
+   "doi": "10.1007/s00423-026-04261-6"
+  }
+ ],
  "neu_regel": {
-  "43002101": "S",
-  "42966787": "P",
-  "42744242": "S",
-  "42115085": "P"
+  "43210022": "P",
+  "43199191": "P",
+  "43174988": "P",
+  "43174865": "C",
+  "41621588": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "b-vitamine"
 }

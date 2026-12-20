@@ -1,15 +1,24 @@
 {
  "abfrage": {
-  "von": "2026/12/08",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
- "neu_regel": {
-  "43163833": "P",
-  "42456385": "S"
- },
+ "neu_manuell": [
+  {
+   "pmid": "43174863",
+   "t": "Rhodiola rosea (Golden Root): Phytochemical Composition, Pharmacological Mechanisms, Clinical Evidence and Biotechnological Approaches.",
+   "y": "2026",
+   "j": "Nutrients",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/nu18233896"
+  }
+ ],
+ "neu_regel": {},
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "rhodiola"
 }

@@ -1,17 +1,44 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43134158",
+   "t": "Effects of lifestyle and risk factor management on new-onset or recurrent atrial fibrillation: a meta-analysis by the EHRA Scientific Initiatives Committee.",
+   "y": "2026",
+   "j": "Europace",
+   "pt": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "doi": "10.1093/europace/euag346"
+  },
+  {
+   "pmid": "43103552",
+   "t": "Alcohol and cardiovascular healthspan: reappraising the evidence.",
+   "y": "2026",
+   "j": "Prog Cardiovasc Dis",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.pcad.2026.11.012"
+  }
+ ],
  "neu_regel": {
-  "43163784": "P",
-  "43159356": "P",
-  "43136621": "P",
-  "42474983": "S"
+  "43191139": "P",
+  "43174967": "P",
+  "43070869": "P",
+  "42992506": "S",
+  "42801473": "P",
+  "42091456": "P",
+  "41981751": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "alkohol"
 }

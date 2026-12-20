@@ -1,12 +1,26 @@
 {
  "abfrage": {
-  "von": "2026/12/09",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
- "neu_regel": {},
+ "neu_manuell": [
+  {
+   "pmid": "42950691",
+   "t": "Beyond l-arginine: Uncovering L-tryptophan's cardiovascular therapeutic potential.",
+   "y": "2026",
+   "j": "Curr Opin Chem Biol",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.cbpa.2026.102794"
+  }
+ ],
+ "neu_regel": {
+  "43195917": "P"
+ },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "arginin"
 }

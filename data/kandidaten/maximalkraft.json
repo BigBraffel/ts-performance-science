@@ -1,56 +1,69 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "42274465",
-   "t": "A Comprehensive Systematic Review and Meta-Analysis of Isoinertial Flywheel vs. Traditional Resistance Training on Strength, Power, Speed, and Agility in Team Sports.",
+   "pmid": "43200263",
+   "t": "Effects of resistance training variables on muscle hypertrophy in resistance-trained individuals: A systematic review.",
    "y": "2026",
-   "j": "Res Q Exerc Sport",
+   "j": "J Bodyw Mov Ther",
    "pt": [
     "Journal Article",
-    "Systematic Review",
-    "Meta-Analysis"
+    "Systematic Review"
    ],
-   "doi": "10.1080/02701367.2026.2662550"
+   "doi": "10.1016/j.jbmt.2026.08.025"
+  },
+  {
+   "pmid": "42732766",
+   "t": "Athletic Performance after Complex Training Compared with Traditional Strength Training.",
+   "y": "2026",
+   "j": "Int J Sports Med",
+   "pt": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Comparative Study",
+    "Review"
+   ],
+   "doi": "10.1055/a-2959-1427"
   }
  ],
  "neu_regel": {
-  "43167868": "P",
-  "43165046": "P",
-  "43165032": "P",
-  "43156813": "S",
-  "43139977": "P",
-  "42998781": "P",
-  "42956927": "S",
-  "42933646": "P",
-  "42664763": "S",
-  "42349518": "P",
-  "42283734": "P",
-  "42246228": "P",
-  "42223147": "P",
-  "42007990": "P",
-  "41996598": "M"
+  "43207433": "P",
+  "43200502": "P",
+  "43200437": "S",
+  "43200423": "S",
+  "43200418": "P",
+  "43200400": "C",
+  "43200329": "S",
+  "43200274": "P",
+  "43193361": "S",
+  "43188085": "P",
+  "43174889": "E",
+  "42980652": "P",
+  "42956728": "S",
+  "42931790": "P",
+  "42926216": "P",
+  "42906120": "S",
+  "42899830": "P",
+  "42873348": "S",
+  "42870054": "S",
+  "42842475": "S",
+  "42800081": "P",
+  "42759564": "C",
+  "42730852": "S",
+  "42681567": "P",
+  "42664995": "S",
+  "42574167": "K",
+  "42507495": "M",
+  "42413289": "P",
+  "42214450": "P",
+  "41873470": "S",
+  "41784138": "P"
  },
  "geaendert": [],
- "vormerkungen": [
-  {
-   "pmid": "43090668",
-   "t": "Acute Fatigue and Chronic Adaptations with Set-Termination and Intra-Set Rest Strategies in Resistance Training: An Umbrella Review.",
-   "y": "2026",
-   "j": "Life (Basel)",
-   "n": "Radar 10.12.2026"
-  },
-  {
-   "pmid": "42903080",
-   "t": "Effects of different velocity loss thresholds during resistance training on jump and sprint performance in trained populations: a systematic review and three-level meta-analysis.",
-   "y": "2026",
-   "j": "Front Physiol",
-   "n": "Radar 10.12.2026"
-  }
- ],
- "bearbeitet": true,
+ "vormerkungen": [],
+ "bearbeitet": false,
  "thema": "maximalkraft"
 }

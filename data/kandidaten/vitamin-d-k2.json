@@ -1,27 +1,16 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [
-  {
-   "pmid": "43151036",
-   "t": "Physical activity plays a direct role in the regulation of vitamin D metabolism and status.",
-   "y": "2026",
-   "j": "Front Endocrinol (Lausanne)",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.3389/fendo.2026.2023205"
-  }
- ],
+ "neu_manuell": [],
  "neu_regel": {
-  "42906854": "S",
-  "42906703": "P"
+  "43181909": "S",
+  "43174865": "C",
+  "42001565": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "vitamin-d-k2"
 }

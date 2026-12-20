@@ -1,12 +1,24 @@
 {
  "abfrage": {
-  "von": "2026/12/09",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43209787",
+   "t": "Unregulated peptide use for male performance and sexual enhancement: A practical guide for urologists.",
+   "y": "2026",
+   "j": "Can Urol Assoc J",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.5489/cuaj.10071"
+  }
+ ],
  "neu_regel": {},
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "bpc157"
 }

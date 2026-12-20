@@ -1,23 +1,12 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [],
- "neu_regel": {
-  "42759733": "P",
-  "42613781": "M"
- },
+ "neu_regel": {},
  "geaendert": [],
- "vormerkungen": [
-  {
-   "pmid": "42558561",
-   "t": "The effects of detraining on body composition and cardiometabolic health: a systematic review and meta-analysis of randomized controlled trials.",
-   "y": "2026",
-   "j": "Front Physiol",
-   "n": "Radar 10.12.2026"
-  }
- ],
- "bearbeitet": true,
+ "vormerkungen": [],
+ "bearbeitet": false,
  "thema": "tapering"
 }

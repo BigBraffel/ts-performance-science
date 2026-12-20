@@ -1,15 +1,16 @@
 {
  "abfrage": {
-  "von": "2026/12/08",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [],
  "neu_regel": {
-  "43121218": "P",
-  "43118715": "S"
+  "43174890": "P",
+  "43084960": "P",
+  "42679488": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "glutamin"
 }

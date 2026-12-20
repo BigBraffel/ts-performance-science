@@ -1,72 +1,31 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "43151679",
-   "t": "Leucine-enriched whey protein, creatine, and exercise in sarcopenia: an integrative view of the aging muscle-immune-brain axis.",
+   "pmid": "42634879",
+   "t": "Perimenopause and metabolic vulnerability: hormones, body composition and lifestyle changes.",
    "y": "2026",
-   "j": "Front Immunol",
+   "j": "Climacteric",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.3389/fimmu.2026.1989569"
-  },
-  {
-   "pmid": "42897091",
-   "t": "Weight Regain After Incretin Treatment: The Lean Mass Deficit Hypothesis and a Role for Testosterone Combination Therapy in Men.",
-   "y": "2027",
-   "j": "Diabetes Obes Metab",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1111/dom.71384"
-  },
-  {
-   "pmid": "42858901",
-   "t": "An Evolutionary Perspective on Sports Nutrition: Strengths, Vulnerabilities, and Targeted Interventions in Homo sapiens.",
-   "y": "2026",
-   "j": "J Nutr",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1016/j.tjnut.2026.101884"
-  },
-  {
-   "pmid": "42839755",
-   "t": "Weight Loss or Muscle Loss? Cellular Mechanisms and Clinical Strategies for Preserving Lean Mass During GLP-1-Based Therapy.",
-   "y": "2027",
-   "j": "Diabetes Obes Metab",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1111/dom.71422"
+   "doi": "10.1080/13697137.2026.2713394"
   }
  ],
  "neu_regel": {
-  "43145663": "P",
-  "43038853": "P",
-  "43025464": "P",
-  "42952307": "P",
-  "42933646": "S",
-  "42906854": "S"
+  "43187210": "P",
+  "43181909": "S",
+  "43174988": "P",
+  "43174949": "P",
+  "43174872": "P",
+  "43019555": "S"
  },
  "geaendert": [],
- "vormerkungen": [
-  {
-   "pmid": "42847018",
-   "t": "Effects of time-restricted eating on body composition and performance in athletes: a systematic review and meta-analysis.",
-   "y": "2026",
-   "j": "Front Nutr",
-   "n": "Radar 10.12.2026"
-  }
- ],
- "bearbeitet": true,
+ "vormerkungen": [],
+ "bearbeitet": false,
  "thema": "protein"
 }

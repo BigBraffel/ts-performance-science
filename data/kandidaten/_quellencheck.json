@@ -1,310 +1,232 @@
 {
- "datum": "2026-12-13",
- "bearbeitet": true,
+ "datum": "2026-12-20",
+ "bearbeitet": false,
  "geprueft": {
-  "pmids": 1600,
-  "preprints_und_quellen": 1610,
-  "radar_uebersichtsarbeiten": 1422,
-  "radar_seit": "2026-12-08"
+  "pmids": 1640,
+  "preprints_und_quellen": 1654,
+  "radar_uebersichtsarbeiten": 1440,
+  "radar_seit": "2026-12-13"
  },
  "korrekturen": [
   {
-   "pmid": "21606866",
-   "titel": "Quercetin and endurance exercise capacity: a systematic review and meta-analysis.",
+   "pmid": "27660368",
+   "titel": "Impact of the Nordic hamstring and hip extension exercises on hamstring architecture and morphology: implications for injury prevention.",
    "publikationstyp": [],
    "hinweise": [
     {
      "art": "ErratumIn",
-     "pmid": null,
-     "quelle": "Med Sci Sports Exerc. 2012 Mar;44(3):558-9"
+     "pmid": "30661012",
+     "quelle": "Br J Sports Med. 2019 Mar;53(6):e2. doi: 10.1136/bjsports-2016-096130corr1."
     }
    ],
    "zitiert": [
     [
-     "quercetin",
-     "kressler2011"
+     "hypertrophie",
+     "bourne2017"
     ]
    ]
   },
   {
-   "pmid": "22215165",
-   "titel": "Effect of dietary protein content on weight gain, energy expenditure, and body composition during overeating: a randomized controlled trial.",
+   "pmid": "32252103",
+   "titel": "The Effects of Resistance Exercise Selection on Muscle Size and Strength in Trained Women.",
    "publikationstyp": [],
    "hinweise": [
     {
      "art": "ErratumIn",
-     "pmid": null,
-     "quelle": "JAMA. 2012 Mar 14;307(10):1028"
+     "pmid": "33733437",
+     "quelle": "Int J Sports Med. 2016 Jun;37(7):e13. doi: 10.1055/a-1400-4290."
+    }
+   ],
+   "zitiert": [
+    [
+     "hypertrophie",
+     "barbalho2021"
+    ]
+   ]
+  },
+  {
+   "pmid": "37877099",
+   "titel": "Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift.",
+   "publikationstyp": [],
+   "hinweise": [
+    {
+     "art": "ErratumIn",
+     "pmid": "43017308",
+     "quelle": "Front Physiol. 2026 Oct 28;17:1987823. doi: 10.3389/fphys.2026.1987823."
+    }
+   ],
+   "zitiert": [
+    [
+     "hypertrophie",
+     "plotkin2023"
+    ]
+   ]
+  },
+  {
+   "pmid": "42847018",
+   "titel": "Effects of time-restricted eating on body composition and performance in athletes: a systematic review and meta-analysis.",
+   "publikationstyp": [],
+   "hinweise": [
+    {
+     "art": "ErratumIn",
+     "pmid": "43006017",
+     "quelle": "Front Nutr. 2026 Oct 26;13:2010386. doi: 10.3389/fnut.2026.2010386."
     }
    ],
    "zitiert": [
     [
      "energiebilanz",
-     "bray2012"
-    ]
-   ]
-  },
-  {
-   "pmid": "30770070",
-   "titel": "The Potential Role of Arginine Supplements on Erectile Dysfunction: A Systemic Review and Meta-Analysis.",
-   "publikationstyp": [],
-   "hinweise": [
-    {
-     "art": "ErratumIn",
-     "pmid": "32129171",
-     "quelle": "J Sex Med. 2020 Mar;17(3):560. doi: 10.1016/j.jsxm.2020.01.021."
-    }
-   ],
-   "zitiert": [
-    [
-     "arginin",
-     "rhim2019"
-    ]
-   ]
-  },
-  {
-   "pmid": "35233712",
-   "titel": "Weight Gain Recommendations for Athletes and Military Personnel: a Critical Review of the Evidence.",
-   "publikationstyp": [],
-   "hinweise": [
-    {
-     "art": "ErratumIn",
-     "pmid": "35467302",
-     "quelle": "Curr Nutr Rep. 2022 Jun;11(2):240. doi: 10.1007/s13668-022-00419-y."
-    }
-   ],
-   "zitiert": [
-    [
-     "energiebilanz",
-     "larsonmeyer2022"
-    ]
-   ]
-  },
-  {
-   "pmid": "35464040",
-   "titel": "Effects of Rhodiola Rosea Supplementation on Exercise and Sport: A Systematic Review.",
-   "publikationstyp": [],
-   "hinweise": [
-    {
-     "art": "ErratumIn",
-     "pmid": "35799587",
-     "quelle": "Front Nutr. 2022 Jun 20;9:928909. doi: 10.3389/fnut.2022.928909."
-    }
-   ],
-   "zitiert": [
-    [
-     "rhodiola",
-     "lu2022"
-    ]
-   ]
-  },
-  {
-   "pmid": "38163998",
-   "titel": "Inositol for Polycystic Ovary Syndrome: A Systematic Review and Meta-analysis to Inform the 2023 Update of the International Evidence-based PCOS Guidelines.",
-   "publikationstyp": [],
-   "hinweise": [
-    {
-     "art": "ErratumIn",
-     "pmid": "39208274",
-     "quelle": "J Clin Endocrinol Metab. 2024 Nov 18;109(12):e2365. doi: 10.1210/clinem/dgae588."
-    }
-   ],
-   "zitiert": [
-    [
-     "inositol",
-     "fitz2024"
-    ]
-   ]
-  },
-  {
-   "pmid": "38966098",
-   "titel": "Apple cider vinegar for weight management in Lebanese adolescents and young adults with overweight and obesity: a randomised, double-blind, placebo-controlled study.",
-   "publikationstyp": [
-    "Retracted Publication"
-   ],
-   "hinweise": [
-    {
-     "art": "RetractionIn",
-     "pmid": "41789013",
-     "quelle": "BMJ Nutr Prev Health. 2025 Sep 23;8(2):693. doi: 10.1136/bmjnph-2023-000823ret."
-    }
-   ],
-   "zitiert": [
-    [
-     "apfelessig",
-     "aboukhalil2024"
-    ]
-   ]
-  },
-  {
-   "pmid": "39437887",
-   "titel": "Effects of aged garlic extract on blood pressure in hypertensive patients: A systematic review and meta-analysis of randomized controlled trials.",
-   "publikationstyp": [
-    "Retracted Publication"
-   ],
-   "hinweise": [
-    {
-     "art": "RetractionIn",
-     "pmid": "42527229",
-     "quelle": "Prostaglandins Other Lipid Mediat. 2026 Sep;186:107100. doi: 10.1016/j.prostaglandins.2026.107100."
-    }
-   ],
-   "zitiert": [
-    [
-     "knoblauch",
-     "saadh2024"
-    ]
-   ]
-  },
-  {
-   "pmid": "40416032",
-   "titel": "Saturated Fat Restriction for Cardiovascular Disease Prevention: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
-   "publikationstyp": [],
-   "hinweise": [
-    {
-     "art": "ErratumIn",
-     "pmid": "43162919",
-     "quelle": "JMA J. 2026 Nov 16;9(6):1699. doi: 10.31662/jmaj.e0005."
-    }
-   ],
-   "zitiert": [
-    [
-     "fette",
-     "yamada2025"
+     "lin2026"
     ]
    ]
   }
  ],
  "preprints": [],
  "radar": {
-  "W7250381660": {
-   "titel": "Comparative effects of different physical activity interventions on muscle strength in older adults with sarcopenia: a systematic review and network meta-analysis",
+  "W7252219615": {
+   "titel": "Comparative effectiveness of exercise modalities on physical function in older adults with frailty or sarcopenia: a systematic review and network meta-analysis of 97 randomised controlled trials",
    "jahr": 2026,
    "pmid": null,
-   "doi": "10.3389/fpubh.2026.1998411",
+   "doi": "10.3389/fpubh.2026.2026676",
    "themen": [
     "alter"
    ],
    "zitiert_unsere": [
-    "Borde et al., 2015",
+    "Bull et al., 2020",
     "Fragala et al., 2019",
-    "Izquierdo et al., 2021"
+    "Izquierdo et al., 2021",
+    "Sherrington et al., 2019"
    ]
   },
-  "W7250212343": {
-   "titel": "Effects of Low-Load Blood Flow Restriction Training on Muscle Strength, Muscle Mass, and Physical Function in Middle-Aged and Older Adults: A Systematic Review and Meta-Analysis",
+  "W7252919113": {
+   "titel": "Effects of low-volume high-intensity interval training on cardiorespiratory fitness in sedentary or physically inactive adults: a systematic review and meta-analysis of randomized controlled trials",
    "jahr": 2026,
    "pmid": null,
-   "doi": "10.3390/life16122106",
+   "doi": "10.3389/fphys.2026.1981091",
    "themen": [
-    "alter"
+    "hiit"
    ],
    "zitiert_unsere": [
-    "Csapo & Alegre, 2016",
-    "Fragala et al., 2019",
-    "Izquierdo et al., 2025"
+    "Atakan et al., 2021",
+    "Batacan et al., 2017",
+    "Keating et al., 2017",
+    "Maillard et al., 2018",
+    "Milanović et al., 2015",
+    "Poon et al., 2024",
+    "Wen et al., 2019",
+    "Wewege et al., 2017",
+    "Yin et al., 2024"
    ]
   },
-  "W7250198256": {
-   "titel": "Effects of Nitric Oxide Precursor Supplementation on Vascular Function in Postmenopausal Women: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
-   "jahr": 2026,
-   "pmid": "43162158",
-   "doi": "10.1017/s0007114526109659",
-   "themen": [
-    "citrullin"
-   ],
-   "zitiert_unsere": [
-    "Bahari et al., 2026",
-    "Smeets et al., 2022"
-   ]
-  },
-  "W7250711279": {
-   "titel": "Beverage Composition and Post-exercise Fluid Retention: Evidence from a Rapid Review, Meta-analysis, and Meta-regression of Randomized Controlled Trials",
+  "W7252479975": {
+   "titel": "Effects of Acute Exogenous Ketone or Ketone Precursor Supplementation on Exercise Performance in Healthy Adults: A Systematic Review and Meta-Analysis",
    "jahr": 2026,
    "pmid": null,
-   "doi": "10.1007/s40279-026-02581-7",
+   "doi": "10.3390/nu18244216",
    "themen": [
-    "fluessigkeit"
+    "ketone"
    ],
    "zitiert_unsere": [
-    "American College of Sports Medicine et al., 2007",
-    "Borra et al., 2025",
-    "De Brier et al., 2025",
-    "McCubbin et al., 2020",
-    "McDermott et al., 2017",
-    "Savoie et al., 2015",
-    "Wittbrodt & Millard-Stafford, 2018"
+    "Brooks et al., 2022",
+    "Valenzuela et al., 2020"
    ]
   },
-  "W4409108354": {
-   "titel": "Is There Too Much of a Good Thing? Meta-regressions of the Effect of Per-Session Volume on Hypertrophy and Strength: A Systematic Review",
+  "W7252873166": {
+   "titel": "Believing in caffeine: a systematic review and meta-analysis of expectancy-related effects on exercise performance and perceived exertion",
    "jahr": 2026,
-   "pmid": "43155272",
-   "doi": "10.1007/s40279-026-02590-6",
+   "pmid": null,
+   "doi": "10.1186/s13102-026-02363-8",
    "themen": [
-    "hypertrophie",
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Grgic et al., 2020",
+    "Grgic, 2018",
+    "Guest et al., 2021",
+    "Hurst et al., 2026",
+    "Southward et al., 2018"
+   ]
+  },
+  "W7252092372": {
+   "titel": "Effects of acute caffeine on working memory in healthy adults: a systematic review and meta-analysis",
+   "jahr": 2026,
+   "pmid": "43208605",
+   "doi": "10.7717/peerj.22051",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Kløve & Petersen, 2025",
+    "Wang et al., 2022",
+    "Wang et al., 2024"
+   ]
+  },
+  "W7252627575": {
+   "titel": "Which Ergogenic Supplements Improve Exercise Performance in Hypoxia? A Systematic Review and Network Meta-analysis",
+   "jahr": 2026,
+   "pmid": "43197313",
+   "doi": "10.1186/s40798-026-01184-w",
+   "themen": [
+    "koffein"
+   ],
+   "zitiert_unsere": [
+    "Grgic et al., 2018",
+    "Guest et al., 2021",
+    "Southward et al., 2018"
+   ]
+  },
+  "W7253027108": {
+   "titel": "Comparative effectiveness of training interventions on muscle power, speed, and maximal strength in basketball players: A systematic review and network meta-analysis of randomized controlled trials",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.1177/17479541261515335",
+   "themen": [
     "maximalkraft"
    ],
    "zitiert_unsere": [
-    "Androulakis-Korakakis et al., 2020",
-    "Benito et al., 2020",
     "Currier et al., 2023",
-    "Cuthbert et al., 2021",
-    "Grgic et al., 2018a",
-    "Krieger, 2010",
-    "Pelland et al., 2026",
-    "Ralston et al., 2017",
-    "Ralston et al., 2018",
-    "Rhea et al., 2003",
-    "Robinson et al., 2024",
-    "Schoenfeld et al., 2017",
-    "Schoenfeld et al., 2019",
-    "Swinton et al., 2024"
+    "Soria-Gila et al., 2015",
+    "Suchomel et al., 2016"
    ]
   },
-  "W7250366415": {
-   "titel": "Acute caffeine and subsequent sleep or post-exercise recovery in adults: a systematic review of randomized trials",
+  "W7252859661": {
+   "titel": "A Synopsis of the New ACSM Resistance Training Position Stand",
    "jahr": 2026,
    "pmid": null,
-   "doi": "10.3389/fphys.2026.1960273",
+   "doi": "10.1249/fit.0000000000001218",
    "themen": [
-    "koffein"
+    "periodisierung"
    ],
    "zitiert_unsere": [
-    "Gardiner et al., 2023",
-    "Grgic et al., 2020",
-    "Guest et al., 2021",
-    "Kocak et al., 2025"
+    "American College of Sports Medicine, 2009",
+    "Currier et al., 2026 (ACSM)"
    ]
   },
-  "W7250387736": {
-   "titel": "Placebo effects of informed caffeine intake on exercise performance: a systematic review and three-level meta-analysis",
+  "W7251630478": {
+   "titel": "Lost Gains? Pooled Estimates Suggest Limited Short-Term Loss of Eccentric Strength and Muscle-Architecture Shifts Toward Baseline During Detraining: A Systematic Review and Meta-Analysis",
    "jahr": 2026,
    "pmid": null,
-   "doi": "10.3389/fnut.2026.2011317",
+   "doi": "10.21203/rs.3.rs-11694105/v1",
    "themen": [
-    "koffein"
+    "tapering"
    ],
    "zitiert_unsere": [
-    "Guest et al., 2021",
-    "Negaresh et al., 2026"
+    "Bosquet et al., 2013",
+    "Mujika & Padilla, 2000a",
+    "Mujika & Padilla, 2000b"
    ]
   },
-  "W7250240814": {
-   "titel": "Effects of Post-Exercise Physical Recovery Strategies on Perceived Fatigue, Subjective Recovery, and Muscle Soreness in Recreationally Active Adults: A Systematic Review and Network Meta-Analysis",
+  "W7252750479": {
+   "titel": "Comparative effects of exercise-based interventions on hamstring injury incidence in football players: a systematic review and Bayesian network meta-analysis",
    "jahr": 2026,
-   "pmid": null,
-   "doi": "10.3390/life16122101",
+   "pmid": "43211464",
+   "doi": "10.1016/j.ptsp.2026.102029",
    "themen": [
-    "regeneration"
+    "verletzungspraevention"
    ],
    "zitiert_unsere": [
-    "Brown et al., 2017",
-    "Chen et al., 2024",
-    "Dupuy et al., 2018",
-    "Kellmann et al., 2018",
-    "Moore et al., 2022",
-    "Poppendieck et al., 2016"
+    "Impellizzeri et al., 2021",
+    "van Dyk et al., 2019"
    ]
   }
  }

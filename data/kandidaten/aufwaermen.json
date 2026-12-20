@@ -1,28 +1,33 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "42767575",
-   "t": "A biomedical BERT ensemble (TITAN-SR) outperformed active-learning and large language model chatbots for systematic review title and abstract screening: development and external validation.",
+   "pmid": "43200442",
+   "t": "Musculoskeletal injury patterns and associated factors among recreational badminton players: A systematic review.",
    "y": "2026",
-   "j": "J Clin Epidemiol",
+   "j": "J Bodyw Mov Ther",
    "pt": [
-    "Journal Article"
+    "Journal Article",
+    "Systematic Review",
+    "Review"
    ],
-   "doi": "10.1016/j.jclinepi.2026.112514"
+   "doi": "10.1016/j.jbmt.2026.06.040"
   }
  ],
  "neu_regel": {
-  "43163671": "S",
-  "43153439": "S",
-  "42263694": "P",
-  "41950512": "P"
+  "43203267": "S",
+  "43200405": "S",
+  "43200329": "S",
+  "43193361": "S",
+  "43118768": "S",
+  "42619050": "P",
+  "42283338": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "aufwaermen"
 }

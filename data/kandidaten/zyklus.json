@@ -1,12 +1,17 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [],
- "neu_regel": {},
+ "neu_regel": {
+  "43193988": "P",
+  "43175049": "E",
+  "42634879": "E",
+  "42562022": "E"
+ },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "zyklus"
 }

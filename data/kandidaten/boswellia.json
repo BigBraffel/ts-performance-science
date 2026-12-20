@@ -1,12 +1,26 @@
 {
  "abfrage": {
-  "von": "2026/12/09",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
- "neu_regel": {},
+ "neu_manuell": [
+  {
+   "pmid": "43184826",
+   "t": "Repurposed Drugs and Supplements in Glioblastoma: A Structured Review of Mechanistic and Clinical Evidence.",
+   "y": "2026",
+   "j": "Curr Oncol Rep",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1007/s11912-026-01876-2"
+  }
+ ],
+ "neu_regel": {
+  "43194729": "P"
+ },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "boswellia"
 }

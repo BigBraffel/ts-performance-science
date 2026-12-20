@@ -1,16 +1,18 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [],
  "neu_regel": {
-  "43145663": "P",
-  "43038853": "P",
-  "42658808": "C"
+  "43210702": "S",
+  "43200436": "S",
+  "43174868": "S",
+  "42926217": "M",
+  "42556491": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "fluessigkeit"
 }

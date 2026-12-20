@@ -1,16 +1,29 @@
 {
  "abfrage": {
-  "von": "2026/12/09",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43176858",
+   "t": "Phytochemical Modulators of Mitochondrial Bioenergetics: Mechanistic Insights into Plant-Derived Compounds as Countermeasures Against Environmental Toxicant-Induced Organelle Dysfunction.",
+   "y": "2026",
+   "j": "Molecules",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/molecules31234426"
+  }
+ ],
  "neu_regel": {
-  "43165102": "P",
-  "43003254": "P",
-  "42801566": "P"
+  "43174895": "P",
+  "43110169": "P",
+  "43002899": "S",
+  "42982207": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "urolithin"
 }

@@ -1,15 +1,29 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43176944",
+   "t": "Cannabinoids and Sleep: From Clinical Evidence to Neurobiological Mechanisms.",
+   "y": "2026",
+   "j": "Molecules",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/molecules31234513"
+  }
+ ],
  "neu_regel": {
-  "43136089": "S",
-  "42927810": "P"
+  "43177764": "P",
+  "43154077": "P",
+  "42765195": "P",
+  "42035883": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "cbd"
 }

@@ -1,52 +1,42 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "43151679",
-   "t": "Leucine-enriched whey protein, creatine, and exercise in sarcopenia: an integrative view of the aging muscle-immune-brain axis.",
+   "pmid": "43174882",
+   "t": "Optimal Nutrition and Supplements for Human Performance.",
    "y": "2026",
-   "j": "Front Immunol",
+   "j": "Nutrients",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.3389/fimmu.2026.1989569"
+   "doi": "10.3390/nu18233915"
   },
   {
-   "pmid": "42858901",
-   "t": "An Evolutionary Perspective on Sports Nutrition: Strengths, Vulnerabilities, and Targeted Interventions in Homo sapiens.",
+   "pmid": "42885896",
+   "t": "Reversal of refractory epilepsy in an adult with GAMT deficiency: A case report and comparative literature review.",
    "y": "2026",
-   "j": "J Nutr",
+   "j": "Epilepsia Open",
    "pt": [
     "Journal Article",
+    "Case Reports",
     "Review"
    ],
-   "doi": "10.1016/j.tjnut.2026.101884"
-  },
-  {
-   "pmid": "42832309",
-   "t": "Exercise combined with creatine supplementation for skeletal muscle hypertrophy: mechanistic basis, nutritional context, and applications.",
-   "y": "2027",
-   "j": "Crit Rev Food Sci Nutr",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1080/10408398.2026.2742761"
+   "doi": "10.1002/epi4.70370"
   }
  ],
  "neu_regel": {
-  "43168414": "S",
-  "43158818": "K",
-  "43152455": "P",
-  "43150884": "P",
-  "43143598": "P"
+  "43174897": "S",
+  "43174889": "S",
+  "43174888": "K",
+  "42926218": "S",
+  "42035842": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "kreatin"
 }

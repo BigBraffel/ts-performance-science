@@ -1,12 +1,26 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
- "neu_regel": {},
+ "neu_manuell": [
+  {
+   "pmid": "42887820",
+   "t": "Dietary Supplement Intake, Adverse Effects, and Reasons for Use by Military Service Members: A Narrative Review and Proposal for an Adverse Effects Surveillance System.",
+   "y": "2026",
+   "j": "Adv Nutr",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.advnut.2026.100757"
+  }
+ ],
+ "neu_regel": {
+  "43205459": "P"
+ },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "multivitamin"
 }

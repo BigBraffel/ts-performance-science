@@ -1,28 +1,15 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [
-  {
-   "pmid": "43163788",
-   "t": "Weight management strategies and aeromedical support for military pilots: a narrative review of interventions and regulatory practices.",
-   "y": "2026",
-   "j": "Front Public Health",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.3389/fpubh.2026.2012332"
-  }
- ],
+ "neu_manuell": [],
  "neu_regel": {
-  "42963492": "P",
-  "42658808": "C",
-  "42474912": "P"
+  "43206758": "P",
+  "43110099": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "timing"
 }

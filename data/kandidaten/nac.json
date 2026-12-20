@@ -1,14 +1,14 @@
 {
  "abfrage": {
-  "von": "2026/12/09",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [],
  "neu_regel": {
-  "43170843": "P"
+  "43181637": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "nac"
 }

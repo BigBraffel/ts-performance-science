@@ -1,12 +1,24 @@
 {
  "abfrage": {
-  "von": "2026/12/08",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43176127",
+   "t": "Neurotrophic Modulation of Cognition Through BDNF-TrkB and Adjacent Mechanisms: A Critical Narrative Review of Historical Foundations and Translational Evidence.",
+   "y": "2026",
+   "j": "Int J Mol Sci",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/ijms272310689"
+  }
+ ],
  "neu_regel": {},
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "loewenmaehne"
 }

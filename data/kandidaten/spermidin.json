@@ -1,12 +1,24 @@
 {
  "abfrage": {
-  "von": "2026/12/09",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43182886",
+   "t": "Compartmentalized Spermidine Dynamics in Immune Aging.",
+   "y": "2026",
+   "j": "Eur J Immunol",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1002/eji.70339"
+  }
+ ],
  "neu_regel": {},
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "spermidin"
 }

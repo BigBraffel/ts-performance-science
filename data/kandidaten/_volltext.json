@@ -1,9 +1,9 @@
 {
- "datum": "2026-12-13",
+ "datum": "2026-12-20",
  "quelle": "Europe PMC",
- "bearbeitet": true,
- "mit_volltext": 748,
- "geprueft": 1600,
+ "bearbeitet": false,
+ "mit_volltext": 767,
+ "geprueft": 1640,
  "nur_abstract_mit_volltext": [
   {
    "pmid": "33472840",
@@ -19,20 +19,6 @@
     [
      "zink",
      "abioye2021"
-    ]
-   ],
-   "kernaussage": true
-  },
-  {
-   "pmid": "36622555",
-   "pmcid": "PMC9935664",
-   "offene_lizenz": true,
-   "kurz": "Alizadeh et al., 2023",
-   "typ": "Metaanalyse",
-   "zitiert": [
-    [
-     "dehnen",
-     "alizadeh2023"
     ]
    ],
    "kernaussage": true
@@ -5200,6 +5186,34 @@
    "kernaussage": true
   },
   {
+   "pmid": "38156065",
+   "pmcid": "PMC10753835",
+   "offene_lizenz": true,
+   "kurz": "Kinoshita et al., 2023",
+   "typ": "RCT (Bein-gegen-Bein)",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "kinoshita2023"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "41630124",
+   "pmcid": "PMC13215645",
+   "offene_lizenz": true,
+   "kurz": "Kinoshita et al., 2026",
+   "typ": "RCT (Bein-gegen-Bein)",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "kinoshita2026"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
    "pmid": "25686270",
    "pmcid": "PMC6486141",
    "offene_lizenz": false,
@@ -5395,6 +5409,20 @@
     [
      "kollagen2",
      "lugo2016"
+    ]
+   ],
+   "kernaussage": true
+  },
+  {
+   "pmid": "33009197",
+   "pmcid": "PMC7969179",
+   "offene_lizenz": true,
+   "kurz": "Maeo et al., 2021",
+   "typ": "RCT (Bein-gegen-Bein)",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "maeo2021"
     ]
    ],
    "kernaussage": true
@@ -7316,6 +7344,20 @@
    "kernaussage": false
   },
   {
+   "pmid": "40276368",
+   "pmcid": "PMC12018462",
+   "offene_lizenz": true,
+   "kurz": "Krause Neto et al., 2025",
+   "typ": "Systematischer Review mit Metaanalyse",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "krauseneto2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "37854210",
    "pmcid": "PMC10579002",
    "offene_lizenz": false,
@@ -7400,6 +7442,20 @@
    "kernaussage": false
   },
   {
+   "pmid": "43005223",
+   "pmcid": "PMC13745678",
+   "offene_lizenz": true,
+   "kurz": "Li et al., 2026",
+   "typ": "Netzwerk-Metaanalyse",
+   "zitiert": [
+    [
+     "regeneration",
+     "li2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "42591203",
    "pmcid": "PMC13461412",
    "offene_lizenz": true,
@@ -7465,6 +7521,20 @@
     [
      "maximalkraft",
      "lin2022"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42847018",
+   "pmcid": "PMC13644690",
+   "offene_lizenz": true,
+   "kurz": "Lin et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "energiebilanz",
+     "lin2026"
     ]
    ],
    "kernaussage": false
@@ -7791,6 +7861,24 @@
     [
      "vitamin-d-k2",
      "paez2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "43090668",
+   "pmcid": "PMC13803328",
+   "offene_lizenz": true,
+   "kurz": "Pang &amp; Li, 2026",
+   "typ": "Umbrella Review",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "pang2026"
+    ],
+    [
+     "maximalkraft",
+     "pang2026"
     ]
    ],
    "kernaussage": false
@@ -8592,6 +8680,34 @@
    "kernaussage": false
   },
   {
+   "pmid": "42903080",
+   "pmcid": "PMC13680193",
+   "offene_lizenz": true,
+   "kurz": "Zhang et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "maximalkraft",
+     "zhang2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42558561",
+   "pmcid": "PMC13437958",
+   "offene_lizenz": true,
+   "kurz": "Zhang et al., 2026",
+   "typ": "Metaanalyse",
+   "zitiert": [
+    [
+     "tapering",
+     "zhang2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "41433039",
    "pmcid": "PMC12777903",
    "offene_lizenz": true,
@@ -8712,6 +8828,20 @@
    "kernaussage": false
   },
   {
+   "pmid": "42460513",
+   "pmcid": "PMC13375868",
+   "offene_lizenz": true,
+   "kurz": "Arin-Bal et al., 2026",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "arinbal2026"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "33424678",
    "pmcid": "PMC7785525",
    "offene_lizenz": true,
@@ -8768,6 +8898,20 @@
    "kernaussage": false
   },
   {
+   "pmid": "40082069",
+   "pmcid": "PMC11906226",
+   "offene_lizenz": true,
+   "kurz": "Attarieh et al., 2025",
+   "typ": "RCT (Arm-gegen-Arm)",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "attarieh2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "41588439",
    "pmcid": "PMC12918617",
    "offene_lizenz": true,
@@ -8791,6 +8935,20 @@
     [
      "kakao",
      "baker2023"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42406582",
+   "pmcid": "PMC13652124",
+   "offene_lizenz": true,
+   "kurz": "Balshaw et al., 2026",
+   "typ": "Validierungsstudie",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "balshaw2026"
     ]
    ],
    "kernaussage": false
@@ -8982,6 +9140,20 @@
    "kernaussage": false
   },
   {
+   "pmid": "32922646",
+   "pmcid": "PMC7449336",
+   "offene_lizenz": false,
+   "kurz": "Chaves et al., 2020",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "chaves2020"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "43056250",
    "pmcid": "PMC13786342",
    "offene_lizenz": true,
@@ -9013,6 +9185,20 @@
     [
      "probiotika",
      "costa2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40085810",
+   "pmcid": "PMC13588141",
+   "offene_lizenz": false,
+   "kurz": "Crawford et al., 2025",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "crawford2025"
     ]
    ],
    "kernaussage": false
@@ -9782,6 +9968,34 @@
    "kernaussage": false
   },
   {
+   "pmid": "41988507",
+   "pmcid": "PMC13076143",
+   "offene_lizenz": true,
+   "kurz": "Larsen et al., 2026",
+   "typ": "RCT (Arm-gegen-Arm)",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "larsen2026c"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "40692697",
+   "pmcid": "PMC12277279",
+   "offene_lizenz": true,
+   "kurz": "Larsen, Wolf et al., 2025a",
+   "typ": "RCT (Arm-gegen-Arm)",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "larsen2025sh"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
    "pmid": "33513924",
    "pmcid": "PMC7911648",
    "offene_lizenz": true,
@@ -9931,6 +10145,20 @@
     [
      "histamin",
      "luttrell2017"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "38857522",
+   "pmcid": "PMC11419281",
+   "offene_lizenz": true,
+   "kurz": "Maeo et al., 2024",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "maeo2024"
     ]
    ],
    "kernaussage": false
@@ -10267,6 +10495,20 @@
     [
      "eisen",
      "pengelly2025"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "37877099",
+   "pmcid": "PMC10593473",
+   "offene_lizenz": true,
+   "kurz": "Plotkin et al., 2023",
+   "typ": "RCT",
+   "zitiert": [
+    [
+     "hypertrophie",
+     "plotkin2023"
     ]
    ],
    "kernaussage": false
@@ -10645,6 +10887,20 @@
     [
      "aminosaeuren",
      "zaromskyte2021"
+    ]
+   ],
+   "kernaussage": false
+  },
+  {
+   "pmid": "42965769",
+   "pmcid": "PMC13833824",
+   "offene_lizenz": true,
+   "kurz": "de Castro et al., 2026",
+   "typ": "Systematischer Review",
+   "zitiert": [
+    [
+     "curcumin",
+     "decastro2026"
     ]
    ],
    "kernaussage": false

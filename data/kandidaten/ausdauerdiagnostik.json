@@ -1,16 +1,34 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43200350",
+   "t": "Effect of pilates on skill fitness variables in sports -a systematic review and meta-analysis.",
+   "y": "2026",
+   "j": "J Bodyw Mov Ther",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1016/j.jbmt.2026.09.022"
+  }
+ ],
  "neu_regel": {
-  "43004918": "P",
-  "42811472": "S",
-  "41874536": "P"
+  "42879206": "S",
+  "42838130": "S",
+  "42822520": "S",
+  "42772736": "S",
+  "42762319": "S",
+  "42251966": "S",
+  "42060964": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "ausdauerdiagnostik"
 }

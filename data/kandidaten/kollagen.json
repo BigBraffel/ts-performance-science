@@ -1,16 +1,26 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43174960",
+   "t": "Oral Photoprotection Through Dietary Antioxidants and Bioactive Compounds: A Critical Narrative Review of Human Evidence on UV-Induced Skin Damage and Photoaging.",
+   "y": "2026",
+   "j": "Nutrients",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/nu18233994"
+  }
+ ],
  "neu_regel": {
-  "43171046": "S",
-  "43143400": "P",
-  "41546800": "P"
+  "43057122": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "kollagen"
 }

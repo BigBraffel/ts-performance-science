@@ -1,24 +1,24 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "42858901",
-   "t": "An Evolutionary Perspective on Sports Nutrition: Strengths, Vulnerabilities, and Targeted Interventions in Homo sapiens.",
+   "pmid": "43174882",
+   "t": "Optimal Nutrition and Supplements for Human Performance.",
    "y": "2026",
-   "j": "J Nutr",
+   "j": "Nutrients",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.1016/j.tjnut.2026.101884"
+   "doi": "10.3390/nu18233915"
   }
  ],
  "neu_regel": {},
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "beta-alanin"
 }

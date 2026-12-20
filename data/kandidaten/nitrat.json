@@ -1,14 +1,27 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43174882",
+   "t": "Optimal Nutrition and Supplements for Human Performance.",
+   "y": "2026",
+   "j": "Nutrients",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/nu18233915"
+  }
+ ],
  "neu_regel": {
-  "43046720": "S"
+  "43098967": "S",
+  "42829363": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "nitrat"
 }

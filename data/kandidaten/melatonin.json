@@ -1,17 +1,26 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43209125",
+   "t": "Circadian dysregulation and headache: A comprehensive review of mechanisms, clinical implications and therapeutic strategies (Review).",
+   "y": "2027",
+   "j": "Mol Med Rep",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3892/mmr.2026.14103"
+  }
+ ],
  "neu_regel": {
-  "43158882": "P",
-  "43020292": "P",
-  "42933736": "P",
-  "41755415": "P"
+  "42976754": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "melatonin"
 }

@@ -1,21 +1,54 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43182493",
+   "t": "Effects of Tai Chi and high-intensity interval training on blood pressure control: a systematic review and meta-analysis.",
+   "y": "2026",
+   "j": "PeerJ",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis"
+   ],
+   "doi": "10.7717/peerj.22020"
+  },
+  {
+   "pmid": "42759564",
+   "t": "Effects of concurrent high-intensity interval training and strength training on muscle function and aerobic capacity.",
+   "y": "2026",
+   "j": "Int J Sports Med",
+   "pt": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "doi": "10.1055/a-2943-8779"
+  }
+ ],
  "neu_regel": {
-  "43158983": "P",
-  "43155668": "P",
-  "43146205": "S",
-  "43140130": "P",
-  "42918438": "S",
-  "42833877": "P",
-  "42730902": "P",
-  "42532212": "P"
+  "43210586": "P",
+  "43200479": "P",
+  "43200373": "P",
+  "43200344": "P",
+  "43193906": "P",
+  "43186165": "S",
+  "43177708": "P",
+  "43175032": "P",
+  "42875593": "S",
+  "42828709": "S",
+  "42772724": "M",
+  "42624477": "S",
+  "42362048": "P",
+  "42329031": "S",
+  "41865603": "P",
+  "41784138": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "hiit"
 }

@@ -1,15 +1,40 @@
 {
  "abfrage": {
-  "von": "2026/12/08",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43184808",
+   "t": "The potential of natural products for overcoming EGFR-TKI resistance in EGFR-mutant NSCLC: a pharmacological and in silico-based drug discovery.",
+   "y": "2026",
+   "j": "Invest New Drugs",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1007/s10637-026-01645-9"
+  },
+  {
+   "pmid": "43176679",
+   "t": "Beneficial Alkaloids for the Treatment of MASLD: Molecular Mechanisms and Emerging Nano-Therapeutic Strategies.",
+   "y": "2026",
+   "j": "Molecules",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/molecules31234247"
+  }
+ ],
  "neu_regel": {
-  "43098275": "S",
-  "43068730": "P"
+  "43103019": "P",
+  "43082241": "P",
+  "43059216": "P",
+  "43051090": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "berberin"
 }

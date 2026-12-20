@@ -1,29 +1,16 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [
-  {
-   "pmid": "43171255",
-   "t": "Heavy menstrual bleeding, iron deficiency, and iron deficiency anemia: a hidden epidemic in plain sight.",
-   "y": "2026",
-   "j": "Hematology Am Soc Hematol Educ Program",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1182/hematology.2026000801"
-  }
- ],
+ "neu_manuell": [],
  "neu_regel": {
-  "43151994": "P",
-  "43008589": "P",
-  "42870771": "P",
-  "42024111": "P"
+  "43174949": "P",
+  "43174935": "S",
+  "43084960": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "hmb"
 }

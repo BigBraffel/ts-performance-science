@@ -1,56 +1,31 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "43163777",
-   "t": "Gut Microbiota Genera Linked to Dyslipidemia Reduction via Probiotic and Prebiotic Interventions: A Pilot Review.",
+   "pmid": "43174950",
+   "t": "Effects of Dietary Supplements on High-Sensitivity C-Reactive Protein Levels in Healthy Individuals: A Systematic Review and Network Meta-Analysis.",
    "y": "2026",
-   "j": "Vasc Health Risk Manag",
+   "j": "Nutrients",
    "pt": [
     "Journal Article",
-    "Review"
+    "Systematic Review",
+    "Network Meta-Analysis"
    ],
-   "doi": "10.2147/VHRM.S643851"
-  },
-  {
-   "pmid": "43133272",
-   "t": "Efficacy and safety of probiotics combined with P-CAB-containing dual therapy for Helicobacter pylori eradication: a meta-analysis.",
-   "y": "2026",
-   "j": "BMC Gastroenterol",
-   "pt": [
-    "Journal Article",
-    "Meta-Analysis",
-    "Systematic Review"
-   ],
-   "doi": "10.1186/s12876-026-05310-6"
-  },
-  {
-   "pmid": "42658561",
-   "t": "Evidence Synthesis of Probiotic Supplementation for Allergic Rhinitis in Adults: A Systematic Review and Network Meta-Analysis.",
-   "y": "2027",
-   "j": "Am J Rhinol Allergy",
-   "pt": [
-    "Journal Article",
-    "Network Meta-Analysis",
-    "Systematic Review"
-   ],
-   "doi": "10.1177/19458924261461323"
+   "doi": "10.3390/nu18233984"
   }
  ],
  "neu_regel": {
-  "43171024": "P",
-  "43171009": "P",
-  "43168001": "P",
-  "43137364": "S",
-  "42647083": "P",
-  "42518167": "P",
-  "42509056": "S"
+  "43199980": "P",
+  "43175045": "P",
+  "42950752": "P",
+  "42721774": "P",
+  "42709936": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "probiotika"
 }

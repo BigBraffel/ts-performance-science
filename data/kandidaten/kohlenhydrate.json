@@ -1,55 +1,30 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "43163788",
-   "t": "Weight management strategies and aeromedical support for military pilots: a narrative review of interventions and regulatory practices.",
+   "pmid": "43174990",
+   "t": "Effects of Energy and Carbohydrate Availability on Testosterone, Cortisol, and Testosterone-to-Cortisol Outcomes in Athletes: A Systematic Review and Meta-Analysis.",
    "y": "2026",
-   "j": "Front Public Health",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.3389/fpubh.2026.2012332"
-  },
-  {
-   "pmid": "42841769",
-   "t": "Exogenous Carbohydrate Metabolism Under Energy Deficit and Environmental Stress.",
-   "y": "2027",
-   "j": "Exerc Sport Sci Rev",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1249/JES.0000000000000397"
-  },
-  {
-   "pmid": "42829185",
-   "t": "Effects of corn-derived dietary fibers on cardiometabolic risk factors: a systematic review and meta-analysis of randomized controlled trials.",
-   "y": "2026",
-   "j": "Diabetes Res Clin Pract",
+   "j": "Nutrients",
    "pt": [
     "Journal Article",
     "Systematic Review",
-    "Meta-Analysis",
-    "Review"
+    "Meta-Analysis"
    ],
-   "doi": "10.1016/j.diabres.2026.113588"
+   "doi": "10.3390/nu18234024"
   }
  ],
  "neu_regel": {
-  "43157169": "P",
-  "43148980": "M",
-  "42816448": "P",
-  "42668317": "S",
-  "42554955": "P",
-  "42390769": "P"
+  "43209256": "S",
+  "43136249": "S",
+  "43130633": "S",
+  "42892556": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "kohlenhydrate"
 }

@@ -1,14 +1,25 @@
 {
  "abfrage": {
-  "von": "2026/12/08",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
- "neu_regel": {
-  "41832709": "S"
- },
+ "neu_manuell": [
+  {
+   "pmid": "43210617",
+   "t": "Lipid-modifying activity of coenzyme Q10 supplementation: Meta-evidence from an umbrella of meta-analysis of randomized controlled trials.",
+   "y": "2026",
+   "j": "Medicine (Baltimore)",
+   "pt": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "doi": "10.1097/MD.0000000000051998"
+  }
+ ],
+ "neu_regel": {},
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "coq10"
 }

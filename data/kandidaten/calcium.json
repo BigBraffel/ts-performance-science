@@ -1,26 +1,26 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "43139437",
-   "t": "Approach to Hypercalciuria and Bone Health in Calcium Stone Formers.",
+   "pmid": "43175989",
+   "t": "Key Nutrients for Bone Health.",
    "y": "2026",
-   "j": "Adv Kidney Dis Health",
+   "j": "Int J Mol Sci",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.1053/j.akdh.2026.09.008"
+   "doi": "10.3390/ijms272310546"
   }
  ],
  "neu_regel": {
-  "43150151": "P"
+  "43189171": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "calcium"
 }

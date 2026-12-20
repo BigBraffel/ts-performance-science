@@ -1,26 +1,24 @@
 {
  "abfrage": {
-  "von": "2026/12/08",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "42715777",
-   "t": "Omega-3 fatty acids in vegetarian and vegan diets: Translating evidence into practice.",
+   "pmid": "43038037",
+   "t": "Dietary patterns, food matrices and bone health: a Pattern-Matrix-Host-Bone framework.",
    "y": "2026",
-   "j": "Prostaglandins Leukot Essent Fatty Acids",
+   "j": "Food Funct",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.1016/j.plefa.2026.102769"
+   "doi": "10.1039/d6fo04659b"
   }
  ],
- "neu_regel": {
-  "42557381": "P"
- },
+ "neu_regel": {},
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "vegetarisch"
 }

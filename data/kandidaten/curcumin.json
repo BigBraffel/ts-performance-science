@@ -1,29 +1,29 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "42965769",
-   "t": "Nanocurcumin supplementation modulates inflammatory markers: a systematic review of randomized clinical trials.",
+   "pmid": "43176858",
+   "t": "Phytochemical Modulators of Mitochondrial Bioenergetics: Mechanistic Insights into Plant-Derived Compounds as Countermeasures Against Environmental Toxicant-Induced Organelle Dysfunction.",
    "y": "2026",
-   "j": "Inflammopharmacology",
+   "j": "Molecules",
    "pt": [
     "Journal Article",
-    "Systematic Review",
     "Review"
    ],
-   "doi": "10.1007/s10787-026-02430-z"
+   "doi": "10.3390/molecules31234426"
   }
  ],
  "neu_regel": {
-  "43051065": "P",
-  "42977049": "S",
-  "42885401": "P"
+  "43200498": "P",
+  "43189901": "P",
+  "43138958": "P",
+  "42667846": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "curcumin"
 }

@@ -1,32 +1,61 @@
 {
  "abfrage": {
-  "von": "2026/12/08",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "42843464",
-   "t": "Is there a role for senotherapeutics in the treatment of giant cell arteritis?",
-   "y": "2027",
-   "j": "Ageing Res Rev",
+   "pmid": "43176753",
+   "t": "Epigallocatechin-3-Gallate in Gynecologic Malignancies: Pharmacological Mechanisms, Pharmacokinetic Barriers, and Translational Perspectives.",
+   "y": "2026",
+   "j": "Molecules",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.1016/j.arr.2026.103391"
+   "doi": "10.3390/molecules31234319"
+  },
+  {
+   "pmid": "43165748",
+   "t": "Contemporary pharmacological management of uterine fibroids in premenopausal women.",
+   "y": "2026",
+   "j": "Expert Opin Pharmacother",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1080/14656566.2026.2778036"
   }
  ],
  "neu_regel": {
-  "43150140": "P",
-  "43125302": "S",
-  "43067033": "S",
-  "43063013": "P",
-  "43056808": "S",
-  "43050798": "S",
-  "43012450": "P"
+  "43202992": "S",
+  "43180993": "S",
+  "43176055": "P",
+  "43130437": "P",
+  "43127987": "P",
+  "43108313": "P",
+  "43095796": "P",
+  "42970994": "M"
  },
- "geaendert": [],
+ "geaendert": [
+  {
+   "pmid": "32464231",
+   "status": "P",
+   "markiert": [
+    "Retracted Publication"
+   ],
+   "titel_alt": null,
+   "t": "Folate decorated epigallocatechin-3-gallate (EGCG) loaded PLGA nanoparticles; in-vitro and in-vivo targeting efficacy against MDA-MB-231 tumor xenograft.",
+   "y": "2020",
+   "j": "Int J Pharm",
+   "pt": [
+    "Journal Article",
+    "Retracted Publication"
+   ],
+   "doi": "10.1016/j.ijpharm.2020.119449"
+  }
+ ],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "gruentee"
 }

@@ -1,58 +1,41 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "43163788",
-   "t": "Weight management strategies and aeromedical support for military pilots: a narrative review of interventions and regulatory practices.",
+   "pmid": "43200263",
+   "t": "Effects of resistance training variables on muscle hypertrophy in resistance-trained individuals: A systematic review.",
    "y": "2026",
-   "j": "Front Public Health",
+   "j": "J Bodyw Mov Ther",
    "pt": [
     "Journal Article",
-    "Review"
+    "Systematic Review"
    ],
-   "doi": "10.3389/fpubh.2026.2012332"
-  },
-  {
-   "pmid": "42977036",
-   "t": "Evidence for spermine oxidase (SMOX) as a regulator of skeletal muscle mass throughout the lifespan.",
-   "y": "2027",
-   "j": "Ageing Res Rev",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1016/j.arr.2026.103437"
+   "doi": "10.1016/j.jbmt.2026.08.025"
   }
  ],
  "neu_regel": {
-  "43165046": "P",
-  "43165032": "P",
-  "43155985": "P",
-  "43140130": "P",
-  "43139977": "P",
-  "43139663": "P",
-  "43138195": "P",
-  "42952307": "P",
-  "42906854": "P",
-  "42858901": "E",
-  "42832309": "E",
-  "42611363": "P",
-  "42349518": "P",
-  "41985475": "S"
+  "43200502": "P",
+  "43200490": "K",
+  "43200423": "S",
+  "43200381": "P",
+  "43188085": "P",
+  "43187210": "P",
+  "43174991": "P",
+  "43174988": "P",
+  "43174889": "E",
+  "42926216": "P",
+  "42906120": "S",
+  "42730852": "S",
+  "42634879": "E",
+  "42574167": "K",
+  "42562022": "E",
+  "42001565": "P"
  },
  "geaendert": [],
- "vormerkungen": [
-  {
-   "pmid": "43090668",
-   "t": "Acute Fatigue and Chronic Adaptations with Set-Termination and Intra-Set Rest Strategies in Resistance Training: An Umbrella Review.",
-   "y": "2026",
-   "j": "Life (Basel)",
-   "n": "Radar 10.12.2026"
-  }
- ],
- "bearbeitet": true,
+ "vormerkungen": [],
+ "bearbeitet": false,
  "thema": "hypertrophie"
 }

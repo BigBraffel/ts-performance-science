@@ -1,55 +1,47 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [
-  {
-   "pmid": "42977036",
-   "t": "Evidence for spermine oxidase (SMOX) as a regulator of skeletal muscle mass throughout the lifespan.",
-   "y": "2027",
-   "j": "Ageing Res Rev",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1016/j.arr.2026.103437"
-  },
-  {
-   "pmid": "42839755",
-   "t": "Weight Loss or Muscle Loss? Cellular Mechanisms and Clinical Strategies for Preserving Lean Mass During GLP-1-Based Therapy.",
-   "y": "2027",
-   "j": "Diabetes Obes Metab",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1111/dom.71422"
-  }
- ],
+ "neu_manuell": [],
  "neu_regel": {
-  "43155985": "P",
-  "43145663": "P",
-  "43139663": "P",
-  "43135101": "P",
-  "43133791": "S",
-  "43038853": "P",
-  "42952307": "P",
-  "42906854": "P",
-  "42892668": "P",
-  "42246228": "P",
-  "42223147": "P"
+  "43207433": "P",
+  "43200502": "P",
+  "43200494": "P",
+  "43200418": "P",
+  "43200308": "P",
+  "43200245": "P",
+  "43193906": "P",
+  "43174991": "P",
+  "43174988": "P",
+  "43174872": "P",
+  "43008772": "P",
+  "42926216": "P",
+  "42829363": "P",
+  "42790587": "P",
+  "42001565": "P"
  },
- "geaendert": [],
- "vormerkungen": [
+ "geaendert": [
   {
-   "pmid": "42716561",
-   "t": "Effect of exercise on bone health in middle aged and older adults: hierarchical network meta-analysis of randomised trials.",
+   "pmid": "41518969",
+   "status": "P",
+   "markiert": [
+    "Retracted Publication"
+   ],
+   "titel_alt": null,
+   "t": "Perioperative multicomponent exercise rehabilitation for frail elderly patients undergoing surgical procedures: A systematic review and meta-analysis.",
    "y": "2026",
-   "j": "BMJ",
-   "n": "Radar 10.12.2026"
+   "j": "Arch Gerontol Geriatr",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Retracted Publication"
+   ],
+   "doi": "10.1016/j.archger.2025.106127"
   }
  ],
- "bearbeitet": true,
+ "vormerkungen": [],
+ "bearbeitet": false,
  "thema": "alter"
 }

@@ -1,12 +1,24 @@
 {
  "abfrage": {
-  "von": "2026/12/08",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43202917",
+   "t": "Testosterone Boosters in Soldiers: Marketing Myth, Endocrine Reality, and Readiness Risk.",
+   "y": "2026",
+   "j": "Med J (Ft Sam Houst Tex)",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": null
+  }
+ ],
  "neu_regel": {},
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "ecdysteron"
 }

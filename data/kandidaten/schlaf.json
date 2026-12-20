@@ -1,34 +1,36 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [],
- "neu_regel": {
-  "43162880": "P",
-  "43155701": "P",
-  "43155609": "P",
-  "43009114": "P",
-  "42976756": "S",
-  "42951778": "S",
-  "42800565": "S",
-  "42759839": "P",
-  "42683581": "P",
-  "42658808": "C",
-  "42484601": "S",
-  "42308151": "P",
-  "42190730": "S"
- },
- "geaendert": [],
- "vormerkungen": [
+ "neu_manuell": [
   {
-   "pmid": "42248743",
-   "t": "How much sleep do you need: A 10-year systematic review of National Sleep Foundation's sleep duration recommendations and examination of sex differences.",
+   "pmid": "43174882",
+   "t": "Optimal Nutrition and Supplements for Human Performance.",
    "y": "2026",
-   "j": "Sleep Health",
-   "n": "Radar 10.12.2026"
+   "j": "Nutrients",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/nu18233915"
   }
  ],
- "bearbeitet": true,
+ "neu_regel": {
+  "43210482": "P",
+  "43210067": "P",
+  "43200436": "S",
+  "43200385": "P",
+  "43174868": "S",
+  "43171538": "P",
+  "43147177": "P",
+  "43063862": "S",
+  "42906886": "S",
+  "42556491": "P",
+  "42289277": "P"
+ },
+ "geaendert": [],
+ "vormerkungen": [],
+ "bearbeitet": false,
  "thema": "schlaf"
 }

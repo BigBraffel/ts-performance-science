@@ -1,39 +1,27 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "42958870",
-   "t": "Rusfertide for the treatment of polycythemia vera.",
+   "pmid": "43174871",
+   "t": "Does Lighter Mean Faster? Dietary Restriction and Fasting in Athletics: A Systematic Review.",
    "y": "2026",
-   "j": "Expert Opin Pharmacother",
+   "j": "Nutrients",
    "pt": [
-    "Journal Article",
-    "Review"
+    "Systematic Review",
+    "Journal Article"
    ],
-   "doi": "10.1080/14656566.2026.2757984"
-  },
-  {
-   "pmid": "42642713",
-   "t": "Can Herbal Supplement Be a Suitable Alternative of Ferrous Iron Oral Therapy to Bypass Gastrointestinal Side Effects.",
-   "y": "2026",
-   "j": "Phytochem Anal",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1002/pca.70088"
+   "doi": "10.3390/nu18233904"
   }
  ],
  "neu_regel": {
-  "43170824": "S",
-  "42744242": "S",
-  "42509057": "S"
+  "43205459": "P",
+  "43174865": "C"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "eisen"
 }

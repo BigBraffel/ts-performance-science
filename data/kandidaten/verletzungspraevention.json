@@ -1,28 +1,22 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
- "neu_manuell": [
-  {
-   "pmid": "43158300",
-   "t": "Analysis of Injury Risk/Demographics and Injury Prevention for Athletes with Visual Impairment.",
-   "y": "2026",
-   "j": "Curr Sports Med Rep",
-   "pt": [
-    "Journal Article",
-    "Review"
-   ],
-   "doi": "10.1249/JSR.0000000000001390"
-  }
- ],
+ "neu_manuell": [],
  "neu_regel": {
-  "43160792": "S",
-  "42448493": "P",
-  "42333830": "P"
+  "43200459": "S",
+  "43200365": "C",
+  "43172210": "S",
+  "43001665": "S",
+  "42977608": "S",
+  "42715364": "S",
+  "42580726": "P",
+  "41952109": "S",
+  "41888070": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "verletzungspraevention"
 }

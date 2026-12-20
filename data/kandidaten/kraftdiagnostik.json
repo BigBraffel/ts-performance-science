@@ -1,45 +1,65 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "42815810",
-   "t": "Scoping review on the evidence assessment of interventions: a protocol.",
+   "pmid": "43199024",
+   "t": "Strength of evidence from test results for the evaluation and interpretation of chemical genotoxicity.",
    "y": "2026",
-   "j": "J Clin Epidemiol",
+   "j": "Mutat Res Genet Toxicol Environ Mutagen",
    "pt": [
-    "Journal Article"
+    "Journal Article",
+    "Review"
    ],
-   "doi": "10.1016/j.jclinepi.2026.112544"
+   "doi": "10.1016/j.mrgentox.2026.503969"
   },
   {
-   "pmid": "42313550",
-   "t": "Sensing interfaces for human-robot interaction: a scoping review for robotic walkers.",
+   "pmid": "43193959",
+   "t": "3D direct-printed shape memory aligners in adult anterior open bite: clinical and biomechanical evidence from a scoping review.",
    "y": "2026",
-   "j": "Disabil Rehabil Assist Technol",
+   "j": "BMC Oral Health",
    "pt": [
     "Journal Article",
     "Scoping Review",
+    "Systematic Review"
+   ],
+   "doi": "10.1186/s12903-026-09723-3"
+  },
+  {
+   "pmid": "43176779",
+   "t": "Mycotoxin Toxicity and Human Health: A Critical Review of Molecular Mechanisms, Organ-Specific Effects, and the Strength of Evidence.",
+   "y": "2026",
+   "j": "Molecules",
+   "pt": [
+    "Journal Article",
     "Review"
    ],
-   "doi": "10.1080/17483107.2026.2687876"
+   "doi": "10.3390/molecules31234346"
+  },
+  {
+   "pmid": "43176691",
+   "t": "Buckwheat Honey: Critical Review of Phytochemical Composition, Analytical Variability and Reported Biological Activities.",
+   "y": "2026",
+   "j": "Molecules",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/molecules31234258"
   }
  ],
  "neu_regel": {
-  "43163747": "P",
-  "43158589": "S",
-  "43150350": "E",
-  "43149879": "P",
-  "43133215": "P",
-  "43130180": "P",
-  "42986745": "P",
-  "42977101": "P",
-  "42772577": "P"
+  "43204545": "P",
+  "43180753": "P",
+  "43131099": "P",
+  "42950526": "P",
+  "42809447": "P",
+  "42393899": "P"
  },
  "geaendert": [],
  "vormerkungen": [],
- "bearbeitet": true,
+ "bearbeitet": false,
  "thema": "kraftdiagnostik"
 }

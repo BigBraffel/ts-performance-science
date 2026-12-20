@@ -1,36 +1,46 @@
 {
  "abfrage": {
-  "von": "2026/12/04",
-  "bis": "2026/12/13"
+  "von": "2026/12/13",
+  "bis": "2026/12/20"
  },
  "neu_manuell": [
   {
-   "pmid": "43163788",
-   "t": "Weight management strategies and aeromedical support for military pilots: a narrative review of interventions and regulatory practices.",
+   "pmid": "43176604",
+   "t": "From Mechanical Loading to Human Skeletal Muscle Hypertrophy: Biosynthetic Scaling as an Integrative Model of Protein Accretion.",
    "y": "2026",
-   "j": "Front Public Health",
+   "j": "Cells",
    "pt": [
     "Journal Article",
     "Review"
    ],
-   "doi": "10.3389/fpubh.2026.2012332"
+   "doi": "10.3390/cells15232172"
+  },
+  {
+   "pmid": "42762323",
+   "t": "Neurophysiological and neuromuscular responses associated with the repeated bout effect following eccentric exercise in healthy adults: a systematic review and meta-analysis.",
+   "y": "2026",
+   "j": "Eur J Appl Physiol",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1007/s00421-026-06442-z"
   }
  ],
  "neu_regel": {
-  "43145663": "P",
-  "43130890": "S",
-  "43124692": "S"
+  "43191750": "S",
+  "43188085": "P",
+  "43174889": "S",
+  "43174888": "C",
+  "42926218": "P",
+  "42870054": "S",
+  "42214450": "P",
+  "41873470": "S"
  },
  "geaendert": [],
- "vormerkungen": [
-  {
-   "pmid": "43005223",
-   "t": "Effects of different recovery and regeneration modalities on delayed-onset muscle soreness and post-exercise muscle damage markers: a systematic review and network meta-analysis.",
-   "y": "2026",
-   "j": "Front Bioeng Biotechnol",
-   "n": "Radar 10.12.2026"
-  }
- ],
- "bearbeitet": true,
+ "vormerkungen": [],
+ "bearbeitet": false,
  "thema": "regeneration"
 }
