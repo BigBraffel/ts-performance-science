@@ -1,7 +1,7 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
  "neu_manuell": [
   {
@@ -14,13 +14,26 @@
     "Review"
    ],
    "doi": "10.3390/molecules31234426"
+  },
+  {
+   "pmid": "42595837",
+   "t": "Chemically modified curcumin in periodontal therapy: a scoping review.",
+   "y": "2026",
+   "j": "Evid Based Dent",
+   "pt": [
+    "Journal Article",
+    "Scoping Review"
+   ],
+   "doi": "10.1038/s41432-026-01237-9"
   }
  ],
  "neu_regel": {
   "43200498": "P",
   "43189901": "P",
   "43138958": "P",
-  "42667846": "P"
+  "42667846": "P",
+  "43072457": "S",
+  "42484700": "P"
  },
  "geaendert": [],
  "vormerkungen": [],

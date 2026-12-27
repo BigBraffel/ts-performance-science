@@ -1,7 +1,7 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
  "neu_manuell": [
   {
@@ -14,11 +14,25 @@
     "Journal Article"
    ],
    "doi": "10.3390/nu18233904"
+  },
+  {
+   "pmid": "43215971",
+   "t": "Effects of different dietary supplements on athletic performance in basketball players: a systematic review and Bayesian network meta-analysis.",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Network Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1080/15502783.2026.2779920"
   }
  ],
  "neu_regel": {
   "43205459": "P",
-  "43174865": "C"
+  "43174865": "C",
+  "42933603": "S"
  },
  "geaendert": [],
  "vormerkungen": [],

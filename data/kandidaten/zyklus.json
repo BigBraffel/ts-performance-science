@@ -1,14 +1,31 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "42686449",
+   "t": "Women's football across codes: A scoping review of sports science, medicine, and female-health research themes.",
+   "y": "2027",
+   "j": "J Sci Med Sport",
+   "pt": [
+    "Scoping Review",
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.jsams.2026.08.204"
+  }
+ ],
  "neu_regel": {
   "43193988": "P",
   "43175049": "E",
   "42634879": "E",
-  "42562022": "E"
+  "42562022": "E",
+  "43225965": "S",
+  "43222652": "E",
+  "43215973": "E",
+  "43150757": "S"
  },
  "geaendert": [],
  "vormerkungen": [],

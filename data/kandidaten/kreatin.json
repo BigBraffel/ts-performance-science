@@ -1,7 +1,7 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
  "neu_manuell": [
   {
@@ -26,6 +26,42 @@
     "Review"
    ],
    "doi": "10.1002/epi4.70370"
+  },
+  {
+   "pmid": "43222652",
+   "t": "Common questions and misconceptions about female training and nutrition: what does the scientific evidence really show?",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1080/15502783.2026.2780123"
+  },
+  {
+   "pmid": "43215973",
+   "t": "Dietary supplements in female soccer players: a scoping review of intervention and usage studies.",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "pt": [
+    "Journal Article",
+    "Scoping Review",
+    "Review"
+   ],
+   "doi": "10.1080/15502783.2026.2772161"
+  },
+  {
+   "pmid": "43215965",
+   "t": "Effects of polyphenol-rich food supplementation on post-exercise recovery in team sport athletes: a systematic review and three-level meta-analysis.",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1080/15502783.2026.2759423"
   }
  ],
  "neu_regel": {
@@ -33,7 +69,9 @@
   "43174889": "S",
   "43174888": "K",
   "42926218": "S",
-  "42035842": "P"
+  "42035842": "P",
+  "43237544": "S",
+  "42545747": "P"
  },
  "geaendert": [],
  "vormerkungen": [],

@@ -1,11 +1,11 @@
 {
- "datum": "2026-12-20",
+ "datum": "2026-12-27",
  "bearbeitet": false,
  "geprueft": {
   "pmids": 1640,
   "preprints_und_quellen": 1654,
   "radar_uebersichtsarbeiten": 1440,
-  "radar_seit": "2026-12-13"
+  "radar_seit": "2026-12-20"
  },
  "korrekturen": [
   {
@@ -227,6 +227,123 @@
    "zitiert_unsere": [
     "Impellizzeri et al., 2021",
     "van Dyk et al., 2019"
+   ]
+  },
+  "W7254503630": {
+   "titel": "Ashwagandha supplementation and exercise performance: a three-level meta-analysis",
+   "jahr": 2026,
+   "pmid": "43241276",
+   "doi": "10.1080/15502783.2026.2756711",
+   "themen": [
+    "ashwagandha"
+   ],
+   "zitiert_unsere": [
+    "Li et al., 2026a",
+    "Pérez-Gómez et al., 2020"
+   ]
+  },
+  "W7253876469": {
+   "titel": "Comparative effects of high-intensity interval training and moderate-intensity continuous training on cardiac autonomic regulation in adults: a systematic review and meta-analysis of randomized controlled trials",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3389/fphys.2026.2033758",
+   "themen": [
+    "hiit"
+   ],
+   "zitiert_unsere": [
+    "Atakan et al., 2021",
+    "Yin et al., 2024"
+   ]
+  },
+  "W7254799570": {
+   "titel": "Effects of Physical Training Programs on Performance in Female Military Personnel: A Systematic Review",
+   "jahr": 2026,
+   "pmid": "43242580",
+   "doi": "10.1093/milmed/usag559",
+   "themen": [
+    "hiit",
+    "hypertrophie",
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Gist et al., 2014",
+    "Krieger, 2009",
+    "Milanović et al., 2015",
+    "Roberts et al., 2020",
+    "Schoenfeld et al., 2017"
+   ]
+  },
+  "W7254196148": {
+   "titel": "Comparative Effects of Eccentric-Only and Concentric-Only Resistance Training on Skeletal Muscle Hypertrophy: An Umbrella Review with Embedded Meta-Analysis",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3390/life0004732046",
+   "themen": [
+    "hypertrophie",
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Carvalho et al., 2022",
+    "Currier et al., 2026 (ACSM)",
+    "Enes et al., 2025",
+    "Kassiano, Costa, Nunes et al., 2023",
+    "Schoenfeld et al., 2017",
+    "Varovic et al., 2025",
+    "da Silva et al., 2025"
+   ]
+  },
+  "W7253989954": {
+   "titel": "Weekly Resistance Training Volume Does Not Detectably Widen Hypertrophy Variability, Whereas Proximity-to-Failure Evidence Is Inconclusive: A Secondary Meta-Analysis of Variation Across Two Open Datasets",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.51224/sportrxiv.1240",
+   "themen": [
+    "hypertrophie",
+    "maximalkraft"
+   ],
+   "zitiert_unsere": [
+    "Pelland et al., 2026",
+    "Robinson et al., 2024"
+   ]
+  },
+  "W7254364611": {
+   "titel": "Credibility of Evidence on Acute Caffeine Supplementation and Exercise Performance in Female Athletes and Physically Active Women: An Umbrella Review of Systematic Reviews and Meta-Analyses",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3390/nu0004751872",
+   "themen": [
+    "koffein",
+    "zyklus"
+   ],
+   "zitiert_unsere": [
+    "Doherty & Smith, 2004",
+    "Goldstein et al., 2010",
+    "Grgic et al., 2018",
+    "Grgic et al., 2020",
+    "Grgic, 2018",
+    "Guest et al., 2021",
+    "Janse de Jonge et al., 2019",
+    "Kocak et al., 2025",
+    "Liang et al., 2026",
+    "McNulty et al., 2020",
+    "Negaresh et al., 2026",
+    "Southward et al., 2018",
+    "Wang et al., 2025",
+    "Zhu et al., 2026"
+   ]
+  },
+  "W7254338697": {
+   "titel": "Risk Factors for Sports Injuries in Youth Athletes: A Systematic Review of Emerging Evidence",
+   "jahr": 2026,
+   "pmid": null,
+   "doi": "10.3390/jfmk0004678880",
+   "themen": [
+    "verletzungspraevention"
+   ],
+   "zitiert_unsere": [
+    "Eckard et al., 2018",
+    "Gabbett, 2016",
+    "Impellizzeri et al., 2020"
    ]
   }
  }

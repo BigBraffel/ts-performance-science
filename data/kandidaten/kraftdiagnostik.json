@@ -1,7 +1,7 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
  "neu_manuell": [
   {
@@ -48,6 +48,50 @@
     "Review"
    ],
    "doi": "10.3390/molecules31234258"
+  },
+  {
+   "pmid": "43235147",
+   "t": "Applications, advantages, and limitations of artificial intelligence in medical education assessment: a systematic review.",
+   "y": "2026",
+   "j": "BMC Med Educ",
+   "pt": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "doi": "10.1186/s12909-026-10545-8"
+  },
+  {
+   "pmid": "43229224",
+   "t": "Toward accessible gait analysis: a cross-modal evaluation of performance, cost and clinical validation.",
+   "y": "2026",
+   "j": "Biomed Eng Online",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1186/s12938-026-01629-z"
+  },
+  {
+   "pmid": "43224822",
+   "t": "Alterations in Synaptic Plasticity in Epilepsy: From Molecular Mechanisms to Therapeutic Targets.",
+   "y": "2026",
+   "j": "Neural Plast",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1155/np/7663190"
+  },
+  {
+   "pmid": "42551497",
+   "t": "Smartwatch and wearable detection of atrial fibrillation: Current evidence and clinical implications.",
+   "y": "2027",
+   "j": "Trends Cardiovasc Med",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1016/j.tcm.2026.08.003"
   }
  ],
  "neu_regel": {
@@ -56,7 +100,9 @@
   "43131099": "P",
   "42950526": "P",
   "42809447": "P",
-  "42393899": "P"
+  "42393899": "P",
+  "43231518": "P",
+  "42496925": "P"
  },
  "geaendert": [],
  "vormerkungen": [],

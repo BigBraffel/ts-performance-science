@@ -1,7 +1,7 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
  "neu_manuell": [
   {
@@ -16,7 +16,12 @@
    "doi": "10.1039/d6fo04659b"
   }
  ],
- "neu_regel": {},
+ "neu_regel": {
+  "43235952": "S",
+  "43214822": "S",
+  "43085720": "S",
+  "42849836": "P"
+ },
  "geaendert": [],
  "vormerkungen": [],
  "bearbeitet": false,

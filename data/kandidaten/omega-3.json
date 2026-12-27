@@ -1,7 +1,7 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
  "neu_manuell": [
   {
@@ -14,10 +14,23 @@
     "Review"
    ],
    "doi": "10.3390/nu18233915"
+  },
+  {
+   "pmid": "43215973",
+   "t": "Dietary supplements in female soccer players: a scoping review of intervention and usage studies.",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "pt": [
+    "Journal Article",
+    "Scoping Review",
+    "Review"
+   ],
+   "doi": "10.1080/15502783.2026.2772161"
   }
  ],
  "neu_regel": {
-  "42841204": "P"
+  "42841204": "P",
+  "43229165": "P"
  },
  "geaendert": [],
  "vormerkungen": [],

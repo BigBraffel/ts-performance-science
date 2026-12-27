@@ -1,7 +1,7 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
  "neu_manuell": [
   {
@@ -14,6 +14,39 @@
     "Review"
    ],
    "doi": "10.3390/nu18233915"
+  },
+  {
+   "pmid": "43238655",
+   "t": "Recovery in HYROX: A Theoretical Framework Informed by Functional Fitness and Endurance Exercise.",
+   "y": "2026",
+   "j": "J Funct Morphol Kinesiol",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3390/jfmk11040501"
+  },
+  {
+   "pmid": "43222652",
+   "t": "Common questions and misconceptions about female training and nutrition: what does the scientific evidence really show?",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1080/15502783.2026.2780123"
+  },
+  {
+   "pmid": "43214791",
+   "t": "A scoping review and evidence map of mindfulness, mental recovery, and performance outcomes in athletes.",
+   "y": "2026",
+   "j": "PeerJ",
+   "pt": [
+    "Journal Article",
+    "Scoping Review"
+   ],
+   "doi": "10.7717/peerj.21993"
   }
  ],
  "neu_regel": {
@@ -27,7 +60,16 @@
   "43063862": "S",
   "42906886": "S",
   "42556491": "P",
-  "42289277": "P"
+  "42289277": "P",
+  "43232152": "M",
+  "43228927": "P",
+  "43227372": "S",
+  "43225965": "S",
+  "43223587": "S",
+  "43218260": "C",
+  "43216098": "S",
+  "43133728": "S",
+  "42703154": "S"
  },
  "geaendert": [],
  "vormerkungen": [],

@@ -1,9 +1,23 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "43241276",
+   "t": "Ashwagandha supplementation and exercise performance: a three-level meta-analysis.",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "pt": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review",
+    "Review"
+   ],
+   "doi": "10.1080/15502783.2026.2756711"
+  }
+ ],
  "neu_regel": {
   "43171538": "S",
   "43044197": "P",

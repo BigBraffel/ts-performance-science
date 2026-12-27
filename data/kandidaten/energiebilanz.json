@@ -1,7 +1,7 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
  "neu_manuell": [
   {
@@ -71,6 +71,17 @@
     "Review"
    ],
    "doi": "10.1080/13697137.2026.2713394"
+  },
+  {
+   "pmid": "43222652",
+   "t": "Common questions and misconceptions about female training and nutrition: what does the scientific evidence really show?",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.1080/15502783.2026.2780123"
   }
  ],
  "neu_regel": {
@@ -84,7 +95,11 @@
   "42892556": "P",
   "42885832": "S",
   "42853286": "S",
-  "42289277": "P"
+  "42289277": "P",
+  "43229373": "S",
+  "43224181": "P",
+  "43219805": "P",
+  "43219208": "S"
  },
  "geaendert": [],
  "vormerkungen": [],

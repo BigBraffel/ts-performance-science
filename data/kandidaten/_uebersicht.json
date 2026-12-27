@@ -1,22 +1,22 @@
 {
- "datum": "2026-12-20",
+ "datum": "2026-12-27",
  "themen": {
   "alkohol": {
    "manuell": 2,
    "geaendert": 0,
-   "regel": 7,
+   "regel": 9,
    "vormerkungen": 0
   },
   "alphagpc": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 1,
+   "regel": 2,
    "vormerkungen": 0
   },
   "alter": {
    "manuell": 0,
    "geaendert": 1,
-   "regel": 15,
+   "regel": 16,
    "vormerkungen": 0
   },
   "aminosaeuren": {
@@ -28,7 +28,7 @@
   "apfelessig": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 2,
+   "regel": 3,
    "vormerkungen": 0
   },
   "arginin": {
@@ -38,7 +38,7 @@
    "vormerkungen": 0
   },
   "ashwagandha": {
-   "manuell": 0,
+   "manuell": 1,
    "geaendert": 0,
    "regel": 3,
    "vormerkungen": 0
@@ -50,15 +50,15 @@
    "vormerkungen": 0
   },
   "aufwaermen": {
-   "manuell": 1,
+   "manuell": 2,
    "geaendert": 0,
-   "regel": 7,
+   "regel": 11,
    "vormerkungen": 0
   },
   "ausdauer": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 8,
+   "regel": 13,
    "vormerkungen": 0
   },
   "ausdauerdiagnostik": {
@@ -70,7 +70,7 @@
   "b-vitamine": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 5,
+   "regel": 7,
    "vormerkungen": 0
   },
   "bacopa": {
@@ -86,9 +86,9 @@
    "vormerkungen": 0
   },
   "berberin": {
-   "manuell": 2,
+   "manuell": 4,
    "geaendert": 0,
-   "regel": 4,
+   "regel": 7,
    "vormerkungen": 0
   },
   "bergamotte": {
@@ -106,7 +106,7 @@
   "betaglucan": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 1,
+   "regel": 2,
    "vormerkungen": 0
   },
   "bockshornklee": {
@@ -124,7 +124,7 @@
   "boswellia": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 1,
+   "regel": 2,
    "vormerkungen": 0
   },
   "bpc157": {
@@ -136,19 +136,19 @@
   "calcium": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 1,
+   "regel": 2,
    "vormerkungen": 0
   },
   "carnitin": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 1,
+   "regel": 2,
    "vormerkungen": 1
   },
   "cbd": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 4,
+   "regel": 7,
    "vormerkungen": 0
   },
   "citrullin": {
@@ -160,23 +160,23 @@
   "coq10": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 0,
+   "regel": 1,
    "vormerkungen": 0
   },
   "cordyceps": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 1,
+   "regel": 2,
    "vormerkungen": 0
   },
   "curcumin": {
-   "manuell": 1,
+   "manuell": 2,
    "geaendert": 0,
-   "regel": 4,
+   "regel": 6,
    "vormerkungen": 0
   },
   "daspartat": {
-   "manuell": 0,
+   "manuell": 1,
    "geaendert": 0,
    "regel": 0,
    "vormerkungen": 0
@@ -184,7 +184,7 @@
   "dehnen": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 11,
+   "regel": 13,
    "vormerkungen": 0
   },
   "dhea": {
@@ -196,7 +196,7 @@
   "ecdysteron": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 0,
+   "regel": 1,
    "vormerkungen": 0
   },
   "echinacea": {
@@ -206,15 +206,15 @@
    "vormerkungen": 0
   },
   "eisen": {
-   "manuell": 1,
+   "manuell": 2,
    "geaendert": 0,
-   "regel": 2,
+   "regel": 3,
    "vormerkungen": 0
   },
   "energiebilanz": {
-   "manuell": 6,
+   "manuell": 7,
    "geaendert": 0,
-   "regel": 11,
+   "regel": 15,
    "vormerkungen": 0
   },
   "fadogia": {
@@ -238,7 +238,7 @@
   "fluessigkeit": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 5,
+   "regel": 8,
    "vormerkungen": 0
   },
   "gaba": {
@@ -250,7 +250,7 @@
   "ginkgo": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 0,
+   "regel": 1,
    "vormerkungen": 0
   },
   "ginseng": {
@@ -268,7 +268,7 @@
   "glutamin": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 3,
+   "regel": 4,
    "vormerkungen": 0
   },
   "glycerin": {
@@ -280,7 +280,7 @@
   "glycin": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 1,
+   "regel": 2,
    "vormerkungen": 0
   },
   "granatapfel": {
@@ -290,15 +290,15 @@
    "vormerkungen": 0
   },
   "gruentee": {
-   "manuell": 2,
+   "manuell": 3,
    "geaendert": 1,
-   "regel": 8,
+   "regel": 18,
    "vormerkungen": 0
   },
   "hiit": {
    "manuell": 2,
    "geaendert": 0,
-   "regel": 16,
+   "regel": 21,
    "vormerkungen": 0
   },
   "histamin": {
@@ -328,7 +328,7 @@
   "hypertrophie": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 16,
+   "regel": 18,
    "vormerkungen": 0
   },
   "ingwer": {
@@ -340,13 +340,13 @@
   "inositol": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 1,
+   "regel": 2,
    "vormerkungen": 0
   },
   "interferenz": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 2,
+   "regel": 3,
    "vormerkungen": 0
   },
   "kakao": {
@@ -370,19 +370,19 @@
   "koerpergewicht": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 2,
+   "regel": 7,
    "vormerkungen": 0
   },
   "koffein": {
-   "manuell": 2,
+   "manuell": 4,
    "geaendert": 0,
-   "regel": 8,
+   "regel": 13,
    "vormerkungen": 0
   },
   "kohlenhydrate": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 4,
+   "regel": 7,
    "vormerkungen": 0
   },
   "kollagen": {
@@ -398,7 +398,7 @@
    "vormerkungen": 0
   },
   "kolostrum": {
-   "manuell": 0,
+   "manuell": 1,
    "geaendert": 0,
    "regel": 0,
    "vormerkungen": 0
@@ -406,19 +406,19 @@
   "kraftausdauer": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 4,
+   "regel": 7,
    "vormerkungen": 0
   },
   "kraftdiagnostik": {
-   "manuell": 4,
+   "manuell": 8,
    "geaendert": 0,
-   "regel": 6,
+   "regel": 8,
    "vormerkungen": 0
   },
   "kreatin": {
-   "manuell": 2,
+   "manuell": 5,
    "geaendert": 0,
-   "regel": 5,
+   "regel": 7,
    "vormerkungen": 0
   },
   "lavendel": {
@@ -448,7 +448,7 @@
   "magnesium": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 1,
+   "regel": 2,
    "vormerkungen": 0
   },
   "mariendistel": {
@@ -460,13 +460,13 @@
   "maximalkraft": {
    "manuell": 2,
    "geaendert": 0,
-   "regel": 31,
+   "regel": 39,
    "vormerkungen": 0
   },
   "melatonin": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 1,
+   "regel": 3,
    "vormerkungen": 0
   },
   "methylenblau": {
@@ -496,11 +496,11 @@
   "nad": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 3,
+   "regel": 5,
    "vormerkungen": 0
   },
   "natriumbicarbonat": {
-   "manuell": 0,
+   "manuell": 1,
    "geaendert": 0,
    "regel": 3,
    "vormerkungen": 0
@@ -508,7 +508,7 @@
   "nattokinase": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 1,
+   "regel": 2,
    "vormerkungen": 0
   },
   "nitrat": {
@@ -518,15 +518,15 @@
    "vormerkungen": 0
   },
   "omega-3": {
-   "manuell": 1,
+   "manuell": 2,
    "geaendert": 0,
-   "regel": 1,
+   "regel": 2,
    "vormerkungen": 0
   },
   "periodisierung": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 6,
+   "regel": 9,
    "vormerkungen": 0
   },
   "phosphatidylserin": {
@@ -538,13 +538,13 @@
   "probiotika": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 5,
+   "regel": 8,
    "vormerkungen": 0
   },
   "protein": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 6,
+   "regel": 10,
    "vormerkungen": 0
   },
   "pycnogenol": {
@@ -562,7 +562,7 @@
   "regeneration": {
    "manuell": 2,
    "geaendert": 0,
-   "regel": 8,
+   "regel": 10,
    "vormerkungen": 0
   },
   "reishi": {
@@ -586,7 +586,7 @@
   "rotereis": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 0,
+   "regel": 1,
    "vormerkungen": 0
   },
   "safran": {
@@ -602,9 +602,9 @@
    "vormerkungen": 0
   },
   "schlaf": {
-   "manuell": 1,
+   "manuell": 4,
    "geaendert": 0,
-   "regel": 11,
+   "regel": 20,
    "vormerkungen": 0
   },
   "schwarzkuemmel": {
@@ -646,7 +646,7 @@
   "taurin": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 2,
+   "regel": 4,
    "vormerkungen": 0
   },
   "theanin": {
@@ -688,49 +688,49 @@
   "urolithin": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 4,
+   "regel": 5,
    "vormerkungen": 0
   },
   "vegan": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 10,
+   "regel": 19,
    "vormerkungen": 0
   },
   "vegetarisch": {
    "manuell": 1,
    "geaendert": 0,
-   "regel": 0,
+   "regel": 4,
    "vormerkungen": 0
   },
   "verletzungspraevention": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 9,
+   "regel": 13,
    "vormerkungen": 0
   },
   "vitamin-c": {
-   "manuell": 0,
+   "manuell": 1,
    "geaendert": 0,
-   "regel": 0,
+   "regel": 1,
    "vormerkungen": 0
   },
   "vitamin-d-k2": {
-   "manuell": 0,
+   "manuell": 1,
    "geaendert": 0,
-   "regel": 3,
+   "regel": 4,
    "vormerkungen": 0
   },
   "zink": {
    "manuell": 0,
    "geaendert": 0,
-   "regel": 3,
+   "regel": 4,
    "vormerkungen": 0
   },
   "zyklus": {
-   "manuell": 0,
+   "manuell": 1,
    "geaendert": 0,
-   "regel": 4,
+   "regel": 8,
    "vormerkungen": 0
   }
  }

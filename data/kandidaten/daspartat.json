@@ -1,9 +1,21 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
- "neu_manuell": [],
+ "neu_manuell": [
+  {
+   "pmid": "42954775",
+   "t": "Gene-by-Sleep Duration Interaction for Glycemic Traits in More Than 480,000 Individuals.",
+   "y": "2027",
+   "j": "Diabetes",
+   "pt": [
+    "Journal Article",
+    "Meta-Analysis"
+   ],
+   "doi": "10.2337/db26-0184"
+  }
+ ],
  "neu_regel": {},
  "geaendert": [],
  "vormerkungen": [],

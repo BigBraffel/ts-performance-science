@@ -1,7 +1,7 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
  "neu_manuell": [
   {
@@ -25,6 +25,31 @@
     "Review"
    ],
    "doi": "10.3390/nu18233915"
+  },
+  {
+   "pmid": "43215973",
+   "t": "Dietary supplements in female soccer players: a scoping review of intervention and usage studies.",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "pt": [
+    "Journal Article",
+    "Scoping Review",
+    "Review"
+   ],
+   "doi": "10.1080/15502783.2026.2772161"
+  },
+  {
+   "pmid": "43215971",
+   "t": "Effects of different dietary supplements on athletic performance in basketball players: a systematic review and Bayesian network meta-analysis.",
+   "y": "2026",
+   "j": "J Int Soc Sports Nutr",
+   "pt": [
+    "Journal Article",
+    "Systematic Review",
+    "Network Meta-Analysis",
+    "Review"
+   ],
+   "doi": "10.1080/15502783.2026.2779920"
   }
  ],
  "neu_regel": {
@@ -35,7 +60,12 @@
   "43174857": "S",
   "43076828": "P",
   "42836870": "S",
-  "42556491": "P"
+  "42556491": "P",
+  "43238664": "K",
+  "43237544": "S",
+  "43218260": "C",
+  "43216889": "S",
+  "42299646": "P"
  },
  "geaendert": [],
  "vormerkungen": [],

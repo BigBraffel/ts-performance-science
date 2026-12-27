@@ -1,7 +1,7 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
  "neu_manuell": [
   {
@@ -25,13 +25,38 @@
     "Review"
    ],
    "doi": "10.3390/molecules31234247"
+  },
+  {
+   "pmid": "43236775",
+   "t": "Immunometabolic regulation of the gastric mucosa by Berberine: a working hypothesis across the Correa's cascade.",
+   "y": "2026",
+   "j": "Front Immunol",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.3389/fimmu.2026.1908427"
+  },
+  {
+   "pmid": "43219951",
+   "t": "Berberine in traditional Chinese medicine: Modulating gut microbiota for gout management - mechanisms and clinical perspectives.",
+   "y": "2027",
+   "j": "Pak J Pharm Sci",
+   "pt": [
+    "Journal Article",
+    "Review"
+   ],
+   "doi": "10.36721/PJPS/2026.40.15219.1"
   }
  ],
  "neu_regel": {
   "43103019": "P",
   "43082241": "P",
   "43059216": "P",
-  "43051090": "P"
+  "43051090": "P",
+  "43148316": "S",
+  "43117833": "S",
+  "42860596": "S"
  },
  "geaendert": [],
  "vormerkungen": [],

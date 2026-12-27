@@ -1,7 +1,7 @@
 {
  "abfrage": {
   "von": "2026/12/13",
-  "bis": "2026/12/20"
+  "bis": "2026/12/27"
  },
  "neu_manuell": [
   {
@@ -15,6 +15,17 @@
     "Review"
    ],
    "doi": "10.1016/j.jbmt.2026.06.040"
+  },
+  {
+   "pmid": "43229115",
+   "t": "Video games as warm-up and non-procedural training tools for technical skills in healthcare: a systematic review.",
+   "y": "2026",
+   "j": "BMC Med Educ",
+   "pt": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "doi": "10.1186/s12909-026-10440-2"
   }
  ],
  "neu_regel": {
@@ -24,7 +35,11 @@
   "43193361": "S",
   "43118768": "S",
   "42619050": "P",
-  "42283338": "S"
+  "42283338": "S",
+  "43232500": "M",
+  "43227372": "S",
+  "42901368": "P",
+  "39580357": "S"
  },
  "geaendert": [],
  "vormerkungen": [],
